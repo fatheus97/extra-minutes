@@ -2,7 +2,7 @@
 // Uloží počty všech studií, stáhne abstrakty všech metaanalýz a vytáhne z nich poměry rizik.
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
-import { search, articles, retracted } from './lib/pubmed.mjs';
+import { search, every, articles, retracted } from './lib/pubmed.mjs';
 import { effects, isAllCause } from './lib/extract.mjs';
 
 const now = new Date();
@@ -15,14 +15,15 @@ const cacheFile = '.cache/articles.json';
 const cache = existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, 'utf8')) : {};
 const logFile = 'data/search-log.json';
 const log = existsSync(logFile) ? JSON.parse(readFileSync(logFile, 'utf8')) : { items: {} };
-const candidates = [], allIds = new Set();
+const candidates = [], allIds = new Set(), allStudies = new Set();
 const outcomes = [{ id: 'umrti', q: DEATH }, ...DISEASES];
 const anyOutcome = '(' + outcomes.map(o => o.q).join(' OR ') + ')';
 
 for (const it of INTERVENTIONS) {
   if (only.length && !only.includes(it.id)) continue;
-  const [all, meta] = await Promise.all([search(it.q + ' AND ' + anyOutcome), search(it.q + ' AND ' + anyOutcome + MA, 9999)]);
-  const total = all.count;
+  const [all, meta] = await Promise.all([every(it.q + ' AND ' + anyOutcome), search(it.q + ' AND ' + anyOutcome + MA, 9999)]);
+  const total = new Set(all).size;   // práce s dvěma daty vydání přijde dvakrát
+  all.forEach(id => allStudies.add(+id));
   const missing = meta.ids.filter(id => !cache[id]);
   for (const a of await articles(missing)) cache[a.pmid] = a;
   meta.ids.forEach(id => allIds.add(id));
@@ -52,8 +53,8 @@ for (const it of INTERVENTIONS) {
 if (!only.length) {
   log.uniqueMetas = allIds.size;
   log.checked = now.toISOString().slice(0, 10);
-  // Kolik různých studií celkem: jeden dotaz přes všechno, ať se překryvy nepočítají dvakrát.
-  log.uniqueStudies = (await search('(' + INTERVENTIONS.map(i => i.q).join(' OR ') + ') AND ' + anyOutcome)).count;
+  // Kolik různých studií celkem. Jeden dotaz přes všechno nejde: tak dlouhý ho PubMed potichu ořízne.
+  log.uniqueStudies = allStudies.size;
   writeFileSync(logFile, JSON.stringify(log, null, 1));
 }
 writeFileSync('.cache/candidates.json', JSON.stringify(candidates));

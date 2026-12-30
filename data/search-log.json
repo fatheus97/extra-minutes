@@ -371,9 +371,9 @@
    "usable": 1
   },
   "stres": {
-   "studies": 28602,
-   "metas": 703,
-   "usable": 27
+   "studies": 1885,
+   "metas": 60,
+   "usable": 22
   },
   "hudba": {
    "studies": 2145,
@@ -416,9 +416,9 @@
    "usable": 7
   },
   "pneumokok": {
-   "studies": 2987,
-   "metas": 74,
-   "usable": 19
+   "studies": 1015,
+   "metas": 36,
+   "usable": 12
   },
   "covid": {
    "studies": 4651,
@@ -629,9 +629,149 @@
    "studies": 153,
    "metas": 9,
    "usable": 4
+  },
+  "hiit": {
+   "studies": 2101,
+   "metas": 264,
+   "usable": 0
+  },
+  "bilkoviny": {
+   "studies": 4325,
+   "metas": 168,
+   "usable": 26
+  },
+  "dzus": {
+   "studies": 507,
+   "metas": 32,
+   "usable": 7
+  },
+  "brambory": {
+   "studies": 1559,
+   "metas": 24,
+   "usable": 7
+  },
+  "gi": {
+   "studies": 1713,
+   "metas": 121,
+   "usable": 28
+  },
+  "snus": {
+   "studies": 830,
+   "metas": 37,
+   "usable": 12
+  },
+  "jojo": {
+   "studies": 297,
+   "metas": 13,
+   "usable": 9
+  },
+  "chladek": {
+   "studies": 242,
+   "metas": 3,
+   "usable": 0
+  },
+  "sex": {
+   "studies": 804,
+   "metas": 12,
+   "usable": 1
+  },
+  "cukrleky": {
+   "studies": 19605,
+   "metas": 1502,
+   "usable": 321
+  },
+  "rehab": {
+   "studies": 6780,
+   "metas": 334,
+   "usable": 45
+  },
+  "spani": {
+   "studies": 13370,
+   "metas": 299,
+   "usable": 41
+  },
+  "aorta": {
+   "studies": 701,
+   "metas": 32,
+   "usable": 8
+  },
+  "mri": {
+   "studies": 92,
+   "metas": 0,
+   "usable": 0
+  },
+  "zaha": {
+   "studies": 5856,
+   "metas": 316,
+   "usable": 112
+  },
+  "keto": {
+   "studies": 2110,
+   "metas": 105,
+   "usable": 8
+  },
+  "voda": {
+   "studies": 3825,
+   "metas": 56,
+   "usable": 10
+  },
+  "fritovane": {
+   "studies": 323,
+   "metas": 10,
+   "usable": 1
+  },
+  "syr": {
+   "studies": 1121,
+   "metas": 74,
+   "usable": 24
+  },
+  "rapa": {
+   "studies": 1486,
+   "metas": 13,
+   "usable": 2
+  },
+  "nadvaha": {
+   "studies": 3560,
+   "metas": 179,
+   "usable": 70
+  },
+  "hluk": {
+   "studies": 500,
+   "metas": 43,
+   "usable": 13
+  },
+  "injekce": {
+   "studies": 2844,
+   "metas": 220,
+   "usable": 43
+  },
+  "predb": {
+   "studies": 2976,
+   "metas": 98,
+   "usable": 17
+  },
+  "bolest": {
+   "studies": 1988,
+   "metas": 81,
+   "usable": 22
+  },
+  "testosteron": {
+   "studies": 2022,
+   "metas": 68,
+   "usable": 11
+  },
+  "antikoncepce": {
+   "studies": 8445,
+   "metas": 239,
+   "usable": 69
+  },
+  "nespavost": {
+   "studies": 21200,
+   "metas": 776,
+   "usable": 61
   }
  },
- "uniqueMetas": 16078,
+ "uniqueMetas": 20088,
  "checked": "2026-12-30",
- "uniqueStudies": 255332
+ "uniqueStudies": 529364
 }

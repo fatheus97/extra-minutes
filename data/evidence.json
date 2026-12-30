@@ -12611,6 +12611,1167 @@
      "title": "Coffee consumption and mortality from cardiovascular diseases and total mortality: Does the brewing method matter?"
     }
    ]
+  },
+  {
+   "i": "injekce",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "semaglutid proti placebu, lidé s nadváhou nebo obezitou, většinou s nemocí srdce",
+    "semaglutide vs placebo, people with overweight or obesity, mostly with heart disease"
+   ],
+   "studies": [
+    {
+     "pmid": "42419792",
+     "est": 0.81,
+     "lo": 0.72,
+     "hi": 0.93,
+     "author": "Nong",
+     "year": 2026,
+     "journal": "BMJ",
+     "title": "Comparative effects of drugs for adults with overweight or obesity: systematic review and network meta-analysis.",
+     "quote": "Subcutaneous semaglutide was the only drug associated with reduced all cause mortality (risk ratio 0.81, 95% confidence interval 0.72 to 0.93) and myocardial infarction (0.72, 0.61 to 0.85), with these estimates largely informed by cardiovascular outcome trials in high risk populations."
+    },
+    {
+     "pmid": "40207414",
+     "est": 0.81,
+     "lo": 0.71,
+     "hi": 0.93,
+     "author": "Yin",
+     "year": 2025,
+     "journal": "J Diabetes",
+     "title": "Efficacy of GLP-1 Receptor Agonist-Based Therapies on Cardiovascular Events and Cardiometabolic Parameters in Obese Individuals Without Diabetes: A Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Compared to placebo, GLP-1RA-based therapies significantly reduced the risk of total cardiovascular events (relative risk: 0.81, 95% confidence interval [CI]: [0.76, 0.87]), major adverse cardiovascular events (0.80, [0.72, 0.89]), myocardial infarction (0.72, [0.61, 0.85]), and all-cause mortality (0.81, [0.71, 0.93])."
+    },
+    {
+     "pmid": "39345822",
+     "est": 0.8,
+     "lo": 0.7,
+     "hi": 0.92,
+     "author": "Stefanou",
+     "year": 2024,
+     "journal": "Ther Adv Neurol Disord",
+     "title": "Risk of major adverse cardiovascular events and all-cause mortality under treatment with GLP-1 RAs or the dual GIP/GLP-1 receptor agonist tirzepatide in overweight or obese adults without diabetes: a systematic review and meta-analysis.",
+     "quote": "GLP-1 or GIP/GLP-1 RAs reduced MACE (odds ratio (OR): 0.79; 95% confidence interval (CI): 0.71-0.89; p < 0.01; I 2 = 0) and all-cause mortality (OR: 0.80; 95% CI: 0.70-0.92; p < 0.01; I 2 = 0), while there was a trend toward lower cardiovascular-mortality (OR: 0.84; 95% CI: 0.71-1.01; p = 0.06; I 2 = 0%) compared to placebo."
+    }
+   ]
+  },
+  {
+   "i": "cukrleky",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "glifloziny nebo GLP‑1 proti placebu",
+    "gliflozins or GLP-1 drugs vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "40156846",
+     "est": 0.88,
+     "lo": 0.82,
+     "hi": 0.93,
+     "author": "Lee",
+     "year": 2025,
+     "journal": "Diabetes Care",
+     "title": "Cardiovascular and Kidney Outcomes and Mortality With Long-Acting Injectable and Oral Glucagon-Like Peptide 1 Receptor Agonists in Individuals With Type 2 Diabetes: A Systematic Review and Meta-analysis of Randomized Trials.",
+     "quote": "Across 10 trials (n = 71,351), long-acting GLP-1RA reduced incidence rate of MACE by 14% (HR 0.86 [95% CI 0.81, 0.90]; I2 = 27.6%), HHF by 14% (0.86 [0.79, 0.93]; I2 = 2.1%), and the composite kidney outcome by 17% (0.83 [0.75, 0.92]; I2 = 20.4%) and all-cause mortality by 12% (0.88 [0.82, 0.93]; I2 = 17.5%)."
+    },
+    {
+     "pmid": "33214130",
+     "est": 0.84,
+     "lo": 0.78,
+     "hi": 0.91,
+     "author": "Salah",
+     "year": 2021,
+     "journal": "Am Heart J",
+     "title": "Effect of sodium-glucose cotransporter 2 inhibitors on cardiovascular and kidney outcomes-Systematic review and meta-analysis of randomized placebo-controlled trials.",
+     "quote": "In the overall population, SGLT2i reduced the risk of all-cause mortality (HR 0.84; 95% CI [0.78-0.91]), cardiovascular mortality (HR 0.84; 95% CI [0.76-0.93]) hospitalization for HF (HR 0.69; 95% CI [0.64-0.74]), myocardial infarction (HR 0.91; 95% CI [0.84-0.99]), and composite kidney outcome (HR 0.62; 95% CI [0.56-0.70])."
+    }
+   ]
+  },
+  {
+   "i": "predb",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "jídlo a pohyb s vedením proti běžné péči, prediabetes nebo cukrovka",
+    "guided diet and exercise vs usual care, prediabetes or diabetes"
+   ],
+   "studies": [
+    {
+     "pmid": "36318674",
+     "est": 0.93,
+     "lo": 0.85,
+     "hi": 1.03,
+     "author": "Zucatti",
+     "year": 2022,
+     "journal": "Diabetes Care",
+     "title": "Long-term Effect of Lifestyle Interventions on the Cardiovascular and All-Cause Mortality of Subjects With Prediabetes and Type 2 Diabetes: A Systematic Review and Meta-analysis.",
+     "quote": "Lifestyle interventions were not superior to usual care in reducing cardiovascular (RR 0.99; 95% CI 0.79-1.23) or all-cause (RR 0.93; 95% CI 0.85-1.03) mortality."
+    }
+   ]
+  },
+  {
+   "i": "predb",
+   "out": "cukrovka",
+   "design": "rct",
+   "contrast": [
+    "jídlo a pohyb s vedením proti běžné péči",
+    "guided diet and exercise vs usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "34427595",
+     "est": 0.78,
+     "lo": 0.69,
+     "hi": 0.88,
+     "author": "Jonas",
+     "year": 2021,
+     "journal": "JAMA",
+     "title": "Screening for Prediabetes and Type 2 Diabetes: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+     "quote": "Lifestyle interventions (most involving >360 minutes) for obese or overweight persons with prediabetes were associated with reductions in the incidence of diabetes (23 RCTs; pooled RR, 0.78 [95% CI, 0.69 to 0.88])."
+    }
+   ]
+  },
+  {
+   "i": "aorta",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "pozvání na ultrazvuk proti běžné péči, hlavně muži od 65 let",
+    "invited for an ultrasound vs usual care, mostly men from 65"
+   ],
+   "studies": [
+    {
+     "pmid": "30081169",
+     "est": 0.97,
+     "lo": 0.96,
+     "hi": 0.99,
+     "author": "Ying",
+     "year": 2019,
+     "journal": "Ann Vasc Surg",
+     "title": "Abdominal Aortic Aneurysm Screening: A Systematic Review and Meta-analysis of Efficacy and Cost.",
+     "quote": "Screening significantly reduced all-cause mortality (hazard ratio, 0.97; 95% confidence interval, 0.96-0.99; P = 0.002), AAA-related mortality (0.65; 95% confidence interval, 0.48-0.89; P = 0.008), and emergent AAA repair (relative risk, 0.64; 95% confidence interval, 0.46-0.91; P = 0.02)."
+    },
+    {
+     "pmid": "28193091",
+     "est": 0.98,
+     "lo": 0.96,
+     "hi": 0.99,
+     "author": "Takagi",
+     "year": 2018,
+     "journal": "Angiology",
+     "title": "Abdominal Aortic Aneurysm Screening Reduces All-Cause Mortality: Make Screening Great Again.",
+     "quote": "Invitation to screening reduced all-cause mortality significantly according to time-to-event data (hazard ratio: 0.98; 95% confidence interval [CI]: 0.96-0.99; P = .003) despite no reduction according to dichotomous data (odds ratio [OR]: 0.99; 95% CI: 0.96-1.01; P = .23)."
+    }
+   ]
+  },
+  {
+   "i": "zaha",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "kdo je bere proti tomu, kdo ne",
+    "users vs non-users"
+   ],
+   "studies": [
+    {
+     "pmid": "35788344",
+     "est": 1.04,
+     "lo": 0.97,
+     "hi": 1.11,
+     "what": [
+      "bez těch, kdo je začali brát až kvůli jiné nemoci před smrtí",
+      "leaving out people who started them because of the illness they later died of"
+     ],
+     "author": "Lo",
+     "year": 2022,
+     "journal": "Gastroenterology",
+     "title": "Association of Proton Pump Inhibitor Use With All-Cause and Cause-Specific Mortality.",
+     "quote": "Upon applying lag times of up to 6 years, the associations were attenuated and no longer statistically significant (all-cause: HR, 1.04; 95% CI, 0.97-1.11; cancer: HR, 1.07; 95% CI, 0.89-1.28; cardiovascular diseases: HR, 0.94; 95% CI, 0.81-1.10; respiratory diseases: HR, 1.20; 95% CI, 0.95-1.50; digestive diseases: HR, 1.38; 95% CI, 0.88-2.18)."
+    }
+   ]
+  },
+  {
+   "i": "antikoncepce",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "ženy, které ji někdy braly, proti těm, které nikdy",
+    "women who ever used it vs never"
+   ],
+   "studies": [
+    {
+     "pmid": "26333690",
+     "est": 0.94,
+     "lo": 0.87,
+     "hi": 1.02,
+     "author": "Zhong",
+     "year": 2015,
+     "journal": "Int J Gynaecol Obstet",
+     "title": "Meta-analysis of oral contraceptive use and risks of all-cause and cause-specific death.",
+     "quote": "Ever use of OCs was not associated with mortality from all causes (hazard ratio [HR] 0.94; 95% CI 0.87-1.02) or breast cancer (HR 1.00; 95% CI 0.95-1.06)."
+    }
+   ]
+  },
+  {
+   "i": "bolest",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "koxib nebo diklofenak každý den proti placebu",
+    "a coxib or diclofenac daily vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "23726390",
+     "est": 1.22,
+     "lo": 1.04,
+     "hi": 1.44,
+     "power": -1,
+     "full": "PMC3778977",
+     "quote": "The risk of death from any cause was significantly increased by around a quarter by allocation to a coxib (1·22, 1·04–1·44, p=0·0139), but despite a clear excess of vascular deaths the corresponding excess was not significant for diclofenac (1·20, 0·94–1·54, p=0·15), and nor were there significant excesses of death from any cause for ibuprofen (1·61, 0·90–2·88, p=0·11) or naproxen (1·03, 0·71–1·49, p=0·88).",
+     "author": "Bhala",
+     "year": 2013,
+     "journal": "Lancet",
+     "title": "Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials."
+    },
+    {
+     "pmid": "23726390",
+     "est": 1.2,
+     "lo": 0.94,
+     "hi": 1.54,
+     "power": -1,
+     "full": "PMC3778977",
+     "quote": "despite a clear excess of vascular deaths the corresponding excess was not significant for diclofenac (1·20, 0·94–1·54, p=0·15)",
+     "author": "Bhala",
+     "year": 2013,
+     "journal": "Lancet",
+     "title": "Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials."
+    }
+   ]
+  },
+  {
+   "i": "spani",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "kdo je bere proti tomu, kdo ne",
+    "users vs non-users"
+   ],
+   "studies": [
+    {
+     "pmid": "26590022",
+     "est": 1.43,
+     "lo": 1.12,
+     "hi": 1.84,
+     "what": [
+      "souhrn studií, prášky na spaní a na úzkost",
+      "pooled studies, sleeping and anxiety pills"
+     ],
+     "author": "Parsaik",
+     "year": 2016,
+     "journal": "Aust N Z J Psychiatry",
+     "title": "Mortality associated with anxiolytic and hypnotic drugs-A systematic review and meta-analysis.",
+     "quote": "Hypnotics or anxiolytic users had 43% higher risk of mortality than non-users (hazard ratio, 1.43; 95% confidence interval, [1.12, 1.84])."
+    },
+    {
+     "pmid": "28684397",
+     "est": 1,
+     "lo": 0.96,
+     "hi": 1.04,
+     "what": [
+      "srovnání podobně nemocných lidí, první půlrok",
+      "comparing similarly ill people, first six months"
+     ],
+     "author": "Patorno",
+     "year": 2017,
+     "journal": "BMJ",
+     "title": "Benzodiazepines and risk of all cause mortality in adults: cohort study.",
+     "quote": "… File.Results Over a six month follow-up period, 5061 and 4691 deaths occurred among high dimensional propensity score matched benzodiazepine initiators versus non-initiators (9.3 v 9.4 events per 1000 person years; hazard ratio 1.00, 95% confidence interval 0.96 to 1.04)."
+    }
+   ]
+  },
+  {
+   "i": "testosteron",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "testosteron proti placebu",
+    "testosterone vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "38589271",
+     "est": 0.94,
+     "lo": 0.76,
+     "hi": 1.17,
+     "author": "Jaiswal",
+     "year": 2024,
+     "journal": "Prog Cardiovasc Dis",
+     "title": "Association between testosterone replacement therapy and cardiovascular outcomes: A meta-analysis of 30 randomized controlled trials.",
+     "quote": "Pooled analysis of primary and secondary outcomes showed that the incidence of any CVD events (OR, 1.12 (95%CI: 0.77-1.62), P = 0.55), stroke (OR, 1.01 (95%CI: 0.68-1.51), P = 0.94), myocardial infarction (OR, 1.05 (95%CI: 0.76-1.45), P = 0.77), all-cause mortality (OR, 0.94 (95%CI: 0.76-1.17), P = 0.57), and CVD mortality (OR, 0.87 (95%CI: 0.65-1.15), P = 0.31) was comparable between TRT and placebo groups."
+    },
+    {
+     "pmid": "40694252",
+     "est": 0.85,
+     "lo": 0.6,
+     "hi": 1.19,
+     "author": "Braga",
+     "year": 2025,
+     "journal": "Am J Cardiovasc Drugs",
+     "title": "Long-Term Cardiovascular Safety of Testosterone-Replacement Therapy in Middle-Aged and Older Men: A Meta-analysis of Randomized Controlled Trials.",
+     "quote": "Placebo and TRT had similar rates of all-cause mortality (RR 0.85; 95% CI 0.60-1.19; p = 0.33)."
+    }
+   ]
+  },
+  {
+   "i": "rehab",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "cvičení pod dohledem proti běžné péči, lidé s nemocí srdce",
+    "supervised exercise vs usual care, people with heart disease"
+   ],
+   "studies": [
+    {
+     "pmid": "36746187",
+     "est": 0.96,
+     "lo": 0.89,
+     "hi": 1.04,
+     "author": "Dibben",
+     "year": 2023,
+     "journal": "Eur Heart J",
+     "title": "Exercise-based cardiac rehabilitation for coronary heart disease: a meta-analysis.",
+     "quote": "There was no significant impact on overall mortality (RR: 0.96, 95% CI: 0.89-1.04), coronary artery bypass graft (RR: 0.96, 95% CI: 0.80-1.15), or percutaneous coronary intervention (RR: 0.84, 95% CI: 0.69-1.02)."
+    }
+   ]
+  },
+  {
+   "i": "rehab",
+   "out": "ichs",
+   "design": "rct",
+   "contrast": [
+    "cvičení pod dohledem proti běžné péči, další infarkt",
+    "supervised exercise vs usual care, another heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "36746187",
+     "est": 0.82,
+     "lo": 0.7,
+     "hi": 0.96,
+     "author": "Dibben",
+     "year": 2023,
+     "journal": "Eur Heart J",
+     "title": "Exercise-based cardiac rehabilitation for coronary heart disease: a meta-analysis.",
+     "quote": "Overall, exercise-based CR was associated with significant risk reductions in cardiovascular mortality [risk ratio (RR): 0.74, 95% confidence interval (CI): 0.64-0.86, number needed to treat (NNT): 37], hospitalizations (RR: 0.77, 95% CI: 0.67-0.89, NNT: 37), and myocardial infarction (RR: 0.82, 95% CI: 0.70-0.96, NNT: 100)."
+    }
+   ]
+  },
+  {
+   "i": "pneumokok",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "očkovaní proti neočkovaným",
+    "vaccinated vs unvaccinated"
+   ],
+   "studies": [
+    {
+     "pmid": "39719643",
+     "est": 1.03,
+     "lo": 0.945,
+     "hi": 1.122,
+     "author": "Shabil",
+     "year": 2024,
+     "journal": "Pneumonia (Nathan)",
+     "title": "Mortality reduction with 23-valent pneumococcal polysaccharide vaccine: a systematic review and meta-analysis.",
+     "quote": "The pooled analysis of four RCTs showed no significant reduction in all-cause mortality (RR = 1.030; 95% CI: 0.945, 1.122)."
+    },
+    {
+     "pmid": "23440780",
+     "est": 0.9,
+     "lo": 0.74,
+     "hi": 1.09,
+     "author": "Moberley",
+     "year": 2013,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Vaccines for preventing pneumococcal infection in adults.",
+     "quote": "PPV was not associated with substantial reductions in all-cause mortality (OR 0.90, 95% CI 0.74 to 1.09; random-effects model, I(2) statistic = 69%)."
+    }
+   ]
+  },
+  {
+   "i": "bilkoviny",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc bílkovin proti nejmíň",
+    "most protein vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "32699048",
+     "est": 0.94,
+     "lo": 0.89,
+     "hi": 0.99,
+     "author": "Naghshi",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Dietary intake of total, animal, and plant proteins and risk of all cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Intake of total protein was associated with a lower risk of all cause mortality (pooled effect size 0.94, 95% confidence interval 0.89 to 0.99, I2=58.4%, P<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "keto",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň sacharidů proti nejvíc",
+    "fewest carbohydrates vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "42731843",
+     "est": 0.96,
+     "lo": 0.9,
+     "hi": 1.03,
+     "author": "Duc",
+     "year": 2026,
+     "journal": "BMJ Open",
+     "title": "Low-carbohydrate diet score subtypes and all-cause mortality in general and chronic disease populations: a systematic review and meta-analysis of prospective cohort studies.",
+     "quote": "In the general population, the highest healthy LCD category was not associated with lower mortality than the lowest category (HR 0.93, 95% CI 0.85 to 1.01; I²=69%; moderate certainty), and neither was the highest overall LCD category (HR 0.96, 95% CI 0.90 to 1.03; I²=87%; low certainty)."
+    },
+    {
+     "pmid": "37701967",
+     "est": 1.03,
+     "lo": 0.96,
+     "hi": 1.1,
+     "author": "Qin",
+     "year": 2023,
+     "journal": "Food Funct",
+     "title": "Low-carbohydrate diet and risk of cardiovascular disease, cardiovascular and all-cause mortality: a systematic review and meta-analysis of cohort studies.",
+     "quote": "Subsequently, the highest LCD score was compared with the lowest one and the pooled RRs (95% CIs) were 1.05 (0.96, 1.14; I2 = 65.1%; n = 13) for CVD, 1.43 (1.18, 1.72; I2 = 25.4%; n = 3) for CHD, 0.93 (0.81, 1.06; I2 = 0.0%; n = 2) for stroke, 1.03 (0.96, 1.10; I2 = 86.6%; n = 13) for all-cause mortality and 1.09 (0.99, 1.19; I2 = 65.1%; n = 10) for cardiovascular mortality."
+    },
+    {
+     "pmid": "37419282",
+     "est": 1.05,
+     "lo": 0.97,
+     "hi": 1.13,
+     "author": "Ghorbani",
+     "year": 2023,
+     "journal": "Ageing Res Rev",
+     "title": "Overall, plant-based, or animal-based low carbohydrate diets and all-cause and cause-specific mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "In the high-versus-low meta-analysis, overall (HR:1.05,95%CI:0.97, 1.13, I2 =72.0%) and animal-based LCD-scores (HR: 1.08, 95% CI: 0.97-1.21; I2 = 88.0%) were not associated with all-cause mortality, but plant-based LCD-score was associated with a risk reduction (HR:0.87, 95%CI:0.78,0.97; I2 = 88.4%)."
+    },
+    {
+     "pmid": "23372809",
+     "est": 1.31,
+     "lo": 1.07,
+     "hi": 1.59,
+     "author": "Noto",
+     "year": 2013,
+     "journal": "PLoS One",
+     "title": "Low-carbohydrate diets and all-cause mortality: a systematic review and meta-analysis of observational studies.",
+     "quote": "The risk of all-cause mortality among those with high low-carbohydrate score was significantly elevated: the pooled RR (95% CI) was 1.31 (1.07-1.59)."
+    }
+   ]
+  },
+  {
+   "i": "fritovane",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň smaženého proti nejvíc",
+    "least fried food vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "33468573",
+     "est": 1.03,
+     "lo": 0.96,
+     "hi": 1.12,
+     "power": -1,
+     "author": "Qin",
+     "year": 2021,
+     "journal": "Heart",
+     "title": "Fried-food consumption and risk of cardiovascular disease and all-cause mortality: a meta-analysis of observational studies.",
+     "quote": "… for stroke (cohort: 1.21 (0.87 to 1.69), n=3, I2=77.3%; case-control: 2.01 (1.27 to 3.19), n=1); 1.37 (1.07 to 1.75; n=4, I2=80.0%) for heart failure; 1.02 (0.93 to 1.14; n=3, I2=27.3%) for cardiovascular mortality; and 1.03 (95% CI 0.96 to 1.12; n=6, I2=38.0%) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "fritovane",
+   "out": "ichs",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň smaženého proti nejvíc",
+    "least fried food vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "33468573",
+     "est": 1.16,
+     "lo": 1.05,
+     "hi": 1.29,
+     "power": -1,
+     "author": "Qin",
+     "year": 2021,
+     "journal": "Heart",
+     "title": "Fried-food consumption and risk of cardiovascular disease and all-cause mortality: a meta-analysis of observational studies.",
+     "quote": "… n=17, I2=82.0%) for major cardiovascular events (prospective: 1.24 (1.12 to 1.38), n=13, I2=75.7%; case-control: 1.91 (1.15 to 3.17), n=4, I2=92.1%); 1.22 (1.07 to 1.40; n=11, I2=77.9%) for coronary heart disease (prospective: 1.16 (1.05 to 1.29), n=8, I2=44.6%; case-control: 1.91 (1.05 to 3.47), n=3, I2=93.9%); 1.37 (0.97 to 1.94; n=4, I2=80.7%) for stroke (cohort: 1.21 …"
+    }
+   ]
+  },
+  {
+   "i": "brambory",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň brambor proti nejvíc",
+    "fewest potatoes vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "30638040",
+     "est": 0.9,
+     "lo": 0.8,
+     "hi": 1.02,
+     "power": -1,
+     "author": "Darooghegi Mofrad",
+     "year": 2020,
+     "journal": "Crit Rev Food Sci Nutr",
+     "title": "Potato consumption and risk of all cause, cancer and cardiovascular mortality: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "No significant association was found between potato consumption and risk of all-cause (0.90; 95% CI: 0.8, 1.02, p = 0.096) and cancer (1.09; 95% CI: 0.96, 1.24, P = 0.204) mortality."
+    },
+    {
+     "pmid": "29987352",
+     "est": 0.88,
+     "lo": 0.69,
+     "hi": 1.12,
+     "power": -1,
+     "author": "Schwingshackl",
+     "year": 2019,
+     "journal": "Eur J Nutr",
+     "title": "Potatoes and risk of chronic disease: a systematic review and dose-response meta-analysis.",
+     "quote": "Only total potato consumption was available for some endpoints which showed no associations with all-cause mortality (RR: 0.88, 95% CI 0.69-1.12), CHD (RR: 1.03, 95% CI 0.96-1.09), stroke (RR: 0.98, 95% CI 0.93-1.03), and CRC (RR: 1.05, 95% CI 0.92-1.20) per one daily/serving (150 g/day) increase."
+    }
+   ]
+  },
+  {
+   "i": "syr",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc sýra proti nejmíň",
+    "most cheese vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "37328108",
+     "est": 0.95,
+     "lo": 0.92,
+     "hi": 0.99,
+     "author": "Zhang",
+     "year": 2023,
+     "journal": "Adv Nutr",
+     "title": "Cheese consumption and multiple health outcomes: an umbrella review and updated meta-analysis of prospective studies.",
+     "quote": "Cheese consumption was inversely associated with all-cause mortality (highest compared with lowest category: RR = 0.95; 95% CI: 0.92, 0.99), cardiovascular mortality (RR = 0.93; 95% CI: 0.88, 0.99), incident cardiovascular disease (CVD) (RR = 0.92; 95% CI: 0.89, …"
+    },
+    {
+     "pmid": "28098767",
+     "est": 1.02,
+     "lo": 0.97,
+     "hi": 1.06,
+     "author": "Tong",
+     "year": 2017,
+     "journal": "Nutrients",
+     "title": "Cheese Consumption and Risk of All-Cause Mortality: A Meta-Analysis of Prospective Studies.",
+     "quote": "The summary RR of all-cause mortality for the highest compared with the lowest cheese consumption was 1.02 (95% CI: 0.97, 1.06), and little evidence of heterogeneity was observed."
+    }
+   ]
+  },
+  {
+   "i": "voda",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc vypité vody proti nejmíň",
+    "most drinking water vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "34525269",
+     "est": 0.82,
+     "lo": 0.63,
+     "hi": 1.08,
+     "author": "Majdi",
+     "year": 2021,
+     "journal": "Int J Clin Pract",
+     "title": "Total and drinking water intake and risk of all-cause and cardiovascular mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "No significant association was found between drinking water intake and all-cause mortality (ES: 0.82; 95% CI: 0.63-1.08, I2 = 77.3%, P = .16)."
+    }
+   ]
+  },
+  {
+   "i": "dzus",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "sledování lidí, dvě skupiny v USA",
+    "studies of people, two groups in the USA"
+   ],
+   "studies": [
+    {
+     "pmid": "35631268",
+     "est": 1.3,
+     "lo": 1.11,
+     "hi": 1.52,
+     "what": [
+      "čtvrt litru džusu denně a víc proti žádnému",
+      "a quarter litre of juice a day or more vs none"
+     ],
+     "author": "Zhang",
+     "year": 2022,
+     "journal": "Nutrients",
+     "title": "A Prospective Study of Fruit Juice Consumption and the Risk of Overall and Cardiovascular Disease Mortality.",
+     "quote": "Compared to non-consumption, daily consumption of 250 g or more of 100% fruit juice was associated with higher overall mortality (hazard ratio (HR) = 1.30, 95% confidence interval (CI): 1.11-1.52) and mortality from heart disease (HR = 1.49, 95 CI: 1.01-2.21)."
+    },
+    {
+     "pmid": "31099861",
+     "est": 1.24,
+     "lo": 1.09,
+     "hi": 1.42,
+     "what": [
+      "za každých 350 ml džusu denně",
+      "for every 350 ml of juice a day"
+     ],
+     "author": "Collin",
+     "year": 2019,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Sugary Beverage Consumption With Mortality Risk in US Adults: A Secondary Analysis of Data From the REGARDS Study.",
+     "quote": "Risk-adjusted all-cause mortality HRs were 1.11 (95% CI, 1.03-1.19) for each additional 12 oz of sugary beverage consumed and 1.24 (95% CI, 1.09-1.42) for each additional 12 oz of fruit juice consumed."
+    }
+   ]
+  },
+  {
+   "i": "gi",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nízký glykemický index proti vysokému",
+    "low vs high glycaemic index"
+   ],
+   "studies": [
+    {
+     "pmid": "38272606",
+     "est": 1.08,
+     "lo": 1.05,
+     "hi": 1.12,
+     "power": -1,
+     "author": "Jenkins",
+     "year": 2024,
+     "journal": "Lancet Diabetes Endocrinol",
+     "title": "Association of glycaemic index and glycaemic load with type 2 diabetes, cardiovascular disease, cancer, and all-cause mortality: a meta-analysis of mega cohorts of more than 100 000 participants.",
+     "quote": "Consumption of high GI foods was associated with an increased incidence of type 2 diabetes (RR 1.27 [95% CI 1.21-1.34]; p<0.0001), total cardiovascular disease (1.15 [1.11-1.19]; p<0.0001), diabetes-related cancer (1.05 [1.02-1.08]; p=0.0010), and all-cause mortality (1.08 [1.05-1.12]; p<0.0001)."
+    },
+    {
+     "pmid": "37625313",
+     "est": 1.1,
+     "lo": 1,
+     "hi": 1.2,
+     "power": -1,
+     "author": "Kim",
+     "year": 2023,
+     "journal": "Clin Nutr",
+     "title": "Dietary glycemic index, glycemic load and all-cause and cause-specific mortality: A meta-analysis of prospective cohort studies.",
+     "quote": "Pooled analyses indicated a higher risk of all-cause mortality (RR = 1.10, 95% CI: 1.00-1.20) and stroke mortality (RR = 1.30, 95% CI: 1.04-1.62) for the highest versus lowest levels of glycemic index."
+    },
+    {
+     "pmid": "31187856",
+     "est": 1.07,
+     "lo": 0.96,
+     "hi": 1.19,
+     "power": -1,
+     "author": "Shahdadian",
+     "year": 2019,
+     "journal": "Am J Clin Nutr",
+     "title": "Dietary glycemic index, glycemic load, and risk of mortality from all causes and cardiovascular diseases: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "No significant association was found between dietary GI and all-cause mortality (RR: 1.07; 95% CI: 0.96, 1.19) and CVD mortality (RR: 1.02; 95% CI: 0.87, 1.20)."
+    }
+   ]
+  },
+  {
+   "i": "snus",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "bez tabáku proti snusu nebo žvýkacímu tabáku",
+    "no tobacco vs snus or chewing tobacco"
+   ],
+   "studies": [
+    {
+     "pmid": "33347584",
+     "est": 1.28,
+     "lo": 1.2,
+     "hi": 1.35,
+     "kind": "one",
+     "power": -1,
+     "author": "Byhamre",
+     "year": 2021,
+     "journal": "Int J Epidemiol",
+     "title": "Swedish snus use is associated with mortality: a pooled analysis of eight prospective studies.",
+     "quote": "Exclusive current snus users had an increased risk of all-cause mortality (aHR 1.28, 95% CI 1.20-1.35), cardiovascular mortality (aHR 1.27, 95% CI 1.15-1.41) and other cause mortality (aHR 1.37, 95% CI 1.24-1.52) compared with never-users of tobacco."
+    },
+    {
+     "pmid": "27903956",
+     "est": 1.22,
+     "lo": 1.11,
+     "hi": 1.34,
+     "power": -1,
+     "author": "Sinha",
+     "year": 2018,
+     "journal": "Tob Control",
+     "title": "Global burden of all-cause and cause-specific mortality due to smokeless tobacco use: systematic review and meta-analysis.",
+     "quote": "A significant association was found for mortality due to all cause (1.22; 1.11-1.34), all cancer (1.31; 1.16-1.47), UADT cancer (2.17; 1.47-3.22), stomach cancer (1.33; 1.12-1.59), cervical cancer (2.07; 1.64-2.61), IHD (1.10; 1.04-1.17) and stroke (1.37; 1.24-1.51)."
+    }
+   ]
+  },
+  {
+   "i": "hluk",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "o 10 decibelů tišší ulice",
+    "a street 10 decibels quieter"
+   ],
+   "studies": [
+    {
+     "pmid": "37061017",
+     "est": 1.09,
+     "lo": 1.09,
+     "hi": 1.1,
+     "kind": "one",
+     "power": -1,
+     "author": "Sørensen",
+     "year": 2023,
+     "journal": "Environ Pollut",
+     "title": "Long-term exposure to residential transportation noise and mortality: A nationwide cohort study.",
+     "quote": "We found that a 10-year mean exposure to road LdenMax and road LdenMin per 10 dB were associated with hazard ratios (95% confidence intervals) of, respectively, 1.09 (1.09; 1.10) and 1.10 (1.10; 1.11) for natural-cause mortality, 1.09 (1.08; 1.10) and 1.09 (1.08; 1.10) for cardiovascular mortality, 1.13 (1.12; 1.14) and 1.17 (1.16; 1.19) for respiratory mortality and 1.03 (1.02; 1.03) and 1.06 (1.05; 1.07) for cancer mortality."
+    },
+    {
+     "pmid": "35358546",
+     "est": 1.08,
+     "lo": 1.04,
+     "hi": 1.12,
+     "power": -1,
+     "author": "Hao",
+     "year": 2022,
+     "journal": "Environ Res",
+     "title": "Associations of road traffic noise with cardiovascular diseases and mortality: Longitudinal results from UK Biobank and meta-analysis.",
+     "quote": "After adjustment for potential confounders, the odds for the risk of stroke, CVD, and all-cause mortality increased by 1.07 (95%CI: 1.01-1.13, P = 0.019), 1.13 (95%CI: 1.04-1.22, P = 0.003) and 1.08 (95%CI: 1.04-1.12, P < 0.001) times per 10 dB increases in road traffic noise, respectively."
+    },
+    {
+     "pmid": "35031374",
+     "est": 1.08,
+     "lo": 1.02,
+     "hi": 1.13,
+     "kind": "one",
+     "power": -1,
+     "author": "Cole-Hunter",
+     "year": 2022,
+     "journal": "Sci Total Environ",
+     "title": "Long-term exposure to road traffic noise and all-cause and cause-specific mortality: a Danish Nurse Cohort study.",
+     "quote": "Hazard ratios (95% confidence intervals) for all-cause mortality from fully-adjusted models were 1.06 (1.01, 1.11) and 1.09 (1.03, 1.15) per 10 dB of 5-year and 23-year mean Lden, respectively, which attenuated slightly in our main model (fully-adjusted plus PM2.5: 1.04 [1.00, 1.10]; 1.08 [1.02, 1.13])."
+    }
+   ]
+  },
+  {
+   "i": "nadvaha",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "BMI do 25 proti BMI 25 až 27,5 (jedna práce 25 až 30)",
+    "BMI under 25 vs BMI 25 to 27.5 (one study 25 to 30)"
+   ],
+   "studies": [
+    {
+     "pmid": "27423262",
+     "est": 1.07,
+     "lo": 1.07,
+     "hi": 1.08,
+     "power": -1,
+     "author": "Global BMI Mortality Collaboration",
+     "year": 2016,
+     "journal": "Lancet",
+     "title": "Body-mass index and all-cause mortality: individual-participant-data meta-analysis of 239 prospective studies in four continents.",
+     "quote": "All-cause mortality was minimal at 20.0-25.0 kg/m(2) (HR 1.00, 95% CI 0.98-1.02 for BMI 20.0-<22.5 kg/m(2); 1.00, 0.99-1.01 for BMI 22.5-<25.0 kg/m(2)), and increased significantly both just below this range (1.13, 1.09-1.17 for BMI 18.5-<20.0 kg/m(2); 1.51, 1.43-1.59 for BMI 15.0-<18.5) and throughout the overweight range (1.07, 1.07-1.08 for BMI 25.0-<27.5 kg/m(2); 1.20, 1.18-1.22 for BMI 27.5-<30.0 kg/m(2))."
+    },
+    {
+     "pmid": "23280227",
+     "est": 0.94,
+     "lo": 0.91,
+     "hi": 0.96,
+     "power": -1,
+     "author": "Flegal",
+     "year": 2013,
+     "journal": "JAMA",
+     "title": "Association of all-cause mortality with overweight and obesity using standard body mass index categories: a systematic review and meta-analysis.",
+     "quote": "The summary HRs were 0.94 (95% CI, 0.91-0.96) for overweight, 1.18 (95% CI, 1.12-1.25) for obesity (all grades combined), 0.95 (95% CI, 0.88-1.01) for grade 1 obesity, and 1.29 (95% CI, 1.18-1.41) for grades 2 and 3 obesity."
+    }
+   ]
+  },
+  {
+   "i": "jojo",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "kolísavá váha proti stálé",
+    "changing weight vs stable"
+   ],
+   "studies": [
+    {
+     "pmid": "31787929",
+     "est": 1.41,
+     "lo": 1.27,
+     "hi": 1.57,
+     "what": [
+      "souhrn studií, hubli v nich i nemocní",
+      "pooled studies, including people losing weight from illness"
+     ],
+     "author": "Zou",
+     "year": 2019,
+     "journal": "Front Endocrinol (Lausanne)",
+     "title": "Body-Weight Fluctuation Was Associated With Increased Risk for Cardiovascular Disease, All-Cause and Cardiovascular Mortality: A Systematic Review and Meta-Analysis.",
+     "quote": "Body-weight fluctuation was associated with increased risk for all-cause mortality (RR, 1.41; 95% confidence interval (CI): 1.27-1.57), CVD mortality (RR, 1.36; 95% CI 1.22-1.52), and morbidity of CVD (RR, 1.49, 95% CI 1.26-1.76) and hypertension (RR, 1.35, 95% CI 1.14-1.61)."
+    },
+    {
+     "pmid": "22287640",
+     "est": 1.03,
+     "lo": 0.89,
+     "hi": 1.19,
+     "sex": "m",
+     "what": [
+      "muži, kteří záměrně zhubli a přibrali aspoň 20krát",
+      "men who lost and regained weight on purpose 20 or more times"
+     ],
+     "author": "Stevens",
+     "year": 2012,
+     "journal": "Am J Epidemiol",
+     "title": "Weight cycling and mortality in a large prospective US study.",
+     "quote": "However, after adjustment for body mass index and other risk factors, low numbers of weight cycles (1-4 cycles) were associated with slightly lower mortality rates (hazard ratio (HR) = 0.93, 95% confidence interval (CI): 0.89, 0.97 in men and HR = 0.93, 95% CI: 0.89, 0.98 in women), whereas high numbers of weight cycles (≥20 cycles) were not associated with mortality (HR = 1.03, 95% CI: 0.89, 1.19 in men and HR = 0.99, 95% CI: 0.88, 1.12 in women)."
+    },
+    {
+     "pmid": "19433700",
+     "est": 0.89,
+     "lo": 0.77,
+     "hi": 1.04,
+     "sex": "z",
+     "what": [
+      "ženy, které opakovaně zhubly o hodně kil",
+      "women who repeatedly lost a lot of weight"
+     ],
+     "author": "Field",
+     "year": 2009,
+     "journal": "Arch Intern Med",
+     "title": "Weight cycling and mortality among middle-aged or older women.",
+     "quote": "After adjusting for BMI at age 18 years, physical activity, smoking, postmenopausal hormone replacement therapy, alcohol intake, net weight change from age 18 years, and change in physical activity, there was no increase in risk of all-cause mortality among mild (relative risk [RR], 0.83; 95% confidence interval [CI], 0.75-0.93) or severe cyclers (RR, 0.89; 95% CI, 0.77-1.04)."
+    }
+   ]
+  },
+  {
+   "i": "chladek",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "smrt při vlně veder",
+    "death in a heatwave"
+   ],
+   "studies": [
+    {
+     "pmid": "17698676",
+     "est": 0.34,
+     "lo": 0.2,
+     "hi": 0.5,
+     "what": [
+      "kdo chodil do chladných míst",
+      "people who visited cool places"
+     ],
+     "author": "Bouchama",
+     "year": 2007,
+     "journal": "Arch Intern Med",
+     "title": "Prognostic factors in heat wave related deaths: a meta-analysis.",
+     "quote": "Working home air-conditioning (OR, 0.23; 95% CI, 0.1-0.6), visiting cool environments (OR, 0.34; 95% CI, 0.2-0.5), and increasing social contact (OR, 0.40; 95% CI, 0.2-0.8) were strongly associated with better outcomes."
+    },
+    {
+     "pmid": "17698676",
+     "est": 0.23,
+     "lo": 0.1,
+     "hi": 0.6,
+     "what": [
+      "kdo měl doma klimatizaci",
+      "people with air conditioning at home"
+     ],
+     "author": "Bouchama",
+     "year": 2007,
+     "journal": "Arch Intern Med",
+     "title": "Prognostic factors in heat wave related deaths: a meta-analysis.",
+     "quote": "Working home air-conditioning (OR, 0.23; 95% CI, 0.1-0.6), visiting cool environments (OR, 0.34; 95% CI, 0.2-0.5), and increasing social contact (OR, 0.40; 95% CI, 0.2-0.8) were strongly associated with better outcomes."
+    },
+    {
+     "pmid": "17698676",
+     "est": 0.4,
+     "lo": 0.2,
+     "hi": 0.8,
+     "what": [
+      "kdo se víc stýkal s lidmi",
+      "people with more social contact"
+     ],
+     "author": "Bouchama",
+     "year": 2007,
+     "journal": "Arch Intern Med",
+     "title": "Prognostic factors in heat wave related deaths: a meta-analysis.",
+     "quote": "Working home air-conditioning (OR, 0.23; 95% CI, 0.1-0.6), visiting cool environments (OR, 0.34; 95% CI, 0.2-0.5), and increasing social contact (OR, 0.40; 95% CI, 0.2-0.8) were strongly associated with better outcomes."
+    }
+   ]
+  },
+  {
+   "i": "stres",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "klid v práci proti velkým nárokům bez možnosti rozhodovat",
+    "a calm job vs high demands with little control"
+   ],
+   "studies": [
+    {
+     "pmid": "31927337",
+     "est": 1.21,
+     "lo": 1.02,
+     "hi": 1.44,
+     "power": -1,
+     "sex": "m",
+     "author": "Amiri",
+     "year": 2020,
+     "journal": "Public Health",
+     "title": "Job strain and mortality ratio: a systematic review and meta-analysis of cohort studies.",
+     "quote": "In men, the RR is 1.21, and the CI is 1.02-1.44 (P = 0.032), and in women, the RR is 0.97 and CI is 0.84-1.12 (P = 0.686)."
+    },
+    {
+     "pmid": "31927337",
+     "est": 0.97,
+     "lo": 0.84,
+     "hi": 1.12,
+     "power": -1,
+     "sex": "z",
+     "author": "Amiri",
+     "year": 2020,
+     "journal": "Public Health",
+     "title": "Job strain and mortality ratio: a systematic review and meta-analysis of cohort studies.",
+     "quote": "In men, the RR is 1.21, and the CI is 1.02-1.44 (P = 0.032), and in women, the RR is 0.97 and CI is 0.84-1.12 (P = 0.686)."
+    }
+   ]
+  },
+  {
+   "i": "sex",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "lidé po infarktu",
+    "people after a heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "33624045",
+     "est": 0.65,
+     "lo": 0.48,
+     "hi": 0.88,
+     "what": [
+      "kdo se k sexu vrátil proti tomu, kdo ho omezil",
+      "those who resumed sex vs those who cut down"
+     ],
+     "author": "Cohen",
+     "year": 2022,
+     "journal": "Eur J Prev Cardiol",
+     "title": "Resumption of sexual activity after acute myocardial infarction and long-term survival.",
+     "quote": "Maintaining/increasing sexual activity frequency was inversely associated with all-cause mortality [hazard ratio (HR) 0.65, 95% confidence interval (CI) 0.48-0.88], compared with abstaining/reducing."
+    },
+    {
+     "pmid": "31295439",
+     "est": 0.36,
+     "lo": 0.28,
+     "hi": 0.46,
+     "what": [
+      "jednou týdně proti nikdy",
+      "once a week vs never"
+     ],
+     "author": "Brandis Kepler",
+     "year": 2020,
+     "journal": "Am J Med",
+     "title": "Frequency of Sexual Activity and Long-term Survival after Acute Myocardial Infarction.",
+     "quote": "An inverse relationship was observed between sexual activity frequency and death, with hazard ratios (95% confidence intervals) of 0.30 (0.23-0.38) for > once per week, 0.36 (0.28-0.46) for once per week, and 0.53 (0.42-0.66) for < once per week, compared with none."
+    }
+   ]
+  },
+  {
+   "i": "rapa",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "metformin proti jiné nebo žádné léčbě",
+    "metformin vs other or no treatment"
+   ],
+   "studies": [
+    {
+     "pmid": "28770324",
+     "est": 0.96,
+     "lo": 0.84,
+     "hi": 1.09,
+     "what": [
+      "lidé s cukrovkou, ne zdraví",
+      "people with diabetes, not healthy ones"
+     ],
+     "author": "Griffin",
+     "year": 2017,
+     "journal": "Diabetologia",
+     "title": "Impact of metformin on cardiovascular disease: a meta-analysis of randomised trials among people with type 2 diabetes.",
+     "quote": "Effect sizes (Mantel-Haenszel RR) were: all-cause mortality 0.96 (95% CI 0.84, 1.09); cardiovascular death 0.97 (95% CI 0.80, 1.16); myocardial infarction 0.89 (95% CI 0.75, 1.06); stroke 1.04 (95% CI 0.73, 1.48); and peripheral vascular disease 0.81 (95% CI 0.50, 1.31)."
+    }
+   ]
+  },
+  {
+   "i": "hiit",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "proti běžnému doporučení hýbat se, lidé nad 70 let, 5 let",
+    "vs the usual advice to move, people over 70, 5 years"
+   ],
+   "studies": [
+    {
+     "pmid": "33028588",
+     "est": 0.63,
+     "lo": 0.33,
+     "hi": 1.2,
+     "what": [
+      "intervaly",
+      "intervals"
+     ],
+     "author": "Stensvold",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
+     "quote": "When MICT and HIIT were analysed separately, with the control group as reference (observed mortality of 4.7%), an absolute risk reduction of 1.7 percentage points was observed after HIIT (hazard ratio 0.63, 95% confidence interval 0.33 to 1.20) and an absolute increased risk of 1.2 percentage points after MICT (1.24, 0.73 to 2.10)."
+    },
+    {
+     "pmid": "33028588",
+     "est": 1.24,
+     "lo": 0.73,
+     "hi": 2.1,
+     "what": [
+      "klidné cvičení",
+      "steady exercise"
+     ],
+     "author": "Stensvold",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
+     "quote": "When MICT and HIIT were analysed separately, with the control group as reference (observed mortality of 4.7%), an absolute risk reduction of 1.7 percentage points was observed after HIIT (hazard ratio 0.63, 95% confidence interval 0.33 to 1.20) and an absolute increased risk of 1.2 percentage points after MICT (1.24, 0.73 to 2.10)."
+    }
+   ]
+  },
+  {
+   "i": "nespavost",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "lidé s nespavostí proti ostatním",
+    "people with insomnia vs others"
+   ],
+   "studies": [
+    {
+     "pmid": "30529432",
+     "est": 1.06,
+     "lo": 0.61,
+     "hi": 1.84,
+     "what": [
+      "souhrn 17 studií, skoro 37 milionů lidí",
+      "17 studies pooled, almost 37 million people"
+     ],
+     "author": "Lovato",
+     "year": 2019,
+     "journal": "Sleep Med Rev",
+     "title": "Insomnia and mortality: A meta-analysis.",
+     "quote": "There was no difference in the odds of mortality for those individuals with symptoms of insomnia when compared to those without symptoms (OR = 1.06, 95%CI = 0.61-1.84, p = .84)."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "nekuřák proti kuřákovi",
+    "never-smoker vs smoker"
+   ],
+   "studies": [
+    {
+     "pmid": "25896935",
+     "est": 2.07,
+     "lo": 1.82,
+     "hi": 2.36,
+     "power": -1,
+     "author": "Mons",
+     "year": 2015,
+     "journal": "BMJ",
+     "title": "Impact of smoking and smoking cessation on cardiovascular events and mortality among older adults: meta-analysis of individual participant data from prospective cohort studies of the CHANCES consortium.",
+     "quote": "Random effects meta-analysis of the association of smoking status with cardiovascular mortality yielded a summary hazard ratio of 2.07 (95% CI 1.82 to 2.36) for current smokers and 1.37 (1.25 to 1.49) for former smokers compared with never smokers."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "nekuřák proti kuřákovi",
+    "never-smoker vs smoker"
+   ],
+   "studies": [
+    {
+     "pmid": "27044418",
+     "est": 2.19,
+     "lo": 1.83,
+     "hi": 2.63,
+     "power": -1,
+     "full": "PMC4820956",
+     "quote": "Table 2: Associations of smoking status and time since smoking cessation with total, lung, head and neck cancer incidence and mortality. Total cancer, cancer mortality: Never 1.00 (reference), Former 1.39 (1.26; 1.54), Current 2.19 (1.83; 2.63)",
+     "author": "Ordóñez-Mena",
+     "year": 2016,
+     "journal": "BMC Med",
+     "title": "Quantification of the smoking-associated cancer risk with rate advancement periods: meta-analysis of individual participant data from cohorts of the CHANCES consortium."
+    }
+   ]
   }
  ],
  "lab": [
@@ -14908,6 +16069,408 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Hormone therapy for preventing cardiovascular disease in post-menopausal women.",
      "quote": "Those who started hormone therapy less than 10 years after the menopause had lower mortality (RR 0.70, 95% CI 0.52 to 0.95, moderate quality evidence) and coronary heart disease (composite of death from cardiovascular causes and non-fatal myocardial infarction) (RR 0.52, 95% CI 0.29 to 0.96; moderate quality evidence), though they were still at increased risk of venous thromboembolism (RR 1.74, 95% CI 1.11 to 2.73, high quality evidence) compared to placebo or no treatment."
+    }
+   ]
+  },
+  {
+   "i": "hiit",
+   "kind": "trial",
+   "way": "fit",
+   "say": [
+    "Kondici zvedl o 5,5 jednotky proti lidem bez cvičení a o 1,2 víc než klidné běhání.",
+    "It raised fitness by 5.5 units compared with no exercise and by 1.2 more than steady running."
+   ],
+   "studies": [
+    {
+     "pmid": "26243014",
+     "author": "Milanović",
+     "year": 2015,
+     "journal": "Sports Med",
+     "title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials.",
+     "quote": "When compared with no-exercise controls, there was likely a large beneficial effect of HIT (5.5 mL.kg(-1).min(-1)"
+    },
+    {
+     "pmid": "26243014",
+     "author": "Milanović",
+     "year": 2015,
+     "journal": "Sports Med",
+     "title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials.",
+     "quote": "When compared with endurance training, there was a possibly small beneficial effect for HIT (1.2 mL.kg(-1).min(-1); ±0.9 mL.kg(-1).min(-1))"
+    }
+   ]
+  },
+  {
+   "i": "hiit",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Kdo má lepší kondici už v genech, nežije déle.",
+    "People born with genes for better fitness do not live longer."
+   ],
+   "studies": [
+    {
+     "pmid": "38864459",
+     "author": "Kjaergaard",
+     "year": 2025,
+     "journal": "J Clin Endocrinol Metab",
+     "title": "Cardiorespiratory Fitness, Body Composition, Diabetes, and Longevity: A 2-Sample Mendelian Randomization Study.",
+     "quote": "Despite being a strong predictor of mortality, VO2max is not causally associated with T2D or longevity."
+    }
+   ]
+  },
+  {
+   "i": "syr",
+   "kind": "trial",
+   "way": "butter",
+   "say": [
+    "Kdo jedl tuk v sýru, měl na konci LDL cholesterol 2,97 mmol/l. Kdo stejný tuk v másle, 3,43.",
+    "People who ate fat in cheese ended up with LDL cholesterol of 2.97 mmol/l. With the same fat as butter it was 3.43."
+   ],
+   "studies": [
+    {
+     "pmid": "30107488",
+     "author": "Feeney",
+     "year": 2018,
+     "journal": "Am J Clin Nutr",
+     "title": "Dairy matrix effects: response to consumption of dairy fat differs when eaten within the cheese matrix-a randomized controlled trial.",
+     "quote": "Dairy fat consumed as cheese has different effects on blood lipids than that consumed as butter."
+    },
+    {
+     "pmid": "30107488",
+     "author": "Feeney",
+     "year": 2018,
+     "journal": "Am J Clin Nutr",
+     "title": "Dairy matrix effects: response to consumption of dairy fat differs when eaten within the cheese matrix-a randomized controlled trial.",
+     "quote": "However, a stepwise-matrix effect was observed between the groups for total cholesterol (TC) (P = 0.033) and LDL cholesterol (P = 0.026), with significantly lower postintervention TC (mean ± SD) (5.23 ± 0.88 mmol/L) and LDL cholesterol (2.97 ± 0.67 mmol/L) when all of the fat was contained within the cheese matrix (Group A), compared with Group C when it was not (TC: 5.57 ± 0.86 mmol/L; LDL cholesterol: 3.43 ± 0.78 mmol/L)."
+    }
+   ]
+  },
+  {
+   "i": "keto",
+   "kind": "trial",
+   "way": "ldlup",
+   "say": [
+    "Kdo jedl keto, zhubnul za rok a déle o 0,91 kila víc než s nízkotučnou dietou. LDL cholesterol mu ale stoupl o 0,12 mmol/l, u štíhlých lidí o 1,08.",
+    "People on keto lost 0.91 kilos more over a year or longer than on a low-fat diet. Their LDL cholesterol went up by 0.12 mmol/l, though, and by 1.08 in lean people."
+   ],
+   "studies": [
+    {
+     "pmid": "23651522",
+     "author": "Bueno",
+     "year": 2013,
+     "journal": "Br J Nutr",
+     "title": "Very-low-carbohydrate ketogenic diet v. low-fat diet for long-term weight loss: a meta-analysis of randomised controlled trials.",
+     "quote": "Individuals assigned to a VLCKD showed decreased body weight (weighted mean difference -0.91 (95% CI -1.65, -0.17) kg, 1415 patients), TAG (weighted mean difference -0.18 (95% CI -0.27, -0.08) mmol/l, 1258 patients)and diastolic blood pressure (weighted mean difference -1.43 (95% CI -2.49, -0.37) mmHg, 1298 patients) while increased HDL-C(weighted mean difference 0.09 (95% CI 0.06, 0.12) mmol/l, 1257 patients) and LDL-C (weighted mean difference 0.12 (95% CI 0.04,0.2) mmol/l, 1255 patients)."
+    },
+    {
+     "pmid": "36931263",
+     "author": "Joo",
+     "year": 2023,
+     "journal": "Nutr Rev",
+     "title": "Effects of very low-carbohydrate ketogenic diets on lipid profiles in normal-weight (body mass index < 25 kg/m2) adults: a meta-analysis.",
+     "quote": "A KD significantly increased TC by 1.47 mmol/L (95%CI, 0.72-2.22 mmol/L), LDL-C by 1.08 mmol/L (95%CI, 0.37-1.79 mmol/L), and apoB by 0.35 g/L (95%CI, 0.06-0.65 g/L)."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": 0.12,
+    "lo": 0.04,
+    "hi": 0.2,
+    "pmid": "23651522"
+   }
+  },
+  {
+   "i": "bilkoviny",
+   "kind": "trial",
+   "way": "power",
+   "say": [
+    "Kdo posiloval a přidal bílkoviny, měl víc svalů a síly. Nad 1,6 gramu na kilo váhy už další nepomohly.",
+    "People who lifted weights and ate extra protein gained more muscle and strength. Beyond 1.6 grams per kilo of body weight, more did not help."
+   ],
+   "studies": [
+    {
+     "pmid": "28698222",
+     "author": "Morton",
+     "year": 2018,
+     "journal": "Br J Sports Med",
+     "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+     "quote": "Dietary protein supplementation significantly enhanced changes in muscle strength and size during prolonged RET in healthy adults. Increasing age reduces and training experience increases the efficacy of protein supplementation during RET. With protein supplementation, protein intakes at amounts greater than ~1.6 g/kg/day do not further contribute RET-induced gains in FFM."
+    }
+   ]
+  },
+  {
+   "i": "voda",
+   "kind": "trial",
+   "way": "stone",
+   "say": [
+    "Kdo v pokusech hodně pil, měl ledvinové kameny méně často, poměr 0,40.",
+    "People who drank a lot in trials got kidney stones less often, ratio 0.40."
+   ],
+   "studies": [
+    {
+     "pmid": "26022722",
+     "author": "Cheungpasitporn",
+     "year": 2016,
+     "journal": "J Nephrol",
+     "title": "Treatment effect, adherence, and safety of high fluid intake for the prevention of incident and recurrent kidney stones: a systematic review and meta-analysis.",
+     "quote": "Pooled RRs of kidney stones in individuals with high-fluid intake were 0.40 (95 % CI 0.20-0.79) and 0.49 (0.34-0.71) in RCTs and observational studies, respectively."
+    }
+   ]
+  },
+  {
+   "i": "snus",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Bezdýmný tabák je prokázaný karcinogen.",
+    "Smokeless tobacco is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "30778001",
+     "author": "Warnakulasuriya",
+     "year": 2018,
+     "journal": "Indian J Med Res",
+     "title": "Carcinogenicity of smokeless tobacco: Evidence from studies in humans & experimental animals.",
+     "quote": "A Working Group of the Monographs programme of the International Agency for Research on Cancer has classified smokeless tobacco as carcinogenic to humans (Group 1)."
+    }
+   ]
+  },
+  {
+   "i": "rapa",
+   "kind": "bio",
+   "way": "mixed",
+   "say": [
+    "Rapamycin prodloužil život myším o 23 až 26 %. Metformin sám ne.",
+    "Rapamycin made mice live 23 to 26% longer. Metformin alone did not."
+   ],
+   "studies": [
+    {
+     "pmid": "24341993",
+     "author": "Miller",
+     "year": 2014,
+     "journal": "Aging Cell",
+     "title": "Rapamycin-mediated lifespan increase in mice is dose and sex dependent and metabolically distinct from dietary restriction.",
+     "quote": "by 23% (males) to 26% (females) when tested at a dose threefold higher than that used in our previous studies; maximal longevity was also increased in both sexes."
+    },
+    {
+     "pmid": "27312235",
+     "author": "Strong",
+     "year": 2016,
+     "journal": "Aging Cell",
+     "title": "Longer lifespan in male mice treated with a weakly estrogenic agonist, an antioxidant, an α-glucosidase inhibitor or a Nrf2-inducer.",
+     "quote": "Metformin alone, at a dose of 0.1% in the diet, did not significantly extend lifespan."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "29 losovaných pokusů s 11 441 staršími lidmi úmrtí průkazně nesnížilo. Hýbala se v nich ale často i druhá skupina.",
+    "29 randomised trials with 11,441 older people did not clearly cut deaths. The other group was often active too, though."
+   ],
+   "studies": [
+    {
+     "pmid": "30592475",
+     "author": "de Souto Barreto",
+     "year": 2019,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Long-term Exercise Training With Risk of Falls, Fractures, Hospitalizations, and Mortality in Older Adults: A Systematic Review and Meta-analysis.",
+     "quote": "Comparator groups were often active controls."
+    },
+    {
+     "pmid": "30592475",
+     "author": "de Souto Barreto",
+     "year": 2019,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Long-term Exercise Training With Risk of Falls, Fractures, Hospitalizations, and Mortality in Older Adults: A Systematic Review and Meta-analysis.",
+     "quote": "Exercise did not significantly diminish the risk of multiple falls (13 RTCs; 3060 participants), hospitalization (12 RTCs; 5639 participants), and mortality (29 RTCs; 11 441 participants)."
+    },
+    {
+     "pmid": "33028588",
+     "author": "Stensvold",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
+     "quote": "All cause mortality did not differ between the control group and combined MICT and HIIT group."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "long",
+   "way": "back",
+   "say": [
+    "Los určil, kdo dostane kurz odvykání. Do 14,5 roku v té skupině umíralo míň lidí, i když natrvalo přestala jen část.",
+    "A draw decided who got a course to quit. Over up to 14.5 years fewer people in that group died, even though only some of them quit."
+   ],
+   "studies": [
+    {
+     "pmid": "15710956",
+     "author": "Anthonisen",
+     "year": 2005,
+     "journal": "Ann Intern Med",
+     "title": "The effects of a smoking cessation intervention on 14.5-year mortality: a randomized clinical trial.",
+     "quote": "At 5 years, 21.7% of special intervention participants had stopped smoking since study entry compared with 5.4% of usual care participants. After up to 14.5 years of follow-up, 731 patients died: 33% of lung cancer, 22% of cardiovascular disease, 7.8% of respiratory disease other than cancer, and 2.3% of unknown causes. All-cause mortality was significantly lower in the special intervention group than in the usual care group (8.83 per 1000 person-years vs. 10.38 per 1000 person-years; P = 0.03). The hazard ratio for mortality in the usual care group compared with the special intervention group was 1.18 (95% CI, 1.02 to 1.37)."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "long",
+   "way": "hint",
+   "say": [
+    "Dva souhrny losovaných pokusů, hlavně u lidí s rizikem srdce. V obou umíralo míň lidí, průkazně jen v jednom.",
+    "Two reviews of randomised trials, mostly in people at risk of heart disease. Fewer people died in both, clearly so only in one."
+   ],
+   "studies": [
+    {
+     "pmid": "36990505",
+     "author": "Karam",
+     "year": 2023,
+     "journal": "BMJ",
+     "title": "Comparison of seven popular structured dietary programmes and risk of mortality and major cardiovascular events in patients at increased cardiovascular risk: systematic review and network meta-analysis.",
+     "quote": "At last reported follow-up, based on moderate certainty evidence, Mediterranean dietary programmes proved superior to minimal intervention for the prevention of all cause mortality (odds ratio 0.72, 95% confidence interval 0.56 to 0.92"
+    },
+    {
+     "pmid": "38431146",
+     "author": "Sebastian",
+     "year": 2024,
+     "journal": "Curr Probl Cardiol",
+     "title": "Long-term impact of mediterranean diet on cardiovascular disease prevention: A systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "while no significant change was noted in all-cause mortality, with an OR of 0.77 (95 % CI: 0.51 to 1.15"
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "twin",
+   "way": "mixed",
+   "say": [
+    "Ve Švédsku umíral aktivnější z jednovaječných dvojčat o 20 % míň. Ve Finsku se rozdíl ukázal jen u dvojvaječných, takže část účinku mohou být geny.",
+    "In Sweden the more active identical twin died 20% less often. In Finland the gap showed only in non-identical twins, so part of the effect may be genes."
+   ],
+   "studies": [
+    {
+     "pmid": "17493950",
+     "author": "Carlsson",
+     "year": 2007,
+     "journal": "Am J Epidemiol",
+     "title": "Physical activity and mortality: is the association explained by genetic selection?",
+     "quote": "Within-pair comparisons of monozygotic twins showed that, compared with their less active co-twin, the more active twin had a 20% (odds ratio=0.80, 95% confidence interval: 0.65, 0.99) reduced risk of all-cause mortality and a 32% (odds ratio=0.68, 95% confidence interval: 0.49, 0.95) reduced risk of cardiovascular disease mortality."
+    },
+    {
+     "pmid": "20680407",
+     "author": "Waller",
+     "year": 2010,
+     "journal": "Eur J Epidemiol",
+     "title": "Physical activity, morbidity and mortality in twins: a 24-year prospective follow-up.",
+     "quote": "In the whole sample, HR of death adjusted for social class was 2.08 (95% CI 1.06-4.09) for inactive vs. active co-twins, the HR being 2.67 (95% CI 1.15-6.20) among DZ pairs with no mortality difference among the smaller number of discordant MZ pairs."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "twin",
+   "way": "back",
+   "say": [
+    "Z jednovaječných dvojčat, kde kouřil jen jeden, zemřelo 13 kuřáků a 1 nekuřák.",
+    "Among identical twins where only one smoked, 13 smokers died and 1 non-smoker."
+   ],
+   "studies": [
+    {
+     "pmid": "2814591",
+     "author": "Kaprio",
+     "year": 1989,
+     "journal": "Soc Sci Med",
+     "title": "Twins, smoking and mortality: a 12-year prospective study of smoking-discordant twin pairs.",
+     "quote": "Analyzing on first deaths from concordant pairs, there were 13 deaths in the smokers of male CS MZ pairs and 1 death in the nonsmoking cotwins (relative risk = 13.0, P less than 0.01)"
+    },
+    {
+     "pmid": "35143046",
+     "author": "Korhonen",
+     "year": 2022,
+     "journal": "Int J Cancer",
+     "title": "Cancer in twin pairs discordant for smoking: The Nordic Twin Study of Cancer.",
+     "quote": "Among 109 monozygotic twin pairs discordant for cancer and smoking, the HR was 1.85 (95% CI: 1.15-2.98) among current smokers and 1.69 (1.00-2.87) among former smokers when compared to their never smoking co-twin."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "twin",
+   "way": "back",
+   "say": [
+    "Jednovaječné dvojče, které hodně pilo, umíralo 2,24krát častěji než jeho sourozenec.",
+    "The identical twin who drank heavily died 2.24 times as often as the other."
+   ],
+   "studies": [
+    {
+     "pmid": "26359785",
+     "author": "Sipilä",
+     "year": 2016,
+     "journal": "Addiction",
+     "title": "Drinking and mortality: long-term follow-up of drinking-discordant twin pairs.",
+     "quote": "That association was replicated in comparisons of all informatively drinking-discordant twin pairs (HR = 1.91, 95% CI = 1.49-2.45) and within discordant monozygotic (MZ) twin pairs (HR = 2.24, 95% CI = 1.31-3.85), with comparable effect size."
+    }
+   ]
+  },
+  {
+   "i": "hmotnost",
+   "kind": "twin",
+   "way": "few",
+   "say": [
+    "Obézní dvojče neumíralo častěji než jeho štíhlejší sourozenec, takových párů ale bylo jen 65.",
+    "The obese twin did not die more often than the leaner one, but there were only 65 such pairs."
+   ],
+   "studies": [
+    {
+     "pmid": "27479111",
+     "author": "Nordström",
+     "year": 2016,
+     "journal": "JAMA Intern Med",
+     "title": "Risks of Myocardial Infarction, Death, and Diabetes in Identical Twin Pairs With Different Body Mass Indexes.",
+     "quote": "Even in twin pairs with BMI discordance of 7.0 or more (mean [SE], 9.3 [0.7]), where the heavier twin had a BMI of 30.0 or more (n = 65 pairs), the risk of MI or death was not greater in heavier twins (OR, 0.42; 95% CI, 0.15-1.18)."
+    }
+   ]
+  },
+  {
+   "i": "nadvaha",
+   "kind": "twin",
+   "way": "none",
+   "say": [
+    "Těžší z jednovaječných dvojčat nemělo víc infarktů ani úmrtí. Častěji ale dostalo cukrovku.",
+    "The heavier identical twin did not have more heart attacks or deaths, but got diabetes more often."
+   ],
+   "studies": [
+    {
+     "pmid": "27479111",
+     "author": "Nordström",
+     "year": 2016,
+     "journal": "JAMA Intern Med",
+     "title": "Risks of Myocardial Infarction, Death, and Diabetes in Identical Twin Pairs With Different Body Mass Indexes.",
+     "quote": "In MZ twin pairs, higher BMI was not associated with an increased risk of MI or death but was associated with the onset of diabetes."
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "kind": "twin",
+   "way": "ldl",
+   "say": [
+    "Los určil, které z jednovaječných dvojčat bude 8 týdnů jíst vegansky. To mělo na konci nižší LDL cholesterol.",
+    "A draw decided which identical twin ate vegan for 8 weeks. That twin ended up with lower LDL cholesterol."
+   ],
+   "studies": [
+    {
+     "pmid": "38032644",
+     "author": "Landry",
+     "year": 2023,
+     "journal": "JAMA Netw Open",
+     "title": "Cardiometabolic Effects of Omnivorous vs Vegan Diets in Identical Twins: A Randomized Clinical Trial.",
+     "quote": "After 8 weeks, compared with twins randomized to an omnivorous diet, the twins randomized to the vegan diet experienced significant mean (SD) decreases in low-density lipoprotein cholesterol concentration (-13.9 [5.8] mg/dL; 95% CI, -25.3 to -2.4 mg/dL)"
     }
    ]
   }

@@ -28,6 +28,14 @@ export async function search(term, retmax = 0) {
   return { count: +j.esearchresult.count, ids: j.esearchresult.idlist };
 }
 
+// Čísla všech prací k dotazu. PubMed jich najednou vydá nejvýš 9 999, proto delší výčet půlíme podle roku vydání.
+export async function every(term, from = 1800, to = 2100) {
+  const { esearchresult: e } = JSON.parse(await call('esearch.fcgi', `db=pubmed&retmode=json&retmax=9999&datetype=pdat&mindate=${from}&maxdate=${to}&term=${encodeURIComponent(term)}`));
+  if (+e.count <= e.idlist.length || from === to) return e.idlist;
+  const now = new Date().getFullYear(), mid = to > now ? now - 10 : (from + to) >> 1, cut = Math.min(Math.max(mid, from), to - 1);
+  return [...await every(term, from, cut), ...await every(term, cut + 1, to)];
+}
+
 const unxml = s => s.replace(/<[^>]+>/g, '')
   .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
   .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))

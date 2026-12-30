@@ -118,7 +118,8 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'] };
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'],
+    twin: ['back', 'none', 'mixed', 'few', 'ldl'], long: ['back', 'hint', 'same'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
   for (const l of ev.lab) {

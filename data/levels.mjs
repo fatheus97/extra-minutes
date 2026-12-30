@@ -46,6 +46,10 @@ export const WHEN = {
   hudba: ['Nemáš žádného koníčka', 'You have no hobby'], snidane: ['Snídani vynecháváš', 'You skip breakfast'], sladidla: ['Piješ každý den nápoje se sladidly', 'You drink diet drinks daily'],
   pravidelny: ['Chodíš spát každý den jindy', 'You go to bed at a different time every day'], tma: ['V ložnici ti v noci něco svítí', 'Something lights up your bedroom at night'], siesta: ['Spíš přes den hodinu a víc', 'You nap for an hour or more'],
   apnoe: ['Máš spánkovou apnoi', 'You have sleep apnoea'], hrt: ['Trápí tě přechod', 'The menopause troubles you'], radon: ['Bydlíš v přízemí nebo ve starém domě', 'You live on a ground floor or in an old house'], vape: ['Kouříš', 'You smoke'],
+  injekce: ['Máš nadváhu a nemoc srdce nebo cév', 'You are overweight and have heart or vessel disease'], cukrleky: ['Máš cukrovku 2. typu', 'You have type 2 diabetes'], predb: ['Máš prediabetes', 'You have prediabetes'],
+  rehab: ['Máš za sebou infarkt', 'You have had a heart attack'], bolest: ['Bereš skoro denně diklofenak nebo koxib', 'You take diclofenac or a coxib almost daily'], spani: ['Bereš prášky na spaní', 'You take sleeping pills'],
+  snus: ['Užíváš snus nebo žvýkací tabák', 'You use snus or chewing tobacco'], stres: ['V práci je na tebe velký tlak a nic neovlivníš', 'Your job is high pressure and you have no say'], dzus: ['Piješ džus každý den', 'You drink juice every day'],
+  jojo: ['Pořád dokola hubneš a přibíráš', 'You keep losing and regaining weight'],
   tlak: ['Máš horní tlak přes 135', 'Your systolic pressure is over 135'], statiny: ['Máš zvýšený cholesterol a lékař statin doporučuje', 'Your cholesterol is raised and a doctor recommends a statin']
 };
 // Které pole nahoře o návyku rozhoduje.
