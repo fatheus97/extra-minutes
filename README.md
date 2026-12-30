@@ -33,15 +33,16 @@ npm run build
 npm run serve
 ```
 
-Na GitHubu: Settings → Pages → Source: GitHub Actions. Zdarma to jde jen z veřejného repozitáře.
+Na GitHubu: Settings → Pages → Source: GitHub Actions. Z veřejného repozitáře je web i měsíční aktualizace zdarma. Adresa: https://fatheus97.github.io/extra-minutes/
 
 ## Peníze
 
 `site/config.json`: `donateUrl` ukáže tlačítko na příspěvek, `adsenseClient` a `adsenseSlot` zapnou reklamu. Prázdné = vypnuto.
+Příspěvky podmínky GitHub Pages výslovně dovolují. Reklama je u dat WHO sporná (licence jen pro nekomerční použití), takže před jejím zapnutím potřebuješ souhlas WHO.
 Reklama v EU potřebuje souhlas s cookies. Zapni v AdSense vlastní lištu Googlu (Privacy & messaging).
 
 ## Zdroje a licence dat
 
-PubMed (NLM). UN World Population Prospects 2024, CC BY 3.0 IGO. WHO Global Health Observatory a Global Health Estimates: rizikové faktory a příčiny úmrtí zemí; před zapnutím reklamy zkontroluj podmínky WHO pro komerční použití. Příjmové skupiny zemí: Natural Earth. Písmo Archivo, SIL OFL.
+PubMed (NLM). UN World Population Prospects 2024, CC BY 3.0 IGO. WHO Global Health Observatory a Global Health Estimates: rizikové faktory, prach a příčiny úmrtí zemí, upravené (`site/c/`, `data/baseline.json`). WHO je dává k nekomerčnímu použití s uvedením zdroje. Příjmové skupiny zemí: Natural Earth. Písmo Archivo, SIL OFL.
 
 Minuty jsou průměr za velkou skupinu lidí, ne lékařská rada.
