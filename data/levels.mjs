@@ -10,8 +10,8 @@ export const LEVELS = {
   kroky: { now: 2, goals: [3, 4], num: ['kroků denně', 'steps a day'], src: ['28693034', '35819337', '35247352', '37676198'], at: at([0, '2 000 kroků denně', '2,000 steps a day', { v: 2000, t: 20 }], [0.42, '3 500 kroků denně', '3,500 steps a day', { v: 3500, t: 35 }], [0.7, '5 000 kroků denně', '5,000 steps a day', { v: 5000, t: 50 }], [1, '7 000 kroků denně', '7,000 steps a day', { v: 7000, t: 70 }], [1.15, '10 000 kroků denně', '10,000 steps a day', { v: 10000, t: 100 }]) },
   // Garcia 2023, tabulka 1: 0,77 / 0,69 / 0,66 při poloviční, celé a dvojnásobné doporučené dávce.
   aerobni: { now: 1, goals: [2, 3], src: ['36854652'], at: at([0, 'skoro žádný', 'almost none', { k: 'none', n: 0 }], [0.7, '75 minut týdně', '75 minutes a week', { k: 'some', n: 2.5 }], [1, '150 minut týdně', '150 minutes a week', { k: 'enough', n: 5 }], [1.12, '300 minut týdně', '300 minutes a week', { k: 'lots', n: 10 }]) },
-  // Patterson 2018: riziko roste hlavně nad 8 hodin.
-  sezeni: { now: 1, goals: [2], src: ['29589226'], at: at([0, '12 hodin denně', '12 hours a day'], [0.5, '10 hodin denně', '10 hours a day'], [1, '8 hodin denně', '8 hours a day']) },
+  // Patterson 2018: riziko roste hlavně nad 8 hodin. Sagelv 2023: 12 proti 8 hodinám škodí jen těm, kdo se svižně hýbou pod 22 minut denně.
+  sezeni: { now: 1, goals: [2], src: ['29589226', '37875329'], at: at([0, '12 hodin denně', '12 hours a day'], [0.5, '10 hodin denně', '10 hours a day'], [1, '8 hodin denně', '8 hours a day']) },
 
   stredomorska: { now: 1, goals: [3], at: at([-0.5, 'skoro nikdy', 'almost never'], [0, 'občas', 'now and then'], [0.5, 'každý druhý den', 'every other day'], [1, 'skoro každý den', 'almost every day']) },
   // Liu 2026: 28 g za týden 0,92. Aune 2016: nad 20 g denně už skoro nic. Typicky 3 g denně: GBD 2017.
