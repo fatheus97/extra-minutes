@@ -13993,6 +13993,18 @@
      "journal": "BMJ Evid Based Med",
      "title": "Comparative health benefits of 'weekend warrior' and regularly active physical activity patterns: a systematic review and meta-analysis of 0.69 million participants from prospective cohort studies.",
      "quote": "Comparing the two active patterns, HRs were 1.07 (95% CI 0.96 to 1.18; seven cohorts, 284 753 participants), 1.06 (95% CI 0.92 to 1.21; five cohorts, 273 544) and 0.97 (95% CI 0.86 to 1.10; five cohorts, 273 544) for all-cause, CVD and cancer mortality (low certainty)."
+    },
+    {
+     "pmid": "42963207",
+     "est": 1.019,
+     "lo": 0.851,
+     "hi": 1.221,
+     "power": -1,
+     "author": "Lu",
+     "year": 2026,
+     "journal": "J Sci Med Sport",
+     "title": "Associations of weekend warrior and regularly active physical activity patterns with mortality and cardiometabolic outcomes in middle-aged and older adults: a systematic review and meta-analysis.",
+     "quote": "Three independent reports provided direct WW-RA all-cause mortality estimates (N = 452,513); the exploratory random-effects summary was hazard ratio (HR) 1.019 (95% confidence interval 0.851-1.221; Q-based I2 = 27.6%)."
     }
    ]
   },
@@ -14060,6 +14072,19 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Reduced dietary salt for the prevention of cardiovascular disease.",
      "quote": "… RR 0.67, 95% confidence interval (CI) 0.40 to 1.12, 60 deaths; longest follow-up RR 0.90, 95% CI 0.58 to 1.40, 79 deaths n=3518) or in hypertensives (end of trial RR 1.00, 95% CI 0.86 to 1.15, 565 deaths; longest follow-up RR 0.99, 95% CI 0.87 to 1.14, 674 deaths n=3085)."
+    },
+    {
+     "pmid": "31284304",
+     "est": 0.9,
+     "lo": 0.85,
+     "hi": 0.95,
+     "kind": "umbrella",
+     "same": 1,
+     "author": "Khan",
+     "year": 2019,
+     "journal": "Ann Intern Med",
+     "title": "Effects of Nutritional Supplements and Dietary Interventions on Cardiovascular Outcomes: An Umbrella Review and Evidence Map.",
+     "quote": "There was moderate-certainty evidence that reduced salt intake decreased the risk for all-cause mortality in normotensive participants (risk ratio [RR], 0.90 [95% CI, 0.85 to 0.95]) and cardiovascular mortality in hypertensive participants (RR, 0.67 [CI, 0.46 to 0.99])."
     }
    ]
   },
@@ -14131,6 +14156,18 @@
      "journal": "Eur J Epidemiol",
      "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
      "quote": "Stronger PA-adjusted associations were found for TV viewing (h/day); non-linear for all-cause mortality (1.03 (1.01-1.04) ≤ 3.5 h/day; 1.06 (1.05-1.08) > 3.5 h/day) and for CVD mortality (1.02 (0.99-1.04) ≤ 4 h/day; 1.08 (1.05-1.12) > 4 h/day)."
+    },
+    {
+     "pmid": "31886810",
+     "est": 1.04,
+     "lo": 1.01,
+     "hi": 1.06,
+     "power": -2,
+     "quote": "The relationship between TV viewing and CVD and all-cause mortality was dose-dependent, with HRs 1.07 (1.06-1.09) and 1.04 (1.01-1.06) for per 1-hour increment of TV time every day, respectively.",
+     "author": "Zhao",
+     "year": 2020,
+     "journal": "J Nutr Health Aging",
+     "title": "The Dose-Response Associations of Sedentary Time with Chronic Diseases and the Risk for All-Cause Mortality Affected by Different Health Status: A Systematic Review and Meta-Analysis."
     }
    ]
   },
@@ -14590,6 +14627,18 @@
      "journal": "Food Funct",
      "title": "Soy product consumption and the risk of all-cause, cardiovascular and cancer mortality: a systematic review and meta-analysis of cohort studies.",
      "quote": "A high consumption of soy products was not significantly associated with a lower risk of mortality from all-causes (HR: 0.96, 95% CI: 0.90, 1.02, I2: 38.5%, and Pheterogeneity = 0.14), CVD (HR: 0.95, 95% CI: 0.82, 1.10, I2: 49.9%, and Pheterogeneity = 0.07), and cancer (HR: 0.98, 95% CI: 0.92, 1.05, I2: 0%, and Pheterogeneity = 0.75)."
+    },
+    {
+     "pmid": "38520523",
+     "est": 0.92,
+     "lo": 0.88,
+     "hi": 0.96,
+     "power": -1,
+     "author": "Lu",
+     "year": 2024,
+     "journal": "Eur J Nutr",
+     "title": "Associations of soy product intake with all-cause, cardiovascular disease and cancer mortality: Guangzhou Biobank Cohort Study and updated meta-analyses.",
+     "quote": "Updated meta-analyses showed that the highest level of soy product intake, versus the lowest, was associated with lower risks of all-cause and CVD mortality (pooled HR (95% CI) 0.92 (0.88, 0.96) and 0.92 (0.87, 0.98), respectively)."
     }
    ]
   },
@@ -14778,6 +14827,166 @@
      "journal": "Lancet Public Health",
      "title": "Low-level lead exposure and mortality in US adults: a population-based cohort study.",
      "quote": "An increase in the concentration of lead in blood from 1.0 μg/dL to 6.7 μg/dL (0.048 μmol/L to 0.324 μmol/L), which represents the tenth to 90th percentiles, was associated with all-cause mortality (hazard ratio 1.37, 95% CI 1.17-1.60), cardiovascular disease mortality (1.70, 1.30-2.22), and ischaemic heart disease mortality (2.08, 1.52-2.85)."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "o 2 hodiny televize denně míň",
+    "two hours less TV a day"
+   ],
+   "studies": [
+    {
+     "pmid": "21673296",
+     "est": 1.2,
+     "lo": 1.14,
+     "hi": 1.27,
+     "power": -1,
+     "author": "Grøntved",
+     "year": 2011,
+     "journal": "JAMA",
+     "title": "Television viewing and risk of type 2 diabetes, cardiovascular disease, and all-cause mortality: a meta-analysis.",
+     "quote": "The pooled relative risks per 2 hours of TV viewing per day were 1.20 (95% CI, 1.14-1.27) for type 2 diabetes, 1.15 (95% CI, 1.06-1.23) for fatal or nonfatal cardiovascular disease, and 1.13 (95% CI, 1.07-1.18) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "o 2 hodiny televize denně míň",
+    "two hours less TV a day"
+   ],
+   "studies": [
+    {
+     "pmid": "21673296",
+     "est": 1.15,
+     "lo": 1.06,
+     "hi": 1.23,
+     "power": -1,
+     "author": "Grøntved",
+     "year": 2011,
+     "journal": "JAMA",
+     "title": "Television viewing and risk of type 2 diabetes, cardiovascular disease, and all-cause mortality: a meta-analysis.",
+     "quote": "The pooled relative risks per 2 hours of TV viewing per day were 1.20 (95% CI, 1.14-1.27) for type 2 diabetes, 1.15 (95% CI, 1.06-1.23) for fatal or nonfatal cardiovascular disease, and 1.13 (95% CI, 1.07-1.18) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "dymka",
+   "out": "plice",
+   "design": "cohort",
+   "contrast": [
+    "bez vodní dýmky proti lidem, kteří ji kouří",
+    "no waterpipe vs people who smoke one"
+   ],
+   "studies": [
+    {
+     "pmid": "27421466",
+     "est": 2.22,
+     "lo": 1.24,
+     "hi": 3.97,
+     "power": -1,
+     "author": "Mamtani",
+     "year": 2017,
+     "journal": "Int J Public Health",
+     "title": "Cancer risk in waterpipe smokers: a meta-analysis.",
+     "quote": "Considering only highquality studies, waterpipe smoking was associated with increased risk of head and neck cancer (SRR 2.97; 95 % CI 2.26-3.90), esophageal cancer (1.84; 1.42-2.38) and lung cancer (2.22; 1.24-3.97), with no evidence of heterogeneity or publication bias."
+    }
+   ]
+  },
+  {
+   "i": "dymka",
+   "out": "jicen",
+   "design": "cohort",
+   "contrast": [
+    "bez vodní dýmky proti lidem, kteří ji kouří",
+    "no waterpipe vs people who smoke one"
+   ],
+   "studies": [
+    {
+     "pmid": "27421466",
+     "est": 1.84,
+     "lo": 1.42,
+     "hi": 2.38,
+     "power": -1,
+     "author": "Mamtani",
+     "year": 2017,
+     "journal": "Int J Public Health",
+     "title": "Cancer risk in waterpipe smokers: a meta-analysis.",
+     "quote": "Considering only highquality studies, waterpipe smoking was associated with increased risk of head and neck cancer (SRR 2.97; 95 % CI 2.26-3.90), esophageal cancer (1.84; 1.42-2.38) and lung cancer (2.22; 1.24-3.97), with no evidence of heterogeneity or publication bias."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "out": "deprese",
+   "design": "cohort",
+   "contrast": [
+    "bez konopí proti uživatelům",
+    "no cannabis vs users"
+   ],
+   "studies": [
+    {
+     "pmid": "39936870",
+     "est": 1.29,
+     "lo": 1.13,
+     "hi": 1.46,
+     "power": -1,
+     "author": "Churchill",
+     "year": 2025,
+     "journal": "Psychol Med",
+     "title": "The association between cannabis and depression: an updated Systematic Review and Meta-analysis.",
+     "quote": "Meta-analysis showed a higher risk of depression among cannabis users (OR: 1.29, 95% CI: 1.13-1.46)."
+    }
+   ]
+  },
+  {
+   "i": "kojeni",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "matky, které kojily nejdéle, proti těm, které nejmíň nebo vůbec",
+    "mothers who breastfed longest vs shortest or not at all"
+   ],
+   "studies": [
+    {
+     "pmid": "24439841",
+     "est": 0.68,
+     "lo": 0.57,
+     "hi": 0.82,
+     "quote": "The summary RR for the highest duration of breastfeeding vs. the lowest was 0.68 (95% CI: 0.57-0.82, I(2) = 75%, p heterogeneity = 0.001, n = 6).",
+     "author": "Aune",
+     "year": 2014,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Breastfeeding and the maternal risk of type 2 diabetes: a systematic review and dose-response meta-analysis of cohort studies."
+    }
+   ]
+  },
+  {
+   "i": "kojeni",
+   "out": "prs",
+   "design": "cohort",
+   "contrast": [
+    "matky, které někdy kojily, proti těm, které nikdy",
+    "mothers who ever breastfed vs never"
+   ],
+   "studies": [
+    {
+     "pmid": "37350093",
+     "est": 0.85,
+     "lo": 0.82,
+     "hi": 0.88,
+     "kind": "umbrella",
+     "author": "Fan",
+     "year": 2023,
+     "journal": "J Glob Health",
+     "title": "Role of breastfeeding on maternal and childhood cancers: An umbrella review of meta-analyses.",
+     "quote": "… breastfeeding and childhood leukaemia (pooled risk = 0.90, 95% CI = 0.81-0.99), neuroblastoma (pooled risk = 0.81, 95% CI = 0.71-0.93), maternal ovarian cancer (pooled risk = 0.76, CI = 0.71-0.81), breast cancer (pooled risk = 0.85, 95% CI = 0.82-0.88), and oesophageal cancer (pooled risk = 0.67, 95% CI = 0.54-0.81) for \"ever\" vs \"never\" breastfeeding; and with childhood …"
     }
    ]
   }
@@ -17677,6 +17886,52 @@
      "journal": "N Engl J Med",
      "title": "RSV Prefusion F Vaccine for Prevention of Hospitalization in Older Adults.",
      "quote": "During follow-up, hospitalization for RSV-related respiratory tract disease occurred in 3 of 65,642 participants in the RSVpreF group and in 18 of 65,634 participants in the control group (0.11 events vs. 0.66 events per 1000 participant-years; vaccine effectiveness, 83.3%; 95% confidence interval [CI], 42.9 to 96.9; P = 0.007 for minimum effectiveness of >20%)."
+    }
+   ]
+  },
+  {
+   "i": "rsv",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "Ve 4 pokusech s 99 931 staršími lidmi úmrtí podle všeho neubylo.",
+    "In 4 trials with 99,931 older people deaths did not seem to fall."
+   ],
+   "studies": [
+    {
+     "pmid": "41016728",
+     "author": "Saif-Ur-Rahman",
+     "year": 2025,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Efficacy and safety of respiratory syncytial virus vaccines.",
+     "quote": "These vaccines reduced RSV-associated lower respiratory tract illness with vaccine efficacy (VE) of 77% (95% confidence interval (CI) 0.70 to 0.83; risk ratio (RR) 0.23, 95% CI 0.17 to 0.30; 4 RCTs, 99,931 participants; high-certainty evidence)"
+    },
+    {
+     "pmid": "41016728",
+     "author": "Saif-Ur-Rahman",
+     "year": 2025,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Efficacy and safety of respiratory syncytial virus vaccines.",
+     "quote": "There may be little to no difference in mortality from illness caused by RSV, all-cause mortality, and SAEs related to vaccination (low-certainty evidence)."
+    }
+   ]
+  },
+  {
+   "i": "olovo",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé, kteří mají víc olova v krvi kvůli genům, nemají nemocné srdce častěji.",
+    "People with more lead in their blood because of their genes do not get heart disease more often."
+   ],
+   "studies": [
+    {
+     "pmid": "31690775",
+     "author": "Schooling",
+     "year": 2019,
+     "journal": "Sci Rep",
+     "title": "Effects of blood lead on coronary artery disease and its risk factors: a Mendelian Randomization study.",
+     "quote": "Genetically instrumented blood lead was not associated with CAD (odds ratio (OR) 1.01 per effect size of log transformed blood lead, 95% confidence interval (CI) 0.97, 1.05)"
     }
    ]
   },
