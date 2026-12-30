@@ -6,6 +6,8 @@
 // ramp   = za kolik let účinek naběhne naplno
 // calm   = délku života nikdo neměřil, ale to, čeho se lidé bojí, se ve studiích na lidech celkově neukázalo: můžeš to pustit z hlavy
 // good   = život neprodlouží, ale smysl má i bez záznamu o nemoci v evidence.json (pády, zuby, sluch)
+// people = co říkají studie na lidech tam, kde z nich nejde spočítat číslo: none, mixed, few, harm, help
+// thing  = jak se jmenuje sama věc, když název návyku zní „bez…“ (pro část Levná jistota)
 // top    = o čem se mluví nejvíc, v přehledu nahoře má přednost
 
 export const GROUPS = {
@@ -37,7 +39,7 @@ export const INTERVENTIONS = [
   { id: 'ryby', group: 'jidlo', name: ['Ryby', 'Fish'], q: '("fish consumption"[tiab] OR "fish intake"[tiab])', term: 'fish', perWeek: 7, time: 0, ramp: 10 },
   { id: 'olivovy', group: 'jidlo', name: ['Olivový olej', 'Olive oil'], q: '("olive oil"[tiab])', term: 'olive', perWeek: 7, time: 0, ramp: 10 },
   { id: 'kava', group: 'jidlo', name: ['Káva', 'Coffee'], q: '("coffee consumption"[tiab] OR "coffee intake"[tiab] OR "coffee drinking"[tiab])', term: 'coffee', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'uzeniny', group: 'jidlo', name: ['Bez uzenin', 'No processed meat'], q: '("processed meat"[tiab])', term: 'processed (red )?meat', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'uzeniny', group: 'jidlo', good: 1, name: ['Bez uzenin', 'No processed meat'], q: '("processed meat"[tiab])', term: 'processed (red )?meat', perWeek: 7, time: 0, ramp: 10 },
   { id: 'limonady', group: 'jidlo', name: ['Bez slazených nápojů', 'No sugary drinks'], q: '("sugar-sweetened beverages"[tiab] OR "sugar sweetened beverages"[tiab] OR "soft drinks"[tiab])', term: 'sugar.?sweetened|soft drink|SSB', perWeek: 7, time: 0, ramp: 10 },
   { id: 'upf', group: 'jidlo', name: ['Míň průmyslového jídla', 'Less ultra-processed food'], q: '("ultra-processed"[tiab] OR ultraprocessed[tiab])', term: 'ultra.?processed|UPF', perWeek: 7, time: 0, ramp: 10 },
   { id: 'sul', group: 'jidlo', name: ['Draselná sůl místo běžné', 'Potassium salt instead of regular'], q: '("salt substitute"[tiab] OR "salt substitutes"[tiab] OR "salt substitution"[tiab] OR "potassium-enriched salt"[tiab])', term: 'salt', perWeek: 7, time: 0, ramp: 5 },
@@ -47,7 +49,7 @@ export const INTERVENTIONS = [
   { id: 'vejce', group: 'jidlo', top: 1, name: ['Míň vajec', 'Fewer eggs'], q: '("egg consumption"[tiab] OR "egg intake"[tiab])', term: 'egg', perWeek: 7, time: 0, ramp: 10 },
   { id: 'vegetarian', group: 'jidlo', name: ['Rostlinná strava', 'Plant-based diet'], q: '(vegetarian*[tiab] OR "plant-based diet"[tiab] OR "plant-based diets"[tiab] OR vegan[tiab])', term: 'vegetarian|plant.based|vegan', perWeek: 7, time: 0, ramp: 10 },
   { id: 'chilli', group: 'jidlo', name: ['Chilli a pálivé jídlo', 'Chilli and spicy food'], q: '("spicy food"[tiab] OR "chili pepper"[tiab] OR "chilli"[tiab] OR "hot red chili"[tiab])', term: 'spicy|chil', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'sladidla', group: 'jidlo', name: ['Bez umělých sladidel', 'No artificial sweeteners'], q: '("artificial sweeteners"[tiab] OR "artificially sweetened"[tiab] OR "non-sugar sweeteners"[tiab])', term: 'sweeten', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'sladidla', group: 'jidlo', thing: ['Umělá sladidla', 'Artificial sweeteners'], name: ['Bez umělých sladidel', 'No artificial sweeteners'], q: '("artificial sweeteners"[tiab] OR "artificially sweetened"[tiab] OR "non-sugar sweeteners"[tiab])', term: 'sweeten', perWeek: 7, time: 0, ramp: 10 },
   { id: 'mlecne', group: 'jidlo', name: ['Mléko a jogurt', 'Milk and yoghurt'], q: '("dairy consumption"[tiab] OR "milk consumption"[tiab] OR yogurt[tiab] OR "dairy intake"[tiab])', term: 'dairy|milk|yog', perWeek: 7, time: 0, ramp: 10 },
   { id: 'kakao', group: 'jidlo', name: ['Hořká čokoláda', 'Dark chocolate'], q: '("chocolate consumption"[tiab] OR "chocolate intake"[tiab] OR "cocoa flavanols"[tiab])', term: 'chocolate|cocoa', perWeek: 7, time: 0, ramp: 10 },
   { id: 'maslo', group: 'jidlo', name: ['Rostlinný tuk místo másla', 'Plant fat instead of butter'], q: '("saturated fat"[tiab] OR "polyunsaturated fat"[tiab] OR "linoleic acid"[tiab])', term: 'fat|linoleic', perWeek: 7, time: 0, ramp: 10 },
@@ -67,7 +69,7 @@ export const INTERVENTIONS = [
   { id: 'selen', group: 'doplnky', name: ['Selen', 'Selenium'], q: '(selenium[tiab] AND supplement*[tiab])', term: 'selenium', perWeek: 7, time: 0, ramp: 5 },
   { id: 'glukosamin', group: 'doplnky', name: ['Glukosamin', 'Glucosamine'], q: '(glucosamine[tiab])', term: 'glucosamine', perWeek: 7, time: 0, ramp: 5 },
   { id: 'q10', group: 'doplnky', name: ['Koenzym Q10', 'Coenzyme Q10'], q: '("coenzyme Q10"[tiab] OR ubiquinone[tiab])', term: 'Q10|ubiquin', perWeek: 7, time: 0, ramp: 5 },
-  { id: 'ginkgo', group: 'doplnky', name: ['Ginkgo', 'Ginkgo'], q: '(ginkgo[tiab])', term: 'ginkgo', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'ginkgo', group: 'doplnky', people: 'none', name: ['Ginkgo', 'Ginkgo'], q: '(ginkgo[tiab])', term: 'ginkgo', perWeek: 7, time: 0, ramp: 5 },
   { id: 'kreatin', group: 'doplnky', name: ['Kreatin', 'Creatine'], q: '("creatine supplementation"[tiab])', term: 'creatine', perWeek: 7, time: 0, ramp: 5 },
   { id: 'nmn', group: 'doplnky', name: ['NMN, NAD a resveratrol', 'NMN, NAD and resveratrol'], q: '("nicotinamide mononucleotide"[tiab] OR "nicotinamide riboside"[tiab] OR resveratrol[tiab])', term: 'nicotinamide|resveratrol', perWeek: 7, time: 0, ramp: 5 },
   { id: 'probio', group: 'doplnky', name: ['Probiotika', 'Probiotics'], q: '(probiotics[tiab])', term: 'probiotic', perWeek: 7, time: 0, ramp: 5 },
@@ -77,7 +79,7 @@ export const INTERVENTIONS = [
   // Návyky
   { id: 'koureni', group: 'navyky', name: ['Přestat kouřit', 'Quit smoking'], q: '("smoking cessation"[tiab] OR "quitting smoking"[tiab] OR "former smokers"[tiab] OR "current smokers"[tiab])', term: 'smok', perWeek: 7, time: 0, ramp: 20, disName: ['Nekouřit', 'Not smoking'], for: { smoke: ['current'] } },
   { id: 'spanek', group: 'navyky', name: ['Spát dost', 'Getting enough sleep'], q: '("sleep duration"[tiab] OR "short sleep"[tiab])', term: 'sleep', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'sauna', group: 'navyky', name: ['Sauna', 'Sauna'], q: '(sauna[tiab])', term: 'sauna', perWeek: 5, time: 20, ramp: 10 },
+  { id: 'sauna', group: 'navyky', people: 'few', name: ['Sauna', 'Sauna'], q: '(sauna[tiab])', term: 'sauna', perWeek: 5, time: 20, ramp: 10 },
   { id: 'hmotnost', group: 'navyky', name: ['Zhubnout při obezitě', 'Lose weight if obese'], q: '("weight loss"[tiab] AND (obes*[tiab] OR overweight[tiab]))', term: 'weight', perWeek: 7, time: 0, ramp: 5, disName: ['Nebýt obézní', 'Not being obese'], for: { bmi: 30 } },
   { id: 'zuby', group: 'navyky', good: 1, name: ['Čištění zubů', 'Brushing teeth'], q: '(toothbrushing[tiab] OR "tooth brushing"[tiab] OR "oral hygiene"[tiab])', term: 'brush|oral hygiene', perWeek: 14, time: 3, ramp: 10 },
   { id: 'pes', group: 'navyky', name: ['Mít psa', 'Having a dog'], q: '("dog ownership"[tiab] OR "pet ownership"[tiab] OR "dog owners"[tiab])', term: 'dog|pet', perWeek: 7, time: 0, ramp: 10 },
@@ -87,6 +89,7 @@ export const INTERVENTIONS = [
   { id: 'sluch', group: 'navyky', good: 1, name: ['Naslouchátko při nedoslýchavosti', 'Hearing aid for hearing loss'], q: '("hearing aids"[tiab] OR "hearing aid"[tiab])', term: 'hearing', perWeek: 7, time: 0, ramp: 10, for: { min: 40 } },
   { id: 'nocni', group: 'navyky', name: ['Bez nočních směn', 'No night shifts'], q: '("shift work"[tiab] OR "night shift"[tiab])', term: 'shift', perWeek: 7, time: 0, ramp: 10 },
   { id: 'prace', group: 'navyky', name: ['Pracovat pod 55 hodin týdně', 'Working under 55 hours a week'], q: '("long working hours"[tiab])', term: 'working hours', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'solarko', group: 'navyky', name: ['Solárium', 'Sunbeds'], q: '(sunbed*[tiab] OR "indoor tanning"[tiab] OR "tanning bed"[tiab] OR "tanning beds"[tiab])', term: 'sunbed|tanning', perWeek: 7, time: 0, ramp: 10 },
   { id: 'otuzovani', group: 'navyky', name: ['Otužování a ledová voda', 'Cold plunges'], q: '("cold water immersion"[tiab] OR "cold-water immersion"[tiab] OR "winter swimming"[tiab] OR "cold exposure"[tiab])', term: 'cold', perWeek: 7, time: 0, ramp: 10 },
 
   // Hlava
@@ -118,13 +121,19 @@ export const INTERVENTIONS = [
   { id: 'lepek', group: 'strach', top: 1, name: ['Bezlepkově bez celiakie', 'Gluten-free without coeliac disease'], q: '("gluten intake"[tiab] OR "gluten consumption"[tiab] OR "dietary gluten"[tiab] OR "gluten-free diet"[tiab])', term: 'gluten', perWeek: 7, time: 0, ramp: 10 },
   { id: 'oleje', group: 'strach', top: 1, name: ['Vyhýbat se semínkovým olejům', 'Avoiding seed oils'], q: '("seed oil"[tiab] OR "seed oils"[tiab] OR "omega-6"[tiab] OR "linoleic acid"[tiab])', term: 'omega-6|linoleic|seed oil', perWeek: 7, time: 0, ramp: 10 },
   { id: 'deodorant', group: 'strach', calm: 1, name: ['Deodorant s hliníkem', 'Aluminium deodorant'], q: '(deodorant*[tiab] OR antiperspirant*[tiab])', term: 'deodorant|antiperspirant', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'fluorid', group: 'strach', name: ['Fluorid ve vodě', 'Fluoride in water'], q: '(fluoridation[tiab] OR "fluoride exposure"[tiab] OR "fluoridated water"[tiab])', term: 'fluorid', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'fluorid', group: 'strach', people: 'mixed', name: ['Fluorid ve vodě', 'Fluoride in water'], q: '(fluoridation[tiab] OR "fluoride exposure"[tiab] OR "fluoridated water"[tiab])', term: 'fluorid', perWeek: 7, time: 0, ramp: 10 },
   { id: 'akrylamid', group: 'strach', name: ['Připálený toast a hranolky', 'Burnt toast and chips'], q: '(acrylamide[tiab])', term: 'acrylamide', perWeek: 7, time: 0, ramp: 10 },
   { id: 'barveni', group: 'strach', calm: 1, name: ['Barvení vlasů', 'Hair dye'], q: '("hair dye"[tiab] OR "hair dyes"[tiab])', term: 'hair dye', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'teflon', group: 'strach', top: 1, name: ['Teflonová pánev', 'Teflon pan'], q: '((polytetrafluoroethylene[tiab] OR Teflon[tiab] OR nonstick[tiab] OR "non-stick"[tiab]) AND (cookware[tiab] OR pan[tiab] OR pans[tiab] OR cooking[tiab]))', term: 'PTFE|Teflon|polytetrafluoroethylene|non-?stick', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'slanina', group: 'strach', top: 1, name: ['Slanina a šunka opečené dohněda', 'Bacon and ham fried brown'], q: '(bacon[tiab] OR "cured meat"[tiab] OR nitrosamine*[tiab])', term: 'bacon|cured meat|nitrosamin', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'gril', group: 'strach', top: 1, name: ['Maso spálené na grilu', 'Charred meat from the grill'], q: '("heterocyclic amines"[tiab] OR "heterocyclic aromatic amines"[tiab] OR "grilled meat"[tiab] OR "well-done meat"[tiab] OR barbecued[tiab])', term: 'heterocyclic|grill|barbecu|well-done', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'horke', group: 'strach', top: 1, name: ['Vařící čaj a káva', 'Scalding tea and coffee'], q: '("hot beverages"[tiab] OR "hot tea"[tiab] OR "hot drinks"[tiab] OR "drinking temperature"[tiab])', term: 'hot (tea|beverage|drink)|temperature', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'smazeni', group: 'strach', name: ['Dým z přepáleného oleje', 'Smoke from overheated oil'], q: '("cooking oil fumes"[tiab] OR "cooking oil fume"[tiab] OR "cooking fumes"[tiab])', term: 'cooking (oil )?fume|fumes', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'ryze', group: 'strach', name: ['Arzen v rýži', 'Arsenic in rice'], q: '(rice[tiab] AND arsenic[tiab])', term: 'rice', perWeek: 7, time: 0, ramp: 10 },
   { id: 'mikroplasty', group: 'strach', top: 1, name: ['Mikroplasty', 'Microplastics'], q: '(microplastic*[tiab] OR nanoplastic*[tiab])', term: 'microplastic|nanoplastic', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'plasty', group: 'strach', top: 1, name: ['Plastové obaly a nádobí', 'Plastic packaging and dishes'], q: '("bisphenol A"[tiab] OR phthalate*[tiab])', term: 'bisphenol|BPA|phthalate', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'plasty', group: 'strach', top: 1, name: ['Plastové obaly a ohřívání v plastu', 'Plastic packaging and microwaving in plastic'], q: '("bisphenol A"[tiab] OR phthalate*[tiab])', term: 'bisphenol|BPA|phthalate', perWeek: 7, time: 0, ramp: 10 },
   { id: 'pesticidy', group: 'strach', top: 1, name: ['Pesticidy v jídle', 'Pesticides in food'], q: '("pesticide residue"[tiab] OR "pesticide residues"[tiab] OR "pesticide exposure"[tiab] OR glyphosate[tiab])', term: 'pesticid|glyphosate', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'pfas', group: 'strach', name: ['Nepřilnavé pánve a PFAS', 'Non-stick pans and PFAS'], q: '(PFAS[tiab] OR perfluoroalkyl[tiab] OR PFOA[tiab] OR PFOS[tiab])', term: 'PFAS|perfluoro|PFOA|PFOS', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'pfas', group: 'strach', name: ['Věčné chemikálie (PFAS)', 'Forever chemicals (PFAS)'], q: '(PFAS[tiab] OR perfluoroalkyl[tiab] OR PFOA[tiab] OR PFOS[tiab])', term: 'PFAS|perfluoro|PFOA|PFOS', perWeek: 7, time: 0, ramp: 10 },
   { id: 'ecka', group: 'strach', name: ['Éčka a konzervanty', 'Food additives and preservatives'], q: '("food additive"[tiab] OR "food additives"[tiab] OR emulsifiers[tiab])', term: 'additive|emulsifier|preservative', perWeek: 7, time: 0, ramp: 10 },
 ];
 

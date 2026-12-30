@@ -173,3 +173,18 @@ test('police: škoda a změřená nula ven z hlavy, očkování a screening ne, 
   assert.equal(m.shelf({ hr: null, calm: 1 }), 'drop');
   assert.equal(m.shelf({ hr: null, good: 1 }), 'good');
 });
+test('jistota škody: rozhoduje WHO a studie na lidech, ne počet bublin, a výměna patří do levné jistoty', () => {
+  const who = way => ({ kind: 'who', way }), bio = { kind: 'bio', way: 'harm' };
+  assert.equal(m.danger({}), 0);
+  assert.equal(m.danger({ lab: [{ kind: 'bio', way: 'none' }] }), 0);
+  assert.equal(m.danger({ lab: [who('1')] }), 3);
+  assert.equal(m.danger({ lab: [who('2A')] }), 2);
+  assert.equal(m.danger({ lab: [bio], people: 'harm' }), 2);
+  assert.equal(m.danger({ lab: [who('2B'), bio] }), 1);
+  assert.equal(m.danger({ lab: [who('1')], people: 'none' }), 1);
+  const swap = ['a', 'a'];
+  assert.equal(m.shelf({ hr: null, swap, lab: [bio] }), 'care');
+  assert.equal(m.shelf({ hr: null, lab: [bio] }), 'open');
+  assert.equal(m.shelf({ hr: null, swap, calm: 1, lab: [bio] }), 'drop');
+  assert.equal(m.shelf({ hr: { logHR: 0 }, full: { why: 'gone', rawLo: -0.1 }, swap, lab: [who('2A')] }), 'drop');
+});

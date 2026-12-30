@@ -529,6 +529,41 @@
    "studies": 817,
    "metas": 1,
    "usable": 0
+  },
+  "solarko": {
+   "studies": 496,
+   "metas": 12,
+   "usable": 3
+  },
+  "teflon": {
+   "studies": 9,
+   "metas": 0,
+   "usable": 0
+  },
+  "slanina": {
+   "studies": 1662,
+   "metas": 18,
+   "usable": 4
+  },
+  "gril": {
+   "studies": 538,
+   "metas": 16,
+   "usable": 0
+  },
+  "horke": {
+   "studies": 149,
+   "metas": 10,
+   "usable": 2
+  },
+  "smazeni": {
+   "studies": 129,
+   "metas": 10,
+   "usable": 1
+  },
+  "ryze": {
+   "studies": 50,
+   "metas": 2,
+   "usable": 0
   }
  },
  "uniqueMetas": 15230,

@@ -1,4 +1,4 @@
-import { cohort, personBase, habitBase, fit, gain, planGain, diseaseRisk, diseaseShift, worth, shelf, LEAST } from './model.js';
+import { cohort, personBase, habitBase, fit, gain, planGain, diseaseRisk, diseaseShift, worth, shelf, danger, LEAST } from './model.js';
 import { T } from './i18n.js';
 
 const $ = id => document.getElementById(id);
@@ -72,7 +72,9 @@ function compute() {
   P = {
     p, mu, base, items, sure: mine.filter(sure), weak: mine.filter(r => !sure(r)), ask: good.filter(r => r.i.ask),
     have: [...items.filter(i => i.have).map(i => ({ i, keeps: keeps(i) })), ...near],
-    drop: out('drop'), good: out('good'), open: out('open'),
+    drop: out('drop'), good: out('good'), care: out('care').sort((a, b) => danger(b.i) - danger(a.i)),
+    // Nejdřív to, o čem se studie hádají, pak to, k čemu žádné pořádné nejsou.
+    open: out('open').map(x => ({ ...x, clash: x.i.hr || x.i.people === 'mixed' })).sort((a, b) => !!b.clash - !!a.clash),
     plan: mine.filter(r => S.plan.includes(r.i.id)).map(r => r.i)
   };
 }
@@ -98,6 +100,20 @@ function studies(a) {
     return `<li${s.off ? ' class="off"' : ''}>${link(s)}: ${s.w ? `${esc(s.w[L])}, ` : ''}${fill(t.rr, { e: nf(s.est, 2), lo: nf(s.lo, 2), hi: nf(s.hi, 2) })}${tags.length ? `, ${tags.join(', ')}` : ''}<q lang="en">${esc(s.q)}</q></li>`;
   }).join('') + '</ul>';
 }
+// Bubliny: jaký druh důkazu existuje a co z něj vyšlo.
+function tags(i, { g, tiny, ill, shelf } = {}) {
+  const out = [], hr = i.full, add = (kind, text, cls) => out.push(`<span class="tag ${cls}"><b>${t.kind[kind]}</b> ${text}</span>`);
+  if (hr?.logHR > 0) add(i.design, t.way.harm, 'bad');
+  else if (g) add(i.design, t.proof[i.hr.grade], 'yes');
+  else if (hr && !hr.why) add(i.design, tiny ? t.way.tiny : t.proof[hr.grade], 'nil');
+  else if (hr) { const clash = hr.why === 'unproven' && hr.rawLo < Math.log(0.8); add(i.design, clash ? t.way.mixed : t.way.none, clash ? 'half' : 'nil'); }
+  else if (i.people) add(i.design ?? 'people', t.way[i.people], { none: 'nil', harm: 'bad', help: 'yes' }[i.people] ?? 'half');
+  else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
+  if (ill) add(ill.e.design, t.way.ill, 'yes');
+  for (const l of i.lab ?? []) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', none: 'nil', mixed: 'half' }[l.way] ?? 'yes');
+  return out.length ? `<span class="tags">${out.join('')}</span>` : '';
+}
+const labs = i => (i.lab ? `<p><b>${t.labHead}</b></p>` + i.lab.map(l => `<div><p>${t.kind[l.kind]} ${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : '');
 function detail(i, g, tiny, most, ill) {
   const out = [], hr = i.full;
   // Procenta u nemoci mají vlastní studie, ty patří nahoru.
@@ -111,8 +127,8 @@ function detail(i, g, tiny, most, ill) {
     const v = { r: nf(Math.exp(hr.raw), 2), lo: nf(Math.exp(hr.rawLo), 2), hi: nf(Math.exp(hr.rawHi), 2) };
     out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(most ? t.most : tiny ? t.tiny : t[hr.why] ?? t.tiny, { ...v, m: hr.grade > 1 ? LEAST.firm : LEAST.weak }));
   } else if (i.studies.length) out.push(t.other);
-  const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
-  return `<details><summary>${hr || ill ? t.why : t.whyNot}</summary><div class="in">${sick}${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}${i.more ? `<p class="small">${t.further} ${i.more.map(([p, n]) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p)}/">${esc(n)}</a>`).join(', ')}.</p>` : ''}</div></details>`;
+  const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found?.metas > 0 && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
+  return `<details><summary>${hr || ill ? t.why : t.whyNot}</summary><div class="in">${sick}${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}${labs(i)}${i.more ? `<p class="small">${t.further} ${i.more.map(([p, n]) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p)}/">${esc(n)}</a>`).join(', ')}.</p>` : ''}</div></details>`;
 }
 const btn = (i, kind, on, text) => `<button type="button" class="have" data-${kind}="${i.id}" aria-pressed="${on}">${text}</button>`;
 const at = i => (i.levels.num ? `${nf(i.cur.v)} ${i.levels.num[L]}` : i.cur.l[L]);
@@ -129,8 +145,8 @@ function row({ i, g }, max) {
     <div class="what">${i.ask ? `<div class="nm">${name}</div>` : `<label class="nm" for="p-${i.id}">${name}</label>`}${way(i)}</div>
     <div class="num"><b>${signed(g.perUnit)}</b><span>${esc(i.daily ? t.aDay : i.unit[L])}</span></div>
     <div class="bar" title="${fill(t.perDay, { t: time(g.perDay) })}"><i style="width:${w(g.perDay)}%"></i><u style="left:${lo}%;width:${hi - lo}%"></u></div>
-    <p class="say">${esc(i.say[L])}</p>
-    ${detail(i, g)}<div class="acts"><span>${t.proof[i.hr.grade]}</span>${i.ask ? btn(i, 'on', false, t.mine) : i.levels ? '' : S.on.includes(i.id) ? btn(i, 'on', true, t.notMine) : btn(i, 'h', false, t.doing)}</div></div>`;
+    <p class="say">${esc(i.say[L])}${tags(i, { g })}</p>
+    ${detail(i, g)}<div class="acts">${i.ask ? btn(i, 'on', false, t.mine) : i.levels ? '' : S.on.includes(i.id) ? btn(i, 'on', true, t.notMine) : btn(i, 'h', false, t.doing)}</div></div>`;
 }
 function rows() {
   const every = [...P.sure, ...P.weak, ...P.ask], most = a => Math.max(1, ...a.map(r => r.g.perDay)), max = most([...P.sure, ...P.weak]), groups = new Set(every.map(r => r.i.group));
@@ -150,18 +166,21 @@ function brief() {
   $('b-off').innerHTML = off.map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${i.hr ? t.zero : t.unprovenS}</span></li>`).join('');
   const dunno = P.open.filter(x => x.i.top);
   $('b-open').innerHTML = dunno.length ? `${esc(fill(t.dunno, { l: list(dunno.map(x => low(x.i.name[L]))) }))} <a href="#open-box">${t.more3}</a>` : '';
+  const safe = [...P.care].sort((a, b) => (b.i.top ?? 0) - (a.i.top ?? 0)).slice(0, 6);
+  $('b-safe').innerHTML = safe.map(({ i }) => `<li><b>${esc((i.thing ?? i.name)[L])}</b><span>${esc(i.swap[L])}</span></li>`).join('');
+  $('b-safe-box').hidden = !safe.length; $('b-safe-all').textContent = fill(t.allSafe, { n: P.care.length });
   $('b-do-all').textContent = t.allDo; $('b-off-all').textContent = fill(t.allOff, { n: P.drop.length });
 }
 function zeros() {
   const draw = (id, a) => {
-    $(id).innerHTML = a.map(({ i, tiny, most, ill }) => {
+    $(id).innerHTML = a.map(({ i, tiny, most, ill, clash, shelf }) => {
       const harm = i.hr?.logHR > 0, g = harm && gain(P.mu, P.p.age, P.base, i, P.items), help = id === 'good' && ill;
-      const n = harm ? signed(g.perUnit) : help ? `−${pct(ill.l)}` : id === 'open' ? '?' : i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u = harm ? i.unit[L] : help ? low(ill.d.name[L]) : '';
-      return `<div class="zero"><div class="n"><b${/\d|\?/.test(n) ? '' : ' class="w"'}>${n}</b>${u ? `<span>${esc(u)}</span>` : ''}</div><div><h3>${esc(i.name[L])}${i.ask ? ` ${when(i)}` : ''}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p></div>${detail(i, null, tiny, most, help && ill)}</div>`;
+      const n = harm ? signed(g.perUnit) : help ? `−${pct(ill.l)}` : id === 'care' ? t.danger[danger(i)] : id === 'open' ? clash ? t.clash : i.people || Object.keys(i.dis).length ? t.scarce : t.blank : i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u = harm ? i.unit[L] : help ? low(ill.d.name[L]) : id === 'care' ? t.unsized : '';
+      return `<div class="zero"><div class="n"><b${/\d/.test(n) ? '' : ' class="w"'}>${n}</b>${u ? `<span>${esc(u)}</span>` : ''}</div><div><h3>${esc((id === 'care' && i.thing || i.name)[L])}${i.ask ? ` ${when(i)}` : ''}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p>${i.swap ? `<p class="swap"><b>${t.swap}</b> ${esc(i.swap[L])}.</p>` : ''}${tags(i, { tiny, ill: help && ill, shelf })}</div>${detail(i, null, tiny, most, help && ill)}</div>`;
     }).join('');
     $(id + '-box').hidden = !a.length;
   };
-  draw('zeros', P.drop); draw('good', P.good); draw('open', P.open);
+  draw('care', P.care); draw('zeros', P.drop); draw('good', P.good); draw('open', P.open);
 }
 
 const iso3 = () => places.find(p => p[0] === S.cc)[1];

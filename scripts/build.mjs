@@ -53,9 +53,12 @@ export function build() {
   for (const { q, term, ...it } of INTERVENTIONS) {
     const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level && !e.info), per = death.filter(e => e.level);
     const info = death.find(e => e.info);   // studie neměřily délku života zdravých lidí po změně návyku: ukážeme je, minuty z nich nepočítáme
+    // Jiný druh důkazu než studie na lidech: zařazení podle WHO, chemie, pokusy na zvířatech a buňkách. Do minut nevstupuje.
+    const lab = ev.lab.filter(l => l.i === it.id).map(({ kind, way, say, studies }) => ({ kind, way, say, studies: studies.map(s => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, q: s.quote })) }));
     const { src, ...lev } = LEVELS[it.id] ?? {};
     items.push({
-      ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast }) }),
+      ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
+      ...(lab.length && { lab }),
       ...(LEVELS[it.id] && { levels: lev }), ...(per.length && { per: Object.fromEntries(per.map(e => [e.level, pack(e).hr])), design: per[0].design }),
       ...(WHEN[it.id] && { when: WHEN[it.id] }), ...(PROF[it.id] && { prof: PROF[it.id] }), found: log.items[it.id],
       dis: Object.fromEntries(mine.filter(e => e.out !== 'umrti').map(e => [e.out, pack(e)]))

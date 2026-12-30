@@ -31,10 +31,10 @@ if (process.argv[1]?.endsWith('update.mjs')) {
   const first = !existsSync('data/seen.json'), seen = new Set(first ? Object.keys(arts) : J('data/seen.json')), before = build();
   const added = [], queue = [], gone = [];
 
-  const used = [...new Set(ev.effects.flatMap(e => e.studies.map(s => s.pmid)))];
+  const used = [...new Set([...ev.effects, ...ev.lab].flatMap(e => e.studies.map(s => s.pmid)))];
   const bad = new Set((await articles(used)).filter(retracted).map(a => a.pmid));
-  for (const e of ev.effects) e.studies = e.studies.filter(s => !bad.has(s.pmid) || !gone.push(`${e.i}/${e.out}: ${s.author} ${s.year}`));
-  ev.effects = ev.effects.filter(e => e.studies.length);
+  for (const e of [...ev.effects, ...ev.lab]) e.studies = e.studies.filter(s => !bad.has(s.pmid) || !gone.push(`${e.i}/${e.out ?? e.kind}: ${s.author} ${s.year}`));
+  ev.effects = ev.effects.filter(e => e.studies.length); ev.lab = ev.lab.filter(e => e.studies.length);
 
   // Práce, která nabízí víc různých použitelných čísel, není jednoznačná. Tu ať rozhodne člověk.
   const fits = (c, e) => accept(c, e, arts[c.pmid].abstract), kinds = new Map();

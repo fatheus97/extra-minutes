@@ -9387,7 +9387,8 @@
      "title": "Influenza Vaccination as Prevention Therapy for Stable Coronary Artery Disease and Acute Coronary Syndrome: A Meta-Analysis of Randomized Trials.",
      "quote": "Influenza vaccination significantly reduced the risk for all-cause mortality (relative risk [RR] = 0.56; 95% confidence interval [CI], 0.38-0.84), cardiovascular mortality (RR = 0.54; 95% CI, 0.37-0.80), major acute cardiovascular events (RR = 0.66; 95% CI, 0.49-0.88), and acute coronary syndrome (RR = 0.63; 95% CI, 0.44-0.89)."
     }
-   ]
+   ],
+   "people": "help"
   },
   {
    "i": "prace",
@@ -9471,7 +9472,8 @@
      "title": "Consumption of organic compared with conventional fruits and vegetables in relation to cancer risk: findings from the NutriNet-Santé cohort study.",
      "quote": "Substituting conventional with organic F&V was associated with a lower risk of overall cancer {hazard ratio (HR) [95% confidence interval (CI)] for a 100 g/d substitution = 0.98 (0.95, 1.00)} and a lower risk of postmenopausal breast cancer [HR (95% CI) for a 100 g/d substitution = 0.90 (0.85, 0.96)], whereas no association was detected for other cancer locations."
     }
-   ]
+   ],
+   "people": "none"
   },
   {
    "i": "mobil",
@@ -9514,7 +9516,8 @@
      "title": "Mobile phone use and brain tumour risk - COSMOS, a prospective cohort study.",
      "quote": "The adjusted HR per 100 regression-calibrated cumulative hours of mobile phone call-time was 1.00 (95 % CI 0.98-1.02) for glioma, 1.01 (95 % CI 0.96-1.06) for meningioma, and 1.02 (95 % CI 0.99-1.06) for acoustic neuroma."
     }
-   ]
+   ],
+   "people": "none"
   },
   {
    "i": "deodorant",
@@ -9541,7 +9544,8 @@
      "title": "Use of Antiperspirant Products and Risk of Breast Cancer: A Meta-Analysis of Case-Control Studies.",
      "quote": "In the meta-analysis of seven case-control studies, we found no association between the use of underarm antiperspirants or deodorants and the risk of breast cancer (OR = 0.96, 95%CI 0.78-1.17; I2 = 60.0%)."
     }
-   ]
+   ],
+   "people": "none"
   },
   {
    "i": "akrylamid",
@@ -9585,7 +9589,8 @@
      "title": "Association between dietary intake of acrylamide and increased risk of mortality in women: Evidence from the E3N prospective cohort.",
      "quote": "In the fully adjusted model, we found a non-linear association between acrylamide dietary intake and all-cause mortality and a linear positive association with cardiovascular disease (HR per one STD increment [95%CI]: 1.11 [1.02; 1.21]), all-cancer (HR [95%CI]: 1.05 [1.01; 1.10]) and lung cancer (HR [95%CI]: 1.22 [1.09; 1.38]) mortality, while we observed no association with breast (HR [95%CI]: 0.94 [0.86; 1.03]) and colorectal (HR [95%CI]: 1.12 [0.97; 1.29]) cancer mortality."
     }
-   ]
+   ],
+   "people": "mixed"
   },
   {
    "i": "barveni",
@@ -9629,7 +9634,8 @@
      "title": "Personal use of permanent hair dyes and cancer risk and mortality in US women: prospective cohort study.",
      "quote": "Ever users of permanent hair dyes had no significant increases in risk of solid cancers (n=20 805, excluding non-melanoma skin cancers; hazard ratio 0.98, 95% confidence interval 0.96 to 1.01) or hematopoietic cancers overall (n=1807; 1.00, 0.91 to 1.10) compared with non-users."
     }
-   ]
+   ],
+   "people": "none"
   },
   {
    "i": "mikroplasty",
@@ -9657,7 +9663,8 @@
      "title": "Microplastics and Nanoplastics in Atheromas and Cardiovascular Events.",
      "quote": "Patients in whom MNPs were detected within the atheroma were at higher risk for a primary end-point event than those in whom these substances were not detected (hazard ratio, 4.53; 95% confidence interval, 2.00 to 10.27; P<0.001)."
     }
-   ]
+   ],
+   "people": "few"
   },
   {
    "i": "plasty",
@@ -9717,7 +9724,8 @@
      "title": "Phthalates and attributable mortality: A population-based longitudinal cohort study and cost analysis.",
      "quote": "Hazard ratios (HR) for continuous HMW and DEHP metabolites were 1.14 (95% CI 1.06-1.23) and 1.10 (95% CI 1.03-1.19), respectively, with consistently higher mortality in the third tertile (1.48, 95% CI 1.19-1.86; and 1.42, 95% CI 1.13-1.78)."
     }
-   ]
+   ],
+   "people": "few"
   },
   {
    "i": "pesticidy",
@@ -9814,7 +9822,8 @@
      "title": "The relationship between urinary glyphosate and all-cause and specific-cause mortality: a prospective study.",
      "quote": "Each 1 ng/ml increase in urinary GLY was associated with a 40% increased risk of all-cause mortality (Hazard ratio (HR) 1.40, 95% confidence interval (CI) 1.09-1.80), and an 50% increased risk of all-cause mortality in High group compared with Low group (HR 1.50, 95% CI 1.05-2.14)."
     }
-   ]
+   ],
+   "people": "mixed"
   },
   {
    "i": "pfas",
@@ -9857,8 +9866,25 @@
      "journal": "Environ Int",
      "title": "Mortality study of a PFOA-exposed cohort in the mid-Ohio Valley.",
      "quote": "We found a positive significant trend (p < 0.05) in underlying cause of death analyses between the log cumulative serum level and brain cancer [HR 1.25 (1.05, 1.50)] and a suggestive but non-statistically significant association with bladder cancer [HR 1.17 (0.98, 1.39)."
+    },
+    {
+     "pmid": "42442238",
+     "est": 1.82,
+     "lo": 1.02,
+     "hi": 3.26,
+     "kind": "one",
+     "what": [
+      "rakovina ledvin, lidé do 60 let z okolí chemičky, PFOA",
+      "kidney cancer, people up to 60 near a chemical plant, PFOA"
+     ],
+     "author": "Hofmann",
+     "year": 2026,
+     "journal": "Environ Int",
+     "title": "Perfluorooctanoic acid and cancer incidence: an updated investigation of a cohort in the mid-Ohio Valley.",
+     "quote": "Associations with kidney cancer for high PFOA exposure were most pronounced among younger community members (≤60 years: HRQ4 = 1.82, 95% CI 1.02-3.26; Ptrend = 0.03) and those with localized disease (HRQ4 = 1.72, 95% CI 1.01-2.95; Ptrend = 0.17)."
     }
-   ]
+   ],
+   "people": "mixed"
   },
   {
    "i": "ecka",
@@ -9902,7 +9928,8 @@
      "title": "Association of 37 markers of ultra-processing with all-cause mortality: a prospective cohort study in the UK Biobank.",
      "quote": "Five MUP categories were significantly (linear P < 0.05) related to all-cause mortality and the following HRs (confidence interval (CI)) were observed relative to the HR-nadir: flavour (40% versus 10 %TFI (HR-nadir); HR (CI) 1.20 (1.08 to 1.33); P < 0.0011), flavour enhancer (2% versus 0 %TFI; 1.07 (1.00 to 1.16); P = 0.025), colouring agent (20% versus 3 %TFI; 1.24 (1.10 to 1.39); P < 0.0001), sweetener (20% versus 0 %TFI; 1.14 (1.06 to 1.23); P < 0.0043), and varieties of sugar (10% versus 4 %TFI; 1.10 (1.03 to 1.16); P = 0.025)."
     }
-   ]
+   ],
+   "people": "harm"
   },
   {
    "i": "pust",
@@ -9930,7 +9957,8 @@
      "title": "Meal timing and eating window with all-cause and cardiovascular mortality and life expectancy: population-based cohort study.",
      "quote": "Compared with a first meal within 7:00-8:00, the hazard ratios (HRs) and 95% CIs of all-cause mortality were 1.10 (1.02-1.18), 1.19 (1.05-1.34), and 1.29 (1.10-1.51) for a first meal within 8:00-10:00, 10:00-12:00, and after 12:00, respectively."
     }
-   ]
+   ],
+   "people": "few"
   },
   {
    "i": "lepek",
@@ -9997,6 +10025,1244 @@
      "journal": "Br J Sports Med",
      "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies.",
      "quote": "Muscle-strengthening activities were associated with a 17% lower incidence of diabetes (RR 0.83; 0.77 to 0.89; p<0.001)"
+    }
+   ]
+  },
+  {
+   "i": "slanina",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "víc slaniny proti míň, ženy",
+    "more bacon vs less, women"
+   ],
+   "studies": [
+    {
+     "pmid": "31575555",
+     "est": 1.46,
+     "lo": 1.01,
+     "hi": 2.11,
+     "kind": "one",
+     "what": [
+      "rakovina střeva, nejvíc slaniny proti nejmíň",
+      "bowel cancer, most vs least bacon"
+     ],
+     "author": "Mehta",
+     "year": 2020,
+     "journal": "Cancer Epidemiol Biomarkers Prev",
+     "title": "A Prospective Analysis of Red and Processed Meat Consumption and Risk of Colorectal Cancer in Women.",
+     "quote": "In categorical analyses, an increased risk of colorectal cancer was seen in the highest quartile of processed meat consumption compared with the lowest [HRadj = 1.52 (95% CI, 1.01-2.30); P trend = 0.02], and for specific meat products, including breakfast sausages [HRadj = 1.85 (95% CI, 1.30-2.64)] and bacon [HRadj = 1.46 (95% CI, 1.01-2.11)]."
+    }
+   ]
+  },
+  {
+   "i": "gril",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "víc látek ze spáleného masa v jídle proti míň",
+    "more compounds from charred meat in the diet vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "35901325",
+     "est": 1.12,
+     "lo": 1.03,
+     "hi": 1.22,
+     "what": [
+      "rakovina střeva, látka MeIQx",
+      "bowel cancer, the compound MeIQx"
+     ],
+     "author": "Nguyen",
+     "year": 2022,
+     "journal": "Asian Pac J Cancer Prev",
+     "title": "A Prospective Pooled Analysis of Meat Mutagens and Colorectal Adenoma and Cancer in the US and EPIC Studies: Findings with an Emphasis on Improving Exposure Measurements.",
+     "quote": "A significant positive association was seen for MeIQx, the random pooled multivariable-adjusted HR, (95%CI):1.12, (1.03, 1.22)."
+    },
+    {
+     "pmid": "35901325",
+     "est": 1,
+     "lo": 0.91,
+     "hi": 1.09,
+     "what": [
+      "rakovina střeva, látka PhIP",
+      "bowel cancer, the compound PhIP"
+     ],
+     "author": "Nguyen",
+     "year": 2022,
+     "journal": "Asian Pac J Cancer Prev",
+     "title": "A Prospective Pooled Analysis of Meat Mutagens and Colorectal Adenoma and Cancer in the US and EPIC Studies: Findings with an Emphasis on Improving Exposure Measurements.",
+     "quote": "For CRC and HCA intake, the null association was observed for MDM, the random pooled multivariable-adjusted HR, (95%CI): 1.11, (1.00, 1.23); for PhIP: 1.00, (0.91, 1.09); and for DiMeIQx: 1.03, (0.87, 1.22)."
+    }
+   ]
+  },
+  {
+   "i": "horke",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "velmi horké nápoje proti teplým",
+    "very hot drinks vs warm"
+   ],
+   "studies": [
+    {
+     "pmid": "42710538",
+     "est": 3.17,
+     "lo": 2.49,
+     "hi": 4.03,
+     "kind": "one",
+     "what": [
+      "dlaždicový nádor jícnu, skoro milion Britů",
+      "squamous oesophageal cancer, almost a million Britons"
+     ],
+     "author": "Papier",
+     "year": 2026,
+     "journal": "Int J Cancer",
+     "title": "Hot Drinks and Oesophageal Cancer: Prospective Analyses in Around 1 Million UK Adults.",
+     "quote": "Consumption of drinks at a 'very hot' versus 'warm' temperature was associated with a 3-fold greater SCC risk (RR = 3.17 [95% CI: 2.49, 4.03]) but not with AC risk (0.92 [0.76, 1.12]), after adjustment for consumption frequency."
+    },
+    {
+     "pmid": "39972189",
+     "est": 2.52,
+     "lo": 1.27,
+     "hi": 5.03,
+     "kind": "one",
+     "what": [
+      "totéž, nejvýš 4 šálky denně",
+      "the same, up to 4 cups a day"
+     ],
+     "author": "Inoue-Choi",
+     "year": 2025,
+     "journal": "Br J Cancer",
+     "title": "Hot beverage intake and oesophageal cancer in the UK Biobank: prospective cohort study.",
+     "quote": "ESCC risk was still higher for those who drank very hot beverages; drinking ≤ 4 cups/d was associated with a 2.5-fold higher risk (HR, 2.52; 95% CI, 1.27-5.03), and risk increased with increasing daily intake of very hot temperature beverages (P-trend < 0.01)."
+    },
+    {
+     "pmid": "30891750",
+     "est": 1.51,
+     "lo": 1.01,
+     "hi": 2.26,
+     "kind": "one",
+     "what": [
+      "totéž, čaj do 2 minut od nalití proti 6 a víc minutám",
+      "the same, tea within 2 minutes of pouring vs 6 or more"
+     ],
+     "author": "Islami",
+     "year": 2020,
+     "journal": "Int J Cancer",
+     "title": "A prospective study of tea drinking temperature and risk of esophageal squamous cell carcinoma.",
+     "quote": "The objectively measured tea temperature (HR 1.41, 95% CI 1.10-1.81; for ≥60°C vs. <60°C), reported preference for very hot tea drinking (HR 2.41, 95% CI 1.27-4.56; for \"very hot\" vs. \"cold/lukewarm\"), and reported shorter time from pouring tea to drinking (HR 1.51, 95% CI 1.01-2.26; for <2 vs. ≥6 min) were all associated with ESCC risk."
+    }
+   ]
+  },
+  {
+   "i": "smazeni",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "kdo dýchá výpary ze smažení proti tomu, kdo ne",
+    "breathing frying fumes vs not"
+   ],
+   "studies": [
+    {
+     "pmid": "29164315",
+     "est": 1.98,
+     "lo": 1.54,
+     "hi": 2.54,
+     "what": [
+      "rakovina plic, nekuřačky",
+      "lung cancer, non-smoking women"
+     ],
+     "author": "Jia",
+     "year": 2018,
+     "journal": "J Cancer Res Clin Oncol",
+     "title": "The risk of lung cancer among cooking adults: a meta-analysis of 23 observational studies.",
+     "quote": "Our meta-analysis found that, for cooking female, the pooled OR of cooking oil fume exposure was 1.98 (95% CI 1.54, 2.54, I 2 = 79%, n = 15) among non-smoking population and 2.00 (95% CI 1.46, 2.74, I 2 = 75%, n = 10) among partly smoking population."
+    },
+    {
+     "pmid": "29164315",
+     "est": 1.2,
+     "lo": 1.1,
+     "hi": 1.31,
+     "what": [
+      "totéž, špatné větrání proti dobrému",
+      "the same, poor vs good ventilation"
+     ],
+     "author": "Jia",
+     "year": 2018,
+     "journal": "J Cancer Res Clin Oncol",
+     "title": "The risk of lung cancer among cooking adults: a meta-analysis of 23 observational studies.",
+     "quote": "When sub grouped by ventilation condition, the pooled OR for poor ventilation was 1.20 (95% CI 1.10, 1.31, I 2 = 2%) compared to good ventilation."
+    }
+   ]
+  },
+  {
+   "i": "solarko",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "kdo byl někdy v soláriu proti tomu, kdo nikdy",
+    "ever using a sunbed vs never"
+   ],
+   "studies": [
+    {
+     "pmid": "34885049",
+     "est": 1.27,
+     "lo": 1.16,
+     "hi": 1.39,
+     "what": [
+      "melanom",
+      "melanoma"
+     ],
+     "author": "An",
+     "year": 2021,
+     "journal": "Cancers (Basel)",
+     "title": "Indoor Tanning and the Risk of Overall and Early-Onset Melanoma and Non-Melanoma Skin Cancer: Systematic Review and Meta-Analysis.",
+     "quote": "Summary relative risk (RR) from 18 studies with 10,406 NMSC cases and 36 studies with 14,583 melanoma cases showed significant association between skin cancer and indoor tanning (melanoma, RR= 1.27, 95% CI 1.16-1.39"
+    },
+    {
+     "pmid": "34885049",
+     "est": 1.47,
+     "lo": 1.16,
+     "hi": 1.85,
+     "what": [
+      "melanom, první návštěva do 20 let",
+      "melanoma, first use by age 20"
+     ],
+     "author": "An",
+     "year": 2021,
+     "journal": "Cancers (Basel)",
+     "title": "Indoor Tanning and the Risk of Overall and Early-Onset Melanoma and Non-Melanoma Skin Cancer: Systematic Review and Meta-Analysis.",
+     "quote": "Moreover, first exposure at an early age (age ≤ 20 years) and higher exposure (annual frequency ≥ 10 times) to indoor tanning showed increasing risk for melanoma (RR = 1.47, 95% CI 1.16-1.85; RR = 1.52, 1.22-1.89) and NMSC (RR = 2.02, 95% CI 1.44-2.83; RR = 1.56, 95% CI 1.31-1.86)."
+    }
+   ]
+  },
+  {
+   "i": "ryze",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "nejvíc rýže proti nejmíň, ženy",
+    "most vs least rice, women"
+   ],
+   "studies": [
+    {
+     "pmid": "32974796",
+     "est": 0.87,
+     "lo": 0.72,
+     "hi": 1.04,
+     "kind": "one",
+     "what": [
+      "rakovina plic",
+      "lung cancer"
+     ],
+     "author": "Sanchez",
+     "year": 2020,
+     "journal": "Cancer Causes Control",
+     "title": "Association between rice consumption and risk of cancer incidence in the California Teachers Study.",
+     "quote": "The adjusted hazard ratios (95% CI) comparing the highest versus lowest rice intake quartiles were 1.07 (1.00-1.15); 0.87 (0.72-1.04); 0.95 (0.66-1.37); 1.11 (0.81-1.52) and 1.07 (0.72-1.59) for breast, lung, pancreatic, bladder, and kidney cancers, respectively."
+    },
+    {
+     "pmid": "32974796",
+     "est": 1.07,
+     "lo": 1,
+     "hi": 1.15,
+     "kind": "one",
+     "what": [
+      "rakovina prsu",
+      "breast cancer"
+     ],
+     "author": "Sanchez",
+     "year": 2020,
+     "journal": "Cancer Causes Control",
+     "title": "Association between rice consumption and risk of cancer incidence in the California Teachers Study.",
+     "quote": "The adjusted hazard ratios (95% CI) comparing the highest versus lowest rice intake quartiles were 1.07 (1.00-1.15); 0.87 (0.72-1.04); 0.95 (0.66-1.37); 1.11 (0.81-1.52) and 1.07 (0.72-1.59) for breast, lung, pancreatic, bladder, and kidney cancers, respectively."
+    }
+   ]
+  }
+ ],
+ "lab": [
+  {
+   "i": "koureni",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Kouření je prokázaný karcinogen.",
+    "Smoking is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "34265892",
+     "author": "Gudenkauf",
+     "year": 2021,
+     "journal": "Epidemiol Health",
+     "title": "Preventable causes of cancer in Texas by race/ethnicity: tobacco smoking.",
+     "quote": "Tobacco smoking is classified as carcinogenic to humans (International Agency for Research on Cancer Group 1)."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "V kouři je 10 rakovinotvorných aromatických uhlovodíků a dalších 53 známých karcinogenů.",
+    "The smoke holds 10 carcinogenic aromatic hydrocarbons and 53 other known carcinogens."
+   ],
+   "studies": [
+    {
+     "pmid": "17602652",
+     "author": "Ding",
+     "year": 2007,
+     "journal": "J Agric Food Chem",
+     "title": "Determination of 10 carcinogenic polycyclic aromatic hydrocarbons in mainstream cigarette smoke.",
+     "quote": "According to a recent report of the International Agency for Research on Cancer, 10 carcinogenic PAHs together with 53 other known carcinogens are present in cigarette smoke."
+    }
+   ]
+  },
+  {
+   "i": "pasivni",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Cizí kouř je prokázaný karcinogen.",
+    "Second-hand smoke is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "38382595",
+     "author": "Mochizuki",
+     "year": 2024,
+     "journal": "J Thorac Oncol",
+     "title": "Passive Smoking-Induced Mutagenesis as a Promoter of Lung Carcinogenesis.",
+     "quote": "The International Agency for Research on Cancer has classified passive smoking (PS) or secondhand smoke exposure as a group 1 carcinogen linked to lung cancer."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Alkohol je prokázaný karcinogen.",
+    "Alcohol is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "31139422",
+     "author": "Matsushita",
+     "year": 2019,
+     "journal": "BMJ Open Gastroenterol",
+     "title": "Alcohol and hepatocellular carcinoma.",
+     "quote": "Alcohol is classified as a Group 1 carcinogen by the International Agency for Research on Cancer because it induces hepatocellular carcinoma (among other cancers) in humans."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Znečištěný vzduch je prokázaný karcinogen.",
+    "Polluted air is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "37277094",
+     "author": "Berg",
+     "year": 2023,
+     "journal": "J Thorac Oncol",
+     "title": "Air Pollution and Lung Cancer: A Review by International Association for the Study of Lung Cancer Early Detection and Screening Committee.",
+     "quote": "In 2013, the International Agency for Research on Cancer classified outdoor air pollution and particulate matter with aerodynamic diameter less than 2.5 microns in outdoor air pollution as carcinogenic to humans (International Agency for Research on Cancer group 1) and as a cause of lung cancer."
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Uzeniny jsou prokázaný karcinogen.",
+    "Processed meat is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "30376922",
+     "author": "Turesky",
+     "year": 2018,
+     "journal": "Chimia (Aarau)",
+     "title": "Mechanistic Evidence for Red Meat and Processed Meat Intake and Cancer Risk: A Follow-up on the International Agency for Research on Cancer Evaluation of 2015.",
+     "quote": "The Working Group of the International Agency for Research on Cancer classified the consumption of processed meat as carcinogenic to humans (Group 1), and classified red meat as probably carcinogenic to humans (Group 2A); consumption of both meat types is associated with an increased risk of colorectal cancer."
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Při nakládání s dusitanem vznikají nitrosaminy. Ve stovce dánských výrobků bylo těch těkavých v průměru nejvýš 1 ng na gram.",
+    "Curing with nitrite forms nitrosamines. Danish products held on average at most 1 ng of each volatile one per gram."
+   ],
+   "studies": [
+    {
+     "pmid": "35026484",
+     "author": "Niklas",
+     "year": 2022,
+     "journal": "Food Chem",
+     "title": "The occurrence of volatile and non-volatile N-nitrosamines in cured meat products from the Danish market.",
+     "quote": "Several epidemiological studies emphasize the consumption of processed meat products as a risk factor of colorectal cancer, linking N-nitrosamines (NAs) formed during nitrite curing to this cancer risk."
+    },
+    {
+     "pmid": "35026484",
+     "author": "Niklas",
+     "year": 2022,
+     "journal": "Food Chem",
+     "title": "The occurrence of volatile and non-volatile N-nitrosamines in cured meat products from the Danish market.",
+     "quote": "The samples contained relatively low mean levels of the individual VNAs (≤1 ng.g-1). The levels of N-nitrosodimethylamine (NDMA), N-nitrosopyrrolidine (NPYR), and N-nitrosopiperidine (NPIP) ranged from non-detectable to 3.8, 10.8 and 2.9 ng.g-1, respectively."
+    }
+   ]
+  },
+  {
+   "i": "cervene",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Červené maso je pravděpodobný karcinogen.",
+    "Red meat is a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "30376922",
+     "author": "Turesky",
+     "year": 2018,
+     "journal": "Chimia (Aarau)",
+     "title": "Mechanistic Evidence for Red Meat and Processed Meat Intake and Cancer Risk: A Follow-up on the International Agency for Research on Cancer Evaluation of 2015.",
+     "quote": "The Working Group of the International Agency for Research on Cancer classified the consumption of processed meat as carcinogenic to humans (Group 1), and classified red meat as probably carcinogenic to humans (Group 2A); consumption of both meat types is associated with an increased risk of colorectal cancer."
+    }
+   ]
+  },
+  {
+   "i": "slanina",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Uzeniny jsou prokázaný karcinogen.",
+    "Processed meat is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "30376922",
+     "author": "Turesky",
+     "year": 2018,
+     "journal": "Chimia (Aarau)",
+     "title": "Mechanistic Evidence for Red Meat and Processed Meat Intake and Cancer Risk: A Follow-up on the International Agency for Research on Cancer Evaluation of 2015.",
+     "quote": "The Working Group of the International Agency for Research on Cancer classified the consumption of processed meat as carcinogenic to humans (Group 1), and classified red meat as probably carcinogenic to humans (Group 2A); consumption of both meat types is associated with an increased risk of colorectal cancer."
+    }
+   ]
+  },
+  {
+   "i": "slanina",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Jeden nitrosamin (NPYR) přibýval od 200 °C, jiný (NDMA) nad 120 °C. Dohromady jich v pokusu nebylo víc než 10 µg na kilo.",
+    "One nitrosamine (NPYR) rose from 200 °C, another (NDMA) above 120 °C. In the experiment the total never passed 10 µg per kilo."
+   ],
+   "studies": [
+    {
+     "pmid": "20416602",
+     "author": "Drabik-Markiewicz",
+     "year": 2009,
+     "journal": "Meat Sci",
+     "title": "Role of proline and hydroxyproline in N-nitrosamine formation during heating in cured meat.",
+     "quote": "The nitrosamine content never exceeded 10μg/kg and stayed <LOQ as long as the nitrite level of 120mg/kg was not surpassed."
+    },
+    {
+     "pmid": "20416602",
+     "author": "Drabik-Markiewicz",
+     "year": 2009,
+     "journal": "Meat Sci",
+     "title": "Role of proline and hydroxyproline in N-nitrosamine formation during heating in cured meat.",
+     "quote": "NPYR formation was not related to nitrite, but was significantly influenced by temperature (⩾200°C) and proline. NDMA-presence (N-nitrosodimethylamine) in heated meat products was influenced by nitrite and temperatures >120°C."
+    },
+    {
+     "pmid": "34144342",
+     "author": "Deng",
+     "year": 2021,
+     "journal": "Meat Sci",
+     "title": "Changes in moisture, colour, residual nitrites and N-nitrosamine accumulation of bacon induced by nitrite levels and dry-frying temperatures.",
+     "quote": "The maximum levels of NMPhA and NMOR were detected when the bacon with 150 mg/kg sodium nitrite was pan-fried at 200 °C and 150 °C, respectively."
+    }
+   ]
+  },
+  {
+   "i": "gril",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Některé z látek, které v žáru vznikají, jsou pravděpodobné karcinogeny.",
+    "Some of the compounds formed by the heat are probable carcinogens."
+   ],
+   "studies": [
+    {
+     "pmid": "37780237",
+     "author": "Wang",
+     "year": 2023,
+     "journal": "Food Chem X",
+     "title": "Unveiling heterocyclic aromatic amines (HAAs) in thermally processed meat products: Formation, toxicity, and strategies for reduction - A comprehensive review.",
+     "quote": "The International Agency for Research on Cancer (IARC) has categorized certain HAAs as probable human carcinogens, highlighting the significance of studying their formation and control in food safety research."
+    }
+   ]
+  },
+  {
+   "i": "gril",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "V rozpáleném mase vznikají z aminokyselin, cukrů a kreatinu heterocyklické aminy.",
+    "Searing turns amino acids, sugars and creatine in meat into heterocyclic amines."
+   ],
+   "studies": [
+    {
+     "pmid": "40413939",
+     "author": "Batool",
+     "year": 2025,
+     "journal": "Food Chem",
+     "title": "A comprehensive review on dietary heterocyclic amines as potential carcinogens: From formation to cancer incidence.",
+     "quote": "Heterocyclic amines (HCAs) are carcinogenic compounds, formed through complex chemical reactions between amino acids, sugars and creatine in muscle meats, while thermal processing."
+    }
+   ]
+  },
+  {
+   "i": "gril",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Zvířatům heterocyklické aminy způsobují rakovinu.",
+    "Heterocyclic amines cause cancer in animals."
+   ],
+   "studies": [
+    {
+     "pmid": "35901325",
+     "author": "Nguyen",
+     "year": 2022,
+     "journal": "Asian Pac J Cancer Prev",
+     "title": "A Prospective Pooled Analysis of Meat Mutagens and Colorectal Adenoma and Cancer in the US and EPIC Studies: Findings with an Emphasis on Improving Exposure Measurements.",
+     "quote": "In animal studies, heterocyclic amines (HCAs) are recognized as having strong carcinogenicity, therefore we have hypothesized that HCAs might be associated with the risk of colorectal adenoma (CRA) and cancer (CRC)."
+    }
+   ]
+  },
+  {
+   "i": "horke",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Nápoje nad 65 °C jsou pravděpodobný karcinogen.",
+    "Drinks above 65 °C are a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "32756450",
+     "author": "Nóbrega",
+     "year": 2020,
+     "journal": "Foods",
+     "title": "Serving Temperatures of Best-Selling Coffees in Two Segments of the Brazilian Food Service Industry Are \"Very Hot\".",
+     "quote": "The International Agency for Research on Cancer has classified the consumption of \"very hot\" beverages (temperature >65 °C) as \"probably carcinogenic to humans\", but there is no information regarding the serving temperature of Brazil's most consumed hot beverage-coffee."
+    }
+   ]
+  },
+  {
+   "i": "akrylamid",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Akrylamid je pravděpodobný karcinogen.",
+    "Acrylamide is a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "24875401",
+     "author": "Virk-Baker",
+     "year": 2014,
+     "journal": "Nutr Cancer",
+     "title": "Dietary acrylamide and human cancer: a systematic review of literature.",
+     "quote": "Based on the evidence of acrylamide carcinogenicity in animals, the International Agency for Research on Cancer has classified acrylamide as a group 2A carcinogen for humans."
+    }
+   ]
+  },
+  {
+   "i": "akrylamid",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Vzniká z cukrů a aminokyselin, když se jídlo zahřeje nad 120 °C.",
+    "It forms from sugars and amino acids once food is heated above 120 °C."
+   ],
+   "studies": [
+    {
+     "pmid": "39608630",
+     "author": "Sebastià",
+     "year": 2025,
+     "journal": "Food Chem Toxicol",
+     "title": "Acrylamide content in popcorn from Spanish market: Risk assessment.",
+     "quote": "AA, classified as a probable human carcinogen by the International Agency for Research on Cancer (IARC), is produced via the Maillard reaction between reducing sugars and amino acids, particularly glucose, and asparagine, when foods are heated above 120 °C."
+    }
+   ]
+  },
+  {
+   "i": "akrylamid",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Zvířatům způsobuje rakovinu. U lidí to většina studií nepotvrdila.",
+    "It causes cancer in animals. Most human studies have not confirmed it."
+   ],
+   "studies": [
+    {
+     "pmid": "24875401",
+     "author": "Virk-Baker",
+     "year": 2014,
+     "journal": "Nutr Cancer",
+     "title": "Dietary acrylamide and human cancer: a systematic review of literature.",
+     "quote": "Based on the evidence of acrylamide carcinogenicity in animals, the International Agency for Research on Cancer has classified acrylamide as a group 2A carcinogen for humans."
+    },
+    {
+     "pmid": "24875401",
+     "author": "Virk-Baker",
+     "year": 2014,
+     "journal": "Nutr Cancer",
+     "title": "Dietary acrylamide and human cancer: a systematic review of literature.",
+     "quote": "A majority of the studies reported no statistically significant association between dietary acrylamide intake and various cancers, and few studies reported increased risk for renal, endometrial, and ovarian cancers; however, the exposure assessment has been inadequate leading to potential misclassification or underestimation of exposure."
+    }
+   ]
+  },
+  {
+   "i": "teflon",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Přehřátá pánev uvolnila až 12 190 ng fluorovaných kyselin za hodinu, při běžném vaření jen 4,75 ng. Obojí bylo hluboko pod tehdejším limitem. Poškrábaný povrch pouští tisíce až miliony částeček.",
+    "An overheated pan gave off up to 12,190 ng of fluorinated acids per hour, normal cooking only 4.75 ng. Both were far below the limit of the time. A scratched surface sheds thousands to millions of particles."
+   ],
+   "studies": [
+    {
+     "pmid": "25496745",
+     "author": "Schlummer",
+     "year": 2015,
+     "journal": "Chemosphere",
+     "title": "Emission of perfluoroalkyl carboxylic acids (PFCA) from heated surfaces made of polytetrafluoroethylene (PTFE) applied in food contact materials and consumer products.",
+     "quote": "At normal use conditions total emissions of PFCAs accounted for 4.75ng per hour. Overheated pans, however, released far higher amounts with up to 12190ng PFCAs per hour at 370°C."
+    },
+    {
+     "pmid": "25496745",
+     "author": "Schlummer",
+     "year": 2015,
+     "journal": "Chemosphere",
+     "title": "Emission of perfluoroalkyl carboxylic acids (PFCA) from heated surfaces made of polytetrafluoroethylene (PTFE) applied in food contact materials and consumer products.",
+     "quote": "A worst case estimation of human exposure revealed that emissions of PFCAs from heated PTFE surfaces would be far below the TDI of 1500ng PFOA per kg body weight."
+    },
+    {
+     "pmid": "36030853",
+     "author": "Luo",
+     "year": 2022,
+     "journal": "Sci Total Environ",
+     "title": "Raman imaging for the identification of Teflon microplastics and nanoplastics released from non-stick cookware.",
+     "quote": "Based on these developments and with the help of SEM, we estimate that thousands to millions of Teflon microplastics and nanoplastics might be released during a mimic cooking process."
+    }
+   ]
+  },
+  {
+   "i": "teflon",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Lidským střevním buňkám v misce částečky teflonu poškodily DNA.",
+    "In a dish, Teflon particles damaged the DNA of human gut cells."
+   ],
+   "studies": [
+    {
+     "pmid": "41167152",
+     "author": "Abass",
+     "year": 2025,
+     "journal": "J Hazard Mater",
+     "title": "Polytetrafluoroethylene (PTFE, Teflon) microplastics and nanoplastics induce oxidative stress, mitochondrial damage, and genotoxicity in human intestinal cells.",
+     "quote": "PTFE-MNPLs, particularly nanosized particles, readily entered both differentiated and undifferentiated cells. They interacted with nuclear membranes and mitochondria, inducing structural and physiological disturbances without significantly affecting cell viability. These interactions led to mitochondrial damage and triggered inflammation, oxidative stress, and DNA damage."
+    }
+   ]
+  },
+  {
+   "i": "pfas",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "PFOA je prokázaný karcinogen.",
+    "PFOA is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "39433235",
+     "author": "Drury",
+     "year": 2024,
+     "journal": "Regul Toxicol Pharmacol",
+     "title": "Commentary: Understanding IARC's PFOA and PFOS carcinogenicity assessments.",
+     "quote": "In November 2023, the International Agency for Research on Cancer (IARC) classified PFOA as \"carcinogenic to humans\" (Group 1) and PFOS as \"possibly carcinogenic to humans\" (Group 2B)."
+    }
+   ]
+  },
+  {
+   "i": "pfas",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "PFOA byla v páře z popcornu ze sáčku do mikrovlnky, z obyčejné kukuřice ne.",
+    "PFOA was in the steam from bagged microwave popcorn, but not from plain corn."
+   ],
+   "studies": [
+    {
+     "pmid": "17593716",
+     "author": "Sinclair",
+     "year": 2007,
+     "journal": "Environ Sci Technol",
+     "title": "Quantitation of gas-phase perfluoroalkyl surfactants and fluorotelomer alcohols released from nonstick cookware and microwave popcorn bags.",
+     "quote": "PFOA was found at 5-34 ng in the vapors produced from a prepacked microwave popcorn bag. PFOA was not found in the vapors produced from plain white corn kernels popped in a polypropylene container."
+    }
+   ]
+  },
+  {
+   "i": "pfas",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Pokusným zvířatům přibylo nádorů, podle kritiků hlavně nezhoubných.",
+    "Lab animals grew more tumours, mostly benign ones according to critics."
+   ],
+   "studies": [
+    {
+     "pmid": "39433235",
+     "author": "Drury",
+     "year": 2024,
+     "journal": "Regul Toxicol Pharmacol",
+     "title": "Commentary: Understanding IARC's PFOA and PFOS carcinogenicity assessments.",
+     "quote": "Studies reporting increased incidences of tumors in experimental animals exposed to PFOA or PFOS had statistically significant results that were driven by the presence of benign adenomas."
+    }
+   ]
+  },
+  {
+   "i": "plasty",
+   "kind": "who",
+   "way": "2B",
+   "say": [
+    "Změkčovadlo DEHP je možný karcinogen.",
+    "The plasticiser DEHP is a possible carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "22198209",
+     "author": "Rusyn",
+     "year": 2012,
+     "journal": "Mutat Res",
+     "title": "Mechanistic considerations for human relevance of cancer hazard of di(2-ethylhexyl) phthalate.",
+     "quote": "The International Agency for Research on Cancer working group concluded that the human relevance of the molecular events leading to cancer elicited by DEHP in several target tissues (e.g., liver and testis) in rats and mice can not be ruled out and DEHP was classified as possibly carcinogenic to humans (Group 2B)."
+    }
+   ]
+  },
+  {
+   "i": "plasty",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Mikrovlnka uvolnila z plastu nejvíc částic: až 4,22 milionu mikroplastů z centimetru čtverečního za 3 minuty. I BPA přibývalo, z 6 na 18 ppb.",
+    "Microwaving released the most particles: up to 4.22 million microplastics per square centimetre in 3 minutes. BPA rose too, from 6 to 18 ppb."
+   ],
+   "studies": [
+    {
+     "pmid": "37343248",
+     "author": "Hussain",
+     "year": 2023,
+     "journal": "Environ Sci Technol",
+     "title": "Assessing the Release of Microplastics and Nanoplastics from Plastic Containers and Reusable Food Pouches: Implications for Human Health.",
+     "quote": "The results indicated that microwave heating caused the highest release of microplastics and nanoplastics into food compared to other usage scenarios, such as refrigeration or room-temperature storage. It was found that some containers could release as many as 4.22 million microplastic and 2.11 billion nanoplastic particles from only one square centimeter of plastic area within 3 min of microwave heating."
+    },
+    {
+     "pmid": "20077198",
+     "author": "Lim",
+     "year": 2009,
+     "journal": "J Toxicol Environ Health A",
+     "title": "Potential risk of bisphenol A migration from polycarbonate containers after heating, boiling, and microwaving.",
+     "quote": "In contrast, heating by microwaving to 100 degrees C for 9 min increased BPA migration levels from 6 to 18 ppb and from 5 to 15 ppb for steamed rice or for cooked pork, respectively."
+    }
+   ]
+  },
+  {
+   "i": "plasty",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Krysám a myším způsobuje DEHP nádory jater.",
+    "DEHP causes liver tumours in rats and mice."
+   ],
+   "studies": [
+    {
+     "pmid": "22198209",
+     "author": "Rusyn",
+     "year": 2012,
+     "journal": "Mutat Res",
+     "title": "Mechanistic considerations for human relevance of cancer hazard of di(2-ethylhexyl) phthalate.",
+     "quote": "There is sufficient evidence for carcinogenicity of DEHP in the liver in both rats and mice; however, there is little epidemiological evidence on possible associations between exposure to DEHP and liver cancer in humans."
+    }
+   ]
+  },
+  {
+   "i": "mikroplasty",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Přehled 28 pokusů na zvířatech má podezření, že škodí trávení, plodnosti a plicím.",
+    "A review of 28 animal studies suspects harm to digestion, fertility and the lungs."
+   ],
+   "studies": [
+    {
+     "pmid": "39692326",
+     "author": "Chartres",
+     "year": 2024,
+     "journal": "Environ Sci Technol",
+     "title": "Effects of Microplastic Exposure on Human Digestive, Reproductive, and Respiratory Health: A Rapid Systematic Review.",
+     "quote": "We included three human observational studies examining reproductive (n = 2) and respiratory (n = 1) outcomes and 28 animal studies examining reproductive (n = 11), respiratory (n = 7), and digestive (n = 10) outcomes."
+    },
+    {
+     "pmid": "39692326",
+     "author": "Chartres",
+     "year": 2024,
+     "journal": "Environ Sci Technol",
+     "title": "Effects of Microplastic Exposure on Human Digestive, Reproductive, and Respiratory Health: A Rapid Systematic Review.",
+     "quote": "We concluded that microplastics are \"suspected\" to harm human reproductive, digestive, and respiratory health, with a suggested link to colon and lung cancer."
+    }
+   ]
+  },
+  {
+   "i": "pesticidy",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Glyfosát, nejpoužívanější herbicid, je pravděpodobný karcinogen.",
+    "Glyphosate, the most used weedkiller, is a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "29136183",
+     "author": "Andreotti",
+     "year": 2018,
+     "journal": "J Natl Cancer Inst",
+     "title": "Glyphosate Use and Cancer Incidence in the Agricultural Health Study.",
+     "quote": "In 2015, the International Agency for Research on Cancer classified glyphosate as \"probably carcinogenic to humans,\" noting strong mechanistic evidence and positive associations for non-Hodgkin lymphoma (NHL) in some epidemiologic studies."
+    }
+   ]
+  },
+  {
+   "i": "pesticidy",
+   "kind": "bio",
+   "way": "mixed",
+   "say": [
+    "Krysám přibylo nádorů i při dávce, kterou EU považuje za bezpečnou. Evropský úřad EFSA předtím usoudil, že glyfosát rakovinu nejspíš nezpůsobuje.",
+    "Rats grew more tumours even at the dose the EU considers safe. The European agency EFSA had earlier judged glyphosate unlikely to cause cancer."
+   ],
+   "studies": [
+    {
+     "pmid": "40490737",
+     "author": "Panzacchi",
+     "year": 2025,
+     "journal": "Environ Health",
+     "title": "Carcinogenic effects of long-term exposure from prenatal life to glyphosate and glyphosate-based herbicides in Sprague-Dawley rats.",
+     "quote": "Glyphosate and GBHs at exposure levels corresponding to the EU ADI and the EU NOAEL caused dose-related increases in incidence of multiple benign and malignant tumors in SD rats of both sexes."
+    },
+    {
+     "pmid": "42169844",
+     "author": "EFSA",
+     "year": 2015,
+     "journal": "EFSA J",
+     "title": "Conclusion on the peer review of the pesticide risk assessment of the active substance glyphosate.",
+     "quote": "Following a second mandate from the European Commission to consider the findings from the International Agency for Research on Cancer (IARC) regarding the potential carcinogenicity of glyphosate or glyphosate-containing plant protection products in the on-going peer review of the active substance, EFSA concluded that glyphosate is unlikely to pose a carcinogenic hazard to humans and the evidence does not support classification with regard to its carcinogenic potential according to Regulation (EC) No 1272/2008."
+    }
+   ]
+  },
+  {
+   "i": "ecka",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Myším dva běžné emulgátory vyvolaly zánět střeva. Běloba E171 může poškozovat DNA a EU ji v jídle zakázala.",
+    "Two common emulsifiers gave mice gut inflammation. The whitener E171 may damage DNA, and the EU banned it from food."
+   ],
+   "studies": [
+    {
+     "pmid": "25731162",
+     "author": "Chassaing",
+     "year": 2015,
+     "journal": "Nature",
+     "title": "Dietary emulsifiers impact the mouse gut microbiota promoting colitis and metabolic syndrome.",
+     "quote": "Here we report that, in mice, relatively low concentrations of two commonly used emulsifiers, namely carboxymethylcellulose and polysorbate-80, induced low-grade inflammation and obesity/metabolic syndrome in wild-type hosts and promoted robust colitis in mice predisposed to this disorder."
+    },
+    {
+     "pmid": "33976718",
+     "author": "Younes",
+     "year": 2021,
+     "journal": "EFSA J",
+     "title": "Safety assessment of titanium dioxide (E171) as a food additive.",
+     "quote": "A concern for genotoxicity of TiO2 particles that may be present in E 171 could therefore not be ruled out."
+    },
+    {
+     "pmid": "42613907",
+     "author": "Bischoff",
+     "year": 2026,
+     "journal": "Mol Nutr Food Res",
+     "title": "Dietary Titanium Dioxide (E171) Alters the Colon Transcriptome-Evidence From a Human Dietary Intervention Study.",
+     "quote": "Food-grade titanium dioxide (E171) has been removed from the European food market due to concerns about its potential genotoxicity, yet human evidence remains limited."
+    }
+   ]
+  },
+  {
+   "i": "smazeni",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Výpary z prudkého smažení jsou pravděpodobný karcinogen.",
+    "Fumes from high-temperature frying are a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "32621199",
+     "author": "Chen",
+     "year": 2020,
+     "journal": "Environ Sci Pollut Res Int",
+     "title": "Feasibility of using bed filters packed with rice-straw-based activated carbon and selected biomass waste for the control of frying fume exhaust.",
+     "quote": "Additionally, cooking oil smoke (COS) from high-temperature frying is classified as \"Probably carcinogenic to humans\" (Group 2A) by the International Agency for Research on Cancer."
+    }
+   ]
+  },
+  {
+   "i": "solarko",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Solárium je prokázaný karcinogen.",
+    "Sunbeds are a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "30688532",
+     "author": "Gill",
+     "year": 2019,
+     "journal": "J Cutan Med Surg",
+     "title": "A Qualitative Analysis of Canadian Indoor Tanning Policies.",
+     "quote": "The International Agency for Research on Cancer classifies artificial tanning devices as Group 1 human carcinogens."
+    }
+   ]
+  },
+  {
+   "i": "ryze",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Anorganický arzen je prokázaný karcinogen.",
+    "Inorganic arsenic is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "33153748",
+     "author": "Menon",
+     "year": 2021,
+     "journal": "Sci Total Environ",
+     "title": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.",
+     "quote": "Inorganic arsenic (iAs) is a group 1 carcinogen, and consumption of rice can be a significant pathway of iAs exposure in the food chain."
+    }
+   ]
+  },
+  {
+   "i": "ryze",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "Předvaření ve vodě a slití odstranilo z bílé rýže 73 % arzenu, z hnědé 54 %.",
+    "Parboiling and draining removed 73% of the arsenic from white rice and 54% from brown."
+   ],
+   "studies": [
+    {
+     "pmid": "33153748",
+     "author": "Menon",
+     "year": 2021,
+     "journal": "Sci Total Environ",
+     "title": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.",
+     "quote": "Overall, our results show that PBA was the optimum approach assessed, removing 54% and 73% of inorganic arsenic (iAs) for brown and white rice respectively"
+    }
+   ]
+  },
+  {
+   "i": "mobil",
+   "kind": "who",
+   "way": "2B",
+   "say": [
+    "Záření z mobilů je možný karcinogen.",
+    "Radiation from phones is a possible carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "35091376",
+     "author": "Mevissen",
+     "year": 2022,
+     "journal": "Environ Int",
+     "title": "Effects of radiofrequency electromagnetic fields (RF EMF) on cancer in laboratory animal studies.",
+     "quote": "The carcinogenicity of radiofrequency electromagnetic fields (RF EMF) has been evaluated by the International Agency for Research on Cancer (IARC) in 2011. Based on limited evidence of carcinogenicity in humans and in animals, RF EMF were classified as possibly carcinogenic to humans (Group 2B)."
+    }
+   ]
+  },
+  {
+   "i": "mobil",
+   "kind": "bio",
+   "way": "mixed",
+   "say": [
+    "Přehled pro WHO viděl u krys víc nádorů mozku a srdce. Ověřovací pokusy v Koreji a Japonsku v roce 2026 žádné navíc nenašly.",
+    "A review for the WHO saw more brain and heart tumours in rats. Follow-up experiments in Korea and Japan in 2026 found none extra."
+   ],
+   "studies": [
+    {
+     "pmid": "41826931",
+     "author": "Melnick",
+     "year": 2026,
+     "journal": "Environ Health",
+     "title": "Exposure limits to radiofrequency EMF do not account for cancer risk or reproductive toxicity assessed from data in experimental animals.",
+     "quote": "Recent WHO-commissioned systematic reviews have concluded with \"high certainty\" that exposure to radiofrequency electromagnetic fields (RF-EMF) increases cancer risk and reduces male fertility in experimental animals."
+    },
+    {
+     "pmid": "41802968",
+     "author": "Belenki",
+     "year": 2026,
+     "journal": "Environ Int",
+     "title": "Commentary on the systematic review of radiofrequency field exposure and animal cancer by Mevissen et al. (2025) - Revisiting the evidence and aquantitative perspective.",
+     "quote": "evaluated the evidence on the carcinogenicity of radiofrequency electromagnetic fields (RF-EMF) in laboratory animals and concluded with a high certainty of evidence (CoE) that exposure to RF-EMF increases the risk of malignant glioma and malignant schwannoma in the brain and heart, respectively."
+    },
+    {
+     "pmid": "41546387",
+     "author": "Kim",
+     "year": 2026,
+     "journal": "Toxicol Sci",
+     "title": "The International Collaborative Animal Study of the carcinogenicity and genotoxicity of mobile phone radiofrequency radiation: the Korean study.",
+     "quote": "In the Korean study, no statistically significant changes in tumor incidence or survival rates were observed."
+    },
+    {
+     "pmid": "41527296",
+     "author": "Imaida",
+     "year": 2026,
+     "journal": "Toxicol Sci",
+     "title": "The International Collaborative Animal Study of mobile phone radiofrequency radiation carcinogenicity and genotoxicity: the Japanese study.",
+     "quote": "No statistically significant increases in the incidences of neoplastic or non-neoplastic lesions were found in any major organ, including the brain, heart, and adrenal glands."
+    }
+   ]
+  },
+  {
+   "i": "deodorant",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Hliník v pokusu přeměnil myší buňky prsu v nádorové.",
+    "In an experiment aluminium turned mouse breast cells cancerous."
+   ],
+   "studies": [
+    {
+     "pmid": "27541736",
+     "author": "Mandriota",
+     "year": 2016,
+     "journal": "Int J Cancer",
+     "title": "Aluminium chloride promotes tumorigenesis and metastasis in normal murine mammary gland epithelial cells.",
+     "quote": "Our findings demonstrate for the first time that concentrations of aluminium in the range of those measured in the human breast fully transform cultured mammary epithelial cells, thus enabling them to form tumors and metastasize in well-established mouse cancer models."
+    }
+   ]
+  },
+  {
+   "i": "bio",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "Rodiny, které přešly na bio, měly do šesti dnů o 71 % míň glyfosátu v moči.",
+    "Families that switched to organic had 71% less glyphosate in their urine within six days."
+   ],
+   "studies": [
+    {
+     "pmid": "32797996",
+     "author": "Fagan",
+     "year": 2020,
+     "journal": "Environ Res",
+     "title": "Organic diet intervention significantly reduces urinary glyphosate levels in U.S. children and adults.",
+     "quote": "Mean urinary glyphosate levels for all subjects decreased 70.93% (95% CI -77.96, -61.65, p<0.010) while mean AMPA levels decreased by 76.71% (95% CI -81.54, -70.62, p < 0.010) within six days on an organic diet."
+    }
+   ]
+  },
+  {
+   "i": "nocni",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Noční práce je pravděpodobný karcinogen.",
+    "Night work is a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "40356833",
+     "author": "Guo",
+     "year": 2025,
+     "journal": "Front Public Health",
+     "title": "Nurse night shift work and risk of gastrointestinal cancers.",
+     "quote": "The International Agency for Research on Cancer (IARC) has classified night-shift work as probably carcinogenic to humans (IARC Group 2A)."
+    }
+   ]
+  },
+  {
+   "i": "sladidla",
+   "kind": "who",
+   "way": "2B",
+   "say": [
+    "Aspartam je možný karcinogen.",
+    "Aspartame is a possible carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "41765137",
+     "author": "Zhu",
+     "year": 2026,
+     "journal": "J Nutr",
+     "title": "Association between Aspartame Consumption and Cancer Risk: Evidence from a Large Prospective Cohort.",
+     "quote": "Aspartame, one of the most widely used low-calorie sweeteners, was recently classified by the International Agency for Research on Cancer as possibly carcinogenic to humans."
+    }
+   ]
+  },
+  {
+   "i": "nmn",
+   "kind": "bio",
+   "way": "mixed",
+   "say": [
+    "Obyčejným myším příbuzná látka NR ani resveratrol život neprodloužily. NMN ho prodloužil myším, které stárnou předčasně.",
+    "In ordinary mice neither the related NR nor resveratrol extended life. NMN did in mice that age too fast."
+   ],
+   "studies": [
+    {
+     "pmid": "33788371",
+     "author": "Harrison",
+     "year": 2021,
+     "journal": "Aging Cell",
+     "title": "17-a-estradiol late in life extends lifespan in aging UM-HET3 male mice; nicotinamide riboside and three other drugs do not affect lifespan in either sex.",
+     "quote": "Despite some data suggesting that nicotinamide riboside would be effective, neither it nor the other three increased lifespans significantly at the doses tested."
+    },
+    {
+     "pmid": "22451473",
+     "author": "Strong",
+     "year": 2013,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Evaluation of resveratrol, green tea extract, curcumin, oxaloacetic acid, and medium-chain triglyceride oil on life span of genetically heterogeneous mice.",
+     "quote": "None of these five agents had a statistically significant effect on life span of male or female mice, by log-rank test, at the concentrations tested"
+    },
+    {
+     "pmid": "38445897",
+     "author": "Gu",
+     "year": 2024,
+     "journal": "Food Funct",
+     "title": "β-Nicotinamide mononucleotide supplementation prolongs the lifespan of prematurely aged mice and protects colon function in ageing mice.",
+     "quote": "In our research, Zmpste24-/- mice proved that NMN prolonged their life span and delayed senescence."
+    }
+   ]
+  },
+  {
+   "i": "kurkuma",
+   "kind": "bio",
+   "way": "none",
+   "say": [
+    "Myším kurkumin život neprodloužil.",
+    "Curcumin did not extend the lives of mice."
+   ],
+   "studies": [
+    {
+     "pmid": "22451473",
+     "author": "Strong",
+     "year": 2013,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Evaluation of resveratrol, green tea extract, curcumin, oxaloacetic acid, and medium-chain triglyceride oil on life span of genetically heterogeneous mice.",
+     "quote": "None of these five agents had a statistically significant effect on life span of male or female mice, by log-rank test, at the concentrations tested"
+    },
+    {
+     "pmid": "22451473",
+     "author": "Strong",
+     "year": 2013,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Evaluation of resveratrol, green tea extract, curcumin, oxaloacetic acid, and medium-chain triglyceride oil on life span of genetically heterogeneous mice.",
+     "quote": "We report here on the results of lifelong treatment of mice, beginning at 4 months of age, with each of five agents, that is, green tea extract (GTE), curcumin, oxaloacetic acid, medium-chain triglyceride oil, and resveratrol, on the life span of genetically heterogeneous mice."
+    }
+   ]
+  },
+  {
+   "i": "q10",
+   "kind": "bio",
+   "way": "none",
+   "say": [
+    "Myším Q10 život neprodloužil.",
+    "Q10 did not extend the lives of mice."
+   ],
+   "studies": [
+    {
+     "pmid": "16443163",
+     "author": "Sohal",
+     "year": 2006,
+     "journal": "Free Radic Biol Med",
+     "title": "Effect of coenzyme Q10 intake on endogenous coenzyme Q content, mitochondrial electron transport chain, antioxidative defenses, and life span of mice.",
+     "quote": "Life span studies, conducted on 50 mice in each group, showed that CoQ10 administration had no effect on mortality."
+    }
+   ]
+  },
+  {
+   "i": "kreatin",
+   "kind": "bio",
+   "way": "help",
+   "say": [
+    "Myši s kreatinem zůstaly zdravé o 9 % déle.",
+    "Mice on creatine stayed healthy 9% longer."
+   ],
+   "studies": [
+    {
+     "pmid": "17416441",
+     "author": "Bender",
+     "year": 2008,
+     "journal": "Neurobiol Aging",
+     "title": "Creatine improves health and survival of mice.",
+     "quote": "The median healthy life span of Cr-fed mice was 9% higher than in control mice, and they performed significantly better in neurobehavioral tests."
+    }
+   ]
+  },
+  {
+   "i": "glukosamin",
+   "kind": "bio",
+   "way": "help",
+   "say": [
+    "Stárnoucím myším život prodloužil.",
+    "It extended life in ageing mice."
+   ],
+   "studies": [
+    {
+     "pmid": "24714520",
+     "author": "Weimer",
+     "year": 2014,
+     "journal": "Nat Commun",
+     "title": "D-Glucosamine supplementation extends life span of nematodes and of ageing mice.",
+     "quote": "Unlike other calorie restriction mimetics, such as 2-deoxyglucose, GlcN extends life span of ageing C57BL/6 mice, which show an induction of mitochondrial biogenesis, lowered blood glucose levels, enhanced expression of several murine amino-acid transporters, as well as increased amino-acid catabolism."
     }
    ]
   }

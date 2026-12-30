@@ -79,6 +79,11 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:#ff
 .duo li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;border-top:1px solid var(--line);padding:9px 0}
 .duo li b{font-weight:600;font-size:1.06rem}
 .duo li span{font-weight:800;font-stretch:84%;font-size:1.25rem;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--soft)}
+.wide{grid-column:1/-1}
+.wide .sub{margin-bottom:0}
+@media(min-width:760px){.wide ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px)}}
+.wide li{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.duo .wide li span{font-weight:400;font-stretch:100%;font-size:1rem;white-space:normal;color:var(--ink)}
 #b-open{grid-column:1/-1;margin:0;max-width:none}
 #b-do span{color:var(--mark)}
 .duo>div>a{display:inline-grid;align-items:center;min-height:44px;font-weight:600}
@@ -128,6 +133,17 @@ summary{cursor:pointer;font-size:.9375rem;color:var(--soft);padding:10px 0;width
 .zero{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:0 20px;border-top:1px solid var(--line);padding:14px 0}
 .zero .n span{display:block;font-size:.8125rem;color:var(--soft)}
 .zero .n b{white-space:nowrap;font-weight:800;font-stretch:84%;font-size:1.75rem;line-height:1.1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{display:inline-flex;align-items:center;gap:5px;padding:2px 11px 2px 8px;border:1.5px solid var(--line);border-radius:99px;font-size:.8125rem;line-height:1.5;color:var(--ink);background:var(--bg)}
+.tag b{font-weight:600;color:var(--soft)}
+.tag::before{content:"";flex:none;width:10px;height:10px;border:2px solid var(--soft);border-radius:50%}
+.bad{border-color:var(--mark)}
+.bad::before{border-color:var(--mark);background:var(--mark)}
+.half::before{background:linear-gradient(90deg,var(--soft) 50%,transparent 50%)}
+.gap,.gap::before{border-style:dashed}
+.yes::before{border-color:var(--ink);background:var(--gain)}
+.swap{margin-top:6px}
+.acts:empty{display:none}
 .zero .n .w{white-space:normal;font-size:1.0625rem;font-stretch:88%;line-height:1.3}
 .ex{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .way input,.got input{width:4.4em;cursor:text;text-align:right;-moz-appearance:textfield;appearance:textfield}

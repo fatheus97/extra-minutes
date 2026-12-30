@@ -197,13 +197,23 @@ export function habitBase(all) {
 export const LEAST = { firm: 5, weak: 10 };
 export const worth = (grade, minutes) => Math.round(minutes) >= (grade > 1 ? LEAST.firm : LEAST.weak);
 
+// Jak jistá je škoda podle WHO, chemie a pokusů na zvířatech. Neříká, jak je velká. 3 = škodí, 2 = nejspíš, 1 = možná, 0 = nic takového.
+export function danger(i) {
+  const lab = i.lab ?? [], who = lab.find(l => l.kind === 'who')?.way;
+  if (!who && !lab.some(l => l.way === 'harm')) return 0;
+  if (i.people === 'none') return 1;                  // u lidí se to hledalo a nenašlo
+  return who === '1' ? 3 : who === '2A' || i.people === 'harm' ? 2 : 1;
+}
+
 // Kam patří návyk, který se do žebříčku nedostal:
+//  care = škoda má důkaz, jen ji nejde převést na minuty, a existuje výměna, která nic nestojí (swap)
 //  good = život neprodlouží, ale chrání před nemocí nebo má jiný prokázaný smysl (cut = o kolik sráží riziko nemoci, log)
 //  open = nikdo to nezměřil, nebo se studie rozcházejí tak, že nejde vyloučit ani o pětinu míň úmrtí
 //  drop = změřeno a nic, nebo tak málo, že si s tím nemusíš lámat hlavu
 export function shelf(i, cut = 0) {
   if (i.hr?.logHR > 0) return 'drop';
   if (i.good || cut <= Math.log(0.95)) return 'good';
+  if (i.swap && !i.calm && !i.full?.why && danger(i)) return 'care';
   if (!i.hr) return i.calm ? 'drop' : 'open';
   return i.full.why === 'unproven' && i.full.rawLo < Math.log(0.8) ? 'open' : 'drop';
 }

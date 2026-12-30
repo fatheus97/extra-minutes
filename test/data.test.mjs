@@ -8,7 +8,7 @@ import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
 import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
-import { current } from '../site/model.js';
+import { current, danger } from '../site/model.js';
 
 const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
 const ev = J('data/evidence.json'), base = J('data/baseline.json'), site = J('site/data.json');
@@ -113,4 +113,25 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
     const i = site.items.find(i => i.id === e.i), hr = e.out === 'umrti' ? i.hr : i.dis[e.out].hr;
     assert.equal(hr.logHR, 0); assert.ok(i.more.some(([p]) => p === e.doubt), `${e.i}: rozbor není vidět v appce`);
   }
+});
+test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
+  const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'] };
+  // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
+  const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
+  for (const l of ev.lab) {
+    const id = `${l.i}/${l.kind}`;
+    assert.ok(ids.has(l.i) && ways[l.kind]?.includes(l.way), id);
+    assert.ok(l.say.length === 2 && l.say.every(x => x.trim()) && l.studies.length, id);
+    for (const s of l.studies) assert.ok(/^\d+$/.test(s.pmid) && s.quote && s.author && s.year && s.title && !/^RETRACT/i.test(s.title), `${id} ${s.pmid}`);
+    const said = new Set(l.studies.flatMap(s => [...numbers(s.quote), String(s.year)]).flatMap(n => [n, String(Math.round(+n))]));
+    for (const say of l.say) for (const n of numbers(say.replace(/\b(E171|Q10)\b/g, ''))) assert.ok(said.has(n), `${id}: ${n} není v citaci`);
+    if (l.kind === 'who') assert.ok(l.studies.some(s => /International Agency|IARC|group 1 carcinogen/i.test(s.quote)), id);
+  }
+});
+test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
+  for (const i of site.items) if (i.swap) {
+    assert.ok(i.swap.length === 2 && i.swap.every(x => x.trim() && !/[.!]$/.test(x)), i.id);
+    assert.ok(danger(i) > 0, i.id);
+  }
+  for (const e of ev.effects.filter(e => e.info)) assert.ok(['none', 'mixed', 'few', 'harm', 'help'].includes(e.people), e.i);
 });
