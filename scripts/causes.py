@@ -6,7 +6,8 @@ YEAR = 2023
 URL = 'https://xmart-api-public.who.int/DEX_CMS/GHE_FULL?'
 BANDS = [f'Y{a}T{a + 4}' for a in range(15, 85, 5)] + ['Y_GE85']
 AGES = ','.join(f"'{a}'" for a in BANDS)
-COD = [1100, 610, 1120, 1130, 1140, 650, 680, 700, 710, 720, 740, 800, 950, 960, 1180, 1270]   # srdce a cévy, rakovina, pak jednotlivé nemoci
+COD = [1100, 610, 1120, 1130, 1140, 650, 680, 700, 710, 720, 740, 800, 950, 960, 1180, 1270,   # srdce a cévy, rakovina, pak jednotlivé nemoci
+       390, 630, 640, 660, 690, 1230, 1530, 1550]   # zápal plic, jícen, žaludek, játra, kůže, cirhóza, nehody na silnici, pády
 tmp = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.cache/ghe'); tmp.mkdir(parents=True, exist_ok=True)
 
 def get(iso):

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { quoted, nearestOutcome } from '../scripts/lib/extract.mjs';
-import { build } from '../scripts/build.mjs';
+import { build, BIG } from '../scripts/build.mjs';
 import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
@@ -31,7 +31,7 @@ test('odkazy mezi soubory sedí a oba jazyky jsou vyplněné', () => {
   const two = (v, w) => assert.ok(Array.isArray(v) && v.length === 2 && v.every(x => typeof x === 'string' && x.trim()), w);
   for (const i of INTERVENTIONS) { assert.ok(TEXT[i.id], 'chybí text ' + i.id); for (const k of ['dose', 'unit', 'say']) two(TEXT[i.id][k], i.id + '.' + k); two(i.name, i.id); }
   for (const k of Object.keys(TEXT)) assert.ok(I.has(k), 'text navíc ' + k);
-  for (const e of ev.effects) { assert.ok(I.has(e.i), e.i); assert.ok(['umrti', 'kv', 'nador'].includes(e.out) || D.has(e.out) && base.diseases[e.out], e.out); two(e.contrast, `${e.i}/${e.out}`); }
+  for (const e of ev.effects) { assert.ok(I.has(e.i), e.i); assert.ok(e.out === 'umrti' || BIG[e.out] || D.has(e.out) && base.diseases[e.out], e.out); two(e.contrast, `${e.i}/${e.out}`); }
   for (const [k, d] of Object.entries(base.diseases)) for (const r of [d.risk, ...(d.inc ?? []), ...Object.values(d.places ?? {})]) assert.ok(r.m >= 0 && r.m < 1 && r.z >= 0 && r.z < 1 && r.m + r.z > 0, k);
 });
 test('žádná práce se v jednom srovnání nepočítá dvakrát', () => {
@@ -66,6 +66,16 @@ test('minuty „za den“ jen u toho, co se dělá denně', () => {
     if (u[0] === 'za den' || u[0] === 'za noc') assert.equal(i.perWeek, 7, i.id);
     if (u[0] === 'za týden') assert.equal(i.perWeek, 1, i.id);
   }
+});
+test('kde se studie rozcházejí skoro úplně, je důkaz nejvýš slabý', () => {
+  for (const e of ev.effects.filter(e => e.wild)) {
+    assert.ok(e.studies.some(s => +(s.quote.match(/I ?(?:\(2\)|2|²)\s*[=:]\s*(\d+)/)?.[1] ?? 0) > 95), e.i);
+    assert.equal(site.items.find(i => i.id === e.i).hr.grade, 1, e.i);
+  }
+});
+test('příčiny pro dopočet mají jméno a podíly v zemích', () => {
+  const { USA } = J('site/c/U.json');
+  for (const [k, c] of Object.entries(BIG)) assert.ok((c === 1100 || c === 610 || base.causes.names[c]) && USA.cod.m[c] && USA.cod.z[c], k);
 });
 test('data.json odpovídá zdrojům', () => assert.deepEqual(JSON.parse(JSON.stringify(build())), site));
 test('země: všechny mají úmrtnost, rizika i příjmovou skupinu', () => {
@@ -118,7 +128,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'],
     twin: ['back', 'none', 'mixed', 'few', 'ldl'], long: ['back', 'hint', 'same'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];

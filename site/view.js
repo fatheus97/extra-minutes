@@ -65,12 +65,13 @@ export function studies(a) {
   }).join('') + '</ul>';
 }
 // Dopočet: kolik minut by návyk přidal jen přes nemoci, na které podle studií působí (sick), a jen přes tlak nebo cholesterol (mid).
-function calc(i) {
+export function calc(i) {
   const cod = C.cod?.[S.sex], out = {};
   const code = Object.fromEntries(Object.entries(D.causes?.names ?? {}).filter(([, n]) => n.dis).map(([c, n]) => [n.dis, +c]));
   const known = D.diseases.filter(d => i.dis[d.id] && code[d.id] && (!d.sex || d.sex === S.sex)).map(d => ({ c: code[d.id], name: d.name[L], ...illCut(i, d.id) }));
-  const wide = Object.entries(D.causes.big).filter(([k]) => i.big?.[k]).map(([k, c]) => ({ c, name: t.big[k], ...illCut({ ...i, dis: i.big }, k), but: known.map(x => x.c).filter(x => (k === 'kv') === (x > 1100 && x < 1170)) }));
-  const list = [...known, ...wide];
+  const wide = Object.entries(D.causes.big).filter(([k]) => i.big?.[k]).map(([k, c]) => ({ c, name: t.big[k] ?? D.causes.names[c].name[L], ...illCut({ ...i, dis: i.big }, k) })), list = [...known, ...wide];
+  // Souhrnná skupina bere jen to, co nemá vlastní číslo: srdce a cévy bez infarktu a mrtvice, rakovina bez jednotlivých nádorů.
+  for (const [c, from, to] of [[1100, 1100, 1170], [610, 610, 800]]) { const x = wide.find(x => x.c === c); if (x) x.but = list.map(x => x.c).filter(x => x > from && x < to); }
   if (cod && list.some(x => x.hr.logHR)) {
     const at = k => throughCauses(P.mu, P.p.age, P.base, cod, list.map(x => ({ c: x.c, but: x.but, l: x.hr.why || !x.hr.logHR ? 0 : x.l * x.hr[k] / x.hr.logHR })), i.ramp).perDay;
     const [lo, hi] = [at('lo'), at('hi')].sort((a, b) => a - b), has = (...k) => k.every(x => i.dis[x] || i.big?.[x]);
@@ -94,11 +95,11 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   if (hr?.logHR > 0) add(i.design, t.way.harm, 'bad');
   else if (g) add(i.design, t.proof[i.hr.grade], 'yes');
   else if (hr && !hr.why) add(i.design, tiny ? t.way.tiny : t.proof[hr.grade], 'nil');
-  else if (hr) { const clash = hr.why === 'unproven' && hr.rawLo < Math.log(0.8); add(i.design, clash ? t.way.mixed : t.way.none, clash ? 'half' : 'nil'); }
+  else if (hr) { const clash = hr.why === 'unproven' && hr.rawLo < Math.log(0.8); add(i.design, clash ? (hr.k > 1 ? t.way.mixed : t.way.few) : t.way.none, clash ? 'half' : 'nil'); }
   else if (i.people) add(i.design ?? 'people', t.way[i.people], { none: 'nil', harm: 'bad', help: 'yes' }[i.people] ?? 'half');
   else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : trials(i).length ? t.way.nolife : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
   if (ill) add(ill.e.design, t.way.ill, 'yes');
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', none: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', few: 'half', hint: 'half', same: 'nil' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', few: 'half', hint: 'half', same: 'nil' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);
@@ -126,10 +127,10 @@ export function detail(i, g, tiny, most, ill) {
     out.push(fill(g.yearsLo > 0 ? t.total : t.totalWeak, { y: span(g.years), lo: span(Math.max(0, g.yearsLo)), hi: span(g.yearsHi) }) +
       (i.time ? ' ' + fill(g.perUnit > i.time ? t.net : t.loss, { t: i.time, n: time(g.perUnit - i.time) }) : ''));
     if (i.design === 'calc') out.push(t.calcOnly); else out.push(fill(i.design === 'rct' ? t.rct : t.cohort, { p: pct(hr.raw), q: pct(hr.logHR) }) + (i.levels && !i.per ? (i.part < 0.995 ? ' ' + fill(t.part, { k: share(i.part) }) : i.part > 1.005 ? ' ' + t.partMore : '') : ''));
-    if (i.design !== 'calc') out.push(t['g' + hr.grade]);
+    if (i.design !== 'calc') out.push(hr.wild ? t.gWild : t['g' + hr.grade]);
   } else if (hr) {
     const v = { r: nf(Math.exp(hr.raw), 2), lo: nf(Math.exp(hr.rawLo), 2), hi: nf(Math.exp(hr.rawHi), 2) };
-    out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(most ? t.most : tiny ? t.tiny : t[hr.why] ?? t.tiny, { ...v, m: hr.grade > 1 ? LEAST.firm : LEAST.weak }));
+    out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(i.design === 'calc' ? t.calcTiny : most ? t.most : tiny ? t.tiny : t[hr.why] ?? t.tiny, { ...v, m: hr.grade > 1 ? LEAST.firm : LEAST.weak }));
   } else if (i.studies.length) out.push(t.other);
   const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found?.metas > 0 && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
   return `<details><summary>${hr || ill ? t.why : t.whyNot}</summary><div class="in">${sick}${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}${sums(i, g)}${labs(i)}${i.more ? `<p class="small">${t.further} ${i.more.map(([p, n]) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p)}/">${esc(n)}</a>`).join(', ')}.</p>` : ''}</div></details>`;

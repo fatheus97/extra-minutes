@@ -9,7 +9,8 @@ const { pool, correct, current } = M;
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const r = v => Math.round(v * 1e5) / 1e5;
-const BIG = { kv: 1100, nador: 610 };   // srdce a cévy, rakovina celkem: kódy WHO
+// Výsledky jen pro dopočet přes příčiny úmrtí a jejich kódy WHO: srdce a cévy, rakovina celkem, pak jednotlivé příčiny.
+export const BIG = { kv: 1100, nador: 610, pneumonie: 390, jicen: 630, zaludek: 640, jatra: 660, melanom: 690, cirhoza: 1230, nehoda: 1530, pady: 1550 };
 
 // Zkouška: pustíme model na otázky, které už někdo spočítal na lidech a publikoval.
 function checks(F, items, start) {
@@ -33,20 +34,21 @@ function checks(F, items, start) {
   ];
 }
 
-export function result(studies, design, bias) {
+export function result(studies, design, bias, wild) {
   const c = correct(pool(studies), design, bias), k = new Set(studies.map(s => s.pmid)).size;
   // Neprůkazné a korekcí smazané výsledky se počítají jako nula. Žádné „možná trochu“.
   const why = !c.proven ? 'unproven' : c.gone ? 'gone' : null;
   // Síla důkazu: 3 = randomizované pokusy, 2 = sledování lidí a i po korekci je celé rozmezí na jedné straně, 1 = rozmezí sahá k nule.
-  const firm = c.logHR < 0 ? c.hi < 0 : c.lo > 0;
-  return { logHR: why ? 0 : r(c.logHR), lo: r(c.lo), hi: r(c.hi), raw: r(c.raw), rawLo: r(c.rawLo), rawHi: r(c.rawHi), why, grade: design === 'rct' ? 3 : firm ? 2 : 1, k };
+  // Kde se studie rozcházejí skoro úplně (wild, I² nad 95 %), je i tak slabý.
+  const firm = !wild && (c.logHR < 0 ? c.hi < 0 : c.lo > 0);
+  return { logHR: why ? 0 : r(c.logHR), lo: r(c.lo), hi: r(c.hi), raw: r(c.raw), rawLo: r(c.rawLo), rawHi: r(c.rawHi), why, grade: design === 'rct' ? 3 : firm ? 2 : 1, k, ...(wild && { wild: 1 }) };
 }
 
 export function build() {
   const ev = J('data/evidence.json'), base = J('data/baseline.json'), log = J('data/search-log.json'), year = +log.checked.slice(0, 4);
   const cite = (s, on) => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, est: s.est, lo: s.lo, hi: s.hi, q: s.quote, ...(s.power && { p: s.power }), ...(s.sex && { sex: s.sex }), ...(s.what && { w: s.what }), ...(s.full && { full: 1 }), ...(s.auto && { auto: 1 }), ...(!on && { off: 1 }) });
   const pack = e => {
-    const use = new Set(current(e.studies, year)), list = e.studies.filter(s => use.has(s)), hr = a => { const h = result(a, e.design, ev.bias.ratio); return e.doubt && !h.why ? { ...h, logHR: 0, why: 'doubt' } : h; };   // doubt = odborný rozbor vysvětlil celý účinek zkreslením
+    const use = new Set(current(e.studies, year)), list = e.studies.filter(s => use.has(s)), hr = a => { const h = result(a, e.design, ev.bias.ratio, e.wild); return e.doubt && !h.why ? { ...h, logHR: 0, why: 'doubt' } : h; };   // doubt = odborný rozbor vysvětlil celý účinek zkreslením
     // Když studie rozlišují pohlaví, má každé svoje číslo. Společné práce se počítají do obou.
     const by = list.some(s => s.sex) ? { m: hr(list.filter(s => s.sex !== 'z')), z: hr(list.filter(s => s.sex !== 'm')) } : null;
     return { hr: hr(list), ...(by && { by }), design: e.design, contrast: e.contrast, ...(e.own && { own: 1 }), studies: e.studies.map(s => cite(s, use.has(s))).sort((a, b) => (a.off ?? 0) - (b.off ?? 0)) };
@@ -63,7 +65,7 @@ export function build() {
     const { src, ...lev } = LEVELS[it.id] ?? {};
     // Dopočet z pokusů: o kolik návyk změnil tlak nebo cholesterol × co stejná změna dělá s úmrtností.
     const n = raw.find(l => l.n)?.n, via = n && M.chain(n, per1[n.by]), calc = via && { by: n.by, v: n.est, logHR: r(via.logHR), lo: r(via.lo), hi: r(via.hi) };
-    // Vedlejší výsledky jen pro dopočet: srdce a cévy, rakovina celkem.
+    // Vedlejší výsledky jen pro dopočet.
     const big = Object.fromEntries(mine.filter(e => BIG[e.out]).map(e => { const { studies, ...x } = pack(e); return [e.out, { ...x, studies: studies.map(({ q, ...s }) => ({ ...s, q })) }]; }));
     items.push({
       ...it, ...TEXT[it.id], ...(WORDS[it.id] && { find: WORDS[it.id] }), ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),

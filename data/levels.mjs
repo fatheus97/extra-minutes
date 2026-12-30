@@ -51,7 +51,18 @@ export const WHEN = {
   rehab: ['Máš za sebou infarkt', 'You have had a heart attack'], bolest: ['Bereš skoro denně diklofenak nebo koxib', 'You take diclofenac or a coxib almost daily'], spani: ['Bereš prášky na spaní', 'You take sleeping pills'],
   snus: ['Užíváš snus nebo žvýkací tabák', 'You use snus or chewing tobacco'], stres: ['Je na tebe v práci velký tlak a nic neovlivníš', 'Your job is high pressure and you have no say'], dzus: ['Piješ džus každý den', 'You drink juice every day'],
   jojo: ['Pořád dokola hubneš a přibíráš', 'You keep losing and regaining weight'],
-  tlak: ['Máš horní tlak přes 135', 'Your systolic pressure is over 135'], statiny: ['Máš zvýšený cholesterol a lékař statin doporučuje', 'Your cholesterol is raised and a doctor recommends a statin']
+  tlak: ['Máš horní tlak přes 135', 'Your systolic pressure is over 135'], statiny: ['Máš zvýšený cholesterol a lékař statin doporučuje', 'Your cholesterol is raised and a doctor recommends a statin'],
+  televize: ['Koukáš na televizi přes 4 hodiny denně', 'You watch TV for over 4 hours a day'],
+  kokos: ['Vaříš na kokosovém oleji', 'You cook with coconut oil'],
+  konopi: ['Užíváš pravidelně konopí', 'You use cannabis regularly'],
+  dymka: ['Kouříš doutníky, dýmku nebo vodní dýmku', 'You smoke cigars, a pipe or a waterpipe'],
+  krb: ['Topíš doma v krbu nebo kamnech na dřevo', 'You burn wood in a fireplace or stove at home'],
+  leceni: ['Máš depresi', 'You have depression'],
+  kojeni: ['Čekáš dítě nebo máš miminko', 'You are expecting or have a baby'],
+  osteo: ['Máš osteoporózu', 'You have osteoporosis'],
+  zrak: ['Máš šedý zákal', 'You have a cataract'],
+  helico: ['Máš v žaludku Helicobacter pylori', 'You have Helicobacter pylori in your stomach'],
+  kliste: ['Žiješ nebo jezdíš tam, kde je klíšťová encefalitida, třeba v Česku', 'You live in or travel to an area with tick-borne encephalitis, such as Czechia'],
 };
 // Které pole nahoře o návyku rozhoduje.
 export const PROF = { aerobni: 'active', alkohol: 'drink', koureni: 'smoke', hmotnost: 'bmi', tlak: 'sbp' };

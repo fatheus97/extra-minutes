@@ -12893,6 +12893,36 @@
      "journal": "BMJ",
      "title": "Benzodiazepines and risk of all cause mortality in adults: cohort study.",
      "quote": "… File.Results Over a six month follow-up period, 5061 and 4691 deaths occurred among high dimensional propensity score matched benzodiazepine initiators versus non-initiators (9.3 v 9.4 events per 1000 person years; hazard ratio 1.00, 95% confidence interval 0.96 to 1.04)."
+    },
+    {
+     "pmid": "42324669",
+     "est": 1.28,
+     "lo": 1.16,
+     "hi": 1.41,
+     "what": [
+      "období s prášky proti období bez nich, 5 let",
+      "periods with pills vs periods without, 5 years"
+     ],
+     "author": "Särkilä",
+     "year": 2026,
+     "journal": "Acta Psychiatr Scand",
+     "title": "Benzodiazepine Use and Mortality Risk: A Nationwide Cohort Study on New Benzodiazepine Users With a 5-Year Follow-Up.",
+     "quote": "Compared to non-use periods, BZDRs use was associated with increased mortality risk (adjusted Hazard Ratio HR 1.28, 95% Confidence Interval CI 1.16-1.41)."
+    },
+    {
+     "pmid": "42324669",
+     "est": 2.68,
+     "lo": 2.2,
+     "hi": 3.26,
+     "what": [
+      "totéž, velmi vysoké dávky",
+      "the same, very high doses"
+     ],
+     "author": "Särkilä",
+     "year": 2026,
+     "journal": "Acta Psychiatr Scand",
+     "title": "Benzodiazepine Use and Mortality Risk: A Nationwide Cohort Study on New Benzodiazepine Users With a 5-Year Follow-Up.",
+     "quote": "Compared to the time periods when BZDRs were not used, both medium to high-dose use (aHR 1.58, 1.36-1.74) and very-high-dose use (aHR 2.68, 95% CI 2.20-3.26) were associated with an increased risk of all-cause mortality, whereas low dose use was not."
     }
    ]
   },
@@ -13781,6 +13811,973 @@
      "year": 2016,
      "journal": "BMC Med",
      "title": "Quantification of the smoking-associated cancer risk with rate advancement periods: meta-analysis of individual participant data from cohorts of the CHANCES consortium."
+    }
+   ]
+  },
+  {
+   "i": "pas",
+   "out": "nehoda",
+   "design": "cohort",
+   "contrast": [
+    "připoutaný proti nepřipoutanému při stejné vážné nehodě",
+    "belted vs unbelted in the same serious crash"
+   ],
+   "studies": [
+    {
+     "pmid": "12479905",
+     "est": 0.39,
+     "lo": 0.37,
+     "hi": 0.41,
+     "author": "Cummings",
+     "year": 2003,
+     "journal": "Accid Anal Prev",
+     "title": "Estimating seat belt effectiveness using matched-pair cohort methods.",
+     "quote": "Using US data for 1986-1998 fatal crashes, we employed matched-pair analysis methods to estimate that the relative risk of death among belted compared with unbelted occupants was 0.39 (95% confidence interval (CI) 0.37-0.41)."
+    }
+   ]
+  },
+  {
+   "i": "solarko",
+   "out": "melanom",
+   "design": "cohort",
+   "contrast": [
+    "bez solária proti lidem, kteří v něm někdy byli",
+    "no sunbeds vs ever using one"
+   ],
+   "studies": [
+    {
+     "pmid": "34885049",
+     "est": 1.27,
+     "lo": 1.16,
+     "hi": 1.39,
+     "power": -1,
+     "author": "An",
+     "year": 2021,
+     "journal": "Cancers (Basel)",
+     "title": "Indoor Tanning and the Risk of Overall and Early-Onset Melanoma and Non-Melanoma Skin Cancer: Systematic Review and Meta-Analysis.",
+     "quote": "Summary relative risk (RR) from 18 studies with 10,406 NMSC cases and 36 studies with 14,583 melanoma cases showed significant association between skin cancer and indoor tanning (melanoma, RR= 1.27, 95% CI 1.16-1.39; NMSC, RR = 1.40, 95% CI 1.18-1.65; squamous cell carcinoma (SCC), RR = 1.58, 95% CI 1.38-1.81; basal cell carcinoma (BCC), RR = 1.24, 95% CI 1.00-1.55)."
+    },
+    {
+     "pmid": "30639817",
+     "est": 1.38,
+     "lo": 1.22,
+     "hi": 1.58,
+     "power": -1,
+     "author": "O'Sullivan",
+     "year": 2019,
+     "journal": "Cancer Epidemiol",
+     "title": "Indoor tanning and skin cancer in Canada: A meta-analysis and attributable burden estimation.",
+     "quote": "Ever use of indoor tanning devices was associated with relative risks of 1.38 (95% CI 1.22-1.58) for melanoma, 1.39 (1.10-1.76) for basal cell carcinoma (BCC), and 1.49 (1.23-1.80) for squamous cell carcinoma (SCC)."
+    },
+    {
+     "pmid": "24629998",
+     "est": 1.16,
+     "lo": 1.05,
+     "hi": 1.28,
+     "power": -1,
+     "author": "Colantonio",
+     "year": 2014,
+     "journal": "J Am Acad Dermatol",
+     "title": "The association of indoor tanning and melanoma in adults: systematic review and meta-analysis.",
+     "quote": "Compared with never using, the OR for melanoma associated with ever using indoor tanning beds was 1.16 (95% CI 1.05-1.28)."
+    }
+   ]
+  },
+  {
+   "i": "horke",
+   "out": "jicen",
+   "design": "cohort",
+   "contrast": [
+    "bez horkého jídla a pití proti lidem, kteří ho mají rádi",
+    "no hot food and drink vs people who like it hot"
+   ],
+   "studies": [
+    {
+     "pmid": "26590941",
+     "est": 1.9,
+     "lo": 1.46,
+     "hi": 2.48,
+     "power": -1,
+     "author": "Andrici",
+     "year": 2015,
+     "journal": "Am J Prev Med",
+     "title": "Hot Food and Beverage Consumption and the Risk of Esophageal Cancer: A Meta-Analysis.",
+     "quote": "Consumption of hot food and drink was associated with an increased risk of any esophageal cancer (OR=1.90, 95% CI=1.46, 2.48)."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "out": "cirhoza",
+   "design": "cohort",
+   "contrast": [
+    "3 až 4 šálky denně proti žádnému",
+    "3 to 4 cups a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "34154561",
+     "est": 0.51,
+     "lo": 0.39,
+     "hi": 0.67,
+     "kind": "one",
+     "author": "Kennedy",
+     "year": 2021,
+     "journal": "BMC Public Health",
+     "title": "All coffee types decrease the risk of adverse clinical outcomes in chronic liver disease: a UK Biobank study.",
+     "quote": "Compared to non-coffee drinkers, coffee drinkers had lower adjusted HRs of CLD (HR 0.79, 95% CI 0.72-0.86), CLD or steatosis (HR 0.80, 95% CI 0.75-0.86), death from CLD (HR 0.51, 95% CI 0.39-0.67) and HCC (HR 0.80, 95% CI 0.54-1.19)."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "out": "jatra",
+   "design": "cohort",
+   "contrast": [
+    "3 až 4 šálky denně proti žádnému",
+    "3 to 4 cups a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "27111112",
+     "est": 0.66,
+     "lo": 0.55,
+     "hi": 0.78,
+     "author": "Bravi",
+     "year": 2017,
+     "journal": "Eur J Cancer Prev",
+     "title": "Coffee and the risk of hepatocellular carcinoma and chronic liver disease: a systematic review and meta-analysis of prospective studies.",
+     "quote": "The summary RRs for HCC were 0.66 [95% confidence interval (CI): 0.55-0.78] for regular, 0.78 (95% CI: 0.66-0.91) for low, and 0.50 (95% CI: 0.43-0.58) for high coffee consumption, respectively."
+    }
+   ]
+  },
+  {
+   "i": "pneumokok",
+   "out": "pneumonie",
+   "design": "rct",
+   "contrast": [
+    "očkovaní proti neočkovaným",
+    "vaccinated vs unvaccinated"
+   ],
+   "studies": [
+    {
+     "pmid": "26899376",
+     "est": 0.87,
+     "lo": 0.76,
+     "hi": 0.98,
+     "author": "Diao",
+     "year": 2016,
+     "journal": "Vaccine",
+     "title": "Efficacy of 23-valent pneumococcal polysaccharide vaccine in preventing community-acquired pneumonia among immunocompetent adults: A systematic review and meta-analysis of randomized trials.",
+     "quote": "High-quality evidence revealed that PPV-23 was weakly associated with the prevention of all-cause pneumonia ([RR] 0.87, [95%CI] 0.76-0.98, p=0.11, I(2)=43%), especially among the target population ([RR] 0.72, [95%CI] 0.69-0.94, p=0.58 I(2)=0%), the elderly group aged over 40 years ([RR] 0.80, [95%CI] 0.69-0.94) and the Japanese population ([RR] 0.72, [95%CI] 0.59-0.88, p=0.24, I(2)=30%)."
+    }
+   ]
+  },
+  {
+   "i": "vikend",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "cvičení ve 3 a víc dnech týdně proti stejnému objemu v 1 až 2 dnech",
+    "exercise on 3 or more days a week vs the same amount on 1 or 2 days"
+   ],
+   "studies": [
+    {
+     "pmid": "43241925",
+     "est": 1.07,
+     "lo": 0.96,
+     "hi": 1.18,
+     "power": -1,
+     "author": "Qi",
+     "year": 2026,
+     "journal": "BMJ Evid Based Med",
+     "title": "Comparative health benefits of 'weekend warrior' and regularly active physical activity patterns: a systematic review and meta-analysis of 0.69 million participants from prospective cohort studies.",
+     "quote": "Comparing the two active patterns, HRs were 1.07 (95% CI 0.96 to 1.18; seven cohorts, 284 753 participants), 1.06 (95% CI 0.92 to 1.21; five cohorts, 273 544) and 0.97 (95% CI 0.86 to 1.10; five cohorts, 273 544) for all-cause, CVD and cancer mortality (low certainty)."
+    }
+   ]
+  },
+  {
+   "i": "rovnovaha",
+   "out": "pady",
+   "design": "rct",
+   "contrast": [
+    "cvičení aspoň rok proti běžnému režimu, pády se zraněním",
+    "exercise for a year or more vs usual routine, falls with injury"
+   ],
+   "studies": [
+    {
+     "pmid": "30592475",
+     "est": 0.74,
+     "lo": 0.62,
+     "hi": 0.88,
+     "author": "de Souto Barreto",
+     "year": 2019,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Long-term Exercise Training With Risk of Falls, Fractures, Hospitalizations, and Mortality in Older Adults: A Systematic Review and Meta-analysis.",
+     "quote": "Exercise significantly decreased the risk of falls (n = 20 RCTs; 4420 participants; RR, 0.88; 95% CI, 0.79-0.98) and injurious falls (9 RTCs; 4481 participants; RR, 0.74; 95% CI, 0.62-0.88), and tended to reduce the risk of fractures (19 RTCs; 8410 participants; RR, 0.84; 95% CI, 0.71-1.00; P = .05)."
+    }
+   ]
+  },
+  {
+   "i": "solit",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "míň soli proti běžnému jídlu",
+    "less salt vs the usual diet"
+   ],
+   "studies": [
+    {
+     "pmid": "27712772",
+     "est": 0.85,
+     "lo": 0.66,
+     "hi": 1.09,
+     "kind": "one",
+     "author": "Cook",
+     "year": 2016,
+     "journal": "J Am Coll Cardiol",
+     "title": "Sodium Intake and All-Cause Mortality Over 20 Years in the Trials of Hypertension Prevention.",
+     "quote": "Among 744 phase I and 2,382 phase II participants randomized to sodium reduction or control, 251 deaths occurred, representing a nonsignificant 15% lower risk in the active intervention (hazard ratio [HR]: 0.85; 95% confidence interval [CI]: 0.66 to 1.09; p = 0.19)."
+    },
+    {
+     "pmid": "25519688",
+     "est": 0.9,
+     "lo": 0.58,
+     "hi": 1.4,
+     "author": "Adler",
+     "year": 2014,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Reduced dietary salt for the prevention of cardiovascular disease.",
+     "quote": "… was 12.7 years.The risk ratios (RR) for all-cause mortality in normotensives were imprecise and showed no evidence of reduction (end of trial RR 0.67, 95% confidence interval (CI) 0.40 to 1.12, 60 deaths; longest follow-up RR 0.90, 95% CI 0.58 to 1.40, 79 deaths n=3518) or in hypertensives (end of trial RR 1.00, 95% CI 0.86 to 1.15, 565 deaths; longest follow-up RR 0.99, 95% CI …"
+    },
+    {
+     "pmid": "25519688",
+     "est": 0.99,
+     "lo": 0.87,
+     "hi": 1.14,
+     "author": "Adler",
+     "year": 2014,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Reduced dietary salt for the prevention of cardiovascular disease.",
+     "quote": "… RR 0.67, 95% confidence interval (CI) 0.40 to 1.12, 60 deaths; longest follow-up RR 0.90, 95% CI 0.58 to 1.40, 79 deaths n=3518) or in hypertensives (end of trial RR 1.00, 95% CI 0.86 to 1.15, 565 deaths; longest follow-up RR 0.99, 95% CI 0.87 to 1.14, 674 deaths n=3085)."
+    }
+   ]
+  },
+  {
+   "i": "cukr",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň cukru proti nejvíc",
+    "least sugar vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "37182401",
+     "est": 1.09,
+     "lo": 1.02,
+     "hi": 1.15,
+     "power": -1,
+     "author": "Huang",
+     "year": 2023,
+     "journal": "Nutrition",
+     "title": "Total sugar, added sugar, fructose, and sucrose intake and all-cause, cardiovascular, and cancer mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Comparing the highest with the lowest categories of total sugars, the summary RR was 1.09 (95% CI, 1.02-1.15; I2 = 71.9%) for all-cause mortality, 1.10 (1.02-1.18; I2 = 12.7%) for CVD mortality, and 1.00 (0.94-1.05; I2 = 0) for cancer mortality."
+    },
+    {
+     "pmid": "39307279",
+     "est": 1.03,
+     "lo": 0.97,
+     "hi": 1.1,
+     "kind": "one",
+     "power": -1,
+     "author": "Shi",
+     "year": 2024,
+     "journal": "J Nutr",
+     "title": "Intake of Added Sugar from Different Sources and Risk of All-Cause Mortality and Cardiovascular Diseases: The Role of Body Mass Index.",
+     "quote": "Compared with the lowest quartile group of added sugar intake, the hazard ratios for all-cause mortality in the highest quartile were 1.21 (95% CI: 1.14, 1.30) for total added sugar, 1.03 (95% CI: 0.97, 1.10) for solids, and 1.16 (95% CI: 1.10, 1.23) for beverages."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "o 2 hodiny televize denně míň",
+    "two hours less TV a day"
+   ],
+   "studies": [
+    {
+     "pmid": "21673296",
+     "est": 1.13,
+     "lo": 1.07,
+     "hi": 1.18,
+     "power": -1,
+     "author": "Grøntved",
+     "year": 2011,
+     "journal": "JAMA",
+     "title": "Television viewing and risk of type 2 diabetes, cardiovascular disease, and all-cause mortality: a meta-analysis.",
+     "quote": "The pooled relative risks per 2 hours of TV viewing per day were 1.20 (95% CI, 1.14-1.27) for type 2 diabetes, 1.15 (95% CI, 1.06-1.23) for fatal or nonfatal cardiovascular disease, and 1.13 (95% CI, 1.07-1.18) for all-cause mortality."
+    },
+    {
+     "pmid": "29589226",
+     "est": 1.06,
+     "lo": 1.05,
+     "hi": 1.08,
+     "power": -2,
+     "author": "Patterson",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+     "quote": "Stronger PA-adjusted associations were found for TV viewing (h/day); non-linear for all-cause mortality (1.03 (1.01-1.04) ≤ 3.5 h/day; 1.06 (1.05-1.08) > 3.5 h/day) and for CVD mortality (1.02 (0.99-1.04) ≤ 4 h/day; 1.08 (1.05-1.12) > 4 h/day)."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "out": "umrti",
+   "design": "cohort",
+   "wild": 1,
+   "contrast": [
+    "bez konopí proti uživatelům",
+    "no cannabis vs users"
+   ],
+   "studies": [
+    {
+     "pmid": "41017864",
+     "est": 1.53,
+     "lo": 1.09,
+     "hi": 2.14,
+     "power": -1,
+     "author": "Alimoradi",
+     "year": 2025,
+     "journal": "Health Sci Rep",
+     "title": "Relative Risk of All-Cause Mortality Associated With Cannabis Use: A Systematic Review and Meta-Analysis of Cohort Studies.",
+     "quote": "The overall RR estimation of all-cause mortality among PWUC versus nonusers was 1.53 (95% CI: 1.09; 2.14, I 2: 98%; τ 2: 0.38)."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "bez konopí proti uživatelům",
+    "no cannabis vs users"
+   ],
+   "studies": [
+    {
+     "pmid": "40527600",
+     "est": 2.1,
+     "lo": 1.29,
+     "hi": 3.42,
+     "power": -1,
+     "author": "Storck",
+     "year": 2025,
+     "journal": "Heart",
+     "title": "Cardiovascular risk associated with the use of cannabis and cannabinoids: a systematic review and meta-analysis.",
+     "quote": "The estimated risk ratio (RR) was 1.29 (95% CI 1.05 to 1.59) for ACS, 1.20 (1.13 to 1.26) for stroke and 2.10 (1.29 to 3.42) for cardiovascular death."
+    }
+   ]
+  },
+  {
+   "i": "dymka",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "bez tabáku proti lidem, kteří kouří jen doutníky nebo jen vodní dýmku",
+    "no tobacco vs people who smoke only cigars or only a waterpipe"
+   ],
+   "studies": [
+    {
+     "pmid": "29459935",
+     "est": 1.2,
+     "lo": 1.03,
+     "hi": 1.38,
+     "kind": "one",
+     "power": -1,
+     "author": "Christensen",
+     "year": 2018,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Cigarette, Cigar, and Pipe Use With Mortality Risk in the US Population.",
+     "quote": "Exclusive current cigarette smokers (hazard ratio [HR], 1.98; 95% CI, 1.93-2.02) and exclusive current cigar smokers (HR, 1.20; 95% CI, 1.03-1.38) had higher all-cause mortality risks than never tobacco users."
+    },
+    {
+     "pmid": "37843876",
+     "est": 1.38,
+     "lo": 1.21,
+     "hi": 1.57,
+     "kind": "one",
+     "power": -1,
+     "author": "Le",
+     "year": 2024,
+     "journal": "Int J Epidemiol",
+     "title": "Waterpipe tobacco smoking and risk of all-cause mortality: a prospective cohort study.",
+     "quote": "The mortality risk was significantly elevated in dual smokers using WTP and cigarettes (HR = 1.55, 95% CI = 1.35-1.79) and exclusive WTP smokers (HR = 1.38, 95% CI = 1.21-1.57)."
+    }
+   ]
+  },
+  {
+   "i": "krev",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "o jedno darování za rok víc",
+    "one more donation a year"
+   ],
+   "studies": [
+    {
+     "pmid": "26098293",
+     "est": 0.925,
+     "lo": 0.906,
+     "hi": 0.943,
+     "kind": "one",
+     "as": [
+      7.5,
+      5.7,
+      9.4
+     ],
+     "author": "Ullum",
+     "year": 2015,
+     "journal": "Transfusion",
+     "title": "Blood donation and blood donor mortality after adjustment for a healthy donor effect.",
+     "quote": "After additional adjustment for the internal healthy donor effect, each additional annual donation was associated with a 7.5% decreased mortality risk 7.5% (95% CI, 5.7%-9.4%)."
+    }
+   ]
+  },
+  {
+   "i": "krb",
+   "out": "plice",
+   "design": "cohort",
+   "contrast": [
+    "bez krbu a kamen na dřevo proti topení dřevem",
+    "no wood fire vs heating with wood"
+   ],
+   "studies": [
+    {
+     "pmid": "37542784",
+     "est": 1.68,
+     "lo": 1.27,
+     "hi": 2.2,
+     "kind": "one",
+     "power": -1,
+     "author": "Mehta",
+     "year": 2023,
+     "journal": "Environ Int",
+     "title": "Indoor wood-burning from stoves and fireplaces and incident lung cancer among Sister Study participants.",
+     "quote": "Compared to those without a wood-burning fireplace/stove, women who used their wood-burning fireplace/stove ≥30 days/year had an elevated rate of lung cancer (HRadj = 1.68; 95 % CI = 1.27, 2.20)."
+    },
+    {
+     "pmid": "20846923",
+     "est": 1.21,
+     "lo": 1.06,
+     "hi": 1.38,
+     "power": -1,
+     "author": "Hosgood",
+     "year": 2010,
+     "journal": "Environ Health Perspect",
+     "title": "In-home coal and wood use and lung cancer risk: a pooled analysis of the International Lung Cancer Consortium.",
+     "quote": "Compared with nonsolid-fuel users, predominant coal users (OR = 1.64; 95% CI, 1.49-1.81), particularly coal users in Asia (OR = 4.93; 95% CI, 3.73-6.52), and predominant wood users in North American and European countries (OR = 1.21; 95% CI, 1.06-1.38) experienced higher risk of lung cancer."
+    }
+   ]
+  },
+  {
+   "i": "leceni",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "vedená léčba proti běžné péči, lidé od 60 let s těžkou depresí",
+    "managed care vs usual care, people from age 60 with major depression"
+   ],
+   "studies": [
+    {
+     "pmid": "23738992",
+     "est": 0.76,
+     "lo": 0.57,
+     "hi": 1,
+     "kind": "one",
+     "what": [
+      "20 ordinací v USA, los po ordinacích, 8 let",
+      "20 practices in the USA, drawn by practice, 8 years"
+     ],
+     "author": "Gallo",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Long term effect of depression care management on mortality in older adults: follow-up of cluster randomized clinical trial in primary care.",
+     "quote": "Patients with major depression in intervention practices, relative to usual care, were 24% less likely to have died (hazard ratio 0.76, 0.57 to 1.00; P=0.05)."
+    }
+   ]
+  },
+  {
+   "i": "zrak",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "lidé se zákalem, operovaní proti neoperovaným",
+    "people with a cataract, operated on vs not"
+   ],
+   "studies": [
+    {
+     "pmid": "26854033",
+     "est": 0.73,
+     "lo": 0.72,
+     "hi": 0.74,
+     "what": [
+      "američtí senioři",
+      "American seniors"
+     ],
+     "author": "Tseng",
+     "year": 2016,
+     "journal": "Ophthalmology",
+     "title": "Cataract Surgery and Mortality in the United States Medicare Population.",
+     "quote": "Overall, patients with cataract surgery had a lower adjusted hazard of mortality compared with patients without surgery (hazard ratio [HR], 0.73; 95% confidence interval [CI], 0.72-0.74)."
+    },
+    {
+     "pmid": "29075781",
+     "est": 0.4,
+     "lo": 0.39,
+     "hi": 0.42,
+     "what": [
+      "ženy nad 65 let v USA",
+      "women over 65 in the USA"
+     ],
+     "sex": "z",
+     "author": "Tseng",
+     "year": 2018,
+     "journal": "JAMA Ophthalmol",
+     "title": "Association of Cataract Surgery With Mortality in Older Women: Findings from the Women's Health Initiative.",
+     "quote": "In covariate-adjusted Cox models, cataract surgery was associated with lower all-cause mortality (adjusted hazards ratio [AHR], 0.40; 95% CI, 0.39-0.42) as well as lower mortality specific to vascular (AHR, 0.42; 95% CI, 0.39-0.46), cancer (AHR, 0.31; 95% CI, 0.29-0.34), accidental (AHR, 0.44; 95% CI, 0.33-0.58), neurologic (AHR, 0.43; 95% CI, 0.36-0.53), pulmonary (AHR, 0.63; 95% CI, 0.52-0.78), and infectious (AHR, 0.44; 95% CI, 0.36-0.54) diseases."
+    }
+   ]
+  },
+  {
+   "i": "zrak",
+   "out": "demence",
+   "design": "cohort",
+   "contrast": [
+    "lidé se zákalem, operovaní proti neoperovaným",
+    "people with a cataract, operated on vs not"
+   ],
+   "studies": [
+    {
+     "pmid": "37874275",
+     "est": 0.74,
+     "lo": 0.67,
+     "hi": 0.81,
+     "author": "Liu",
+     "year": 2024,
+     "journal": "Eur J Clin Invest",
+     "title": "Associations of cataract, cataract surgery with dementia risk: A systematic review and meta-analysis of 448,140 participants.",
+     "quote": "Cataract surgery is associated with a reduction of the dementia risk (RR = 0.74, 95% CI, 0.67-0.81, p < .00001)."
+    }
+   ]
+  },
+  {
+   "i": "zrak",
+   "out": "pady",
+   "design": "rct",
+   "contrast": [
+    "operace do měsíce proti čekání jeden rok",
+    "surgery within a month vs a year’s wait"
+   ],
+   "studies": [
+    {
+     "pmid": "15615747",
+     "est": 0.66,
+     "lo": 0.45,
+     "hi": 0.96,
+     "author": "Harwood",
+     "year": 2005,
+     "journal": "Br J Ophthalmol",
+     "title": "Falls and health status in elderly women following first eye cataract surgery: a randomised controlled trial.",
+     "quote": "Rate of falling was reduced by 34% in the operated group (rate ratio 0.66, 95% confidence interval 0.45 to 0.96, p = 0.03)."
+    }
+   ]
+  },
+  {
+   "i": "osteo",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "léky na osteoporózu proti placebu",
+    "osteoporosis drugs vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "31424486",
+     "est": 0.98,
+     "lo": 0.91,
+     "hi": 1.05,
+     "author": "Cummings",
+     "year": 2019,
+     "journal": "JAMA Intern Med",
+     "title": "Association Between Drug Treatments for Patients With Osteoporosis and Overall Mortality Rates: A Meta-analysis.",
+     "quote": "No significant association was found between all drug treatments for osteoporosis and overall mortality rate (risk ratio [RR], 0.98; 95% CI, 0.91-1.05; I2 = 0%)."
+    }
+   ]
+  },
+  {
+   "i": "osteo",
+   "out": "zlomenina",
+   "design": "rct",
+   "contrast": [
+    "alendronát proti placebu, ženy s řídkými kostmi nebo zlomeným obratlem",
+    "alendronate vs placebo, women with thin bones or a broken vertebra"
+   ],
+   "studies": [
+    {
+     "pmid": "15448985",
+     "est": 0.55,
+     "lo": 0.36,
+     "hi": 0.84,
+     "as": [
+      45,
+      16,
+      64
+     ],
+     "author": "Papapoulos",
+     "year": 2005,
+     "journal": "Osteoporos Int",
+     "title": "Meta-analysis of the efficacy of alendronate for the prevention of hip fractures in postmenopausal women.",
+     "quote": "In patients with a T-score of less than or equal to -2.0, or with a vertebral fracture, the effect on hip fracture risk consistently favored patients receiving alendronate therapy, with an overall reduction in risk of hip fracture of 45% [95% confidence interval (CI) 16% to 64%, P=0.007]."
+    }
+   ]
+  },
+  {
+   "i": "helico",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "antibiotika proti placebu nebo ničemu",
+    "antibiotics vs placebo or nothing"
+   ],
+   "studies": [
+    {
+     "pmid": "32628791",
+     "est": 0.97,
+     "lo": 0.85,
+     "hi": 1.12,
+     "author": "Ford",
+     "year": 2020,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Helicobacter pylori eradication for the prevention of gastric neoplasia.",
+     "quote": "There was little or no evidence in all-cause mortality (RR 0.97, 95% CI 0.85 to 1.12, 5 trials, 7079 participants, moderate certainty evidence)."
+    },
+    {
+     "pmid": "40259215",
+     "est": 1,
+     "lo": 0.89,
+     "hi": 1.13,
+     "author": "Wu",
+     "year": 2025,
+     "journal": "BMC Gastroenterol",
+     "title": "The relationship between the eradication of Helicobacter pylori and the occurrence of stomach cancer: an updated meta-analysis and systemic review.",
+     "quote": "Although stomach cancer-specific mortality showed a slight decline (RR: 0.84; 95% CI: 0.69-1.01), all-cause mortality remained statistically unchanged (RR: 1.00; 95% CI: 0.89-1.13)."
+    }
+   ]
+  },
+  {
+   "i": "helico",
+   "out": "zaludek",
+   "design": "rct",
+   "contrast": [
+    "antibiotika proti placebu nebo ničemu, smrt na rakovinu žaludku",
+    "antibiotics vs placebo or nothing, death from stomach cancer"
+   ],
+   "studies": [
+    {
+     "pmid": "32628791",
+     "est": 0.61,
+     "lo": 0.4,
+     "hi": 0.92,
+     "author": "Ford",
+     "year": 2020,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Helicobacter pylori eradication for the prevention of gastric neoplasia.",
+     "quote": "pylori eradication reduced mortality from gastric cancer compared with placebo or no treatment (RR 0.61, 95% CI 0.40 to 0.92, 4 trials, 6301 participants, moderate certainty evidence)."
+    },
+    {
+     "pmid": "40259215",
+     "est": 0.84,
+     "lo": 0.69,
+     "hi": 1.01,
+     "author": "Wu",
+     "year": 2025,
+     "journal": "BMC Gastroenterol",
+     "title": "The relationship between the eradication of Helicobacter pylori and the occurrence of stomach cancer: an updated meta-analysis and systemic review.",
+     "quote": "Although stomach cancer-specific mortality showed a slight decline (RR: 0.84; 95% CI: 0.69-1.01), all-cause mortality remained statistically unchanged (RR: 1.00; 95% CI: 0.89-1.13)."
+    }
+   ]
+  },
+  {
+   "i": "kliste",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "onemocnění klíšťovou encefalitidou, Česko 2018 až 2022",
+    "tick-borne encephalitis, Czechia 2018 to 2022"
+   ],
+   "studies": [
+    {
+     "pmid": "38946629",
+     "est": 0.024,
+     "lo": 0.013,
+     "hi": 0.043,
+     "kind": "one",
+     "as": [
+      97.6,
+      95.7,
+      98.7
+     ],
+     "what": [
+      "očkovaní proti neočkovaným",
+      "vaccinated vs unvaccinated"
+     ],
+     "author": "Kyncl",
+     "year": 2024,
+     "journal": "Vector Borne Zoonotic Dis",
+     "title": "Effectiveness of Vaccination Against Tick-Borne Encephalitis in the Czech Republic, 2018-2022.",
+     "quote": "VE against TBE was 97.6% (95% confidence interval 95.7-98.7)."
+    }
+   ]
+  },
+  {
+   "i": "kojeni",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "matky, které někdy kojily, proti těm, které nikdy",
+    "mothers who ever breastfed vs never"
+   ],
+   "studies": [
+    {
+     "pmid": "35014854",
+     "est": 0.83,
+     "lo": 0.76,
+     "hi": 0.92,
+     "author": "Tschiderer",
+     "year": 2022,
+     "journal": "J Am Heart Assoc",
+     "title": "Breastfeeding Is Associated With a Reduced Maternal Cardiovascular Risk: Systematic Review and Meta-Analysis Involving Data From 8 Studies and 1 192 700 Parous Women.",
+     "quote": "In a random-effects meta-analysis, the pooled multivariable-adjusted hazard ratios comparing parous women who ever breastfed to those who never breastfed were 0.89 for CVD (95% CI, 0.83-0.95; I2=79.4%), 0.86 for coronary heart disease (95% CI, 0.78-0.95; I2=79.7%), 0.88 for stroke (95% CI, 0.79-0.99; I2=79.6%), and 0.83 for fatal CVD (95% CI, 0.76-0.92; I2=47.7%)."
+    }
+   ]
+  },
+  {
+   "i": "soja",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň sóji proti nejvíc",
+    "least soy vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "29666853",
+     "est": 0.96,
+     "lo": 0.9,
+     "hi": 1.02,
+     "power": -1,
+     "author": "Namazi",
+     "year": 2018,
+     "journal": "Food Funct",
+     "title": "Soy product consumption and the risk of all-cause, cardiovascular and cancer mortality: a systematic review and meta-analysis of cohort studies.",
+     "quote": "A high consumption of soy products was not significantly associated with a lower risk of mortality from all-causes (HR: 0.96, 95% CI: 0.90, 1.02, I2: 38.5%, and Pheterogeneity = 0.14), CVD (HR: 0.95, 95% CI: 0.82, 1.10, I2: 49.9%, and Pheterogeneity = 0.07), and cancer (HR: 0.98, 95% CI: 0.92, 1.05, I2: 0%, and Pheterogeneity = 0.75)."
+    }
+   ]
+  },
+  {
+   "i": "tetovani",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "lidé s tetováním proti lidem bez něj",
+    "people with tattoos vs without"
+   ],
+   "studies": [
+    {
+     "pmid": "42250187",
+     "est": 1.02,
+     "lo": 0.78,
+     "hi": 1.32,
+     "what": [
+      "nádory krve a mízních uzlin",
+      "cancers of the blood and lymph nodes"
+     ],
+     "author": "Tudella",
+     "year": 2026,
+     "journal": "Clin Transl Oncol",
+     "title": "Is tattooing associated with an increased risk of cancer? A systematic review and meta-analysis.",
+     "quote": "For hematological malignancies, pooled analysis showed no significant association (OR 1.02; 95%CI 0.78-1.32; I2 = 64.9%; p = 0.910)."
+    },
+    {
+     "pmid": "42250187",
+     "est": 0.92,
+     "lo": 0.83,
+     "hi": 1.04,
+     "what": [
+      "rakovina kůže",
+      "skin cancer"
+     ],
+     "author": "Tudella",
+     "year": 2026,
+     "journal": "Clin Transl Oncol",
+     "title": "Is tattooing associated with an increased risk of cancer? A systematic review and meta-analysis.",
+     "quote": "Tattoo exposure was not associated with overall skin cancer (OR 0.92; 95%CI 0.83-1.04; I2 = 0%; p = 0.179)."
+    },
+    {
+     "pmid": "41140458",
+     "est": 1.01,
+     "lo": 0.82,
+     "hi": 1.24,
+     "what": [
+      "nehodgkinský lymfom, druhý souhrn",
+      "non-Hodgkin lymphoma, a second review"
+     ],
+     "author": "McConnell",
+     "year": 2025,
+     "journal": "EClinicalMedicine",
+     "title": "Investigating the potential association between tattoos and lymphoma: an exploratory systematic review and meta-analysis.",
+     "quote": "The meta-analysis conducted for non-Hodgkin's lymphoma, with subtypes follicular lymphoma and diffuse large B-cell lymphoma, produced odds ratios of 1.01 (95% CI 0.82-1.24), 1.01 (95% CI 0.77-1.33) and 0.89 (95% CI 0.54-1.46), respectively."
+    }
+   ]
+  },
+  {
+   "i": "mastek",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "rakovina vaječníků, zásyp v intimních místech proti žádnému",
+    "ovarian cancer, genital powder vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "31910280",
+     "est": 1.08,
+     "lo": 0.99,
+     "hi": 1.17,
+     "what": [
+      "čtyři skupiny žen sledované předem",
+      "four groups of women followed from the start"
+     ],
+     "author": "O'Brien",
+     "year": 2020,
+     "journal": "JAMA",
+     "title": "Association of Powder Use in the Genital Area With Risk of Ovarian Cancer.",
+     "quote": "Ovarian cancer incidence was 61 cases/100 000 person-years among ever users and 55 cases/100 000 person-years among never users (estimated risk difference at age 70 years, 0.09% [95% CI, -0.02% to 0.19%]; estimated HR, 1.08 [95% CI, 0.99 to 1.17])."
+    },
+    {
+     "pmid": "28863045",
+     "est": 1.31,
+     "lo": 1.24,
+     "hi": 1.39,
+     "what": [
+      "souhrn studií, které se ptaly většinou až nemocných",
+      "pooled studies that mostly asked women already ill"
+     ],
+     "author": "Penninkilampi",
+     "year": 2018,
+     "journal": "Epidemiology",
+     "title": "Perineal Talc Use and Ovarian Cancer: A Systematic Review and Meta-Analysis.",
+     "quote": "Any perineal talc use was associated with increased risk of ovarian cancer (OR = 1.31; 95% CI = 1.24, 1.39)."
+    }
+   ]
+  },
+  {
+   "i": "plyn",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "vaření na plynu proti elektřině",
+    "cooking with gas vs electricity"
+   ],
+   "studies": [
+    {
+     "pmid": "38310914",
+     "est": 1.26,
+     "lo": 1.03,
+     "hi": 1.53,
+     "what": [
+      "zápal plic",
+      "pneumonia"
+     ],
+     "author": "Puzzolo",
+     "year": 2024,
+     "journal": "Lancet Respir Med",
+     "title": "Estimated health effects from domestic use of gaseous fuels for cooking and heating in high-income, middle-income, and low-income countries: a systematic review and meta-analyses.",
+     "quote": "Compared with electricity, use of gas significantly increased risk of pneumonia (OR 1.26, 1.03-1.53; p=0.025) and chronic obstructive pulmonary disease (OR 1.15, 1.06-1.25; p=0.0011), although smaller non-significant effects were observed for higher-quality studies."
+    },
+    {
+     "pmid": "38310914",
+     "est": 1.15,
+     "lo": 1.06,
+     "hi": 1.25,
+     "what": [
+      "CHOPN",
+      "COPD"
+     ],
+     "author": "Puzzolo",
+     "year": 2024,
+     "journal": "Lancet Respir Med",
+     "title": "Estimated health effects from domestic use of gaseous fuels for cooking and heating in high-income, middle-income, and low-income countries: a systematic review and meta-analyses.",
+     "quote": "Compared with electricity, use of gas significantly increased risk of pneumonia (OR 1.26, 1.03-1.53; p=0.025) and chronic obstructive pulmonary disease (OR 1.15, 1.06-1.25; p=0.0011), although smaller non-significant effects were observed for higher-quality studies."
+    },
+    {
+     "pmid": "38310914",
+     "est": 1.09,
+     "lo": 0.99,
+     "hi": 1.19,
+     "what": [
+      "astma u dětí",
+      "asthma in children"
+     ],
+     "author": "Puzzolo",
+     "year": 2024,
+     "journal": "Lancet Respir Med",
+     "title": "Estimated health effects from domestic use of gaseous fuels for cooking and heating in high-income, middle-income, and low-income countries: a systematic review and meta-analyses.",
+     "quote": "In addition, a small increased risk of asthma in children was not significant (OR 1.09, 0.99-1.19; p=0.071) and no significant associations were found for adult asthma, wheeze, cough, and breathlessness (p>0.05)."
+    }
+   ]
+  },
+  {
+   "i": "olovo",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "olovo v krvi 6,7 mikrogramu na decilitr proti 1,0",
+    "lead in blood 6.7 vs 1.0 micrograms per decilitre"
+   ],
+   "studies": [
+    {
+     "pmid": "29544878",
+     "est": 1.37,
+     "lo": 1.17,
+     "hi": 1.6,
+     "kind": "one",
+     "what": [
+      "úmrtí celkem, USA",
+      "all deaths, USA"
+     ],
+     "author": "Lanphear",
+     "year": 2018,
+     "journal": "Lancet Public Health",
+     "title": "Low-level lead exposure and mortality in US adults: a population-based cohort study.",
+     "quote": "An increase in the concentration of lead in blood from 1.0 μg/dL to 6.7 μg/dL (0.048 μmol/L to 0.324 μmol/L), which represents the tenth to 90th percentiles, was associated with all-cause mortality (hazard ratio 1.37, 95% CI 1.17-1.60), cardiovascular disease mortality (1.70, 1.30-2.22), and ischaemic heart disease mortality (2.08, 1.52-2.85)."
     }
    ]
   }
@@ -16482,6 +17479,342 @@
      "journal": "JAMA Netw Open",
      "title": "Cardiometabolic Effects of Omnivorous vs Vegan Diets in Identical Twins: A Randomized Clinical Trial.",
      "quote": "After 8 weeks, compared with twins randomized to an omnivorous diet, the twins randomized to the vegan diet experienced significant mean (SD) decreases in low-density lipoprotein cholesterol concentration (-13.9 [5.8] mg/dL; 95% CI, -25.3 to -2.4 mg/dL)"
+    }
+   ]
+  },
+  {
+   "i": "solit",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Kdo v pokusech ubral 4,4 gramu soli denně, měl horní tlak o 4,18 mm nižší.",
+    "People who cut 4.4 grams of salt a day in trials had systolic pressure 4.18 mm lower."
+   ],
+   "studies": [
+    {
+     "pmid": "23558162",
+     "author": "He",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Effect of longer term modest salt reduction on blood pressure: Cochrane systematic review and meta-analysis of randomised trials.",
+     "quote": "Meta-analysis showed that the mean change in urinary sodium (reduced salt v usual salt) was -75 mmol/24 h (equivalent to a reduction of 4.4 g/day salt), and with this reduction in salt intake, the mean change in blood pressure was -4.18 mm Hg (95% confidence interval -5.18 to -3.18, I(2)=75%) for systolic blood pressure and -2.06 mm Hg (-2.67 to -1.45, I(2)=68%) for diastolic blood pressure."
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -4.18,
+    "lo": -5.18,
+    "hi": -3.18,
+    "pmid": "23558162"
+   }
+  },
+  {
+   "i": "televize",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Lidé s geny pro delší sezení u televize mají častěji nemocné tepny srdce.",
+    "People with genes for more TV time get heart artery disease more often."
+   ],
+   "studies": [
+    {
+     "pmid": "32317632",
+     "author": "van de Vegte",
+     "year": 2020,
+     "journal": "Nat Commun",
+     "title": "Genome-wide association studies and Mendelian randomization analyses for leisure sedentary behaviours.",
+     "quote": "Two-sample Mendelian randomization (MR) analysis estimates a causal effect between 1.5 hour increase in television watching and CAD (OR 1.44, 95%CI 1.25-1.66, P = 5.63 × 10-07), that is partially independent of education and BMI in multivariable MR analyses."
+    }
+   ]
+  },
+  {
+   "i": "energetaky",
+   "kind": "trial",
+   "way": "bpup",
+   "say": [
+    "Za 60 až 80 minut po vypití byl horní tlak o 4,71 mm vyšší.",
+    "60 to 80 minutes after drinking one, systolic pressure was 4.71 mm higher."
+   ],
+   "studies": [
+    {
+     "pmid": "37695306",
+     "author": "Gualberto",
+     "year": 2024,
+     "journal": "Nutr Rev",
+     "title": "Acute effects of energy drink consumption on cardiovascular parameters in healthy adults: a systematic review and meta-analysis of randomized clinical trials.",
+     "quote": "More pronounced effects were seen on SBP at 60-80 minutes (4.71 mmHg; 95% CI: 2.97-6.45; GRADE: moderate), DBP at 120 minutes (4.51 mmHg; 95% CI: 2.60-6.42; GRADE: low), and CO at 30-40 minutes after consumption (0.43 L; 95% CI: 0.08-0.77; GRADE: very low)."
+    }
+   ]
+  },
+  {
+   "i": "kokos",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Proti kokosovému oleji byl s ostatními rostlinnými oleji LDL cholesterol nižší o 10,47 mg/dl.",
+    "Compared with coconut oil, other vegetable oils gave LDL cholesterol 10.47 mg/dl lower."
+   ],
+   "studies": [
+    {
+     "pmid": "31928080",
+     "author": "Neelakantan",
+     "year": 2020,
+     "journal": "Circulation",
+     "title": "The Effect of Coconut Oil Consumption on Cardiovascular Risk Factors: A Systematic Review and Meta-Analysis of Clinical Trials.",
+     "quote": "Coconut oil consumption significantly increased LDL-cholesterol by 10.47 mg/dL (95% CI: 3.01, 17.94; I2 = 84%, N=16) and HDL-cholesterol by 4.00 mg/dL (95% CI: 2.26, 5.73; I2 = 72%, N=16) as compared with nontropical vegetable oils."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.2708,
+    "lo": -0.4639,
+    "hi": -0.0778,
+    "mg": [
+     -10.47,
+     -17.94,
+     -3.01
+    ],
+    "pmid": "31928080"
+   }
+  },
+  {
+   "i": "melatonin",
+   "kind": "trial",
+   "way": "sleep",
+   "say": [
+    "Kdo ho bral, usnul o 7 minut dřív a spal o 8 minut déle.",
+    "People who took it fell asleep 7 minutes sooner and slept 8 minutes longer."
+   ],
+   "studies": [
+    {
+     "pmid": "23691095",
+     "author": "Ferracioli-Oda",
+     "year": 2013,
+     "journal": "PLoS One",
+     "title": "Meta-analysis: melatonin for the treatment of primary sleep disorders.",
+     "quote": "Melatonin demonstrated significant efficacy in reducing sleep latency (weighted mean difference (WMD) = 7.06 minutes [95% CI 4.37 to 9.75], Z = 5.15, p<0.001) and increasing total sleep time (WMD = 8.25 minutes [95% CI 1.74 to 14.75], Z = 2.48, p = 0.013)."
+    }
+   ]
+  },
+  {
+   "i": "k2",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Dva pokusy na 2 roky, dva výsledky. Vápník v srdeční chlopni K2 nezpomalil, v tepnách nemocného srdce ano.",
+    "Two 2-year trials, two results. K2 did not slow calcium in the heart valve, but it did in the arteries of diseased hearts."
+   ],
+   "studies": [
+    {
+     "pmid": "35465686",
+     "author": "Diederichsen",
+     "year": 2022,
+     "journal": "Circulation",
+     "title": "Vitamin K2 and D in Patients With Aortic Valve Calcification: A Randomized Double-Blinded Clinical Trial.",
+     "quote": "In elderly men with an AVC score >300 AU, 2 years MK-7 plus vitamin D supplementation did not influence AVC progression."
+    },
+    {
+     "pmid": "42268593",
+     "author": "Vossen",
+     "year": 2026,
+     "journal": "JAMA Cardiol",
+     "title": "Two Years of Menaquinone-7 Supplementation and Coronary Artery Calcification: A Randomized Clinical Trial.",
+     "quote": "The findings of this study suggest that supplementation with MK-7 for 2 years may slow calcification in noncalcified plaques of patients with symptomatic CAD."
+    }
+   ]
+  },
+  {
+   "i": "dymka",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Z jednoho posezení s vodní dýmkou vdechneš 74 litrů kouře, z cigarety 0,6.",
+    "One waterpipe session means 74 litres of smoke inhaled, one cigarette 0.6."
+   ],
+   "studies": [
+    {
+     "pmid": "26843673",
+     "author": "Primack",
+     "year": 2016,
+     "journal": "Public Health Rep",
+     "title": "Systematic Review and Meta-Analysis of Inhaled Toxicants from Waterpipe and Cigarette Smoking.",
+     "quote": "Whereas one WTS session was associated with 74.1 liters of smoke inhalation (95% confidence interval [CI] 38.2, 110.0), one cigarette was associated with 0.6 liters of smoke (95% CI 0.5, 0.7)."
+    }
+   ]
+  },
+  {
+   "i": "krb",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Kouř ze dřeva v domě je pravděpodobný karcinogen.",
+    "Wood smoke indoors is a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "20846923",
+     "author": "Hosgood",
+     "year": 2010,
+     "journal": "Environ Health Perspect",
+     "title": "In-home coal and wood use and lung cancer risk: a pooled analysis of the International Lung Cancer Consortium.",
+     "quote": "Recently, the International Agency for Research on Cancer classified indoor emissions from household coal combustion as a human carcinogen (group 1) and from biomass fuel (primarily wood) as a probable human carcinogen (group 2A)."
+    }
+   ]
+  },
+  {
+   "i": "rsv",
+   "kind": "trial",
+   "way": "hosp",
+   "say": [
+    "S RSV skončili v nemocnici 3 z 65 642 očkovaných a 18 z 65 634 neočkovaných.",
+    "RSV put 3 of 65,642 vaccinated and 18 of 65,634 unvaccinated people in hospital."
+   ],
+   "studies": [
+    {
+     "pmid": "40888695",
+     "author": "Lassen",
+     "year": 2026,
+     "journal": "N Engl J Med",
+     "title": "RSV Prefusion F Vaccine for Prevention of Hospitalization in Older Adults.",
+     "quote": "During follow-up, hospitalization for RSV-related respiratory tract disease occurred in 3 of 65,642 participants in the RSVpreF group and in 18 of 65,634 participants in the control group (0.11 events vs. 0.66 events per 1000 participant-years; vaccine effectiveness, 83.3%; 95% confidence interval [CI], 42.9 to 96.9; P = 0.007 for minimum effectiveness of >20%)."
+    }
+   ]
+  },
+  {
+   "i": "rentgen",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Rentgenové záření je prokázaný karcinogen.",
+    "X-ray radiation is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "37047553",
+     "author": "Kosik",
+     "year": 2023,
+     "journal": "Int J Mol Sci",
+     "title": "Preleukemic Fusion Genes Induced via Ionizing Radiation.",
+     "quote": "While ionizing radiation (IR) was classified as a group one carcinogen by the IARC, the IR-induced cancers, including leukemia, are indistinguishable from those that are caused by other factors, so the risk estimation relies on epidemiological data."
+    }
+   ]
+  },
+  {
+   "i": "soja",
+   "kind": "trial",
+   "way": "horm",
+   "say": [
+    "U mužů sója nezměnila testosteron ani estrogen, u žen po přechodu také ne estrogen.",
+    "Soy changed neither testosterone nor oestrogen in men, and not oestrogen in women after menopause."
+   ],
+   "studies": [
+    {
+     "pmid": "33383165",
+     "author": "Reed",
+     "year": 2021,
+     "journal": "Reprod Toxicol",
+     "title": "Neither soy nor isoflavone intake affects male reproductive hormones: An expanded and updated meta-analysis of clinical studies.",
+     "quote": "This updated and expanded meta-analysis indicates that regardless of dose and study duration, neither soy protein nor isoflavone exposure affects TT, FT, E2 or E1 levels in men."
+    },
+    {
+     "pmid": "39433088",
+     "author": "Viscardi",
+     "year": 2025,
+     "journal": "Adv Nutr",
+     "title": "Effect of Soy Isoflavones on Measures of Estrogenicity: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Soy isoflavones had no statistically significant effect on any measure of estrogenicity; ET [mean difference, -0.22 mm (95% confidence interval, -0.45, 0.01 mm), PMD = 0.059], VMI [2.31 (-2.14, 6.75), PMD = 0.310], FSH [-0.02 IU/L (-2.39, 2.35 IU/L), PMD = 0.987], and estradiol [1.61 pmol/L (-1.17, 4.38 pmol/L), PMD = 0.256]."
+    }
+   ]
+  },
+  {
+   "i": "mastek",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Mastek je pravděpodobný karcinogen.",
+    "Talc is a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "41307960",
+     "author": "Korchevskiy",
+     "year": 2025,
+     "journal": "Crit Rev Toxicol",
+     "title": "The IARC re-classification of talc carcinogenicity: a move in the wrong direction?",
+     "quote": "The paper explores a content of the recent International Agency for Research on Cancer (IARC) Monograph (Volume 136) where pure talc was reclassified from the Group 2B (\"Possibly carcinogenic to humans\") to the Group 2 A (\"Probably carcinogenic to humans\")."
+    }
+   ]
+  },
+  {
+   "i": "plyn",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Plynový hořák pouští do kuchyně 10 až 25krát víc rakovinotvorného benzenu než elektrická plotýnka. Indukce žádný.",
+    "A gas burner puts 10 to 25 times more cancer-causing benzene into the kitchen than an electric coil. Induction puts out none."
+   ],
+   "studies": [
+    {
+     "pmid": "37319002",
+     "author": "Kashtan",
+     "year": 2023,
+     "journal": "Environ Sci Technol",
+     "title": "Gas and Propane Combustion from Stoves Emits Benzene and Increases Indoor Air Pollution.",
+     "quote": "Exposure pathways to the carcinogen benzene are well-established from tobacco smoke, oil and gas development, refining, gasoline pumping, and gasoline and diesel combustion."
+    },
+    {
+     "pmid": "37319002",
+     "author": "Kashtan",
+     "year": 2023,
+     "journal": "Environ Sci Technol",
+     "title": "Gas and Propane Combustion from Stoves Emits Benzene and Increases Indoor Air Pollution.",
+     "quote": "Mean benzene emissions from gas and propane burners on high and ovens set to 350 °F ranged from 2.8 to 6.5 μg min-1, 10 to 25 times higher than emissions from electric coil and radiant alternatives; neither induction stoves nor the food being cooked emitted detectable benzene."
+    }
+   ]
+  },
+  {
+   "i": "olovo",
+   "kind": "who",
+   "way": "2A",
+   "say": [
+    "Sloučeniny olova jsou pravděpodobný karcinogen.",
+    "Lead compounds are a probable carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "26677413",
+     "author": "Kim",
+     "year": 2015,
+     "journal": "Ann Occup Environ Med",
+     "title": "Evaluation and management of lead exposure.",
+     "quote": "Having a carcinogenic risk as well, the IARC classifies inorganic lead compounds as probably carcinogenic to humans (Group 2A)."
+    }
+   ]
+  },
+  {
+   "i": "statiny",
+   "kind": "trial",
+   "way": "safe",
+   "say": [
+    "Z 66 dalších potíží z příbalových letáků statiny opravdu způsobují jen čtyři. Přes 90 % bolestí svalů u lidí na statinu nebylo ze statinu.",
+    "Of 66 other problems listed in the leaflets, statins really cause only four. Over 90% of muscle pain in people on statins was not caused by the statin."
+   ],
+   "studies": [
+    {
+     "pmid": "41655587",
+     "author": "Reith",
+     "year": 2026,
+     "journal": "Lancet",
+     "title": "Assessment of adverse effects attributed to statin therapy in product labels: a meta-analysis of double-blind randomised controlled trials.",
+     "quote": "In addition to previously reported effects on muscle outcomes and diabetes, only four of 66 further undesirable outcomes that had been attributed to statins were FDR significant: abnormal liver transaminases"
+    },
+    {
+     "pmid": "36049498",
+     "author": "Reith",
+     "year": 2022,
+     "journal": "Lancet",
+     "title": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials.",
+     "quote": "Most (>90%) of all reports of muscle symptoms by participants allocated statin therapy were not due to the statin."
     }
    ]
   }

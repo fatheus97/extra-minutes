@@ -25,7 +25,7 @@ const W = {
     ttl: { min: '{n}: kolik minut života přidá?', harm: '{n}: ubírá život?', care: '{n}: škodí zdraví?', open: '{n}: co říkají studie?', drop: '{n}: prodlouží život?', good: '{n}: má to smysl?', fear: '{n}: je na místě?' },
     add: '{l} to v Česku přidá asi {m} života denně.', addOne: '{l} asi {m}', weak: 'Možná přidá {l} života denně. Důkaz je ale slabý a rozmezí sahá až k nule.', only: 'Platí to, jen {w}.',
     drop: { unproven: 'Na délku života nic: studie žádný účinek neprokázaly.', tiny: 'Na délce života to skoro nepoznáš: míň než {m} minut denně.', calm: 'Studie na lidech celkově žádnou škodu neprokázaly.' },
-    harm: 'V pokusech umíralo o {p} víc lidí.', care: '{d}. Kolik minut života to stojí, nikdo nespočítal.', swap: 'Místo toho: {s}.', good: 'Minuty života nečekej, ale smysl to má.', goodIll: 'Minuty života nečekej, ale riziko snižuje: {d} o {p}.',
+    harm: 'V pokusech umíralo o {p} víc lidí.', care: '{d}. Kolik minut života to stojí, nikdo nespočítal.', careSum: '{d}. Podle výpočtu to stojí {m} života denně.', swap: 'Místo toho: {s}.', good: 'Minuty života nečekej, ale smysl to má.', goodIll: 'Minuty života nečekej, ale riziko snižuje: {d} o {p}.',
     open: { clash: 'Zatím se neví, studie se hádají.', scarce: 'Zatím se neví, pořádných studií na lidech je málo.', blank: 'Zatím se neví, studie na lidech chybí.' },
     go: 'Spočítat podle sebe', table: 'Kolik minut to přidá', cols: ['Kdo', 'Odkud kam', 'Denně', 'Za život'], tnote: 'Průměrní lidé v Česku. Rozmezí v závorce je nejistota studií.', proof: 'Z čeho to víme',
     ills: 'Vliv na nemoci', related: 'Další: {g}', back: 'Všechno od A do Z', updated: 'Aktualizováno {d}.', risk: 'Riziko o {p} nižší',
@@ -38,7 +38,7 @@ const W = {
     ttl: { min: '{n}: how many minutes of life does it add?', harm: '{n}: does it shorten life?', care: '{n}: is it harmful?', open: '{n}: what do studies say?', drop: '{n}: does it make you live longer?', good: '{n}: is it worth it?', fear: '{n}: is it justified?' },
     add: 'In the United States it gives {l} of life a day.', addOne: '{l} about {m}', weak: 'It may give {l} of life a day. The evidence is weak, though, and the range reaches down to zero.', only: 'This applies only {w}.',
     drop: { unproven: 'Nothing for length of life: studies have shown no effect.', tiny: 'You will hardly notice it in length of life: under {m} minutes a day.', calm: 'Overall, studies in people have shown no harm.' },
-    harm: 'In trials, {p} more people died.', care: '{d}. Nobody has worked out how many minutes of life it costs.', swap: 'Instead: {s}.', good: 'Do not expect extra minutes, but it is worth doing.', goodIll: 'Do not expect extra minutes, but it lowers risk: {d} by {p}.',
+    harm: 'In trials, {p} more people died.', care: '{d}. Nobody has worked out how many minutes of life it costs.', careSum: '{d}. By our calculation it costs {m} of life a day.', swap: 'Instead: {s}.', good: 'Do not expect extra minutes, but it is worth doing.', goodIll: 'Do not expect extra minutes, but it lowers risk: {d} by {p}.',
     open: { clash: 'Nobody knows yet, the studies disagree.', scarce: 'Nobody knows yet, there are few good studies in people.', blank: 'Nobody knows yet, there are no studies in people.' },
     go: 'Work it out for yourself', table: 'How many minutes it adds', cols: ['Who', 'From and to', 'Per day', 'Over a lifetime'], tnote: 'Average people in the United States. The range in brackets is the uncertainty of the studies.', proof: 'How we know',
     ills: 'Effect on diseases', related: 'More: {g}', back: 'Everything from A to Z', updated: 'Updated {d}.', risk: 'Risk {p} lower',
@@ -65,7 +65,7 @@ function place(P, id) {
 const word = r => { if (r.kind === 'min') return signed(r.g.perDay); const { n, u } = verdict(r); return u && r.kind !== 'care' ? `${n} (${u})` : n; };
 const cap = s => s[0].toUpperCase() + s.slice(1);
 // Tady se lidé neptají, jestli to škodí, ale jestli to k něčemu je.
-const HOPE = ['bio', 'lepek', 'oleje'];
+const HOPE = ['bio', 'lepek', 'oleje', 'soja'];
 
 /* ---------- kostra ---------- */
 const flat = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
@@ -150,7 +150,7 @@ export function pages() {
         const { i } = r, one = { p, who, kind: r.kind, r, text: word(r), i };
         if (r.kind === 'min') Object.assign(one, { m: V.time(r.g.perDay), day: signed(r.g.perDay), life: `${span(r.g.years)} <small>(${span(Math.max(0, r.g.yearsLo))} ${t.loc === 'cs-CZ' ? 'až' : 'to'} ${span(r.g.yearsHi)})</small>`, way: i.levels && i.goal !== null ? `${at(i)} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : i.dose[L] });
         // Podrobnosti a bubliny patří k prvnímu člověku, kterého se návyk týká.
-        if (!items[id]) Object.assign(one, { tags: tags(i, r.kind === 'min' ? { g: r.g } : { tiny: r.tiny, ill: r.kind === 'good' && r.ill, shelf: r.shelf }), detail: detail(i, r.g ?? null, r.tiny, r.most, r.kind === 'good' && r.ill) });
+        if (!items[id]) Object.assign(one, { tags: tags(i, r.kind === 'min' ? { g: r.g } : { tiny: r.tiny, ill: r.kind === 'good' && r.ill, shelf: r.shelf }), detail: detail(i, r.g ?? null, r.tiny, r.most, r.kind === 'good' && r.ill), sum: V.calc(i).sick });
         (items[id] ??= []).push(one);
       }
       // Očkování a vyšetření začínají až od padesáti, proto se ke čtyřicátníkům přidá, co platí pro šedesátníky.
@@ -164,11 +164,11 @@ export function pages() {
     /* návyky */
     for (const it of D.items) {
       const a = items[it.id], one = a[0], { i, r, kind } = one, name = nameOf(it)[L], cond = i.when ? iff(i) : '', harm = i.hr?.logHR > 0;
-      const mins = a.filter(x => x.kind === 'min' && !!x.p.smoke === !!one.p.smoke), pair = mins.filter(x => x.p.age === mins[0].p.age).slice(0, 2), weak = kind === 'min' && !(r.g.yearsLo > 0);
+      const mins = a.filter(x => x.kind === 'min' && !!x.p.smoke === !!one.p.smoke), pair = mins.filter(x => x.p.age === mins[0].p.age).slice(0, 2), weak = kind === 'min' && (!(r.g.yearsLo > 0) || i.hr.wild);
       const fear = /^(Strach|Fear) /.test(name), key = fear ? 'fear' : harm ? 'harm' : kind === 'drop' && it.group === 'strach' && !HOPE.includes(it.id) ? 'care' : kind;
       const to = x => fill((x.p.sex === 'm' ? w.man : w.woman)[1], { a: x.p.age });
       const said = kind === 'min' ? (weak ? fill(w.weak, { l: pair.map(x => fill(w.addOne, { l: to(x), m: x.m })).join(` ${w.and} `) }) : cap(fill(w.add, lang === 'cs' ? { l: to(pair[0]), m: pair[0].m + (pair[1] ? ` ${w.and} ${to(pair[1])} ${pair[1].m}` : '') } : { l: list(pair.map(x => fill(w.addOne, { l: to(x), m: x.m }))) })))
-        : harm ? fill(w.harm, { p: pct(i.full.raw).replace('-', '') }) : kind === 'care' ? fill(w.care, { d: cap(t.danger[danger(i)]) }) : kind === 'good' ? (r.ill ? fill(w.goodIll, { d: low(r.ill.d.name[L]), p: pct(r.ill.l) }) : w.good)
+        : harm ? fill(w.harm, { p: pct(i.full.raw).replace('-', '') }) : kind === 'care' ? fill(one.sum?.v > 0 ? w.careSum : w.care, { d: cap(t.danger[danger(i)]), m: one.sum && (one.sum.v < 1 ? t.under1 : V.time(one.sum.v)) }) : kind === 'good' ? (r.ill ? fill(w.goodIll, { d: low(r.ill.d.name[L]), p: pct(r.ill.l) }) : w.good)
         : kind === 'open' ? w.open[r.clash ? 'clash' : verdict(r).n === t.blank ? 'blank' : 'scarce'] : i.calm && !i.hr && !HOPE.includes(it.id) ? w.drop.calm : i.hr?.logHR < 0 ? fill(w.drop.tiny, { m: i.hr.grade > 1 ? LEAST.firm : LEAST.weak }) : w.drop.unproven;
       const answer = [said, cond && fill(w.only, { w: cond }), i.swap && fill(w.swap, { s: i.swap[L] })].filter(Boolean).join(' '), h1 = fill(w.ttl[key], { n: name }), P1 = path(it.id, lang);
       const dis = D.diseases.filter(d => it.dis[d.id]).map(d => { const x = (sick[d.id].m ?? sick[d.id].z).rows.find(x => x.id === it.id) ?? sick[d.id].z?.rows.find(x => x.id === it.id); return x && { d, x }; }).filter(Boolean);
