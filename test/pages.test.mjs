@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { pages, SITE } from '../scripts/pages.mjs';
+import { pages, SITE, GOOGLE } from '../scripts/pages.mjs';
 import * as V from '../site/view.js';
 import { T } from '../site/i18n.js';
 import { WORDS } from '../data/words.mjs';
@@ -65,6 +65,9 @@ test('nepotvrzená podmínka se nikde netvrdí jako fakt', () => {
   }
   // Po „když“ musí věta dávat smysl: příklonky (tě, ti, se, je) nesmí stát až za slovesem.
   for (const [id, [cs]] of Object.entries(WHEN)) assert.ok(!/^(Trápí|V práci|V ložnici) /.test(cs), id);
+});
+test('hlavní stránka nese ověření pro Google', () => {
+  assert.ok(out[''].split('</head>')[0].includes(`<meta name="google-site-verification" content="${GOOGLE}">`));
 });
 test('slova pro hledání patří ke skutečným návykům', () => {
   const ids = new Set(D.items.map(i => i.id));

@@ -40,7 +40,7 @@ Roboti jazykových modelů nespouštějí JavaScript, z appky samotné by viděl
 - stránku pro každý návyk a nemoc v obou řečech (čísla pro vzorové lidi, česky Česko, anglicky USA) a přehled od A do Z,
 - popisky, náhledy pro sdílení, strukturovaná data schema.org, `sitemap.xml`, `llms.txt` a `llms-full.txt`.
 
-Adresy drží `data/slugs.json`: jednou zapsaná se nemění, ani když se návyk přejmenuje. Datum změny v mapě webu se hne, jen když se změnil obsah (`pages.json`, otisk z minulého nasazení). Po nasazení `scripts/ping.mjs` pošle změněné adresy přes IndexNow (Bing, Seznam a další). Google čte `sitemap.xml` z Search Console, soubor nebo značku pro ověření stačí dát do `web/`.
+Adresy drží `data/slugs.json`: jednou zapsaná se nemění, ani když se návyk přejmenuje. Datum změny v mapě webu se hne, jen když se změnil obsah (`pages.json`, otisk z minulého nasazení). Po nasazení `scripts/ping.mjs` pošle změněné adresy přes IndexNow (Bing, Seznam a další). Google čte `sitemap.xml` z Search Console. Ověřovací značka je `GOOGLE` v `scripts/pages.mjs` a musí na hlavní stránce zůstat.
 `robots.txt` patří do kořene domény, kam tenhle projekt nedosáhne. Žádný tam není, takže roboti smějí všude.
 
 ## Aktualizace

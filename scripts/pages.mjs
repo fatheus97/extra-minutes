@@ -9,6 +9,8 @@ import * as V from '../site/view.js';
 
 const root = new URL('../', import.meta.url), read = f => readFileSync(new URL(f, root), 'utf8'), J = f => JSON.parse(read(f));
 export const SITE = process.env.SITE_URL || 'https://fatheus97.github.io/extra-minutes/';
+// Ověření pro Google Search Console. Musí zůstat na hlavní stránce, jinak ověření přestane platit. Je to veřejný kód.
+export const GOOGLE = '5EnTYq1y1DbwVsWD16KJ-A39O7hodkaVQiDoqLjQOjk';
 const LANGS = ['cs', 'en'], HOME = { cs: ['CZ', 'CZE'], en: ['US', 'USA'] };
 const D = J('site/data.json'), slugs = existsSync(new URL('data/slugs.json', root)) ? J('data/slugs.json') : {};
 const { esc, fill, nf, list, low, signed, span, pct, count, studies, tags, detail, iff, verdict, ills, at } = V;
@@ -233,6 +235,7 @@ function home(p, lang, sheet, names) {
   h = h.replace(/<html lang="cs">/, `<html lang="${lang}"${p ? ` data-lang="${lang}"` : ''}>`)
     .replace(/<title>[^<]*<\/title>\n/, '').replace(/<meta name="claude:search"[^>]*>\n/, '').replace(/<meta name="description"[^>]*>\n/, '').replace(/<link rel="stylesheet" href="style.css">\n/, '')
     .replace('</head>', () => `${head({ lang, title: t.title, desc, path: p, alt: { cs: 'cs/', en: 'en/' }, x: '', up })}
+<meta name="google-site-verification" content="${GOOGLE}">
 ${flat({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebSite', '@id': SITE + '#web', url: SITE, name: t.name, alternateName: T[lang === 'cs' ? 'en' : 'cs'].name, inLanguage: LANGS, publisher: org },
     { '@type': 'WebApplication', '@id': url + '#app', url, name: t.name, description: desc, inLanguage: lang, applicationCategory: 'HealthApplication', operatingSystem: 'Web', browserRequirements: 'JavaScript', isAccessibleForFree: true, image: `${SITE}og-${lang}.png`, dateModified: '%DATE%' },
