@@ -23,6 +23,8 @@ function checks(F, items, start) {
     const p = { sex, age: 40, lv: Object.fromEntries(items.filter(i => i.levels).map(i => [i.id, 0])) }, all = items.map(i => M.fit(i, p)).filter(Boolean);
     return M.planGain(mu(sex, 40, gb), 40, M.habitBase(all), all.filter(i => i.group === 'jidlo' && i.hr?.logHR < 0 && !i.ask), all).years;
   };
+  // Čtyři léky na srdeční selhání v 70 letech, průměr muže a ženy: přímo poměr rizik ze studie, léky zabírají do roka.
+  const heart = ['m', 'z'].reduce((a, s) => { const p = { sex: s, age: 70 }; return a + M.gain(mu(s, 70), 70, 0, M.fit({ ...items.find(i => i.id === 'selhlek'), when: undefined }, p)).years / 2; }, 0);
   const five = s => left(s, 50, L(1.9 * 0.26)) - left(s, 50, L(1.9));
   return [
     { id: 'smoke', pub: [10], ours: [one(left('m', 30, who({ smoke: 'never' })) - left('m', 30, who({ smoke: 'current' })))], pmid: '15213107', src: 'Doll 2004, BMJ' },
@@ -30,7 +32,8 @@ function checks(F, items, start) {
     { id: 'move', pub: [4.5], ours: [one(left('m', 40, who({ active: 'lots' })) - left('m', 40, who({ active: 'none' })))], pmid: '23139642', src: 'Moore 2012, PLoS Med' },
     { id: 'five', pub: [12.2, 14], ours: [one(five('m')), one(five('z'))], pmid: '29712712', src: 'Li 2018, Circulation' },
     { id: 'ill', pub: [12], ours: [one(left('m', 60, 0, gb) - left('m', 60, L(F.two), gb))], pmid: '26151266', src: 'Di Angelantonio 2015, JAMA' },
-    { id: 'food', pub: [10.8, 10.4], ours: [one(food('m')), one(food('z'))], pmid: '37985698', src: 'Fadnes 2023, Nat Food' }
+    { id: 'food', pub: [10.8, 10.4], ours: [one(food('m')), one(food('z'))], pmid: '37985698', src: 'Fadnes 2023, Nat Food' },
+    { id: 'heart', pub: [5.3], ours: [one(heart)], pmid: '40892608', src: 'van Essen 2025, J Am Coll Cardiol' }
   ];
 }
 
@@ -39,7 +42,7 @@ export function result(studies, design, bias, wild) {
   // Neprůkazné a korekcí smazané výsledky se počítají jako nula. Žádné „možná trochu“.
   const why = !c.proven ? 'unproven' : c.gone ? 'gone' : null;
   // Síla důkazu: 3 = randomizované pokusy, 2 = sledování lidí a i po korekci je celé rozmezí na jedné straně, 1 = rozmezí sahá k nule.
-  // Kde se studie rozcházejí skoro úplně (wild, I² nad 95 %), je i tak slabý.
+  // Kde se studie rozcházejí skoro úplně (wild = 1, I² nad 95 %) nebo výsledek podle odborného rozboru závisí na způsobu měření (wild = PMID), je i tak slabý.
   const firm = !wild && (c.logHR < 0 ? c.hi < 0 : c.lo > 0);
   return { logHR: why ? 0 : r(c.logHR), lo: r(c.lo), hi: r(c.hi), raw: r(c.raw), rawLo: r(c.rawLo), rawHi: r(c.rawHi), why, grade: design === 'rct' ? 3 : firm ? 2 : 1, k, ...(wild && { wild: 1 }) };
 }

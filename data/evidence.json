@@ -14989,6 +14989,1649 @@
      "quote": "… breastfeeding and childhood leukaemia (pooled risk = 0.90, 95% CI = 0.81-0.99), neuroblastoma (pooled risk = 0.81, 95% CI = 0.71-0.93), maternal ovarian cancer (pooled risk = 0.76, CI = 0.71-0.81), breast cancer (pooled risk = 0.85, 95% CI = 0.82-0.88), and oesophageal cancer (pooled risk = 0.67, 95% CI = 0.54-0.81) for \"ever\" vs \"never\" breastfeeding; and with childhood …"
     }
    ]
+  },
+  {
+   "i": "tempo",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "chůze rychlejší o 0,3 metru za vteřinu, asi o kilometr v hodině",
+    "walking 0.3 metres a second faster, about one kilometre an hour"
+   ],
+   "studies": [
+    {
+     "pmid": "39133765",
+     "est": 0.94,
+     "lo": 0.92,
+     "hi": 0.96,
+     "power": 3,
+     "author": "Liu",
+     "year": 2024,
+     "journal": "J Sports Sci",
+     "title": "Dose-response association between walking speed and all-cause mortality: A systematic review and meta-analysis of cohort studies.",
+     "quote": "There was an inverse linear dose-response relationship between walking speed and all-cause mortality; for every 0.1 m/s increment in walking speed, the risk of mortality decreased by 6% (HR = 0.94; 0.92-0.96)."
+    }
+   ]
+  },
+  {
+   "i": "lehky",
+   "out": "umrti",
+   "design": "cohort",
+   "wild": "34006506",
+   "contrast": [
+    "3 až 5 hodin lehkého pohybu denně proti méně než 3 hodinám",
+    "3 to 5 hours of light movement a day vs under 3 hours"
+   ],
+   "studies": [
+    {
+     "pmid": "31545531",
+     "est": 0.71,
+     "lo": 0.62,
+     "hi": 0.82,
+     "author": "Ku",
+     "year": 2020,
+     "journal": "Scand J Med Sci Sports",
+     "title": "Device-measured light-intensity physical activity and mortality: A meta-analysis.",
+     "quote": "In comparison with the reference group (<3 h/d), the pooled HRs (and 95% CIs) of mortality were 0.71 (0.62-0.82), 0.68 (0.59-0.79), 0.56 (0.44-0.71) for groups 3 to <5 h/d, 5 to <7 h/d, and more than 7 hours a day LPA, respectively."
+    },
+    {
+     "pmid": "29695511",
+     "est": 0.71,
+     "lo": 0.62,
+     "hi": 0.83,
+     "same": 1,
+     "author": "Chastin",
+     "year": 2019,
+     "journal": "Br J Sports Med",
+     "title": "How does light-intensity physical activity associate with adult cardiometabolic health and mortality? Systematic review with meta-analysis of experimental and observational studies.",
+     "quote": "Six out of eight prospective observational studies that were entered in the meta-analysis reported that more time spent in daily light activity reduced risk of all-cause mortality (pooled HR 0.71; 95% CI 0.62 to 0.83)."
+    }
+   ]
+  },
+  {
+   "i": "usek",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "pár krátkých zadýchání denně proti žádnému",
+    "a few short bursts a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "41612409",
+     "est": 0.56,
+     "lo": 0.39,
+     "hi": 0.82,
+     "kind": "one",
+     "what": [
+      "asi 5 krátkých úseků denně, USA",
+      "about 5 short bursts a day, USA"
+     ],
+     "author": "Koemel",
+     "year": 2026,
+     "journal": "Int J Behav Nutr Phys Act",
+     "title": "Vigorous intermittent lifestyle physical activity (VILPA) and mortality risk among US adults: a wearables-based national cohort study.",
+     "quote": "Compared to the referent point (0 bouts per day), there was an L-shaped dose-response association where the median frequency (5.3 bouts per day) was associated with a 44% lower risk of all-cause mortality (HR: 0.56; 95% CI: 0.39, 0.82)."
+    }
+   ]
+  },
+  {
+   "i": "tanec",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "svižný tanec proti žádnému",
+    "lively dancing vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "26944521",
+     "est": 0.54,
+     "lo": 0.34,
+     "hi": 0.87,
+     "author": "Merom",
+     "year": 2016,
+     "journal": "Am J Prev Med",
+     "title": "Dancing Participation and Cardiovascular Disease Mortality: A Pooled Analysis of 11 Population-Based British Cohorts.",
+     "quote": "In Cox regression models, the hazard ratios for cardiovascular disease mortality, adjusted for age, sex, SES, smoking, alcohol, BMI, chronic illness, psychosocial distress, and total physical activity amount, were 0.54 (95% CI=0.34, 0.87) for moderate-intensity dancing and 0.67 (95% CI=0.52, 0.87) for moderate-intensity walking."
+    }
+   ]
+  },
+  {
+   "i": "zahrada",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kdo zahradničí, proti tomu, kdo ne",
+    "people who garden vs people who do not"
+   ],
+   "studies": [
+    {
+     "pmid": "38658226",
+     "est": 0.76,
+     "lo": 0.68,
+     "hi": 0.85,
+     "kind": "one",
+     "author": "Liang",
+     "year": 2024,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Outdoor gardening activity with different frequency and duration may be associated with reduction of total and cause-specific mortality risk for general U.S. adults: Findings from the NHANES.",
+     "quote": "After adjusting for potential covariates, we found that participants exposed to GA were more likely to have a lower risk of total mortality [HR (95% CI): 0.76 (0.68, 0.85), P-value < 0.001], cancer-specific mortality [HR (95% CI): 0.81 (0.67, 0.99), P-value < 0.05], cardiovascular disease mortality [HR (95% CI): 0.65 (0.53, 0.80), P-value < 0.001], and respiratory disease mortality [HR (95% CI): 0.66 (0.45, 0.98), P-value < 0.05], compared to those without GA exposure."
+    },
+    {
+     "pmid": "27486315",
+     "est": 0.82,
+     "lo": 0.71,
+     "hi": 0.94,
+     "kind": "one",
+     "author": "Lêng",
+     "year": 2016,
+     "journal": "Clin Interv Aging",
+     "title": "Daily home gardening improved survival for older people with mobility limitations: an 11-year follow-up study in Taiwan.",
+     "quote": "Daily home gardening was associated with a high survival rate (hazard ratio: 0.82; 95% confidence interval: 0.71-0.94)."
+    },
+    {
+     "pmid": "23867814",
+     "est": 0.84,
+     "lo": 0.78,
+     "hi": 0.91,
+     "kind": "one",
+     "sex": "z",
+     "author": "Johnsen",
+     "year": 2013,
+     "journal": "Epidemiology",
+     "title": "Leisure time physical activity and mortality.",
+     "quote": "We found lower mortality with participation in sports (for women, mortality rate ratio = 0.75, 95% confidence interval = 0.69-0.81; for men, 0.78, 0.73-0.84), cycling (for women, 0.77, 0.71-0.84; for men, 0.90, 0.84-0.96), or gardening (for women, 0.84, 0.78-0.91; for men, 0.73, 0.68-0.79) and in men participating in do-it-yourself activity (0.77, 0.71-0.84)."
+    },
+    {
+     "pmid": "23867814",
+     "est": 0.73,
+     "lo": 0.68,
+     "hi": 0.79,
+     "kind": "one",
+     "sex": "m",
+     "author": "Johnsen",
+     "year": 2013,
+     "journal": "Epidemiology",
+     "title": "Leisure time physical activity and mortality.",
+     "quote": "We found lower mortality with participation in sports (for women, mortality rate ratio = 0.75, 95% confidence interval = 0.69-0.81; for men, 0.78, 0.73-0.84), cycling (for women, 0.77, 0.71-0.84; for men, 0.90, 0.84-0.96), or gardening (for women, 0.84, 0.78-0.91; for men, 0.73, 0.68-0.79) and in men participating in do-it-yourself activity (0.77, 0.71-0.84)."
+    }
+   ]
+  },
+  {
+   "i": "prehnane",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "hodně pohybu proti běžné nebo doporučené dávce",
+    "a lot of exercise vs the usual or recommended amount"
+   ],
+   "studies": [
+    {
+     "pmid": "31406017",
+     "est": 0.86,
+     "lo": 0.78,
+     "hi": 0.94,
+     "what": [
+      "5000 MET minut týdně proti doporučeným 750",
+      "5000 MET minutes a week vs the recommended 750"
+     ],
+     "author": "Blond",
+     "year": 2020,
+     "journal": "Br J Sports Med",
+     "title": "Association of high amounts of physical activity with mortality risk: a systematic review and meta-analysis.",
+     "quote": "Compared with the recommended level of physical activity (750 MET min/week), mortality risk was lower at physical activity levels exceeding the recommendations, at least until 5000 MET min/week for all cause mortality (HR=0.86, 95% CI 0.78 to 0.94) and for CVD mortality (HR=0.73, 95% CI 0.56 to 0.95)."
+    },
+    {
+     "pmid": "23241269",
+     "est": 0.98,
+     "lo": 0.92,
+     "hi": 1.04,
+     "kind": "one",
+     "what": [
+      "olympionici z vytrvalostních sportů proti těm z méně náročných",
+      "Olympians from endurance sports vs less demanding ones"
+     ],
+     "author": "Zwiers",
+     "year": 2012,
+     "journal": "BMJ",
+     "title": "Mortality in former Olympic athletes: retrospective cohort analysis.",
+     "quote": "Hazard ratios for mortality among athletes from disciplines with moderate cardiovascular intensity (1.01, 95% confidence interval 0.96 to 1.07) or high cardiovascular intensity (0.98, 0.92 to 1.04) were similar to those in athletes from disciplines with low cardiovascular intensity."
+    }
+   ]
+  },
+  {
+   "i": "drina",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "muži s těžkou prací: hodně pohybu ve volnu proti žádnému",
+    "men with heavy jobs: a lot of free-time exercise vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "39277081",
+     "est": 0.84,
+     "lo": 0.74,
+     "hi": 0.97,
+     "author": "Cillekens",
+     "year": 2025,
+     "journal": "J Sport Health Sci",
+     "title": "Should workers be physically active after work? Associations of leisure-time physical activity with cardiovascular and all-cause mortality across occupational physical activity levels-An individual participant data meta-analysis.",
+     "quote": "Among males with high levels of occupational physical activity, high compared to sedentary leisure-time physical activity was associated with lower all-cause (HR = 0.84, 95%CI: 0.74-0.97) and cardiovascular mortality (HR = 0.79, 95%CI: 0.60-1.04) risk, while HRs for low and moderate levels of leisure-time physical activity ranged between 0.87 and 0.97 and were not statistically significant."
+    }
+   ]
+  },
+  {
+   "i": "houby",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc hub proti nejmíň",
+    "most mushrooms vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "34548082",
+     "est": 0.94,
+     "lo": 0.91,
+     "hi": 0.98,
+     "author": "Ba",
+     "year": 2021,
+     "journal": "Nutr J",
+     "title": "Prospective study of dietary mushroom intake and risk of mortality: results from continuous National Health and Nutrition Examination Survey (NHANES) 2003-2014 and a meta-analysis.",
+     "quote": "The meta-analysis of prospective cohort studies, including 601,893 individuals, showed that mushroom consumption was associated with a lower risk of all-cause mortality (pooled risk ratio: 0.94; 95% CI: 0.91, 0.98)."
+    }
+   ]
+  },
+  {
+   "i": "kvasene",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "o 250 g nízkotučného kysaného mléka denně víc",
+    "250 g more low-fat fermented milk a day"
+   ],
+   "studies": [
+    {
+     "pmid": "41091221",
+     "est": 0.91,
+     "lo": 0.85,
+     "hi": 0.97,
+     "kind": "one",
+     "author": "Du",
+     "year": 2025,
+     "journal": "Eur J Nutr",
+     "title": "High-fat and low-fat fermented milk and cheese intake, proteomic signatures, and risk of all-cause and cause-specific mortality.",
+     "quote": "Low-fat fermented milk intake was inversely associated with all-cause mortality (HR for an increment of 250 g/day, 0.91; 95% CI, 0.85-0.97, P = 0.006), while high-fat fermented milk (> 2.5% fat) showed null association."
+    }
+   ]
+  },
+  {
+   "i": "kure",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc drůbeže proti nejmíň",
+    "most poultry vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "34542332",
+     "est": 0.96,
+     "lo": 0.93,
+     "hi": 0.98,
+     "author": "Papp",
+     "year": 2023,
+     "journal": "Crit Rev Food Sci Nutr",
+     "title": "Association of poultry consumption with cardiovascular diseases and all-cause mortality: a systematic review and dose response meta-analysis of prospective cohort studies.",
+     "quote": "lowest intake category between poultry and ACM (risk ratio [RR] = 0.96; 95% CI: 0.93, 0.98; I2 = 5%)."
+    },
+    {
+     "pmid": "33672599",
+     "est": 0.94,
+     "lo": 0.9,
+     "hi": 0.97,
+     "author": "Lupoli",
+     "year": 2021,
+     "journal": "Nutrients",
+     "title": "White Meat Consumption, All-Cause Mortality, and Cardiovascular Events: A Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "When comparing the highest versus the lowest consumption of white meat, the pooled OR and pertinent 95% CI were 0.94 (0.90, 0.97, p < 0.001) for all-cause mortality, 0.95 (0.89, 1.01, p = 0.13) for CV mortality, and 0.99 (0.95, 1.02, p = 0.48) for non-fatal CV events."
+    }
+   ]
+  },
+  {
+   "i": "seminka",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "hodně rostlinné omega‑3 proti málu",
+    "a lot of plant omega-3 vs little"
+   ],
+   "studies": [
+    {
+     "pmid": "34645650",
+     "est": 0.9,
+     "lo": 0.83,
+     "hi": 0.97,
+     "author": "Naghshi",
+     "year": 2021,
+     "journal": "BMJ",
+     "title": "Dietary intake and biomarkers of alpha linolenic acid and risk of all cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of cohort studies.",
+     "quote": "High intake of ALA compared with low intake was significantly associated with a lower risk of deaths from all causes (pooled relative risk 0.90, 95% confidence interval 0.83 to 0.97, I2=77.8%, 15 studies), CVD (0.92, 0.86 to 0.99, I2=48.2%, n=16), and coronary heart disease (CHD) (0.89, 0.81 to 0.97, I2=5.6%, n=9), and a slightly higher risk of cancer mortality (1.06, 1.02 to 1.11, I2=3.8%, n=10)."
+    },
+    {
+     "pmid": "34805241",
+     "est": 0.93,
+     "lo": 0.86,
+     "hi": 1.01,
+     "author": "Chen",
+     "year": 2021,
+     "journal": "Front Nutr",
+     "title": "Dietary Intake and Biomarkers of α-Linolenic Acid and Mortality: A Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "Pooled RRs of ALA intake were 0.93 (95% CI: 0.86, 1.01, I 2 = 71.2%) for all-cause mortality, 0.90 (95% CI: 0.83, 0.98, I 2 = 22.1%) for CVD mortality, and 0.94 (95% CI: 0.83, 1.06, I 2 = 73.3%) for other diseases mortality."
+    }
+   ]
+  },
+  {
+   "i": "ryzebila",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň rýže proti nejvíc",
+    "least rice vs most"
+   ],
+   "studies": [
+    {
+     "pmid": "27577106",
+     "est": 0.97,
+     "lo": 0.88,
+     "hi": 1.06,
+     "power": -1,
+     "author": "Saneei",
+     "year": 2017,
+     "journal": "Public Health Nutr",
+     "title": "Rice consumption, incidence of chronic diseases and risk of mortality: meta-analysis of cohort studies.",
+     "quote": "Combining ten effect sizes from five studies showed that high consumption of rice was not significantly associated with mortality (0.97; 0.88, 1.06)."
+    }
+   ]
+  },
+  {
+   "i": "ubrat",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kuřáci, kteří ubrali, proti těm, kdo kouřili stejně",
+    "smokers who cut down vs those who smoked as before"
+   ],
+   "studies": [
+    {
+     "pmid": "22306566",
+     "est": 0.85,
+     "lo": 0.77,
+     "hi": 0.95,
+     "kind": "one",
+     "author": "Gerber",
+     "year": 2012,
+     "journal": "Am J Epidemiol",
+     "title": "Smoking reduction at midlife and lifetime mortality risk in men: a prospective cohort study.",
+     "quote": "In multivariable-adjusted models, the hazard ratios for mortality were 1.14 (95% confidence interval (CI): 0.99, 1.32) among increasers, 0.85 (95% CI: 0.77, 0.95) among reducers, and 0.78 (95% CI: 0.69, 0.89) among quitters, compared with maintainers."
+    },
+    {
+     "pmid": "23825165",
+     "est": 0.91,
+     "lo": 0.75,
+     "hi": 1.1,
+     "kind": "one",
+     "author": "Hart",
+     "year": 2013,
+     "journal": "Am J Epidemiol",
+     "title": "Does smoking reduction in midlife reduce mortality risk? Results of 2 long-term prospective cohort studies of men and women in Scotland.",
+     "quote": "Multivariate adjusted hazard ratios of mortality were 0.91 (95% confidence interval (CI): 0.75, 1.10) in the Collaborative Study and 1.08 (95% CI: 0.97, 1.20) in the Renfrew/Paisley Study."
+    },
+    {
+     "pmid": "23825165",
+     "est": 1.08,
+     "lo": 0.97,
+     "hi": 1.2,
+     "kind": "one",
+     "author": "Hart",
+     "year": 2013,
+     "journal": "Am J Epidemiol",
+     "title": "Does smoking reduction in midlife reduce mortality risk? Results of 2 long-term prospective cohort studies of men and women in Scotland.",
+     "quote": "Multivariate adjusted hazard ratios of mortality were 0.91 (95% confidence interval (CI): 0.75, 1.10) in the Collaborative Study and 1.08 (95% CI: 0.97, 1.20) in the Renfrew/Paisley Study."
+    },
+    {
+     "pmid": "12446255",
+     "est": 1.02,
+     "lo": 0.89,
+     "hi": 1.17,
+     "kind": "one",
+     "author": "Godtfredsen",
+     "year": 2002,
+     "journal": "Am J Epidemiol",
+     "title": "Smoking reduction, smoking cessation, and mortality: a 16-year follow-up of 19,732 men and women from The Copenhagen Centre for Prospective Population Studies.",
+     "quote": "After exclusion of deaths occurring in the first 2 years of follow-up, the authors found the following adjusted hazard ratios for subjects who reduced their smoking: for cardiovascular diseases, hazard ratio (HR) = 1.01 (95% confidence interval (CI): 0.76, 1.35); for respiratory diseases, HR = 1.20 (95% CI: 0.70, 2.07); for tobacco-related cancers, HR = 0.91 (95% CI: 0.63, 1.31); and for all-cause mortality, HR = 1.02 (95% CI: 0.89, 1.17)."
+    }
+   ]
+  },
+  {
+   "i": "ubrat",
+   "out": "plice",
+   "design": "cohort",
+   "contrast": [
+    "kuřáci, kteří ubrali aspoň polovinu, proti těm, kdo kouřili stejně",
+    "smokers who cut down by half or more vs those who smoked as before"
+   ],
+   "studies": [
+    {
+     "pmid": "32803250",
+     "est": 0.72,
+     "lo": 0.52,
+     "hi": 0.91,
+     "author": "Chang",
+     "year": 2021,
+     "journal": "Nicotine Tob Res",
+     "title": "Cigarette Smoking Reduction and Health Risks: A Systematic Review and Meta-analysis.",
+     "quote": "Compared with continuing heavy smokers, we found decreased lung cancer risk for those who reduced CPD by more than 50% (RR = 0.72, 95% CI: 0.52, 0.91), from heavy to moderate (RR = 0.66, 95% CI: 0.46, 0.85), and from heavy to light (RR = 0.60, 95% CI: 0.49, 0.72)."
+    }
+   ]
+  },
+  {
+   "i": "volant",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "řidiči, kteří jsou ospalí nebo mají v ruce mobil, proti ostatním",
+    "drivers who are sleepy or on the phone vs others"
+   ],
+   "studies": [
+    {
+     "pmid": "28958002",
+     "est": 2.51,
+     "lo": 1.87,
+     "hi": 3.39,
+     "what": [
+      "nehoda, ospalost za volantem",
+      "crash, sleepy at the wheel"
+     ],
+     "author": "Bioulac",
+     "year": 2017,
+     "journal": "Sleep",
+     "title": "Risk of Motor Vehicle Accidents Related to Sleepiness at the Wheel: A Systematic Review and Meta-Analysis.",
+     "quote": "Sleepiness at the wheel was associated with an increased risk of motor vehicle accidents (pooled OR 2.51 [95% CI 1.87; 3.39])."
+    },
+    {
+     "pmid": "24382065",
+     "est": 2.49,
+     "lo": 1.38,
+     "hi": 4.54,
+     "kind": "one",
+     "what": [
+      "nehoda nebo skoronehoda, vytáčení čísla",
+      "crash or near-crash, dialling a number"
+     ],
+     "author": "Klauer",
+     "year": 2014,
+     "journal": "N Engl J Med",
+     "title": "Distracted driving and risk of road crashes among novice and experienced drivers.",
+     "quote": "Among experienced drivers, dialing a cell phone was associated with a significantly increased risk of a crash or near-crash (odds ratio, 2.49; 95% CI, 1.38 to 4.54); the risk associated with texting or accessing the Internet was not assessed in this population."
+    },
+    {
+     "pmid": "23159829",
+     "est": 1.7,
+     "lo": 1.22,
+     "hi": 2.36,
+     "kind": "one",
+     "what": [
+      "zavinění nehody, používání mobilu",
+      "being at fault in a crash, using a phone"
+     ],
+     "author": "Asbridge",
+     "year": 2013,
+     "journal": "Int J Epidemiol",
+     "title": "Cell phone use and traffic crash risk: a culpability analysis.",
+     "quote": "A comparison of crashes with vs without cell phones revealed an odds ratio of 1.70 (95% confidence interval 1.22-2.36; P = 0.002)."
+    }
+   ]
+  },
+  {
+   "i": "chrapani",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "kdo chrápe pravidelně, proti tomu, kdo ne",
+    "regular snorers vs non-snorers"
+   ],
+   "studies": [
+    {
+     "pmid": "24854629",
+     "est": 0.98,
+     "lo": 0.78,
+     "hi": 1.23,
+     "what": [
+      "všechna úmrtí",
+      "all deaths"
+     ],
+     "author": "Li",
+     "year": 2014,
+     "journal": "Atherosclerosis",
+     "title": "Self-reported habitual snoring and risk of cardiovascular disease and all-cause mortality.",
+     "quote": "Pooled adjust HR was 0.98 (95% CI 0.78-1.23) for all-cause mortality in a random effect model comparing habitual snoring to non-snorers."
+    }
+   ]
+  },
+  {
+   "i": "anabolika",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "uživatelé anabolik proti ostatním",
+    "steroid users vs others"
+   ],
+   "studies": [
+    {
+     "pmid": "42930597",
+     "est": 2.57,
+     "lo": 1.98,
+     "hi": 3.33,
+     "what": [
+      "všechna úmrtí, tři skupiny lidí",
+      "all deaths, three groups of people"
+     ],
+     "author": "Río-Solá",
+     "year": 2026,
+     "journal": "Med Sci (Basel)",
+     "title": "Anabolic-Androgenic Steroid Use, All-Cause Mortality, and Major Cardiovascular Outcomes: A Systematic Review and Meta-Analysis.",
+     "quote": "Across three cohorts, AAS exposure was associated with higher all-cause mortality (risk ratio 2.57, 95% CI 1.98-3.33; I2 = 0%; 95% prediction interval 0.47-13.87), with consistent sensitivity analyses."
+    }
+   ]
+  },
+  {
+   "i": "pece",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "pečující proti nepečujícím",
+    "carers vs non-carers"
+   ],
+   "studies": [
+    {
+     "pmid": "24091890",
+     "est": 0.823,
+     "lo": 0.699,
+     "hi": 0.969,
+     "kind": "one",
+     "what": [
+      "pečující proti stejným lidem, kteří nepečují, USA",
+      "carers vs matched non-carers, USA"
+     ],
+     "author": "Roth",
+     "year": 2013,
+     "journal": "Am J Epidemiol",
+     "title": "Family caregiving and all-cause mortality: findings from a population-based propensity-matched analysis.",
+     "quote": "A proportional hazards model indicated that caregivers had an 18% reduced rate of death compared with noncaregivers (hazard ratio = 0.823, 95% confidence interval: 0.699, 0.969)."
+    },
+    {
+     "pmid": "10605972",
+     "est": 1.08,
+     "lo": 0.61,
+     "hi": 1.9,
+     "kind": "one",
+     "what": [
+      "pečují o partnera a zvládají to",
+      "care for a partner without strain"
+     ],
+     "author": "Schulz",
+     "year": 1999,
+     "journal": "JAMA",
+     "title": "Caregiving as a risk factor for mortality: the Caregiver Health Effects Study.",
+     "quote": "Participants who were providing care but not experiencing strain (RR, 1.08; 95 % CI, 0.61-1.90) and those with a disabled spouse who were not providing care (RR, 1.37; 95% CI, 0.73-2.58) did not have elevated adjusted mortality rates relative to the noncaregiving controls."
+    },
+    {
+     "pmid": "10605972",
+     "est": 1.63,
+     "lo": 1,
+     "hi": 2.65,
+     "kind": "one",
+     "what": [
+      "pečují o partnera a jsou přetížení",
+      "care for a partner under strain"
+     ],
+     "author": "Schulz",
+     "year": 1999,
+     "journal": "JAMA",
+     "title": "Caregiving as a risk factor for mortality: the Caregiver Health Effects Study.",
+     "quote": "After adjusting for sociodemographic factors, prevalent disease, and subclinical cardiovascular disease, participants who were providing care and experiencing caregiver strain had mortality risks that were 63% higher than noncaregiving controls (relative risk [RR], 1.63; 95% confidence interval [CI], 1.00-2.65)."
+    }
+   ]
+  },
+  {
+   "i": "kultura",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kultura jednou nebo dvakrát za rok proti nikdy",
+    "culture once or twice a year vs never"
+   ],
+   "studies": [
+    {
+     "pmid": "31852659",
+     "est": 0.86,
+     "lo": 0.77,
+     "hi": 0.96,
+     "kind": "one",
+     "author": "Fancourt",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "The art of life and death: 14 year follow-up analyses of associations between arts engagement and mortality in the English Longitudinal Study of Ageing.",
+     "quote": "People who engaged with receptive arts activities on an infrequent basis (once or twice a year) had a 14% lower risk of dying at any point during the follow-up (809/3042 deaths, hazard ratio 0.86, 95% confidence interval 0.77 to 0.96) compared with those who never engaged (837/1762 deaths)."
+    }
+   ]
+  },
+  {
+   "i": "duchod",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "důchod proti další práci",
+    "retirement vs working on"
+   ],
+   "studies": [
+    {
+     "pmid": "32079605",
+     "est": 1.05,
+     "lo": 0.87,
+     "hi": 1.28,
+     "what": [
+      "předčasný důchod proti práci až do důchodového věku",
+      "early retirement vs working until retirement age"
+     ],
+     "author": "Sewdas",
+     "year": 2020,
+     "journal": "J Epidemiol Community Health",
+     "title": "Association between retirement and mortality: working longer, living longer? A systematic review and meta-analysis.",
+     "quote": "There was no association between early retirement and mortality compared with working until retirement (fully adjusted subgroup: HR 1.05, 95% CI 0.87 to 1.28)."
+    },
+    {
+     "pmid": "32079605",
+     "est": 1.12,
+     "lo": 0.98,
+     "hi": 1.28,
+     "what": [
+      "důchod v řádném věku proti práci i potom",
+      "retiring on time vs working beyond it"
+     ],
+     "author": "Sewdas",
+     "year": 2020,
+     "journal": "J Epidemiol Community Health",
+     "title": "Association between retirement and mortality: working longer, living longer? A systematic review and meta-analysis.",
+     "quote": "However, in the subgroup that adjusted for prior health, on-time retirement was not associated with mortality (HR 1.12, 95% CI 0.98 to 1.28)."
+    }
+   ]
+  },
+  {
+   "i": "adhd",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "lidé s ADHD, s léky proti bez nich",
+    "people with ADHD, on medication vs without"
+   ],
+   "studies": [
+    {
+     "pmid": "38470385",
+     "est": 0.79,
+     "lo": 0.7,
+     "hi": 0.88,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, Švédsko",
+      "all deaths, Sweden"
+     ],
+     "author": "Li",
+     "year": 2024,
+     "journal": "JAMA",
+     "title": "ADHD Pharmacotherapy and Mortality in Individuals With ADHD.",
+     "quote": "ADHD medication initiation was associated with significantly lower rate of all-cause mortality (hazard ratio [HR], 0.79; 95% CI, 0.70 to 0.88) and unnatural-cause mortality (2-year mortality risk, 25.9 per 10 000 individuals vs 33.3 per 10 000 individuals; risk …"
+    },
+    {
+     "pmid": "38418443",
+     "est": 0.61,
+     "lo": 0.48,
+     "hi": 0.76,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, Kanada",
+      "all deaths, Canada"
+     ],
+     "author": "Vasiliadis",
+     "year": 2024,
+     "journal": "Transl Psychiatry",
+     "title": "ADHD medications use and risk of mortality and unintentional injuries: a population-based cohort study.",
+     "quote": "Compared to non-medication use, episodes of ADHD medication use, overall, were associated with reduced all-cause mortality (adjusted hazard ratio, aHR 0.61, 95% CI 0.48-0.76) and unintentional injury leading to ED (0.75, 0.74-0.77) or hospitalisation (0.71, 0.68-0.75)."
+    }
+   ]
+  },
+  {
+   "i": "redeni",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "warfarin proti placebu nebo ničemu",
+    "warfarin vs placebo or nothing"
+   ],
+   "studies": [
+    {
+     "pmid": "16034869",
+     "est": 0.69,
+     "lo": 0.5,
+     "hi": 0.94,
+     "author": "Aguilar",
+     "year": 2005,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Oral anticoagulants for preventing stroke in patients with non-valvular atrial fibrillation and no previous history of stroke or transient ischemic attacks.",
+     "quote": "During 1.5 years mean follow up, warfarin was associated with large, highly statistically significant reductions in all strokes (odds ratio (OR) 0.39, 95% confidence interval (CI) 0.26 to 0.59), ischemic stroke (OR 0.34, 95% CI 0.23 to 0.52), all disabling or fatal stroke (OR 0.47, 95% CI 0.28 to 0.80), death (OR 0.69, 95% CI 0.50 to 0.94) and the combined endpoint of all stroke, myocardial infarction or vascular death (OR 0.56, 95% CI 0.42 to 0.76)."
+    }
+   ]
+  },
+  {
+   "i": "redeni",
+   "out": "mrtvice",
+   "design": "rct",
+   "contrast": [
+    "warfarin proti placebu nebo ničemu",
+    "warfarin vs placebo or nothing"
+   ],
+   "studies": [
+    {
+     "pmid": "16034869",
+     "est": 0.39,
+     "lo": 0.26,
+     "hi": 0.59,
+     "author": "Aguilar",
+     "year": 2005,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Oral anticoagulants for preventing stroke in patients with non-valvular atrial fibrillation and no previous history of stroke or transient ischemic attacks.",
+     "quote": "During 1.5 years mean follow up, warfarin was associated with large, highly statistically significant reductions in all strokes (odds ratio (OR) 0.39, 95% confidence interval (CI) 0.26 to 0.59), ischemic stroke (OR 0.34, 95% CI 0.23 to 0.52), all disabling or fatal stroke (OR 0.47, 95% CI 0.28 to 0.80), death (OR 0.69, 95% CI 0.50 to 0.94) and the combined endpoint of all stroke, myocardial infarction or vascular death (OR 0.56, 95% CI 0.42 to 0.76)."
+    }
+   ]
+  },
+  {
+   "i": "selhlek",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "čtyři léky dohromady proti placebu",
+    "all four drugs together vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "40892608",
+     "est": 0.39,
+     "lo": 0.32,
+     "hi": 0.49,
+     "author": "van Essen",
+     "year": 2025,
+     "journal": "J Am Coll Cardiol",
+     "title": "Pharmacologic Treatment of Heart Failure With Reduced Ejection Fraction: An Updated Systematic Review and Network Meta-Analysis.",
+     "quote": "Relative to placebo, quintuple therapy with ARNi, β-blockers, MRAs, SGLT2i, and vericiguat most effectively reduced all-cause mortality (HR: 0.35; 95% CI: 0.27-0.45), followed by quadruple therapy with ARNi, β-blockers, MRAs, and SGLT2i (HR: 0.39; 95% CI: 0.32-0.49)."
+    }
+   ]
+  },
+  {
+   "i": "ledviny",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "gliflozin proti placebu",
+    "a gliflozin vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "42741446",
+     "est": 0.8,
+     "lo": 0.68,
+     "hi": 0.93,
+     "author": "Sharma",
+     "year": 2026,
+     "journal": "Front Pharmacol",
+     "title": "Effectiveness of SGLT2 inhibitors in slowing chronic kidney disease progression and reducing mortality: a meta-analysis.",
+     "quote": "SGLT2 inhibitors also lowered the risk of all-cause mortality (RR = 0.80, 95% CI: 0.68-0.93), cardiovascular mortality (RR = 0.79, 95% CI: 0.65-0.95), and heart failure-related hospitalization (RR = 0.74, 95% CI: 0.67-0.82)."
+    },
+    {
+     "pmid": "35712807",
+     "est": 0.79,
+     "lo": 0.66,
+     "hi": 0.93,
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Diabetes Obes Metab",
+     "title": "Effects of sodium-glucose cotransporter-2 inhibitors and aldosterone antagonists, in addition to renin-angiotensin system antagonists, on major adverse kidney outcomes in patients with type 2 diabetes and chronic kidney disease: A systematic review and network meta-analysis.",
+     "quote": "SGLT2 inhibitors were associated with a reduction in cardiovascular death (OR 0.80, 95% CI 0.65 to 0.98) and all-cause mortality (OR 0.79, 95% CI 0.66 to 0.93) compared with the control groups."
+    }
+   ]
+  },
+  {
+   "i": "zloutenka",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "vyléčení proti těm, u kterých léčba nezabrala",
+    "cured vs people whose treatment failed"
+   ],
+   "studies": [
+    {
+     "pmid": "25987643",
+     "est": 0.5,
+     "lo": 0.37,
+     "hi": 0.67,
+     "author": "Simmons",
+     "year": 2015,
+     "journal": "Clin Infect Dis",
+     "title": "Long-Term Treatment Outcomes of Patients Infected With Hepatitis C Virus: A Systematic Review and Meta-analysis of the Survival Benefit of Achieving a Sustained Virological Response.",
+     "quote": "The adjusted hazard ratio of mortality for patients achieving SVR vs non-SVR was 0.50 (95% CI, .37-.67) in the general population, 0.26 (95% CI, .18-.74) in the cirrhotic group, and 0.21 (.10-.45) in the coinfected group."
+    },
+    {
+     "pmid": "28376711",
+     "est": 0.255,
+     "lo": 0.199,
+     "hi": 0.326,
+     "same": 1,
+     "author": "Bang",
+     "year": 2017,
+     "journal": "BMC Gastroenterol",
+     "title": "Impact of antiviral therapy on hepatocellular carcinoma and mortality in patients with chronic hepatitis C: systematic review and meta-analysis.",
+     "quote": "no SVR, OR 0.255, 95% CI 0.199-0.326), liver-specific mortality (OR 0.126, 95% CI 0.094-0.169)]."
+    }
+   ]
+  },
+  {
+   "i": "betablok",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "betablokátor proti žádnému",
+    "a beta-blocker vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "41211954",
+     "est": 1.04,
+     "lo": 0.89,
+     "hi": 1.21,
+     "author": "Kristensen",
+     "year": 2026,
+     "journal": "N Engl J Med",
+     "title": "Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction.",
+     "quote": "Death from any cause occurred in 335 patients in the beta-blocker group and 326 patients in the no-beta-blocker group (hazard ratio, 1.04; 95% CI, 0.89 to 1.21); myocardial infarction occurred in 360 and 407 patients, respectively (hazard ratio, 0.89; 95% CI, 0.77 to 1.03); and heart failure occurred in 75 and 87 patients (hazard ratio, 0.87; 95% CI, 0.64 to 1.19)."
+    },
+    {
+     "pmid": "41763358",
+     "est": 0.98,
+     "lo": 0.85,
+     "hi": 1.13,
+     "author": "Kawtharany",
+     "year": 2026,
+     "journal": "Can J Cardiol",
+     "title": "Beta-Blockers in Patients with Myocardial Infarction and No Heart Failure: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+     "quote": "Meta-analysis demonstrated that β-blockers were not associated with significant reduction in all-cause mortality (HR 0.98, 95% CI 0.85-1.13), cardiac mortality (HR 1.16, 95% CI 0.89-1.51), unplanned coronary revascularization (HR 1.01, 95% CI 0.87-1.17), or malignant ventricular arrhythmia (RR 0.87, 95% CI 0.51-1.48)."
+    },
+    {
+     "pmid": "42273664",
+     "est": 0.98,
+     "lo": 0.87,
+     "hi": 1.11,
+     "author": "Babu",
+     "year": 2026,
+     "journal": "Arch Med Sci Atheroscler Dis",
+     "title": "Impact of β-blocker therapy after acute myocardial infarction in patients with preserved ejection fraction: a meta-analysis.",
+     "quote": "B-blocker therapy showed no significant effect on all-cause mortality (RR = 0.98, 95% CI: 0.87-1.11) or cardiovascular mortality (RR = 1.06, 95% CI: 0.83-1.36)."
+    }
+   ]
+  },
+  {
+   "i": "cukrpod",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "přísnější cíl cukru proti mírnějšímu",
+    "a stricter vs a looser sugar target"
+   ],
+   "studies": [
+    {
+     "pmid": "21791495",
+     "est": 1.04,
+     "lo": 0.91,
+     "hi": 1.19,
+     "quote": "Intensive treatment did not significantly affect all cause mortality (risk ratio 1.04, 99% confidence interval 0.91 to 1.19) or cardiovascular death (1.11, 0.86 to 1.43).",
+     "author": "Boussageon",
+     "year": 2011,
+     "journal": "BMJ",
+     "title": "Effect of intensive glucose lowering treatment on all cause mortality, cardiovascular death, and microvascular events in type 2 diabetes: meta-analysis of randomised controlled trials."
+    },
+    {
+     "pmid": "19655124",
+     "est": 1.04,
+     "lo": 0.9,
+     "hi": 1.2,
+     "author": "Turnbull",
+     "year": 2009,
+     "journal": "Diabetologia",
+     "title": "Intensive glucose control and macrovascular outcomes in type 2 diabetes.",
+     "quote": "Mortality was not decreased, with non-significant HRs of 1.04 for all-cause mortality (95% CI 0.90-1.20) and 1.10 for cardiovascular death (95% CI 0.84-1.42)."
+    },
+    {
+     "pmid": "27236108",
+     "est": 0.98,
+     "lo": 0.91,
+     "hi": 1.07,
+     "author": "Fang",
+     "year": 2016,
+     "journal": "Int J Cardiol",
+     "title": "Effects of intensive glucose lowering in treatment of type 2 diabetes mellitus on cardiovascular outcomes: A meta-analysis of data from 58,160 patients in 13 randomized controlled trials.",
+     "quote": "Furthermore, intensive glucose lowering therapy has no significant effect on the incidence of total mortality (RR: 0.98; 95%CI: 0.91-1.07; P=0.693), cardiac death (RR: 1.00; 95%CI: 0.87-1.04; P=0.999), stroke (RR: 0.94; 95%CI: 0.84-1.06; P=0.333), and congestive heart failure (RR: 1.19; 95%CI: 0.96-1.48; P=0.108)."
+    },
+    {
+     "pmid": "25944874",
+     "est": 1.03,
+     "lo": 0.93,
+     "hi": 1.13,
+     "author": "Sardar",
+     "year": 2015,
+     "journal": "J Am Heart Assoc",
+     "title": "Effect of Intensive Versus Standard Blood Glucose Control in Patients With Type 2 Diabetes Mellitus in Different Regions of the World: Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+     "quote": "There were no significant differences between intensive and standard therapy groups for all-cause mortality (OR 1.03, 95% CI 0.93 to 1.13) and cardiovascular mortality (OR 1.09, 95% CI 0.90 to 1.32)."
+    },
+    {
+     "pmid": "35614863",
+     "est": 0.96,
+     "lo": 0.9,
+     "hi": 1.03,
+     "author": "Crabtree",
+     "year": 2022,
+     "journal": "Expert Rev Endocrinol Metab",
+     "title": "Intensive glycemic control and macrovascular, microvascular, hypoglycemia complications and mortality in older (age ≥60years) or frail adults with type 2 diabetes: a systematic review and meta-analysis from randomized controlled trial and observation studies.",
+     "quote": "No difference was noted in all-cause mortality with intensive control (pooled hazard ratio 0.96, 95% confidence interval 0.90-1.03), but risk of severe hypoglycemia increased (2.45, 2.22-2.72)."
+    }
+   ]
+  },
+  {
+   "i": "cukrpod",
+   "out": "ichs",
+   "design": "rct",
+   "contrast": [
+    "přísnější cíl cukru proti mírnějšímu, infarkt",
+    "a stricter vs a looser sugar target, heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "19655124",
+     "est": 0.85,
+     "lo": 0.76,
+     "hi": 0.94,
+     "author": "Turnbull",
+     "year": 2009,
+     "journal": "Diabetologia",
+     "title": "Intensive glucose control and macrovascular outcomes in type 2 diabetes.",
+     "quote": "Allocation to more-intensive, compared with less-intensive, glucose control reduced the risk of major cardiovascular events by 9% (HR 0.91, 95% CI 0.84-0.99), primarily because of a 15% reduced risk of myocardial infarction (HR 0.85, 95% CI 0.76-0.94)."
+    }
+   ]
+  },
+  {
+   "i": "revize",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "kontrola seznamu léků proti běžné péči, starší lidé",
+    "medicine review vs usual care, older people"
+   ],
+   "studies": [
+    {
+     "pmid": "39164070",
+     "est": 0.96,
+     "lo": 0.84,
+     "hi": 1.09,
+     "author": "Quek",
+     "year": 2024,
+     "journal": "Br J Clin Pharmacol",
+     "title": "The effect of deprescribing interventions on mortality and health outcomes in older people: An updated systematic review and meta-analysis.",
+     "quote": "Deprescribing polypharmacy did not result in a significant reduction in mortality in both randomized (OR 0.96, 95% confidence interval [CI] 0.84-1.09) and non-randomized studies (OR 0.70, 95% CI 0.36-1.38)."
+    },
+    {
+     "pmid": "32820421",
+     "est": 0.74,
+     "lo": 0.58,
+     "hi": 0.95,
+     "author": "Bloomfield",
+     "year": 2020,
+     "journal": "J Gen Intern Med",
+     "title": "Deprescribing for Community-Dwelling Older Adults: a Systematic Review and Meta-analysis.",
+     "quote": "Comprehensive medication review may have reduced all-cause mortality (OR 0.74, 95% CI: 0.58 to 0.95, I2 = 0, k = 12, low COE) but probably had little to no effect on falls, health-related quality of life, or hospitalizations (low to moderate COE)."
+    },
+    {
+     "pmid": "27077231",
+     "est": 0.82,
+     "lo": 0.61,
+     "hi": 1.11,
+     "author": "Page",
+     "year": 2016,
+     "journal": "Br J Clin Pharmacol",
+     "title": "The feasibility and effect of deprescribing in older adults on mortality and health: a systematic review and meta-analysis.",
+     "quote": "However, this was not statistically significant in the randomized studies (OR 0.82, 95% CI 0.61-1.11)."
+    },
+    {
+     "pmid": "30581126",
+     "est": 0.74,
+     "lo": 0.65,
+     "hi": 0.84,
+     "author": "Kua",
+     "year": 2019,
+     "journal": "J Am Med Dir Assoc",
+     "title": "Health Outcomes of Deprescribing Interventions Among Older Residents in Nursing Homes: A Systematic Review and Meta-analysis.",
+     "quote": "In subgroup analysis, medication review-directed deprescribing interventions reduced all-cause mortality by 26% (OR 0.74, 95% CI 0.65-0.84), as well as the number of fallers by 24% (OR 0.76, 95% CI 0.62-0.93)."
+    }
+   ]
+  },
+  {
+   "i": "opiaty",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "lidé s dlouhou bolestí, opiáty proti jiným lékům",
+    "people with long-term pain, opioids vs other drugs"
+   ],
+   "studies": [
+    {
+     "pmid": "27299617",
+     "est": 1.64,
+     "lo": 1.26,
+     "hi": 2.12,
+     "kind": "one",
+     "what": [
+      "dlouhodobě působící opiáty proti lékům na epilepsii a depresi",
+      "long-acting opioids vs epilepsy drugs and antidepressants"
+     ],
+     "author": "Ray",
+     "year": 2016,
+     "journal": "JAMA",
+     "title": "Prescription of Long-Acting Opioids and Mortality in Patients With Chronic Noncancer Pain.",
+     "quote": "The HR for total mortality was 1.64 (95% CI, 1.26-2.12) with a risk difference of 68.5 excess deaths (95% CI, 28.2-120.7) per 10,000 person-years."
+    },
+    {
+     "pmid": "30860559",
+     "est": 1.71,
+     "lo": 1.41,
+     "hi": 2.07,
+     "kind": "one",
+     "what": [
+      "tramadol proti naproxenu, artróza, první rok",
+      "tramadol vs naproxen, osteoarthritis, first year"
+     ],
+     "author": "Zeng",
+     "year": 2019,
+     "journal": "JAMA",
+     "title": "Association of Tramadol With All-Cause Mortality Among Patients With Osteoarthritis.",
+     "quote": "During the 1-year follow-up, 278 deaths (23.5/1000 person-years) occurred in the tramadol cohort and 164 (13.8/1000 person-years) occurred in the naproxen cohort (rate difference, 9.7 deaths/1000 person-years [95% CI, 6.3-13.2]; hazard ratio [HR], 1.71 [95% CI, 1.41-2.07]), and mortality was higher for tramadol compared with diclofenac (36.2/1000 vs 19.2/1000 person-years; HR, 1.88 [95% CI, 1.51-2.35])."
+    }
+   ]
+  },
+  {
+   "i": "poctive",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "kdo léky bere poctivě, proti tomu, kdo je vynechává",
+    "people who take their medicines properly vs those who skip them"
+   ],
+   "studies": [
+    {
+     "pmid": "16790458",
+     "est": 0.55,
+     "lo": 0.49,
+     "hi": 0.62,
+     "what": [
+      "účinný lék",
+      "a drug that works"
+     ],
+     "author": "Simpson",
+     "year": 2006,
+     "journal": "BMJ",
+     "title": "A meta-analysis of the association between adherence to drug therapy and mortality.",
+     "quote": "Good adherence to placebo was associated with lower mortality (0.56, 0.43 to 0.74), as was good adherence to beneficial drug therapy (0.55, 0.49 to 0.62)."
+    },
+    {
+     "pmid": "16790458",
+     "est": 0.56,
+     "lo": 0.43,
+     "hi": 0.74,
+     "what": [
+      "placebo",
+      "a placebo"
+     ],
+     "author": "Simpson",
+     "year": 2006,
+     "journal": "BMJ",
+     "title": "A meta-analysis of the association between adherence to drug therapy and mortality.",
+     "quote": "Good adherence to placebo was associated with lower mortality (0.56, 0.43 to 0.74), as was good adherence to beneficial drug therapy (0.55, 0.49 to 0.62)."
+    },
+    {
+     "pmid": "16790458",
+     "est": 2.9,
+     "lo": 1.04,
+     "hi": 8.11,
+     "what": [
+      "lék, který se nakonec ukázal jako škodlivý",
+      "a drug that turned out to be harmful"
+     ],
+     "author": "Simpson",
+     "year": 2006,
+     "journal": "BMJ",
+     "title": "A meta-analysis of the association between adherence to drug therapy and mortality.",
+     "quote": "Good adherence to harmful drug therapy was associated with increased mortality (2.90, 1.04 to 8.11)."
+    }
+   ]
+  },
+  {
+   "i": "antichol",
+   "out": "demence",
+   "design": "cohort",
+   "contrast": [
+    "bez anticholinergik proti lidem, kteří je berou",
+    "no anticholinergics vs people who take them"
+   ],
+   "studies": [
+    {
+     "pmid": "32603415",
+     "est": 1.2,
+     "lo": 1.09,
+     "hi": 1.32,
+     "power": -1,
+     "author": "Pieper",
+     "year": 2020,
+     "journal": "Age Ageing",
+     "title": "Anticholinergic drugs and incident dementia, mild cognitive impairment and cognitive decline: a meta-analysis.",
+     "quote": "'Any' anticholinergic use was associated with incident dementia (OR 1.20, 95% confidence interval [CI] 1.09-1.32, I2 = 86%)."
+    },
+    {
+     "pmid": "33098213",
+     "est": 1.46,
+     "lo": 1.17,
+     "hi": 1.81,
+     "power": -1,
+     "author": "Dmochowski",
+     "year": 2021,
+     "journal": "Neurourol Urodyn",
+     "title": "Increased risk of incident dementia following use of anticholinergic agents: A systematic literature review and meta-analysis.",
+     "quote": "The overall rate ratio for incident dementia was 1.46 (95% CI: 1.17-1.81; 95% PI: 0.70-3.04; n = 6)."
+    }
+   ]
+  },
+  {
+   "i": "rtut",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "hodně rtuti v těle proti málu",
+    "a lot of mercury in the body vs little"
+   ],
+   "studies": [
+    {
+     "pmid": "33285155",
+     "est": 1.21,
+     "lo": 0.9,
+     "hi": 1.62,
+     "what": [
+      "všechna úmrtí",
+      "all deaths"
+     ],
+     "author": "Hu",
+     "year": 2021,
+     "journal": "Environ Res",
+     "title": "Mercury exposure, cardiovascular disease, and mortality: A systematic review and dose-response meta-analysis.",
+     "quote": "Hg exposure was associated with an increase in nonfatal IHD (relative risk (RR): 1.21 (0.98, 1.50)), all-cause mortality (RR: 1.21 (0.90, 1.62)), CVD mortality (RR: 1.68 (1.15, 2.45)), and mortality due to other heart diseases (RR: 1.50 (1.07, 2.11))."
+    },
+    {
+     "pmid": "33285155",
+     "est": 1.68,
+     "lo": 1.15,
+     "hi": 2.45,
+     "what": [
+      "úmrtí na srdce a cévy",
+      "deaths from heart and vessels"
+     ],
+     "author": "Hu",
+     "year": 2021,
+     "journal": "Environ Res",
+     "title": "Mercury exposure, cardiovascular disease, and mortality: A systematic review and dose-response meta-analysis.",
+     "quote": "Hg exposure was associated with an increase in nonfatal IHD (relative risk (RR): 1.21 (0.98, 1.50)), all-cause mortality (RR: 1.21 (0.90, 1.62)), CVD mortality (RR: 1.68 (1.15, 2.45)), and mortality due to other heart diseases (RR: 1.50 (1.07, 2.11))."
+    }
+   ]
+  },
+  {
+   "i": "uklid",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "časté používání sprejů proti vzácnému",
+    "frequent use of sprays vs rare"
+   ],
+   "studies": [
+    {
+     "pmid": "17585104",
+     "est": 1.49,
+     "lo": 1.12,
+     "hi": 1.99,
+     "kind": "one",
+     "what": [
+      "příznaky astmatu, spreje aspoň jednou týdně",
+      "asthma symptoms, sprays at least weekly"
+     ],
+     "author": "Zock",
+     "year": 2007,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "The use of household cleaning sprays and adult asthma: an international longitudinal study.",
+     "quote": "The use of cleaning sprays at least weekly (42% of participants) was associated with the incidence of asthma symptoms or medication (relative risk [RR], 1.49; 95% confidence interval [CI], 1.12-1.99) and wheeze (RR, 1.39; 95% CI, 1.06-1.80)."
+    },
+    {
+     "pmid": "17585104",
+     "est": 2.11,
+     "lo": 1.15,
+     "hi": 3.89,
+     "kind": "one",
+     "what": [
+      "astma potvrzené lékařem, spreje aspoň 4 dny v týdnu",
+      "doctor-diagnosed asthma, sprays at least 4 days a week"
+     ],
+     "author": "Zock",
+     "year": 2007,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "The use of household cleaning sprays and adult asthma: an international longitudinal study.",
+     "quote": "The incidence of physician-diagnosed asthma was higher among those using sprays at least 4 days per week (RR, 2.11; 95% CI, 1.15-3.89)."
+    }
+   ]
+  },
+  {
+   "i": "chlor",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "nejvíc zbytků po chlorování ve vodě proti nejmíň",
+    "most chlorination by-products in water vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "39837568",
+     "est": 1.33,
+     "lo": 1.04,
+     "hi": 1.71,
+     "what": [
+      "rakovina močového měchýře",
+      "bladder cancer"
+     ],
+     "author": "Helte",
+     "year": 2025,
+     "journal": "Environ Health Perspect",
+     "title": "Exposure to Drinking Water Trihalomethanes and Risk of Cancer: A Systematic Review of the Epidemiologic Evidence and Dose-Response Meta-Analysis.",
+     "quote": "The summary RR of bladder cancer for the highest exposed compared with the lowest was 1.33 (95% CI: 1.04, 1.71), and in the dose-response analysis, RRs were statistically significant above THM concentrations of 41μg/L."
+    },
+    {
+     "pmid": "39837568",
+     "est": 1.15,
+     "lo": 1.07,
+     "hi": 1.24,
+     "what": [
+      "rakovina střeva",
+      "bowel cancer"
+     ],
+     "author": "Helte",
+     "year": 2025,
+     "journal": "Environ Health Perspect",
+     "title": "Exposure to Drinking Water Trihalomethanes and Risk of Cancer: A Systematic Review of the Epidemiologic Evidence and Dose-Response Meta-Analysis.",
+     "quote": "For colorectal cancer, the summary RR was 1.15 (95% CI: 1.07, 1.24)."
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "lidé v bytech s vlhkem nebo plísní proti ostatním",
+    "people in homes with damp or mould vs others"
+   ],
+   "studies": [
+    {
+     "pmid": "21078183",
+     "est": 1.45,
+     "lo": 1.32,
+     "hi": 1.59,
+     "what": [
+      "zánět průdušek",
+      "bronchitis"
+     ],
+     "author": "Fisk",
+     "year": 2010,
+     "journal": "Environ Health",
+     "title": "Association of residential dampness and mold with respiratory tract infections and bronchitis: a meta-analysis.",
+     "quote": "ORs (95% CIs) from random effects models using studies adjusting for major confounding variables were, for bronchitis, 1.45 (1.32-1.59); for respiratory infections, 1.44 (1.31-1.59); for respiratory infections excluding nonspecific upper respiratory infections, 1.50 (1.32-1.70), and for respiratory infections in children or infants, 1.48 (1.33-1.65)."
+    },
+    {
+     "pmid": "21078183",
+     "est": 1.44,
+     "lo": 1.31,
+     "hi": 1.59,
+     "what": [
+      "infekce dýchacích cest",
+      "airway infections"
+     ],
+     "author": "Fisk",
+     "year": 2010,
+     "journal": "Environ Health",
+     "title": "Association of residential dampness and mold with respiratory tract infections and bronchitis: a meta-analysis.",
+     "quote": "ORs (95% CIs) from random effects models using studies adjusting for major confounding variables were, for bronchitis, 1.45 (1.32-1.59); for respiratory infections, 1.44 (1.31-1.59); for respiratory infections excluding nonspecific upper respiratory infections, 1.50 (1.32-1.70), and for respiratory infections in children or infants, 1.48 (1.33-1.65)."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "out": "cirhoza",
+   "design": "cohort",
+   "contrast": [
+    "bez alkoholu proti 25 gramům denně, smrt na cirhózu",
+    "no alcohol vs 25 grams a day, death from cirrhosis"
+   ],
+   "studies": [
+    {
+     "pmid": "37684424",
+     "est": 2.65,
+     "lo": 2.22,
+     "hi": 3.16,
+     "power": -1,
+     "author": "Llamosas-Falcón",
+     "year": 2024,
+     "journal": "Hepatol Int",
+     "title": "How does alcohol use impact morbidity and mortality of liver cirrhosis? A systematic review and dose-response meta-analysis.",
+     "quote": "For mortality, for 25 g/day, a RR of 2.65 (95% CI 2.22-3.16); for 50 g/day, a RR of 6.83 (95% CI 5.84-7.97); for 100 g/day, a RR of 16.38 (95% CI 13.81-19.42) were identified."
+    }
+   ]
+  },
+  {
+   "i": "lehky",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc lehkého pohybu proti nejmíň",
+    "most light movement vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "37789935",
+     "est": 0.62,
+     "lo": 0.41,
+     "hi": 0.93,
+     "author": "Liew",
+     "year": 2023,
+     "journal": "AJPM Focus",
+     "title": "Device-Measured Physical Activity and Sedentary Behavior in Relation to Cardiovascular Diseases and All-Cause Mortality: Systematic Review and Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "Comparing the highest with the lowest exposure categories, the pooled hazard ratios (95% CIs) for cardiovascular disease mortality were 0.29 (CI=0.18, 0.47) for total physical activity, 0.37 (CI=0.25, 0.55) for moderate-to-vigorous physical activity, 0.62 (0.41-0.93) for light physical activity, and 1.89 (CI=1.09, 3.29) for sedentary behavior."
+    }
+   ]
+  },
+  {
+   "i": "lehky",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "o hodinu lehkého pohybu denně víc",
+    "an hour more light movement a day"
+   ],
+   "studies": [
+    {
+     "pmid": "32303534",
+     "est": 0.86,
+     "lo": 0.79,
+     "hi": 0.95,
+     "power": 2,
+     "author": "Qiu",
+     "year": 2020,
+     "journal": "Cancer Epidemiol Biomarkers Prev",
+     "title": "Objectively-Measured Light-Intensity Physical Activity and Risk of Cancer Mortality: A Meta-analysis of Prospective Cohort Studies.",
+     "quote": "The summary HR for cancer mortality per 30 min/day of LPA was 0.86 (95% CI, 0.79-0.95; I 2 < 1%), and the association between LPA and risk reduction in cancer mortality was linearly shaped (P nonlinearity = 0.72)."
+    }
+   ]
+  },
+  {
+   "i": "zahrada",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo zahradničí, proti tomu, kdo ne",
+    "people who garden vs people who do not"
+   ],
+   "studies": [
+    {
+     "pmid": "38658226",
+     "est": 0.65,
+     "lo": 0.53,
+     "hi": 0.8,
+     "kind": "one",
+     "author": "Liang",
+     "year": 2024,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Outdoor gardening activity with different frequency and duration may be associated with reduction of total and cause-specific mortality risk for general U.S. adults: Findings from the NHANES.",
+     "quote": "After adjusting for potential covariates, we found that participants exposed to GA were more likely to have a lower risk of total mortality [HR (95% CI): 0.76 (0.68, 0.85), P-value < 0.001], cancer-specific mortality [HR (95% CI): 0.81 (0.67, 0.99), P-value < 0.05], cardiovascular disease mortality [HR (95% CI): 0.65 (0.53, 0.80), P-value < 0.001], and respiratory disease mortality [HR (95% CI): 0.66 (0.45, 0.98), P-value < 0.05], compared to those without GA exposure."
+    }
+   ]
+  },
+  {
+   "i": "zahrada",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "kdo zahradničí, proti tomu, kdo ne",
+    "people who garden vs people who do not"
+   ],
+   "studies": [
+    {
+     "pmid": "38658226",
+     "est": 0.81,
+     "lo": 0.67,
+     "hi": 0.99,
+     "kind": "one",
+     "author": "Liang",
+     "year": 2024,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Outdoor gardening activity with different frequency and duration may be associated with reduction of total and cause-specific mortality risk for general U.S. adults: Findings from the NHANES.",
+     "quote": "After adjusting for potential covariates, we found that participants exposed to GA were more likely to have a lower risk of total mortality [HR (95% CI): 0.76 (0.68, 0.85), P-value < 0.001], cancer-specific mortality [HR (95% CI): 0.81 (0.67, 0.99), P-value < 0.05], cardiovascular disease mortality [HR (95% CI): 0.65 (0.53, 0.80), P-value < 0.001], and respiratory disease mortality [HR (95% CI): 0.66 (0.45, 0.98), P-value < 0.05], compared to those without GA exposure."
+    }
+   ]
+  },
+  {
+   "i": "tempo",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "svižná chůze proti pomalé",
+    "a brisk pace vs a slow one"
+   ],
+   "studies": [
+    {
+     "pmid": "30303933",
+     "est": 0.62,
+     "lo": 0.5,
+     "hi": 0.76,
+     "kind": "one",
+     "sex": "m",
+     "author": "Celis-Morales",
+     "year": 2019,
+     "journal": "Med Sci Sports Exerc",
+     "title": "Walking Pace Is Associated with Lower Risk of All-Cause and Cause-Specific Mortality.",
+     "quote": "In a fully adjusted model, compared to slow pace walkers, men and women, respectively, with a brisk pace having lower risk of mortality from all-causes (hazard ratio [HR], 0.79; 95% confidence interval [CI], 0.69-0.90 and HR, 0.73; 95% CI, 0.62-0.85), CVD (HR, 0.62; 95% CI, 0.50-0.76 and HR, 0.80; 95% CI, 0.73-0.88), respiratory disease (HR, 0.58; 95% CI, 0.43-0.78 and HR, 0.66; 95% CI, 0.57-0.77), chronic obstructive pulmonary disease (HR, 0.26; 95% CI, 0.12-0.56 and HR, 0.28; 95% CI, 0.16-0.49)."
+    },
+    {
+     "pmid": "30303933",
+     "est": 0.8,
+     "lo": 0.73,
+     "hi": 0.88,
+     "kind": "one",
+     "sex": "z",
+     "author": "Celis-Morales",
+     "year": 2019,
+     "journal": "Med Sci Sports Exerc",
+     "title": "Walking Pace Is Associated with Lower Risk of All-Cause and Cause-Specific Mortality.",
+     "quote": "In a fully adjusted model, compared to slow pace walkers, men and women, respectively, with a brisk pace having lower risk of mortality from all-causes (hazard ratio [HR], 0.79; 95% confidence interval [CI], 0.69-0.90 and HR, 0.73; 95% CI, 0.62-0.85), CVD (HR, 0.62; 95% CI, 0.50-0.76 and HR, 0.80; 95% CI, 0.73-0.88), respiratory disease (HR, 0.58; 95% CI, 0.43-0.78 and HR, 0.66; 95% CI, 0.57-0.77), chronic obstructive pulmonary disease (HR, 0.26; 95% CI, 0.12-0.56 and HR, 0.28; 95% CI, 0.16-0.49)."
+    }
+   ]
+  },
+  {
+   "i": "drina",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "muži s těžkou prací: hodně pohybu ve volnu proti žádnému",
+    "men with heavy jobs: a lot of free-time exercise vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "39277081",
+     "est": 0.79,
+     "lo": 0.6,
+     "hi": 1.04,
+     "author": "Cillekens",
+     "year": 2025,
+     "journal": "J Sport Health Sci",
+     "title": "Should workers be physically active after work? Associations of leisure-time physical activity with cardiovascular and all-cause mortality across occupational physical activity levels-An individual participant data meta-analysis.",
+     "quote": "Among males with high levels of occupational physical activity, high compared to sedentary leisure-time physical activity was associated with lower all-cause (HR = 0.84, 95%CI: 0.74-0.97) and cardiovascular mortality (HR = 0.79, 95%CI: 0.60-1.04) risk, while HRs for low and moderate levels of leisure-time physical activity ranged between 0.87 and 0.97 and were not statistically significant."
+    }
+   ]
+  },
+  {
+   "i": "kure",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc bílého masa proti nejmíň",
+    "most white meat vs least"
+   ],
+   "studies": [
+    {
+     "pmid": "33672599",
+     "est": 0.95,
+     "lo": 0.89,
+     "hi": 1.01,
+     "author": "Lupoli",
+     "year": 2021,
+     "journal": "Nutrients",
+     "title": "White Meat Consumption, All-Cause Mortality, and Cardiovascular Events: A Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "When comparing the highest versus the lowest consumption of white meat, the pooled OR and pertinent 95% CI were 0.94 (0.90, 0.97, p < 0.001) for all-cause mortality, 0.95 (0.89, 1.01, p = 0.13) for CV mortality, and 0.99 (0.95, 1.02, p = 0.48) for non-fatal CV events."
+    }
+   ]
+  },
+  {
+   "i": "seminka",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "hodně rostlinné omega‑3 proti málu",
+    "a lot of plant omega-3 vs little"
+   ],
+   "studies": [
+    {
+     "pmid": "34645650",
+     "est": 0.92,
+     "lo": 0.86,
+     "hi": 0.99,
+     "author": "Naghshi",
+     "year": 2021,
+     "journal": "BMJ",
+     "title": "Dietary intake and biomarkers of alpha linolenic acid and risk of all cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of cohort studies.",
+     "quote": "High intake of ALA compared with low intake was significantly associated with a lower risk of deaths from all causes (pooled relative risk 0.90, 95% confidence interval 0.83 to 0.97, I2=77.8%, 15 studies), CVD (0.92, 0.86 to 0.99, I2=48.2%, n=16), and coronary heart disease (CHD) (0.89, 0.81 to 0.97, I2=5.6%, n=9), and a slightly higher risk of cancer mortality (1.06, 1.02 to 1.11, I2=3.8%, n=10)."
+    }
+   ]
+  },
+  {
+   "i": "seminka",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "hodně rostlinné omega‑3 proti málu",
+    "a lot of plant omega-3 vs little"
+   ],
+   "studies": [
+    {
+     "pmid": "34645650",
+     "est": 1.06,
+     "lo": 1.02,
+     "hi": 1.11,
+     "author": "Naghshi",
+     "year": 2021,
+     "journal": "BMJ",
+     "title": "Dietary intake and biomarkers of alpha linolenic acid and risk of all cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of cohort studies.",
+     "quote": "High intake of ALA compared with low intake was significantly associated with a lower risk of deaths from all causes (pooled relative risk 0.90, 95% confidence interval 0.83 to 0.97, I2=77.8%, 15 studies), CVD (0.92, 0.86 to 0.99, I2=48.2%, n=16), and coronary heart disease (CHD) (0.89, 0.81 to 0.97, I2=5.6%, n=9), and a slightly higher risk of cancer mortality (1.06, 1.02 to 1.11, I2=3.8%, n=10)."
+    }
+   ]
+  },
+  {
+   "i": "ledviny",
+   "out": "kv",
+   "design": "rct",
+   "contrast": [
+    "gliflozin proti placebu",
+    "a gliflozin vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "42741446",
+     "est": 0.79,
+     "lo": 0.65,
+     "hi": 0.95,
+     "author": "Sharma",
+     "year": 2026,
+     "journal": "Front Pharmacol",
+     "title": "Effectiveness of SGLT2 inhibitors in slowing chronic kidney disease progression and reducing mortality: a meta-analysis.",
+     "quote": "SGLT2 inhibitors also lowered the risk of all-cause mortality (RR = 0.80, 95% CI: 0.68-0.93), cardiovascular mortality (RR = 0.79, 95% CI: 0.65-0.95), and heart failure-related hospitalization (RR = 0.74, 95% CI: 0.67-0.82)."
+    },
+    {
+     "pmid": "35712807",
+     "est": 0.8,
+     "lo": 0.65,
+     "hi": 0.98,
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Diabetes Obes Metab",
+     "title": "Effects of sodium-glucose cotransporter-2 inhibitors and aldosterone antagonists, in addition to renin-angiotensin system antagonists, on major adverse kidney outcomes in patients with type 2 diabetes and chronic kidney disease: A systematic review and network meta-analysis.",
+     "quote": "SGLT2 inhibitors were associated with a reduction in cardiovascular death (OR 0.80, 95% CI 0.65 to 0.98) and all-cause mortality (OR 0.79, 95% CI 0.66 to 0.93) compared with the control groups."
+    }
+   ]
   }
  ],
  "lab": [
@@ -18070,6 +19713,318 @@
      "journal": "Lancet",
      "title": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials.",
      "quote": "Most (>90%) of all reports of muscle symptoms by participants allocated statin therapy were not due to the statin."
+    }
+   ]
+  },
+  {
+   "i": "tempo",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Kdo má geny pro rychlejší chůzi, má nemocné tepny srdce mnohem vzácněji.",
+    "People with genes for faster walking get heart artery disease far less often."
+   ],
+   "studies": [
+    {
+     "pmid": "38693307",
+     "author": "Timmins",
+     "year": 2024,
+     "journal": "Sci Rep",
+     "title": "Mendelian randomisation and mediation analysis of self-reported walking pace and coronary artery disease.",
+     "quote": "Using one-sample Mendelian randomisation, we estimated that a 1 mph (i.e., 1.6 kph) increase in self-reported habitual walking pace corresponds to a 63% (hazard ratio (HR) = 0.37, 95% confidence interval (CI), 0.25-0.55, P = 2.0 × 10-6) reduction in coronary artery disease risk."
+    }
+   ]
+  },
+  {
+   "i": "tanec",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Lidem s vysokým tlakem srazil tanec v pokusech horní tlak asi o 11 mm.",
+    "In trials dancing lowered systolic pressure by about 11 mm in people with high blood pressure."
+   ],
+   "studies": [
+    {
+     "pmid": "32734755",
+     "author": "Peng",
+     "year": 2021,
+     "journal": "J Sports Med Phys Fitness",
+     "title": "Effects of regular dance therapy intervention on blood pressure in hypertension individuals: a systematic review and meta-analysis.",
+     "quote": "Dance therapy could significantly reduce the systolic/diastolic pressure of hypertension individuals (SBP:WMD -11.07mmHg; 95%CI, -14.3 to -8.12mmHg, P<0.00001;DBP:WMD-4.16mmHg;95% CI, -6.44to-1.88mmHg, P=0.0004) when compared with the control group."
+    }
+   ]
+  },
+  {
+   "i": "seminka",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Lněná semínka srazila v 15 pokusech horní tlak o 2,85 mm.",
+    "Flaxseed lowered systolic pressure by 2.85 mm in 15 trials."
+   ],
+   "studies": [
+    {
+     "pmid": "26071633",
+     "author": "Ursoniu",
+     "year": 2016,
+     "journal": "Clin Nutr",
+     "title": "Effects of flaxseed supplements on blood pressure: A systematic review and meta-analysis of controlled clinical trial.",
+     "quote": "15 trials (comprising 19 treatment arms) with 1302 participants were included in this meta-analysis. Random-effects meta-analysis suggested significant reductions in both systolic BP (SBP) (WMD: -2.85 mmHg, 95%CI: -5.37 to -0.33, p = 0.027) and diastolic BP (DBP) (WMD: -2.39 mmHg, 95%CI: -3.78 to -0.99, p = 0.001) following supplementation with flaxseed products."
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -2.85,
+    "lo": -5.37,
+    "hi": -0.33,
+    "pmid": "26071633"
+   }
+  },
+  {
+   "i": "ocet",
+   "kind": "trial",
+   "way": "sugar",
+   "say": [
+    "S octem stoupl v pokusech cukr po jídle míň.",
+    "In trials sugar after a meal rose less with vinegar."
+   ],
+   "studies": [
+    {
+     "pmid": "28292654",
+     "author": "Shishehbor",
+     "year": 2017,
+     "journal": "Diabetes Res Clin Pract",
+     "title": "Vinegar consumption can attenuate postprandial glucose and insulin responses; a systematic review and meta-analysis of clinical trials.",
+     "quote": "The pooled analysis of studies revealed a significant mean glucose and insulin area under the curve (AUC) reduction in participants who consumed vinegar compared with the control group (standard mean difference=-0.60, 95%CI -1.08 to -0.11, p=0.01 and -1.30, 95%CI -1.98 to -0.62, p<0.001, respectively)."
+    }
+   ]
+  },
+  {
+   "i": "cesnek",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "LDL cholesterol klesl v pokusech asi o 6 mg/dl, horní tlak asi o 5 mm.",
+    "In trials LDL cholesterol fell by about 6 mg/dl and systolic pressure by about 5 mm."
+   ],
+   "studies": [
+    {
+     "pmid": "40580481",
+     "author": "Behrouz",
+     "year": 2026,
+     "journal": "Nutr Rev",
+     "title": "Effects of Garlic Supplementation on Cardiovascular Risk Factors in Adults: A Comprehensive Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Consumption of garlic resulted in a significant improvement in serum levels of triglycerides (weighted mean difference [WMD]: -5.82, 95% CI: -8.16 to -3.49 mg/dL), total cholesterol (WMD: -10.21, 95% CI: -13.69 to -6.74 mg/dL), low-density lipoprotein cholesterol [WMD: -5.90, 95% CI: -10.51 to -1.29 mg/dL]"
+    },
+    {
+     "pmid": "26764326",
+     "author": "Ried",
+     "year": 2016,
+     "journal": "J Nutr",
+     "title": "Garlic Lowers Blood Pressure in Hypertensive Individuals, Regulates Serum Cholesterol, and Stimulates Immunity: An Updated Meta-analysis and Review.",
+     "quote": "Our updated meta-analysis on the effect of garlic on blood pressure, which included 20 trials with 970 participants, showed a mean ± SE decrease in systolic blood pressure (SBP) of 5.1 ± 2.2 mm Hg (P < 0.001) and a mean ± SE decrease in diastolic blood pressure (DBP) of 2.5 ± 1.6 mm Hg (P < 0.002) compared with placebo."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.1526,
+    "lo": -0.2718,
+    "hi": -0.0334,
+    "mg": [
+     -5.9,
+     -10.51,
+     -1.29
+    ],
+    "pmid": "40580481"
+   }
+  },
+  {
+   "i": "zinek",
+   "kind": "trial",
+   "way": "cold",
+   "say": [
+    "Když se bral až při rýmě, skončila asi o dva dny dřív. Jistota je nízká. Prevence nefungovala.",
+    "Taken once a cold had started, it ended about two days sooner. Certainty is low. Prevention did not work."
+   ],
+   "studies": [
+    {
+     "pmid": "38719213",
+     "author": "Nault",
+     "year": 2024,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Zinc for prevention and treatment of the common cold.",
+     "quote": "When zinc is used for cold treatment, there may be a reduction in the mean duration of the cold in days (MD -2.37, 95% CI -4.21 to -0.53; I² = 97%; 8 studies, 972 participants; low-certainty evidence)"
+    },
+    {
+     "pmid": "38719213",
+     "author": "Nault",
+     "year": 2024,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Zinc for prevention and treatment of the common cold.",
+     "quote": "There may be little or no reduction in the risk of developing a cold with zinc compared to placebo (risk ratio (RR) 0.93, 95% CI 0.85 to 1.01; I2 = 20%; 9 studies, 1449 participants; low-certainty evidence)"
+    }
+   ]
+  },
+  {
+   "i": "ashwa",
+   "kind": "trial",
+   "way": "stress",
+   "say": [
+    "Lidé, kteří ji brali, hlásili v krátkých pokusech méně stresu než ti s placebem.",
+    "People who took it reported less stress in short trials than those on placebo."
+   ],
+   "studies": [
+    {
+     "pmid": "39348746",
+     "author": "Arumugam",
+     "year": 2024,
+     "journal": "Explore (NY)",
+     "title": "Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis.",
+     "quote": "The findings of the meta-analysis showed a significant effect of Ashwagandha formulations on the Perceived Stress Scale (PSS) (MD = -4.72, 95 % CI = [-8.45 to -0.99]), Hamilton Anxiety Scale (HAS) (MD = -2.19, 95 % CI = [-3.83 to -0.55]), and serum cortisol levels (MD = -2.58, 95 % CI = [-4.99 to -0.16]) compared to the placebo group."
+    }
+   ]
+  },
+  {
+   "i": "cryze",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "LDL cholesterol klesl o 1,02 mmol/l, stejně jako po statinu.",
+    "LDL cholesterol fell by 1.02 mmol/l, the same as with a statin."
+   ],
+   "studies": [
+    {
+     "pmid": "25897793",
+     "author": "Gerards",
+     "year": 2015,
+     "journal": "Atherosclerosis",
+     "title": "Traditional Chinese lipid-lowering agent red yeast rice results in significant LDL reduction but safety is uncertain - a systematic review and meta-analysis.",
+     "quote": "RYR lowered LDL cholesterol with 1.02 mmol/L [-1.20; -0.83] compared to placebo."
+    },
+    {
+     "pmid": "25897793",
+     "author": "Gerards",
+     "year": 2015,
+     "journal": "Atherosclerosis",
+     "title": "Traditional Chinese lipid-lowering agent red yeast rice results in significant LDL reduction but safety is uncertain - a systematic review and meta-analysis.",
+     "quote": "Effect of RYR on LDL was not different from statin therapy (0.03 mmol/L [-0.36; 0.41])."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -1.02,
+    "lo": -1.2,
+    "hi": -0.83,
+    "pmid": "25897793"
+   }
+  },
+  {
+   "i": "iqos",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "V 10 pokusech měli lidé po přechodu na zahřívaný tabák v těle méně karcinogenu NNAL než ti, kdo dál kouřili cigarety.",
+    "In 10 trials people who switched to heated tobacco had less of the carcinogen NNAL in their bodies than those who kept smoking."
+   ],
+   "studies": [
+    {
+     "pmid": "34988969",
+     "author": "Tattan-Birch",
+     "year": 2022,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Heated tobacco products for smoking cessation and reducing smoking prevalence.",
+     "quote": "There was moderate-certainty evidence for lower NNAL and COHb at follow-up in heated tobacco than cigarette smoking groups, limited by risk of bias (NNAL: LMD -0.81, 95% CI -1.07 to -0.55; I2 = 92%; 10 studies, 1959 participants"
+    }
+   ]
+  },
+  {
+   "i": "sacky",
+   "kind": "trial",
+   "way": "pulse",
+   "say": [
+    "Po sáčku s 30 mg nikotinu stoupl tep o 25 úderů za minutu, po cigaretě o 27.",
+    "After a pouch with 30 mg of nicotine the heart rate rose by 25 beats a minute, after a cigarette by 27."
+   ],
+   "studies": [
+    {
+     "pmid": "38841367",
+     "author": "Mallock-Ohnesorg",
+     "year": 2024,
+     "journal": "Front Pharmacol",
+     "title": "Small pouches, but high nicotine doses-nicotine delivery and acute effects after use of tobacco-free nicotine pouches.",
+     "quote": "During consumption of the cigarette and the pouches with 20 and 30 mg, heart rate increased about 27, 12, and 25 bpm, respectively."
+    }
+   ]
+  },
+  {
+   "i": "sacky",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "Kuřáci, kteří na 7 dní přešli na sáčky, měli v těle o 42 až 96 % méně škodlivin než ti, kdo kouřili dál.",
+    "Smokers who switched to pouches for 7 days had 42 to 96% fewer toxins in their bodies than those who kept smoking."
+   ],
+   "studies": [
+    {
+     "pmid": "37322571",
+     "author": "Rensch",
+     "year": 2023,
+     "journal": "J Clin Pharmacol",
+     "title": "A Randomized, Controlled Study to Assess Changes in Biomarkers of Exposures Among Adults Who Smoke That Switch to Oral Nicotine Pouch Products Relative to Continuing Smoking or Stopping All Tobacco Use.",
+     "quote": "other 18 of 19 BoE levels (except nicotine equivalents [NEs]) were significantly lower (P < .05) on Day 7, among all test product groups compared to CS."
+    },
+    {
+     "pmid": "37322571",
+     "author": "Rensch",
+     "year": 2023,
+     "journal": "J Clin Pharmacol",
+     "title": "A Randomized, Controlled Study to Assess Changes in Biomarkers of Exposures Among Adults Who Smoke That Switch to Oral Nicotine Pouch Products Relative to Continuing Smoking or Stopping All Tobacco Use.",
+     "quote": "Geometric least-square means were reduced for all biomarkers of exposure, except NEs, in test product groups by approximately 42%-96% compared to the CS group"
+    }
+   ]
+  },
+  {
+   "i": "cisticka",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Horní tlak klesl v pokusech o 2,28 mm.",
+    "Systolic pressure fell by 2.28 mm in trials."
+   ],
+   "studies": [
+    {
+     "pmid": "34058577",
+     "author": "Xia",
+     "year": 2021,
+     "journal": "Sci Total Environ",
+     "title": "Effectiveness of indoor air purification intervention in improving cardiovascular health: A systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Systolic blood pressure (SBP) was significantly reduced after intervention (-2.28 (95% CI: -3.92, -0.64) mmHg)."
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -2.28,
+    "lo": -3.92,
+    "hi": -0.64,
+    "pmid": "34058577"
+   }
+  },
+  {
+   "i": "rtut",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "V konzervách z českých obchodů měl tuňák víc rtuti než makrela, sardinky a šproty.",
+    "In cans from Czech shops tuna had more mercury than mackerel, sardines and sprats."
+   ],
+   "studies": [
+    {
+     "pmid": "28112031",
+     "author": "Kral",
+     "year": 2017,
+     "journal": "Food Addit Contam Part B Surveill",
+     "title": "Mercury in canned fish from local markets in the Czech Republic.",
+     "quote": "In other fish species, the highest level was detected in tuna. Mercury content in tuna differed significantly from mackerel, sardine, and sprat."
     }
    ]
   }

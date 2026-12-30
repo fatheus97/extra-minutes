@@ -99,7 +99,8 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   else if (i.people) add(i.design ?? 'people', t.way[i.people], { none: 'nil', harm: 'bad', help: 'yes' }[i.people] ?? 'half');
   else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : trials(i).length ? t.way.nolife : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
   if (ill) add(ill.e.design, t.way.ill, 'yes');
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', few: 'half', hint: 'half', same: 'nil' }[l.way] ?? 'yes');
+  else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', same: 'nil' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);

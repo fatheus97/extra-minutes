@@ -51,9 +51,9 @@
    "usable": 15
   },
   "tempo": {
-   "studies": 9441,
-   "metas": 503,
-   "usable": 19
+   "studies": 4400,
+   "metas": 209,
+   "usable": 9
   },
   "stredomorska": {
    "studies": 5022,
@@ -899,9 +899,214 @@
    "studies": 1171,
    "metas": 23,
    "usable": 4
+  },
+  "lehky": {
+   "studies": 600,
+   "metas": 24,
+   "usable": 2
+  },
+  "usek": {
+   "studies": 32,
+   "metas": 2,
+   "usable": 0
+  },
+  "prehnane": {
+   "studies": 1054,
+   "metas": 23,
+   "usable": 2
+  },
+  "zahrada": {
+   "studies": 444,
+   "metas": 9,
+   "usable": 0
+  },
+  "tanec": {
+   "studies": 655,
+   "metas": 60,
+   "usable": 1
+  },
+  "seminka": {
+   "studies": 1713,
+   "metas": 67,
+   "usable": 17
+  },
+  "houby": {
+   "studies": 170,
+   "metas": 7,
+   "usable": 2
+  },
+  "kure": {
+   "studies": 315,
+   "metas": 40,
+   "usable": 11
+  },
+  "kvasene": {
+   "studies": 845,
+   "metas": 42,
+   "usable": 10
+  },
+  "ryzebila": {
+   "studies": 805,
+   "metas": 48,
+   "usable": 8
+  },
+  "ocet": {
+   "studies": 222,
+   "metas": 11,
+   "usable": 0
+  },
+  "zinek": {
+   "studies": 2167,
+   "metas": 139,
+   "usable": 20
+  },
+  "ashwa": {
+   "studies": 640,
+   "metas": 11,
+   "usable": 0
+  },
+  "cryze": {
+   "studies": 154,
+   "metas": 8,
+   "usable": 1
+  },
+  "cesnek": {
+   "studies": 1560,
+   "metas": 45,
+   "usable": 11
+  },
+  "ubrat": {
+   "studies": 457,
+   "metas": 24,
+   "usable": 3
+  },
+  "chrapani": {
+   "studies": 1911,
+   "metas": 21,
+   "usable": 8
+  },
+  "volant": {
+   "studies": 66,
+   "metas": 0,
+   "usable": 0
+  },
+  "iqos": {
+   "studies": 163,
+   "metas": 3,
+   "usable": 0
+  },
+  "sacky": {
+   "studies": 36,
+   "metas": 0,
+   "usable": 0
+  },
+  "anabolika": {
+   "studies": 766,
+   "metas": 20,
+   "usable": 3
+  },
+  "cisticka": {
+   "studies": 102,
+   "metas": 4,
+   "usable": 0
+  },
+  "drina": {
+   "studies": 419,
+   "metas": 32,
+   "usable": 12
+  },
+  "duchod": {
+   "studies": 1704,
+   "metas": 10,
+   "usable": 0
+  },
+  "adhd": {
+   "studies": 1897,
+   "metas": 59,
+   "usable": 8
+  },
+  "pece": {
+   "studies": 9855,
+   "metas": 186,
+   "usable": 6
+  },
+  "kultura": {
+   "studies": 175,
+   "metas": 2,
+   "usable": 0
+  },
+  "redeni": {
+   "studies": 25513,
+   "metas": 1320,
+   "usable": 539
+  },
+  "selhlek": {
+   "studies": 6636,
+   "metas": 347,
+   "usable": 119
+  },
+  "cukrpod": {
+   "studies": 1359,
+   "metas": 89,
+   "usable": 43
+  },
+  "ledviny": {
+   "studies": 3243,
+   "metas": 242,
+   "usable": 109
+  },
+  "betablok": {
+   "studies": 5365,
+   "metas": 215,
+   "usable": 68
+  },
+  "opiaty": {
+   "studies": 4154,
+   "metas": 116,
+   "usable": 5
+  },
+  "zloutenka": {
+   "studies": 5350,
+   "metas": 154,
+   "usable": 41
+  },
+  "revize": {
+   "studies": 8574,
+   "metas": 236,
+   "usable": 40
+  },
+  "antichol": {
+   "studies": 5090,
+   "metas": 105,
+   "usable": 16
+  },
+  "poctive": {
+   "studies": 10853,
+   "metas": 387,
+   "usable": 29
+  },
+  "uklid": {
+   "studies": 37,
+   "metas": 3,
+   "usable": 1
+  },
+  "chlor": {
+   "studies": 303,
+   "metas": 9,
+   "usable": 5
+  },
+  "plisen": {
+   "studies": 66,
+   "metas": 0,
+   "usable": 0
+  },
+  "rtut": {
+   "studies": 485,
+   "metas": 14,
+   "usable": 1
   }
  },
- "uniqueMetas": 21657,
+ "uniqueMetas": 25074,
  "checked": "2026-12-30",
- "uniqueStudies": 580158
+ "uniqueStudies": 667556
 }

@@ -69,7 +69,8 @@ test('minuty „za den“ jen u toho, co se dělá denně', () => {
 });
 test('kde se studie rozcházejí skoro úplně, je důkaz nejvýš slabý', () => {
   for (const e of ev.effects.filter(e => e.wild)) {
-    assert.ok(e.studies.some(s => +(s.quote.match(/I ?(?:\(2\)|2|²)\s*[=:]\s*(\d+)/)?.[1] ?? 0) > 95), e.i);
+    if (e.wild !== 1) assert.ok(site.items.find(i => i.id === e.i).more.some(([p]) => p === e.wild), e.i);
+    else assert.ok(e.studies.some(s => +(s.quote.match(/I ?(?:\(2\)|2|²)\s*[=:]\s*(\d+)/)?.[1] ?? 0) > 95), e.i);
     assert.equal(site.items.find(i => i.id === e.i).hr.grade, 1, e.i);
   }
 });
@@ -128,7 +129,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'],
     twin: ['back', 'none', 'mixed', 'few', 'ldl'], long: ['back', 'hint', 'same'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];

@@ -197,10 +197,10 @@ export function habitBase(all) {
 export const LEAST = { firm: 5, weak: 10 };
 export const worth = (grade, minutes) => Math.round(minutes) >= (grade > 1 ? LEAST.firm : LEAST.weak);
 
-// Jak jistá je škoda podle WHO, chemie a pokusů na zvířatech. Neříká, jak je velká. 3 = škodí, 2 = nejspíš, 1 = možná, 0 = nic takového.
+// Jak jistá je škoda podle WHO, chemie, pokusů na zvířatech a studií na lidech. Neříká, jak je velká. 3 = škodí, 2 = nejspíš, 1 = možná, 0 = nic takového.
 export function danger(i) {
   const lab = i.lab ?? [], who = lab.find(l => l.kind === 'who')?.way;
-  if (!who && !lab.some(l => l.way === 'harm')) return 0;
+  if (!who && i.people !== 'harm' && !lab.some(l => l.way === 'harm')) return 0;
   if (i.people === 'none') return 1;                  // u lidí se to hledalo a nenašlo
   return who === '1' ? 3 : who === '2A' || i.people === 'harm' ? 2 : 1;
 }
