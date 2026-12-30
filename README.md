@@ -37,9 +37,8 @@ Na GitHubu: Settings → Pages → Source: GitHub Actions. Z veřejného repozit
 
 ## Peníze
 
-`site/config.json`: `donateUrl` ukáže tlačítko na příspěvek, `adsenseClient` a `adsenseSlot` zapnou reklamu. Prázdné = vypnuto.
-Příspěvky podmínky GitHub Pages výslovně dovolují. Reklama je u dat WHO sporná (licence jen pro nekomerční použití), takže před jejím zapnutím potřebuješ souhlas WHO.
-Reklama v EU potřebuje souhlas s cookies. Zapni v AdSense vlastní lištu Googlu (Privacy & messaging).
+Bez reklam. `site/config.json`: `donateUrl` ukáže tlačítko na dobrovolný příspěvek, prázdné = vypnuto. Podmínky GitHub Pages příspěvky výslovně dovolují.
+Data WHO jsou jen k nekomerčnímu použití, takže reklama by potřebovala její souhlas.
 
 ## Zdroje a licence dat
 

@@ -210,7 +210,6 @@ function words() {
   $('checks').innerHTML = D.checks.map(c => `<tr><td>${t.checks[c.id]}</td><td data-l="${t.cols[1]}">${yrs(c.pub)}${src(c.pmid, c.src)}</td><td data-l="${t.cols[2]}">${yrs(c.ours, false)}</td></tr>`).join('');
   $('updated').textContent = fill(t.updated, { d: new Date(D.updated + 'T12:00').toLocaleDateString(t.loc, { day: 'numeric', month: 'long', year: 'numeric' }) });
   if (/^https:\/\//.test(conf.donateUrl)) { $('donate').hidden = false; $('donate').innerHTML = `<a class="gift" href="${esc(conf.donateUrl)}">${t.donate}</a>`; }
-  $('ad').setAttribute('aria-label', t.ad);
 }
 function form() {
   const z = S.sex === 'z';
@@ -226,14 +225,6 @@ function form() {
   $('more-n').textContent = fill(t.moreN, { n, of: 7 });
   const miss = Object.keys(t.miss).filter(k => C.risk[k].y === 0);
   $('missing').textContent = miss.length ? fill(t.missing, { l: list(miss.map(k => t.miss[k])) }) : '';
-}
-function ads() {
-  if (!/^ca-pub-\d+$/.test(conf.adsenseClient) || !conf.adsenseSlot) return;
-  $('ad').hidden = false;
-  $('ad').innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(conf.adsenseClient)}" data-ad-slot="${esc(conf.adsenseSlot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
-  const s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous';
-  s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${conf.adsenseClient}`;
-  document.head.append(s); (window.adsbygoogle = window.adsbygoogle || []).push({});
 }
 // Překreslení nesmí zavřít otevřené podrobnosti ani ztratit fokus.
 function render() {
@@ -285,4 +276,4 @@ $('d-list').addEventListener('click', e => { const b = e.target.closest('[data-d
 
 try { await setCountry(S.cc); } catch { await setCountry('CZ'); }
 $('more').open = S.more;
-words(); ads(); render();
+words(); render();
