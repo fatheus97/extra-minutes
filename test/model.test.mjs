@@ -189,3 +189,16 @@ test('jistota škody: rozhoduje WHO a studie na lidech, ne počet bublin, a vým
   assert.equal(m.shelf({ hr: null, swap, calm: 1, lab: [bio] }), 'drop');
   assert.equal(m.shelf({ hr: { logHR: 0 }, full: { why: 'gone', rawLo: -0.1 }, swap, lab: [who('2A')] }), 'drop');
 });
+test('dopočet přes příčiny úmrtí: bez účinku nula, všechny příčiny naráz = účinek na celou úmrtnost', () => {
+  const mu = Array.from({ length: m.MAX_AGE }, (_, a) => 0.00005 * Math.exp(0.095 * a)), l = Math.log(0.8), whole = m.remainingYears(mu, 40, { effects: [{ logHR: l, ramp: 10 }] }) - m.remainingYears(mu, 40);
+  const cod = { 1100: Array(15).fill(4000), 1140: Array(15).fill(1000), 610: Array(15).fill(6000) }, y = cuts => m.throughCauses(mu, 40, 0, cod, cuts, 10).years;
+  assert.equal(y([]), 0);
+  assert.ok(Math.abs(y([{ c: 1100, l }, { c: 610, l }]) - whole) < 0.01);
+  assert.ok(Math.abs(y([{ c: 1140, l }, { c: 1100, l, but: [1140] }]) - y([{ c: 1100, l }])) < 1e-9);   // mrtvice se nepočítá dvakrát
+  assert.ok(y([{ c: 1140, l: -l }]) < 0); assert.equal(y([{ c: 999, l }]), 0);
+});
+test('dopočet přes tlak: o 10 mmHg níž = účinek léků, nejistota nikdy menší než u nich', () => {
+  const per = { logHR: -0.0127, lo: -0.0183, hi: -0.0070 }, x = m.chain({ est: -10, lo: -12, hi: -8 }, per);
+  assert.ok(Math.abs(x.logHR + 0.127) < 1e-9 && x.hi - x.lo > 10 * (per.hi - per.lo) && x.hi < 0);
+  assert.ok(m.chain({ est: 5, lo: 3, hi: 7 }, per).logHR > 0);
+});

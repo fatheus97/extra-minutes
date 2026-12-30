@@ -10797,6 +10797,1820 @@
      "quote": "In total, 33 studies were included in this meta-analysis, which showed that all-cause mortality [RR = 0.64, 95% CI (0.48, 0.85), P = 0.002; GRADE: moderate quality]"
     }
    ]
+  },
+  {
+   "i": "kroky",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "7 000 kroků denně proti 2 000",
+    "7,000 steps a day vs 2,000"
+   ],
+   "studies": [
+    {
+     "pmid": "40713949",
+     "est": 0.75,
+     "lo": 0.67,
+     "hi": 0.85,
+     "author": "Ding",
+     "year": 2025,
+     "journal": "Lancet Public Health",
+     "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis.",
+     "quote": "… compared with 2000 steps per day, 7000 steps per day was associated with a 47% lower risk of all-cause mortality (HR 0.53 [95% CI 0.46-0.60]; I2=36.3; 14 studies), a 25% lower risk of cardiovascular disease incidence (HR 0.75 [0.67-0.85]; I2=38.3%; six studies), a 47% lower risk of cardiovascular disease mortality (HR 0.53 [0.37-0.77]; I2=78.2%; three studies), a …"
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "7 000 kroků denně proti 2 000",
+    "7,000 steps a day vs 2,000"
+   ],
+   "studies": [
+    {
+     "pmid": "40713949",
+     "est": 0.94,
+     "lo": 0.87,
+     "hi": 1.01,
+     "author": "Ding",
+     "year": 2025,
+     "journal": "Lancet Public Health",
+     "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis.",
+     "quote": "… disease incidence (HR 0.75 [0.67-0.85]; I2=38.3%; six studies), a 47% lower risk of cardiovascular disease mortality (HR 0.53 [0.37-0.77]; I2=78.2%; three studies), a non-significant 6% lower risk of cancer incidence (HR 0.94 [0.87-1.01]; I2=73.7%; two studies), a 37% lower risk of cancer mortality (HR 0.63 [0.55-0.72]; I2=64.5%; three studies), a 14% lower risk …"
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "150 minut týdně proti žádnému cvičení",
+    "150 minutes a week vs no exercise"
+   ],
+   "studies": [
+    {
+     "pmid": "36854652",
+     "est": 0.71,
+     "lo": 0.66,
+     "hi": 0.77,
+     "author": "Garcia",
+     "year": 2023,
+     "journal": "Br J Sports Med",
+     "title": "Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: a dose-response meta-analysis of large prospective studies.",
+     "quote": "Associations were stronger for all-cause (relative risk (RR) at 8.75 mMET-hours/week: 0.69, 95% CI 0.65 to 0.73) and cardiovascular disease (RR at 8.75 mMET-hours/week: 0.71, 95% CI 0.66 to 0.77) mortality than for cancer mortality (RR at 8.75 mMET-hours/week: 0.85, 95% CI 0.81 to 0.89)."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "150 minut týdně proti žádnému cvičení",
+    "150 minutes a week vs no exercise"
+   ],
+   "studies": [
+    {
+     "pmid": "36854652",
+     "est": 0.85,
+     "lo": 0.81,
+     "hi": 0.89,
+     "author": "Garcia",
+     "year": 2023,
+     "journal": "Br J Sports Med",
+     "title": "Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: a dose-response meta-analysis of large prospective studies.",
+     "quote": "Associations were stronger for all-cause (relative risk (RR) at 8.75 mMET-hours/week: 0.69, 95% CI 0.65 to 0.73) and cardiovascular disease (RR at 8.75 mMET-hours/week: 0.71, 95% CI 0.66 to 0.77) mortality than for cancer mortality (RR at 8.75 mMET-hours/week: 0.85, 95% CI 0.81 to 0.89)."
+    }
+   ]
+  },
+  {
+   "i": "beh",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo běhá proti tomu, kdo neběhá",
+    "runners vs non-runners"
+   ],
+   "studies": [
+    {
+     "pmid": "31685526",
+     "est": 0.7,
+     "lo": 0.49,
+     "hi": 0.98,
+     "author": "Pedisic",
+     "year": 2020,
+     "journal": "Br J Sports Med",
+     "title": "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis.",
+     "quote": "Our meta-analysis showed that running participation is associated with 27%, 30% and 23% lower risk of all-cause (pooled adjusted hazard ratio (HR)=0.73; 95% confidence interval (CI) 0.68 to 0.79), cardiovascular (HR=0.70; 95% CI 0.49 to 0.98) and cancer (HR=0.77; 95% CI 0.68 to 0.87) mortality, respectively, compared with no running."
+    }
+   ]
+  },
+  {
+   "i": "beh",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "kdo běhá proti tomu, kdo neběhá",
+    "runners vs non-runners"
+   ],
+   "studies": [
+    {
+     "pmid": "31685526",
+     "est": 0.77,
+     "lo": 0.68,
+     "hi": 0.87,
+     "author": "Pedisic",
+     "year": 2020,
+     "journal": "Br J Sports Med",
+     "title": "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis.",
+     "quote": "Our meta-analysis showed that running participation is associated with 27%, 30% and 23% lower risk of all-cause (pooled adjusted hazard ratio (HR)=0.73; 95% confidence interval (CI) 0.68 to 0.79), cardiovascular (HR=0.70; 95% CI 0.49 to 0.98) and cancer (HR=0.77; 95% CI 0.68 to 0.87) mortality, respectively, compared with no running."
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo posiluje proti tomu, kdo ne",
+    "any strength training vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "35599175",
+     "est": 0.81,
+     "lo": 0.66,
+     "hi": 1,
+     "author": "Shailendra",
+     "year": 2022,
+     "journal": "Am J Prev Med",
+     "title": "Resistance Training and Mortality Risk: A Systematic Review and Meta-Analysis.",
+     "quote": "Compared with undertaking no resistance training, undertaking any amount of resistance training reduced the risk of all-cause mortality by 15% (RR of 6 studies=0.85; 95% CI=0.77, 0.93), cardiovascular disease mortality by 19% (RR of 4 studies=0.81; 95% CI=0.66, 1.00), and cancer mortality by 14% (RR of 5 studies=0.86; 95% CI=0.78, 0.95)."
+    },
+    {
+     "pmid": "38831478",
+     "est": 0.92,
+     "lo": 0.9,
+     "hi": 0.95,
+     "kind": "one",
+     "author": "Shailendra",
+     "year": 2024,
+     "journal": "Int J Epidemiol",
+     "title": "Weight training and risk of all-cause, cardiovascular disease and cancer mortality among older adults.",
+     "quote": "Engaging in any weight training (vs none) was associated with lower risks of all-cause (HR = 0.94; 95% CI = 0.93-0.96), CVD (HR = 0.92; 95% CI = 0.90-0.95) and cancer mortality (HR = 0.95; 95% CI = 0.92-0.98)."
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "kdo posiluje proti tomu, kdo ne",
+    "any strength training vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "35599175",
+     "est": 0.86,
+     "lo": 0.78,
+     "hi": 0.95,
+     "author": "Shailendra",
+     "year": 2022,
+     "journal": "Am J Prev Med",
+     "title": "Resistance Training and Mortality Risk: A Systematic Review and Meta-Analysis.",
+     "quote": "Compared with undertaking no resistance training, undertaking any amount of resistance training reduced the risk of all-cause mortality by 15% (RR of 6 studies=0.85; 95% CI=0.77, 0.93), cardiovascular disease mortality by 19% (RR of 4 studies=0.81; 95% CI=0.66, 1.00), and cancer mortality by 14% (RR of 5 studies=0.86; 95% CI=0.78, 0.95)."
+    },
+    {
+     "pmid": "38831478",
+     "est": 0.95,
+     "lo": 0.92,
+     "hi": 0.98,
+     "kind": "one",
+     "author": "Shailendra",
+     "year": 2024,
+     "journal": "Int J Epidemiol",
+     "title": "Weight training and risk of all-cause, cardiovascular disease and cancer mortality among older adults.",
+     "quote": "Engaging in any weight training (vs none) was associated with lower risks of all-cause (HR = 0.94; 95% CI = 0.93-0.96), CVD (HR = 0.92; 95% CI = 0.90-0.95) and cancer mortality (HR = 0.95; 95% CI = 0.92-0.98)."
+    }
+   ]
+  },
+  {
+   "i": "kolo",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo jezdí na kole proti tomu, kdo ne",
+    "cyclists vs non-cyclists"
+   ],
+   "studies": [
+    {
+     "pmid": "38658416",
+     "est": 0.8,
+     "lo": 0.74,
+     "hi": 0.86,
+     "author": "Oja",
+     "year": 2024,
+     "journal": "Sports Med Open",
+     "title": "Health Benefits of Different Sports: a Systematic Review and Meta-Analysis of Longitudinal and Intervention Studies Including 2.6 Million Adult Participants.",
+     "quote": "… hazard ratio [HR] = 0.84; 95% confidence interval [CI]: 0.80, 0.89), all-cause mortality by 21% (HR = 0.79; 95% CI: 0.73, 0.84), cancer mortality by 10% (HR = 0.90; 95% CI: 0.85, 0.96) and cardiovascular mortality by 20% (HR = 0.80; 95% CI: 0.74, 0.86); (2) football has favourable effects on body composition, blood lipids, fasting blood glucose, blood pressure, cardiovascular …"
+    }
+   ]
+  },
+  {
+   "i": "kolo",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "kdo jezdí na kole proti tomu, kdo ne",
+    "cyclists vs non-cyclists"
+   ],
+   "studies": [
+    {
+     "pmid": "38658416",
+     "est": 0.9,
+     "lo": 0.85,
+     "hi": 0.96,
+     "author": "Oja",
+     "year": 2024,
+     "journal": "Sports Med Open",
+     "title": "Health Benefits of Different Sports: a Systematic Review and Meta-Analysis of Longitudinal and Intervention Studies Including 2.6 Million Adult Participants.",
+     "quote": "… (1) cycling reduces the risk of coronary heart disease by 16% (pooled hazard ratio [HR] = 0.84; 95% confidence interval [CI]: 0.80, 0.89), all-cause mortality by 21% (HR = 0.79; 95% CI: 0.73, 0.84), cancer mortality by 10% (HR = 0.90; 95% CI: 0.85, 0.96) and cardiovascular mortality by 20% (HR = 0.80; 95% CI: 0.74, 0.86); (2) football has favourable effects on body composition, …"
+    }
+   ]
+  },
+  {
+   "i": "schody",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "schody denně proti výtahu",
+    "daily stairs vs no stairs"
+   ],
+   "studies": [
+    {
+     "pmid": "42587225",
+     "est": 0.61,
+     "lo": 0.48,
+     "hi": 0.79,
+     "author": "Paddock",
+     "year": 2026,
+     "journal": "Am J Cardiovasc Drugs",
+     "title": "Evaluating the Impact of Stair Climbing on Cardiovascular Risk Reduction: A Systematic Review and Meta-analysis.",
+     "quote": "The pooled analysis of five studies and 455,619 patients revealed that stair climbing was associated with a significant reduction in cardiovascular mortality (relative risk [RR] 0.61, 95% confidence interval [CI] 0.48-0.79, p = 0.0002)."
+    }
+   ]
+  },
+  {
+   "i": "rakety",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo hraje proti tomu, kdo ne",
+    "players vs non-players"
+   ],
+   "studies": [
+    {
+     "pmid": "27895075",
+     "est": 0.44,
+     "lo": 0.24,
+     "hi": 0.83,
+     "kind": "one",
+     "author": "Oja",
+     "year": 2017,
+     "journal": "Br J Sports Med",
+     "title": "Associations of specific types of sports and exercise with all-cause and cardiovascular-disease mortality: a cohort study of 80 306 British adults.",
+     "quote": "A significant reduction in CVD mortality was observed for participation in swimming (HR=0.59, 95% CI 0.46 to 0.75), racquet sports (HR=0.44, 95% CI 0.24 to 0.83) and aerobics (HR=0.64, 95% CI 0.45 to 0.92), but there were no significant associations for cycling, running and football."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "8 hodin sezení denně proti 12",
+    "8 hours of sitting a day vs 12"
+   ],
+   "studies": [
+    {
+     "pmid": "29589226",
+     "est": 1.04,
+     "lo": 1.03,
+     "hi": 1.04,
+     "power": -4,
+     "author": "Patterson",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+     "quote": "For total sedentary behaviour, the PA-adjusted relationship was non-linear for all-cause mortality (RR per 1 h/day: were 1.01 (1.00-1.01) ≤ 8 h/day; 1.04 (1.03-1.05) > 8 h/day of exposure), and for CVD mortality (1.01 (0.99-1.02) ≤ 6 h/day; 1.04 (1.03-1.04) > 6 h/day)."
+    },
+    {
+     "pmid": "31886810",
+     "est": 1.04,
+     "lo": 1.02,
+     "hi": 1.07,
+     "power": -4,
+     "author": "Zhao",
+     "year": 2020,
+     "journal": "J Nutr Health Aging",
+     "title": "The Dose-Response Associations of Sedentary Time with Chronic Diseases and the Risk for All-Cause Mortality Affected by Different Health Status: A Systematic Review and Meta-Analysis.",
+     "quote": "Sitting time showed dose-response associations with CVD, cancer, and all-cause mortality, with each 1-hour increment of sitting time daily accounting for HRs 1.04 (95% CIs 1.02-1.07), 1.01 (1.00-1.02), and 1.03 (1.02-1.03), respectively."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "8 hodin sezení denně proti 12",
+    "8 hours of sitting a day vs 12"
+   ],
+   "studies": [
+    {
+     "pmid": "31886810",
+     "est": 1.01,
+     "lo": 1,
+     "hi": 1.02,
+     "power": -4,
+     "author": "Zhao",
+     "year": 2020,
+     "journal": "J Nutr Health Aging",
+     "title": "The Dose-Response Associations of Sedentary Time with Chronic Diseases and the Risk for All-Cause Mortality Affected by Different Health Status: A Systematic Review and Meta-Analysis.",
+     "quote": "Sitting time showed dose-response associations with CVD, cancer, and all-cause mortality, with each 1-hour increment of sitting time daily accounting for HRs 1.04 (95% CIs 1.02-1.07), 1.01 (1.00-1.02), and 1.03 (1.02-1.03), respectively."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "o 4 body víc z 9 ve skóre středomořské stravy",
+    "4 points higher on the 9-point Mediterranean score"
+   ],
+   "studies": [
+    {
+     "pmid": "24476641",
+     "est": 0.9,
+     "lo": 0.87,
+     "hi": 0.92,
+     "power": 2,
+     "author": "Sofi",
+     "year": 2014,
+     "journal": "Public Health Nutr",
+     "title": "Mediterranean diet and health status: an updated meta-analysis and a proposal for a literature-based adherence score.",
+     "quote": "A 2-point increase in adherence score to the Mediterranean diet was reported to determine an 8 % reduction of overall mortality (relative risk = 0.92; 95 % CI 0.91, 0.93), a 10 % reduced risk of CVD (relative risk = 0.90; 95 % CI 0.87, 0.92) and a 4 % reduction of neoplastic disease (relative risk = 0.96; 95 % CI 0.95, 0.97)."
+    },
+    {
+     "pmid": "36918266",
+     "est": 0.76,
+     "lo": 0.72,
+     "hi": 0.81,
+     "sex": "z",
+     "author": "Pant",
+     "year": 2023,
+     "journal": "Heart",
+     "title": "Primary prevention of cardiovascular disease in women with a Mediterranean diet: systematic review and meta-analysis.",
+     "quote": "In women, higher adherence to a Mediterranean diet was associated with a lower CVD incidence (HR 0.76, 95% CI 0.72 to 0.81; I2=39%, p test for heterogeneity=0.07), total mortality (HR 0.77, 95% CI 0.74 to 0.80; I2=21%, p test for heterogeneity=0.28), and coronary heart disease (HR 0.75, 95% CI 0.65 to 0.87; I2=21%, p test for heterogeneity=0.28)."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "o 4 body víc z 9 ve skóre středomořské stravy",
+    "4 points higher on the 9-point Mediterranean score"
+   ],
+   "studies": [
+    {
+     "pmid": "24476641",
+     "est": 0.96,
+     "lo": 0.95,
+     "hi": 0.97,
+     "power": 2,
+     "author": "Sofi",
+     "year": 2014,
+     "journal": "Public Health Nutr",
+     "title": "Mediterranean diet and health status: an updated meta-analysis and a proposal for a literature-based adherence score.",
+     "quote": "A 2-point increase in adherence score to the Mediterranean diet was reported to determine an 8 % reduction of overall mortality (relative risk = 0.92; 95 % CI 0.91, 0.93), a 10 % reduced risk of CVD (relative risk = 0.90; 95 % CI 0.87, 0.92) and a 4 % reduction of neoplastic disease (relative risk = 0.96; 95 % CI 0.95, 0.97)."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "28 g denně proti žádným",
+    "28 g a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "27916000",
+     "est": 0.79,
+     "lo": 0.7,
+     "hi": 0.88,
+     "author": "Aune",
+     "year": 2016,
+     "journal": "BMC Med",
+     "title": "Nut consumption and risk of cardiovascular disease, total cancer, all-cause and cause-specific mortality: a systematic review and dose-response meta-analysis of prospective studies.",
+     "quote": "The summary RRs per 28 grams/day increase in nut intake was for coronary heart disease, 0.71 (95% CI: 0.63-0.80, I2 = 47%, n = 11), stroke, 0.93 (95% CI: 0.83-1.05, I2 = 14%, n = 11), cardiovascular disease, 0.79 (95% CI: 0.70-0.88, I2 = 60%, n = 12), total cancer, 0.85 (95% CI: 0.76-0.94, I2 = 42%, n = 8), all-cause mortality, 0.78 (95% CI: 0.72-0.84, I2 = …"
+    },
+    {
+     "pmid": "41350177",
+     "est": 0.86,
+     "lo": 0.82,
+     "hi": 0.91,
+     "author": "Liu",
+     "year": 2026,
+     "journal": "Arch Cardiovasc Dis",
+     "title": "Nut consumption and risk of cardiovascular disease events and all-cause mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Comparisons between individuals with the highest versus lowest intake of nuts resulted in RRs (95% CIs) for coronary heart disease (CHD), stroke, CVD, CVD mortality and all-cause mortality of 0.81 (0.75-0.87), 0.91 (0.84-0.99), 0.86 (0.82-0.91), 0.74 (0.70-0.78) and 0.77 (0.73-0.81), respectively."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "28 g denně proti žádným",
+    "28 g a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "27916000",
+     "est": 0.85,
+     "lo": 0.76,
+     "hi": 0.94,
+     "author": "Aune",
+     "year": 2016,
+     "journal": "BMC Med",
+     "title": "Nut consumption and risk of cardiovascular disease, total cancer, all-cause and cause-specific mortality: a systematic review and dose-response meta-analysis of prospective studies.",
+     "quote": "… in nut intake was for coronary heart disease, 0.71 (95% CI: 0.63-0.80, I2 = 47%, n = 11), stroke, 0.93 (95% CI: 0.83-1.05, I2 = 14%, n = 11), cardiovascular disease, 0.79 (95% CI: 0.70-0.88, I2 = 60%, n = 12), total cancer, 0.85 (95% CI: 0.76-0.94, I2 = 42%, n = 8), all-cause mortality, 0.78 (95% CI: 0.72-0.84, I2 = 66%, n = 15), and for mortality from respiratory disease, …"
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "5 porcí denně proti 2",
+    "5 servings a day vs 2"
+   ],
+   "studies": [
+    {
+     "pmid": "33641343",
+     "est": 0.88,
+     "lo": 0.83,
+     "hi": 0.94,
+     "author": "Wang",
+     "year": 2021,
+     "journal": "Circulation",
+     "title": "Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies.",
+     "quote": "In comparison with the reference level (2 servings/d), daily intake of 5 servings of fruit and vegetables was associated with hazard ratios (95% CI) of 0.87 (0.85-0.90) for total mortality, 0.88 (0.83-0.94) for CVD mortality, 0.90 (0.86-0.95) for cancer mortality, and 0.65 (0.59-0.72) for respiratory disease mortality."
+    },
+    {
+     "pmid": "28338764",
+     "est": 0.92,
+     "lo": 0.9,
+     "hi": 0.95,
+     "power": 1.2,
+     "author": "Aune",
+     "year": 2017,
+     "journal": "Int J Epidemiol",
+     "title": "Fruit and vegetable intake and the risk of cardiovascular disease, total cancer and all-cause mortality-a systematic review and dose-response meta-analysis of prospective studies.",
+     "quote": "For fruits and vegetables combined, the summary RR per 200 g/day was 0.92 [95% confidence interval (CI): 0.90-0.94, I 2 = 0%, n = 15] for coronary heart disease, 0.84 (95% CI: 0.76-0.92, I 2 = 73%, n = 10) for stroke, 0.92 (95% CI: 0.90-0.95, I 2 = 31%, n = 13) for cardiovascular disease, 0.97 (95% CI: 0.95-0.99, I 2 = 49%, n = 12) for total cancer and 0.90 (95% CI: 0.87-0.93, I 2 = 83%, n = 15) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "5 porcí denně proti 2",
+    "5 servings a day vs 2"
+   ],
+   "studies": [
+    {
+     "pmid": "33641343",
+     "est": 0.9,
+     "lo": 0.86,
+     "hi": 0.95,
+     "author": "Wang",
+     "year": 2021,
+     "journal": "Circulation",
+     "title": "Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies.",
+     "quote": "In comparison with the reference level (2 servings/d), daily intake of 5 servings of fruit and vegetables was associated with hazard ratios (95% CI) of 0.87 (0.85-0.90) for total mortality, 0.88 (0.83-0.94) for CVD mortality, 0.90 (0.86-0.95) for cancer mortality, and 0.65 (0.59-0.72) for respiratory disease mortality."
+    },
+    {
+     "pmid": "28338764",
+     "est": 0.97,
+     "lo": 0.95,
+     "hi": 0.99,
+     "power": 1.2,
+     "author": "Aune",
+     "year": 2017,
+     "journal": "Int J Epidemiol",
+     "title": "Fruit and vegetable intake and the risk of cardiovascular disease, total cancer and all-cause mortality-a systematic review and dose-response meta-analysis of prospective studies.",
+     "quote": "For fruits and vegetables combined, the summary RR per 200 g/day was 0.92 [95% confidence interval (CI): 0.90-0.94, I 2 = 0%, n = 15] for coronary heart disease, 0.84 (95% CI: 0.76-0.92, I 2 = 73%, n = 10) for stroke, 0.92 (95% CI: 0.90-0.95, I 2 = 31%, n = 13) for cardiovascular disease, 0.97 (95% CI: 0.95-0.99, I 2 = 49%, n = 12) for total cancer and 0.90 (95% CI: 0.87-0.93, I 2 = 83%, n = 15) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "celozrnne",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "3 porce denně proti skoro žádným",
+    "3 servings a day vs almost none"
+   ],
+   "studies": [
+    {
+     "pmid": "27215285",
+     "est": 0.74,
+     "lo": 0.66,
+     "hi": 0.83,
+     "author": "Wei",
+     "year": 2016,
+     "journal": "Br J Nutr",
+     "title": "Whole-grain consumption and the risk of all-cause, CVD and cancer mortality: a meta-analysis of prospective cohort studies.",
+     "quote": "For each 3 servings/d increase in whole-grain intake, there was a 19 % reduction in the risk of all-cause mortality (SRR 0.81; 95 % CI 0.76, 0.85), a 26 % reduction in CVD mortality (SRR 0.74; 95 % CI 0.66, 0.83) and a 9 % reduction in cancer mortality (SRR 0.91; 95 % CI 0.84, 0.98)."
+    }
+   ]
+  },
+  {
+   "i": "celozrnne",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "3 porce denně proti skoro žádným",
+    "3 servings a day vs almost none"
+   ],
+   "studies": [
+    {
+     "pmid": "27215285",
+     "est": 0.91,
+     "lo": 0.84,
+     "hi": 0.98,
+     "author": "Wei",
+     "year": 2016,
+     "journal": "Br J Nutr",
+     "title": "Whole-grain consumption and the risk of all-cause, CVD and cancer mortality: a meta-analysis of prospective cohort studies.",
+     "quote": "For each 3 servings/d increase in whole-grain intake, there was a 19 % reduction in the risk of all-cause mortality (SRR 0.81; 95 % CI 0.76, 0.85), a 26 % reduction in CVD mortality (SRR 0.74; 95 % CI 0.66, 0.83) and a 9 % reduction in cancer mortality (SRR 0.91; 95 % CI 0.84, 0.98)."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "30 g denně proti 15 g",
+    "30 g a day vs 15 g"
+   ],
+   "studies": [
+    {
+     "pmid": "37854351",
+     "est": 0.87,
+     "lo": 0.84,
+     "hi": 0.91,
+     "power": 1.5,
+     "author": "Yao",
+     "year": 2023,
+     "journal": "Front Nutr",
+     "title": "Dietary intake of total vegetable, fruit, cereal, soluble and insoluble fiber and risk of all-cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "The summary RR for all-cause, CVD and cancer mortality of dietary fiber was 0.90 (95% CI: 0.86,0.93), 0.87 (0.84,0.91), 0.91 (0.88,0.93), respectively."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "30 g denně proti 15 g",
+    "30 g a day vs 15 g"
+   ],
+   "studies": [
+    {
+     "pmid": "37854351",
+     "est": 0.91,
+     "lo": 0.88,
+     "hi": 0.93,
+     "power": 1.5,
+     "author": "Yao",
+     "year": 2023,
+     "journal": "Front Nutr",
+     "title": "Dietary intake of total vegetable, fruit, cereal, soluble and insoluble fiber and risk of all-cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "The summary RR for all-cause, CVD and cancer mortality of dietary fiber was 0.90 (95% CI: 0.86,0.93), 0.87 (0.84,0.91), 0.91 (0.88,0.93), respectively."
+    }
+   ]
+  },
+  {
+   "i": "olivovy",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "25 g denně proti skoro žádnému",
+    "25 g a day vs almost none"
+   ],
+   "studies": [
+    {
+     "pmid": "36343558",
+     "est": 0.84,
+     "lo": 0.76,
+     "hi": 0.94,
+     "author": "Martínez-González",
+     "year": 2022,
+     "journal": "Clin Nutr",
+     "title": "Effect of olive oil consumption on cardiovascular disease, cancer, type 2 diabetes, and all-cause mortality: A systematic review and meta-analysis.",
+     "quote": "A 16% reduced risk of CVD (relative risk [RR]: 0.84; 95% confidence interval [CI]: 0.76 to 0.94), standardized for every additional olive oil consumption of 25 g/d was found."
+    },
+    {
+     "pmid": "38568797",
+     "est": 0.85,
+     "lo": 0.77,
+     "hi": 0.93,
+     "author": "Ke",
+     "year": 2024,
+     "journal": "Food Funct",
+     "title": "Olive oil intake and cardiovascular disease, cancer, and all-cause mortality: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Higher olive oil intake was linked with a reduced risk of CVD incidence (RR: 0.85; 95% CI: 0.77, 0.93), CHD incidence (RR: 0.85; 95% CI: 0.72, 0.99), CVD mortality (RR: 0.77; 95% CI: 0.67, 0.88), and all-cause mortality (RR: 0.85; 95% CI: 0.81, 0.89)."
+    }
+   ]
+  },
+  {
+   "i": "olivovy",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "25 g denně proti skoro žádnému",
+    "25 g a day vs almost none"
+   ],
+   "studies": [
+    {
+     "pmid": "36343558",
+     "est": 0.94,
+     "lo": 0.86,
+     "hi": 1.03,
+     "author": "Martínez-González",
+     "year": 2022,
+     "journal": "Clin Nutr",
+     "title": "Effect of olive oil consumption on cardiovascular disease, cancer, type 2 diabetes, and all-cause mortality: A systematic review and meta-analysis.",
+     "quote": "No significant association with cancer risk was observed (RR: 0.94; 95% CI: 0.86 to 1.03, per 25 g/d)."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "3 až 4 šálky denně proti žádnému",
+    "3 to 4 cups a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "31055709",
+     "est": 0.83,
+     "lo": 0.8,
+     "hi": 0.87,
+     "author": "Kim",
+     "year": 2019,
+     "journal": "Eur J Epidemiol",
+     "title": "Coffee consumption and all-cause and cause-specific mortality: a meta-analysis by potential modifiers.",
+     "quote": "The lowest relative risk (RR) was at intakes of 3.5 cups/day for all-cause mortality (RR = 0.85, 95% CI 0.82-0.89), 2.5 cups/day for CVD mortality (RR = 0.83, 95% CI 0.80-0.87), and 2 cups/day for cancer mortality (RR = 0.96, 95% CI 0.94-0.99), while additional intakes were not associated with further lower mortality."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "3 až 4 šálky denně proti žádnému",
+    "3 to 4 cups a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "31055709",
+     "est": 0.96,
+     "lo": 0.94,
+     "hi": 0.99,
+     "author": "Kim",
+     "year": 2019,
+     "journal": "Eur J Epidemiol",
+     "title": "Coffee consumption and all-cause and cause-specific mortality: a meta-analysis by potential modifiers.",
+     "quote": "The lowest relative risk (RR) was at intakes of 3.5 cups/day for all-cause mortality (RR = 0.85, 95% CI 0.82-0.89), 2.5 cups/day for CVD mortality (RR = 0.83, 95% CI 0.80-0.87), and 2 cups/day for cancer mortality (RR = 0.96, 95% CI 0.94-0.99), while additional intakes were not associated with further lower mortality."
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "o jednu porci (50 g) denně míň",
+    "one serving (50 g) less a day"
+   ],
+   "studies": [
+    {
+     "pmid": "26143683",
+     "est": 1.15,
+     "lo": 1.07,
+     "hi": 1.24,
+     "power": -1,
+     "author": "Wang",
+     "year": 2016,
+     "journal": "Public Health Nutr",
+     "title": "Red and processed meat consumption and mortality: dose-response meta-analysis of prospective cohort studies.",
+     "quote": "For processed meat, the pooled relative risk with an increase of one serving per day was 1.15 (95 % CI 1.11, 1.19) for all-cause mortality (five studies; P<0.001 for linear trend), 1.15 (95 % CI 1.07, 1.24) for cardiovascular mortality (six studies; P<0.001) and 1.08 (95 % CI 1.06, 1.11) for cancer mortality (five studies; P<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "o jednu porci (50 g) denně míň",
+    "one serving (50 g) less a day"
+   ],
+   "studies": [
+    {
+     "pmid": "26143683",
+     "est": 1.08,
+     "lo": 1.06,
+     "hi": 1.11,
+     "power": -1,
+     "author": "Wang",
+     "year": 2016,
+     "journal": "Public Health Nutr",
+     "title": "Red and processed meat consumption and mortality: dose-response meta-analysis of prospective cohort studies.",
+     "quote": "For processed meat, the pooled relative risk with an increase of one serving per day was 1.15 (95 % CI 1.11, 1.19) for all-cause mortality (five studies; P<0.001 for linear trend), 1.15 (95 % CI 1.07, 1.24) for cardiovascular mortality (six studies; P<0.001) and 1.08 (95 % CI 1.06, 1.11) for cancer mortality (five studies; P<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "limonady",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "o jednu plechovku denně míň",
+    "one can less a day"
+   ],
+   "studies": [
+    {
+     "pmid": "33786594",
+     "est": 1.08,
+     "lo": 1.04,
+     "hi": 1.12,
+     "power": -1,
+     "author": "Zhang",
+     "year": 2021,
+     "journal": "Adv Nutr",
+     "title": "Association of Consumption of Sugar-Sweetened Beverages or Artificially Sweetened Beverages with Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "Each serving (12 fluid ounces or 355 mL) increase in daily SSB consumption was associated with higher risks of all-cause (HR: 1.08; 95% CI: 1.04, 1.12; 11 cohorts with 965,851 participants) and CVD (HR: 1.08; 95% CI: 1.04, 1.12; 13 cohorts with 898,005 participants) mortality."
+    },
+    {
+     "pmid": "34444794",
+     "est": 1.09,
+     "lo": 1.07,
+     "hi": 1.12,
+     "power": -1,
+     "author": "Meng",
+     "year": 2021,
+     "journal": "Nutrients",
+     "title": "Sugar- and Artificially Sweetened Beverages Consumption Linked to Type 2 Diabetes, Cardiovascular Diseases, and All-Cause Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "With each additional SSB and ASB serving per day, the risk increased by 27% (RR: 1.27, 95%CI: 1.15-1.41, I2 = 80.8%) and 13% (95%CI: 1.03-1.25, I2 = 78.7%) for T2D, 9% (RR: 1.09, 95%CI: 1.07-1.12, I2 = 42.7%) and 8% (RR: 1.08, 95%CI: 1.04-1.11, I2 = 45.5%) for CVDs, and 10% (RR: 1.10, 95%CI: 0.97-1.26, I2 = 86.3%) and 7% (RR: 1.07, 95%CI: 0.91-1.25, I2 = 76.9%) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň proti nejvíc",
+    "lowest vs highest intake"
+   ],
+   "studies": [
+    {
+     "pmid": "42773062",
+     "est": 1.24,
+     "lo": 1.14,
+     "hi": 1.36,
+     "power": -1,
+     "author": "Liu",
+     "year": 2026,
+     "journal": "Fam Med Community Health",
+     "title": "Ultra-processed food consumption and risk of multiple chronic diseases among 8,819,894 adults from 51 prospective cohorts: a dose-response meta-analysis.",
+     "quote": "Consumption of UPFs was associated with cardiovascular events (Hazard Ratio (HR) 1.24, 95% Confidence Interval (CI) 1.14 to 1.36), cancer (HR 1.12, 95% CI 1.04 to 1.21), obesity/overweight (HR 1.23, 95% CI 1.17 to 1.30), metabolic syndrome (MetS)/diabetes (HR 1.24, 95% CI 1.08 to 1.42), depression/anxiety (HR 1.27, 95% CI 1.15 to 1.40), digestive diseases (HR 1.31, 95% CI 1.16 to 1.48) and all-cause mortality (HR 1.18, 95% CI 1.10 to 1.26)."
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň proti nejvíc",
+    "lowest vs highest intake"
+   ],
+   "studies": [
+    {
+     "pmid": "42773062",
+     "est": 1.12,
+     "lo": 1.04,
+     "hi": 1.21,
+     "power": -1,
+     "author": "Liu",
+     "year": 2026,
+     "journal": "Fam Med Community Health",
+     "title": "Ultra-processed food consumption and risk of multiple chronic diseases among 8,819,894 adults from 51 prospective cohorts: a dose-response meta-analysis.",
+     "quote": "Consumption of UPFs was associated with cardiovascular events (Hazard Ratio (HR) 1.24, 95% Confidence Interval (CI) 1.14 to 1.36), cancer (HR 1.12, 95% CI 1.04 to 1.21), obesity/overweight (HR 1.23, 95% CI 1.17 to 1.30), metabolic syndrome (MetS)/diabetes (HR 1.24, 95% CI 1.08 to 1.42), depression/anxiety (HR 1.27, 95% CI 1.15 to 1.40), digestive diseases (HR 1.31, 95% CI 1.16 to 1.48) and all-cause mortality (HR 1.18, 95% CI 1.10 to 1.26)."
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc rostlinná strava proti nejmíň",
+    "most vs least plant-based diet"
+   ],
+   "studies": [
+    {
+     "pmid": "37789346",
+     "est": 0.9,
+     "lo": 0.85,
+     "hi": 0.94,
+     "author": "Wang",
+     "year": 2023,
+     "journal": "Nutr J",
+     "title": "Associations between plant-based dietary patterns and risks of type 2 diabetes, cardiovascular disease, cancer, and mortality - a systematic review and meta-analysis.",
+     "quote": "An inverse association was observed between higher adherence to a plant-based dietary pattern and risks of T2D (RR, 0.82 [95% CI: 0.77-0.86]), CVD (0.90 [0.85-0.94]), cancer (0.91 [0.87-0.96]), and all-cause mortality (0.84 [0.78-0.92]) with moderate to high heterogeneity across studies (I2 ranged: 47.8-95.4%)."
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc rostlinná strava proti nejmíň",
+    "most vs least plant-based diet"
+   ],
+   "studies": [
+    {
+     "pmid": "37789346",
+     "est": 0.91,
+     "lo": 0.87,
+     "hi": 0.96,
+     "author": "Wang",
+     "year": 2023,
+     "journal": "Nutr J",
+     "title": "Associations between plant-based dietary patterns and risks of type 2 diabetes, cardiovascular disease, cancer, and mortality - a systematic review and meta-analysis.",
+     "quote": "An inverse association was observed between higher adherence to a plant-based dietary pattern and risks of T2D (RR, 0.82 [95% CI: 0.77-0.86]), CVD (0.90 [0.85-0.94]), cancer (0.91 [0.87-0.96]), and all-cause mortality (0.84 [0.78-0.92]) with moderate to high heterogeneity across studies (I2 ranged: 47.8-95.4%)."
+    }
+   ]
+  },
+  {
+   "i": "chilli",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "pravidelně proti skoro nikdy",
+    "regularly vs almost never"
+   ],
+   "studies": [
+    {
+     "pmid": "35038885",
+     "est": 0.89,
+     "lo": 0.85,
+     "hi": 0.93,
+     "author": "Yang",
+     "year": 2023,
+     "journal": "Int J Vitam Nutr Res",
+     "title": "Chili pepper intake and all-cause and disease-specific mortality.",
+     "quote": "Compared to none or rare consumption of chili pepper, consumption of chili pepper (ever or more than once a week) could significantly reduce the risk of all-cause mortality (summary adjusted HR: 0.87, 95% CI: 0.85, 0.90), CVD-specific mortality (summary adjusted HR: 0.89, 95% CI: 0.85, 0.93), and cancer-specific mortality (summary adjusted HR: 0.92, 95% CI: 0.88, 0.97)."
+    }
+   ]
+  },
+  {
+   "i": "chilli",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "pravidelně proti skoro nikdy",
+    "regularly vs almost never"
+   ],
+   "studies": [
+    {
+     "pmid": "35038885",
+     "est": 0.92,
+     "lo": 0.88,
+     "hi": 0.97,
+     "author": "Yang",
+     "year": 2023,
+     "journal": "Int J Vitam Nutr Res",
+     "title": "Chili pepper intake and all-cause and disease-specific mortality.",
+     "quote": "Compared to none or rare consumption of chili pepper, consumption of chili pepper (ever or more than once a week) could significantly reduce the risk of all-cause mortality (summary adjusted HR: 0.87, 95% CI: 0.85, 0.90), CVD-specific mortality (summary adjusted HR: 0.89, 95% CI: 0.85, 0.93), and cancer-specific mortality (summary adjusted HR: 0.92, 95% CI: 0.88, 0.97)."
+    }
+   ]
+  },
+  {
+   "i": "mlecne",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "jogurt denně proti žádnému",
+    "daily yoghurt vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "36349966",
+     "est": 0.89,
+     "lo": 0.81,
+     "hi": 0.98,
+     "author": "Tutunchi",
+     "year": 2023,
+     "journal": "Public Health Nutr",
+     "title": "Yogurt consumption and risk of mortality from all causes, CVD and cancer: a comprehensive systematic review and dose-response meta-analysis of cohort studies.",
+     "quote": "High intake of yogurt compared with low intake was significantly associated with a lower risk of deaths from all causes (pooled RR 0.93; 95 % CI: 0.89, 0.98, I2 = 47.3 %, n 12 studies) and CVD (0.89; 95 % CI: 0.81, 0.98, I2 = 33.2 %, n 11), but not with cancer (0.96; 95 % CI: 0.89, 1.03, I2 = 26.5 %, n 12)."
+    }
+   ]
+  },
+  {
+   "i": "mlecne",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "jogurt denně proti žádnému",
+    "daily yoghurt vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "36349966",
+     "est": 0.96,
+     "lo": 0.89,
+     "hi": 1.03,
+     "author": "Tutunchi",
+     "year": 2023,
+     "journal": "Public Health Nutr",
+     "title": "Yogurt consumption and risk of mortality from all causes, CVD and cancer: a comprehensive systematic review and dose-response meta-analysis of cohort studies.",
+     "quote": "High intake of yogurt compared with low intake was significantly associated with a lower risk of deaths from all causes (pooled RR 0.93; 95 % CI: 0.89, 0.98, I2 = 47.3 %, n 12 studies) and CVD (0.89; 95 % CI: 0.81, 0.98, I2 = 33.2 %, n 11), but not with cancer (0.96; 95 % CI: 0.89, 1.03, I2 = 26.5 %, n 12)."
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo snídá proti tomu, kdo ne",
+    "breakfast eaters vs skippers"
+   ],
+   "studies": [
+    {
+     "pmid": "38738978",
+     "est": 1.28,
+     "lo": 1.1,
+     "hi": 1.5,
+     "power": -1,
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Food Funct",
+     "title": "Breakfast skipping and risk of all-cause, cardiovascular and cancer mortality among adults: a systematic review and meta-analysis of prospective cohort studies.",
+     "quote": "Compared to regular breakfast consumption, skipping breakfast was associated with a higher risk of all-cause (HR: 1.27, 95% CI, 1.07-1.51, I2 = 77%), CVD (HR 1.28, 95% CI 1.10-1.50, I2 = 0), and cancer (HR: 1.34, 95% CI: 1.11-1.61, I2 = 0%) mortality."
+    },
+    {
+     "pmid": "32085933",
+     "est": 1.22,
+     "lo": 1.1,
+     "hi": 1.35,
+     "power": -1,
+     "author": "Chen",
+     "year": 2020,
+     "journal": "Clin Nutr",
+     "title": "Association between skipping breakfast and risk of cardiovascular disease and all cause mortality: A meta-analysis.",
+     "quote": "Skipping breakfast was associated with elevated risk of cardiovascular disease (relative risk 1.22 95% confidence interval 1.10-1.35) and all cause mortality (relative risk 1.25 95% confidence interval 1.11-1.40) compared with eating breakfast regularly."
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "kdo snídá proti tomu, kdo ne",
+    "breakfast eaters vs skippers"
+   ],
+   "studies": [
+    {
+     "pmid": "38738978",
+     "est": 1.34,
+     "lo": 1.11,
+     "hi": 1.61,
+     "power": -1,
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Food Funct",
+     "title": "Breakfast skipping and risk of all-cause, cardiovascular and cancer mortality among adults: a systematic review and meta-analysis of prospective cohort studies.",
+     "quote": "Compared to regular breakfast consumption, skipping breakfast was associated with a higher risk of all-cause (HR: 1.27, 95% CI, 1.07-1.51, I2 = 77%), CVD (HR 1.28, 95% CI 1.10-1.50, I2 = 0), and cancer (HR: 1.34, 95% CI: 1.11-1.61, I2 = 0%) mortality."
+    }
+   ]
+  },
+  {
+   "i": "horcik",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "o 100 mg z jídla denně víc",
+    "100 mg more a day from food"
+   ],
+   "studies": [
+    {
+     "pmid": "27927203",
+     "est": 0.99,
+     "lo": 0.88,
+     "hi": 1.1,
+     "author": "Fang",
+     "year": 2016,
+     "journal": "BMC Med",
+     "title": "Dietary magnesium intake and the risk of cardiovascular disease, type 2 diabetes, and all-cause mortality: a dose-response meta-analysis of prospective cohort studies.",
+     "quote": "No significant association was observed between increasing dietary magnesium intake (per 100 mg/day increment) and the risk of total CVD (RR: 0.99; 95% CI, 0.88-1.10) or CHD (RR: 0.92; 95% CI, 0.85-1.01)."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "7 až 8 hodin proti 5",
+    "7 to 8 hours vs 5"
+   ],
+   "studies": [
+    {
+     "pmid": "28889101",
+     "est": 1.06,
+     "lo": 1.03,
+     "hi": 1.08,
+     "power": -2,
+     "author": "Yin",
+     "year": 2017,
+     "journal": "J Am Heart Assoc",
+     "title": "Relationship of Sleep Duration With All-Cause Mortality and Cardiovascular Events: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "For total cardiovascular disease, the pooled RR was 1.06 (95% CI, 1.03-1.08) per 1-hour reduction and 1.12 (95% CI, 1.08-1.16) per 1-hour increment of sleep duration."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "prach PM2,5 ve vzduchu 5 místo 25 µg/m³",
+    "PM2.5 of 5 instead of 25 µg/m³"
+   ],
+   "studies": [
+    {
+     "pmid": "38887768",
+     "est": 1.058,
+     "lo": 1.055,
+     "hi": 1.062,
+     "power": -2,
+     "author": "Karimi",
+     "year": 2024,
+     "journal": "J Environ Health Sci Eng",
+     "title": "Long-term exposure to air pollution on cardio-respiratory, and lung cancer mortality: a systematic review and meta-analysis.",
+     "quote": "The pooled relative risk (RR) per 10 μg/m3 increase of fine particulate matter (PM2.5) was 1.080 (95% CI 1.068-1.092) for all-cause mortality, 1.058 (95% CI 1.055-1.062) for cardiovascular mortality, 1.066 (95%CI 1.034-1.097) for respiratory mortality and 1.118 (95% CI 1.076-1.159) for lung cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "dost lidí kolem sebe proti izolaci",
+    "regular company vs isolation"
+   ],
+   "studies": [
+    {
+     "pmid": "37337095",
+     "est": 1.34,
+     "lo": 1.25,
+     "hi": 1.44,
+     "power": -1,
+     "author": "Wang",
+     "year": 2023,
+     "journal": "Nat Hum Behav",
+     "title": "A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality.",
+     "quote": "Social isolation also increased the risk of CVD mortality (1.34; 95% CI, 1.25 to 1.44; P < 0.001)."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "dost lidí kolem sebe proti izolaci",
+    "regular company vs isolation"
+   ],
+   "studies": [
+    {
+     "pmid": "37337095",
+     "est": 1.24,
+     "lo": 1.19,
+     "hi": 1.28,
+     "power": -1,
+     "author": "Wang",
+     "year": 2023,
+     "journal": "Nat Hum Behav",
+     "title": "A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality.",
+     "quote": "Here we show that, in the general population, both social isolation and loneliness were significantly associated with an increased risk of all-cause mortality (pooled effect size for social isolation, 1.32; 95% confidence interval (CI), 1.26 to 1.39; P < 0.001; pooled effect size for loneliness, 1.14; 95% CI, 1.08 to 1.20; P < 0.001) and cancer mortality (pooled effect size for social isolation, 1.24; 95% CI, 1.19 to 1.28; P < 0.001; pooled effect size for loneliness, 1.09; 95% CI, 1.01 to 1.17; P = 0.030)."
+    }
+   ]
+  },
+  {
+   "i": "smysl",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "silný smysl života proti slabému",
+    "high vs low sense of purpose"
+   ],
+   "studies": [
+    {
+     "pmid": "26630073",
+     "est": 0.83,
+     "lo": 0.75,
+     "hi": 0.92,
+     "author": "Cohen",
+     "year": 2016,
+     "journal": "Psychosom Med",
+     "title": "Purpose in Life and Its Relationship to All-Cause Mortality and Cardiovascular Events: A Meta-Analysis.",
+     "quote": "A significant association was observed between having a higher purpose in life and reduced all-cause mortality (adjusted pooled relative risk = 0.83 [CI = 0.75-0.91], p < .001) and cardiovascular events (adjusted pooled relative risk = 0.83 [CI = 0.75-0.92], p = .001)."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "v manželství proti ostatním",
+    "married vs everyone else"
+   ],
+   "studies": [
+    {
+     "pmid": "35639382",
+     "est": 1.17,
+     "lo": 1.07,
+     "hi": 1.28,
+     "power": -1,
+     "author": "Leung",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Marital Status With Total and Cause-Specific Mortality in Asia.",
+     "quote": "Compared with married individuals, those who were unmarried had pooled HRs of 1.15 (95% CI, 1.07-1.24) for total mortality, 1.12 (95% CI, 1.03-1.22) for cerebrovascular disease mortality, 1.20 (95% CI, 1.09-1.31) for coronary heart disease mortality, 1.17 (95% CI, 1.07-1.28) for circulatory system diseases mortality, 1.06 (95% CI, 1.01-1.11) for cancer mortality, 1.14 (95% CI, 1.05-1.23) for respiratory diseases mortality, and 1.19 (95% CI, 1.05-1.34) for external causes of death."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "out": "nador",
+   "design": "cohort",
+   "contrast": [
+    "v manželství proti ostatním",
+    "married vs everyone else"
+   ],
+   "studies": [
+    {
+     "pmid": "35639382",
+     "est": 1.06,
+     "lo": 1.01,
+     "hi": 1.11,
+     "power": -1,
+     "author": "Leung",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Marital Status With Total and Cause-Specific Mortality in Asia.",
+     "quote": "Compared with married individuals, those who were unmarried had pooled HRs of 1.15 (95% CI, 1.07-1.24) for total mortality, 1.12 (95% CI, 1.03-1.22) for cerebrovascular disease mortality, 1.20 (95% CI, 1.09-1.31) for coronary heart disease mortality, 1.17 (95% CI, 1.07-1.28) for circulatory system diseases mortality, 1.06 (95% CI, 1.01-1.11) for cancer mortality, 1.14 (95% CI, 1.05-1.23) for respiratory diseases mortality, and 1.19 (95% CI, 1.05-1.34) for external causes of death."
+    }
+   ]
+  },
+  {
+   "i": "pravidelny",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "kdo chodí spát pravidelně proti tomu, kdo ne",
+    "regular vs irregular sleepers"
+   ],
+   "studies": [
+    {
+     "pmid": "39603689",
+     "est": 1.26,
+     "lo": 1.16,
+     "hi": 1.37,
+     "kind": "one",
+     "power": -1,
+     "author": "Chaput",
+     "year": 2025,
+     "journal": "J Epidemiol Community Health",
+     "title": "Sleep regularity and major adverse cardiovascular events: a device-based prospective study in 72 269 UK adults.",
+     "quote": "Irregular (HR 1.26, 95% CI 1.16 to 1.37) and moderately irregular sleepers (HR 1.08, 95% CI 1.01 to 1.70) were at higher risk of MACE compared with regular sleepers."
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "bez spánku přes den proti hodině a víc",
+    "no daytime nap vs an hour or more"
+   ],
+   "studies": [
+    {
+     "pmid": "39413101",
+     "est": 1.37,
+     "lo": 1.09,
+     "hi": 1.71,
+     "power": -1,
+     "author": "Wang",
+     "year": 2024,
+     "journal": "PLoS One",
+     "title": "Association between self-reported napping and risk of cardiovascular disease and all-cause mortality: A meta-analysis of cohort studies.",
+     "quote": "However, napping for 1 hour or more was linked to a 1.37-fold increased risk of CVD (HR: 1.37; 95% CI: 1.09-1.71; I2 = 68.3%; P = 0.007)."
+    }
+   ]
+  },
+  {
+   "i": "pravidelny",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kdo chodí spát pravidelně proti tomu, kdo ne",
+    "regular vs irregular sleepers"
+   ],
+   "studies": [
+    {
+     "pmid": "36229362",
+     "est": 1.3,
+     "lo": 1.18,
+     "hi": 1.44,
+     "kind": "one",
+     "power": -1,
+     "author": "Omichi",
+     "year": 2022,
+     "journal": "Sleep Health",
+     "title": "Irregular sleep and all-cause mortality: A large prospective cohort study.",
+     "quote": "Irregular sleep significantly increased the risk of all-cause mortality in all models compared with regular sleep (HR 1.30, 95% confidence interval; CI, 1.18-1.44), regardless of sleep duration."
+    },
+    {
+     "pmid": "37738616",
+     "est": 0.7,
+     "lo": 0.59,
+     "hi": 0.83,
+     "kind": "one",
+     "full": "PMC10782501",
+     "quote": "Individuals in the 80–100th sleep regularity percentiles had the lowest risk compared to the 0–20th percentiles (minimal model: HR = 0.52 [0.45–0.60], p < .001, full model: HR = 0.70 [0.59–0.83], p < .001).",
+     "author": "Windred",
+     "year": 2024,
+     "journal": "Sleep",
+     "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study."
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "polovina lidí s nejtmavšími nocemi proti desetině s nejsvětlejšími",
+    "the half of people with the darkest nights vs the tenth with the brightest"
+   ],
+   "studies": [
+    {
+     "pmid": "39405349",
+     "est": 1.21,
+     "lo": 1.08,
+     "hi": 1.35,
+     "kind": "one",
+     "power": -1,
+     "full": "PMC11513964",
+     "quote": "Hazard ratios of all-cause mortality. Model 3 Night 0 to 50% (ref.) 4.06 (1,737) – – N = 85,562 50 to 70% 3.88 (664) 1.01 [0.92 to 1.10] 0.85 70 to 90% 4.46 (763) 1.15 [1.06 to 1.25] * 0.0015 90 to 100% 4.94 (423) 1.21 [1.08 to 1.35]",
+     "author": "Windred",
+     "year": 2024,
+     "journal": "Proc Natl Acad Sci U S A",
+     "title": "Brighter nights and darker days predict higher mortality risk: A prospective analysis of personal light exposure in >88,000 individuals."
+    }
+   ]
+  },
+  {
+   "i": "denni",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "desetina lidí s nejvíc světlem ve dne proti polovině s nejmenším",
+    "the tenth of people with the brightest days vs the half with the dimmest"
+   ],
+   "studies": [
+    {
+     "pmid": "39405349",
+     "est": 0.83,
+     "lo": 0.72,
+     "hi": 0.94,
+     "kind": "one",
+     "full": "PMC11513964",
+     "quote": "Hazard ratios of all-cause mortality. Model 3 Day 0 to 50% (ref.) 4.31 (1,844) – – 50 to 70% 4.10 (702) 0.90 [0.83 to 0.99] * 0.031 70 to 90% 3.95 (676) 0.84 [0.76 to 0.93] * 0.00075 90 to 100% 4.27 (365) 0.83 [0.72 to 0.94]",
+     "author": "Windred",
+     "year": 2024,
+     "journal": "Proc Natl Acad Sci U S A",
+     "title": "Brighter nights and darker days predict higher mortality risk: A prospective analysis of personal light exposure in >88,000 individuals."
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "bez spánku přes den proti hodině a víc",
+    "no daytime nap vs an hour or more"
+   ],
+   "studies": [
+    {
+     "pmid": "39413101",
+     "est": 1.22,
+     "lo": 1.12,
+     "hi": 1.33,
+     "power": -1,
+     "author": "Wang",
+     "year": 2024,
+     "journal": "PLoS One",
+     "title": "Association between self-reported napping and risk of cardiovascular disease and all-cause mortality: A meta-analysis of cohort studies.",
+     "quote": "However, napping for 1 hour or more correlated with a 1.22-fold increased risk of mortality (HR: 1.22; 95% CI: 1.12-1.33; I2 = 40.0%; P<0.001)."
+    },
+    {
+     "pmid": "26158892",
+     "est": 1.27,
+     "lo": 1.11,
+     "hi": 1.45,
+     "power": -1,
+     "author": "Yamada",
+     "year": 2015,
+     "journal": "Sleep",
+     "title": "Daytime Napping and the Risk of Cardiovascular Disease and All-Cause Mortality: A Prospective Study and Dose-Response Meta-Analysis.",
+     "quote": "All-cause mortality was associated with napping for ≥ 60 min/day (RR: 1.27 [1.11-1.45], P < 0.001, I(2) = 0%) compared with not napping."
+    },
+    {
+     "pmid": "25937468",
+     "est": 1.15,
+     "lo": 1.04,
+     "hi": 1.27,
+     "power": -1,
+     "author": "Liu",
+     "year": 2015,
+     "journal": "Med Sci Monit",
+     "title": "Meta-analysis of self-reported daytime napping and risk of cardiovascular or all-cause mortality.",
+     "quote": "Risk of all-cause mortality appeared to be more pronounced among persons with nap duration >60 min (RR 1.15; 95% CI 1.04-1.27) than persons with nap duration <60 min (RR 1.10; 95% CI 0.92-1.32)."
+    }
+   ]
+  },
+  {
+   "i": "apnoe",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "přístroj CPAP na noc proti spánku bez něj, lidé se spánkovou apnoí",
+    "a CPAP machine at night vs sleeping without it, people with sleep apnoea"
+   ],
+   "studies": [
+    {
+     "pmid": "40118084",
+     "est": 0.63,
+     "lo": 0.56,
+     "hi": 0.72,
+     "what": [
+      "sledování lidí i pokusy dohromady, platil výrobce přístrojů",
+      "observational studies and trials together, paid for by a maker of the machines"
+     ],
+     "author": "Benjafield",
+     "year": 2025,
+     "journal": "Lancet Respir Med",
+     "title": "Positive airway pressure therapy and all-cause and cardiovascular mortality in people with obstructive sleep apnoea: a systematic review and meta-analysis of randomised controlled trials and confounder-adjusted, non-randomised controlled studies.",
+     "quote": "The risk of all-cause mortality (HR 0.63, 95% CI 0.56-0.72; p<0.0001) and cardiovascular mortality (0.45, 0.29-0.72; p<0.0001) was significantly lower in the PAP group than in the no-PAP group, and the clinically relevant benefit of PAP therapy increased with use."
+    },
+    {
+     "pmid": "28697252",
+     "est": 1.13,
+     "lo": 0.99,
+     "hi": 1.29,
+     "what": [
+      "jen losované pokusy",
+      "randomised trials only"
+     ],
+     "author": "Yu",
+     "year": 2017,
+     "journal": "JAMA",
+     "title": "Association of Positive Airway Pressure With Cardiovascular Events and Death in Adults With Sleep Apnea: A Systematic Review and Meta-analysis.",
+     "quote": "Among 356 major adverse cardiovascular events and 613 deaths recorded, there was no significant association of PAP with major adverse cardiovascular events (RR, 0.77 [95% CI, 0.53 to 1.13]; P = .19 and RD, -0.01 [95% CI, -0.03 to 0.01]; P = .23), cardiovascular death (RR, 1.15 [95% CI, 0.88 to 1.50]; P = .30 and RD -0.00 [95% CI, -0.02 to 0.02]; P = .87), or all-cause death (RR, 1.13 [95% CI, 0.99 to 1.29]; P = .08 and RD, 0.00 [95% CI, -0.01 to 0.01]; P = .51)."
+    }
+   ]
+  },
+  {
+   "i": "hrt",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "hormony proti placebu, začátek v 50 až 59 letech, 18 let sledování",
+    "hormones vs placebo, started at 50 to 59, followed for 18 years"
+   ],
+   "studies": [
+    {
+     "pmid": "28898378",
+     "est": 0.89,
+     "lo": 0.79,
+     "hi": 1.01,
+     "kind": "one",
+     "full": "PMC5728370",
+     "quote": "The trends by age were not statistically significant during cumulative follow-up (HR, 0.89 [95% CI, 0.79-1.01] for women aged 50 to 59 years; HR, 0.98 [95% CI, 0.91-1.05] for women aged 60 to 69 years; and HR, 1.03 [95% CI, 0.96-1.10] for women aged 70 to 79 years; P value for trend = 0.06).",
+     "author": "Manson",
+     "year": 2017,
+     "journal": "JAMA",
+     "title": "Menopausal Hormone Therapy and Long-term All-Cause and Cause-Specific Mortality: The Women's Health Initiative Randomized Trials."
+    },
+    {
+     "pmid": "25754617",
+     "est": 0.7,
+     "lo": 0.52,
+     "hi": 0.95,
+     "same": 1,
+     "author": "Boardman",
+     "year": 2015,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Hormone therapy for preventing cardiovascular disease in post-menopausal women.",
+     "quote": "Those who started hormone therapy less than 10 years after the menopause had lower mortality (RR 0.70, 95% CI 0.52 to 0.95, moderate quality evidence) and coronary heart disease (composite of death from cardiovascular causes and non-fatal myocardial infarction) (RR 0.52, 95% CI 0.29 to 0.96; moderate quality evidence), though they were still at increased risk of venous thromboembolism (RR 1.74, 95% CI 1.11 to 2.73, high quality evidence) compared to placebo or no treatment."
+    },
+    {
+     "pmid": "19854329",
+     "est": 0.73,
+     "lo": 0.52,
+     "hi": 0.96,
+     "same": 1,
+     "author": "Salpeter",
+     "year": 2009,
+     "journal": "Am J Med",
+     "title": "Bayesian meta-analysis of hormone therapy and mortality in younger postmenopausal women.",
+     "quote": "The pooled results from 19 randomized trials, with 16,000 women (mean age 55 years) followed for 83,000 patient-years, showed a mortality relative risk of 0.73 (95% credible interval 0.52-0.96)."
+    }
+   ]
+  },
+  {
+   "i": "psa",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "pozvání na test PSA proti běžné péči",
+    "invited for a PSA test vs usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "42134821",
+     "est": 0.99,
+     "lo": 0.97,
+     "hi": 1,
+     "author": "Franco",
+     "year": 2026,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Prostate-specific antigen (PSA) test for prostate cancer screening.",
+     "quote": "Based on the analysis that included all eligible trials, screening may reduce overall mortality, although the confidence interval includes the possibility of little to no effect (Rate Ratio 0.99, 95% CI 0.97 to 1.00; I² = 22%; 4 studies, 675,121 participants; low-certainty evidence; MCID: 1 per 1000 participants)."
+    }
+   ]
+  },
+  {
+   "i": "psa",
+   "out": "prostata",
+   "design": "rct",
+   "contrast": [
+    "pozvání na test PSA proti běžné péči, úmrtí na rakovinu prostaty",
+    "invited for a PSA test vs usual care, deaths from prostate cancer"
+   ],
+   "studies": [
+    {
+     "pmid": "41160819",
+     "est": 0.87,
+     "lo": 0.8,
+     "hi": 0.95,
+     "author": "Roobol",
+     "year": 2025,
+     "journal": "N Engl J Med",
+     "title": "European Study of Prostate Cancer Screening - 23-Year Follow-up.",
+     "quote": "After a median follow-up of 23 years, prostate cancer mortality was 13% lower in the screening group (rate ratio, 0.87; 95% confidence interval [CI], 0.80 to 0.95), and the absolute risk reduction was 0.22% (95% CI, 0.10 to 0.34)."
+    }
+   ]
+  },
+  {
+   "i": "krem",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "krém každý den proti občas, nový melanom",
+    "sunscreen every day vs now and then, new melanoma"
+   ],
+   "studies": [
+    {
+     "pmid": "21135266",
+     "est": 0.5,
+     "lo": 0.24,
+     "hi": 1.02,
+     "what": [
+      "pokus v Austrálii, všechny melanomy",
+      "trial in Australia, all melanomas"
+     ],
+     "author": "Green",
+     "year": 2011,
+     "journal": "J Clin Oncol",
+     "title": "Reduced melanoma after regular sunscreen use: randomized trial follow-up.",
+     "quote": "Ten years after trial cessation, 11 new primary melanomas had been identified in the daily sunscreen group, and 22 had been identified in the discretionary group, which represented a reduction of the observed rate in those randomly assigned to daily sunscreen use (hazard ratio [HR], 0.50; 95% CI, 0.24 to 1.02; P = .051)."
+    },
+    {
+     "pmid": "21135266",
+     "est": 0.27,
+     "lo": 0.08,
+     "hi": 0.97,
+     "what": [
+      "stejný pokus, jen nebezpečné melanomy",
+      "same trial, only dangerous melanomas"
+     ],
+     "author": "Green",
+     "year": 2011,
+     "journal": "J Clin Oncol",
+     "title": "Reduced melanoma after regular sunscreen use: randomized trial follow-up.",
+     "quote": "The reduction in invasive melanomas was substantial (n = 3 in active v 11 in control group; HR, 0.27; 95% CI, 0.08 to 0.97) compared with that for preinvasive melanomas (HR, 0.73; 95% CI, 0.29 to 1.81)."
+    },
+    {
+     "pmid": "29620003",
+     "est": 1.1,
+     "lo": 0.92,
+     "hi": 1.33,
+     "what": [
+      "sledování lidí: kdo se maže, ten se i víc opaluje",
+      "observational studies: people who use sunscreen also sunbathe more"
+     ],
+     "author": "Silva",
+     "year": 2018,
+     "journal": "Eur J Dermatol",
+     "title": "Use of sunscreen and risk of melanoma and non-melanoma skin cancer: a systematic review and meta-analysis.",
+     "quote": "Neither melanoma (25 studies; 9,813 cases) nor non-melanoma skin cancer (five studies; 857 cases) were associated with sunscreen use, with a pooled OR (95% CI) of 1.10 (0.92-1.33) and 0.99 (0.62-1.57), respectively."
+    }
+   ]
+  },
+  {
+   "i": "radon",
+   "out": "plice",
+   "design": "cohort",
+   "contrast": [
+    "radon doma skoro žádný místo 150 Bq/m³",
+    "almost no radon at home instead of 150 Bq/m³"
+   ],
+   "studies": [
+    {
+     "pmid": "14758433",
+     "est": 1.24,
+     "lo": 1.11,
+     "hi": 1.38,
+     "power": -1,
+     "author": "Pavia",
+     "year": 2003,
+     "journal": "Bull World Health Organ",
+     "title": "Meta-analysis of residential exposure to radon gas and lung cancer.",
+     "quote": "Meta-analysis based on exposure at 150 Bq/m3 gave a pooled odds ratio estimate of 1.24 (95% CI, 1.11-1.38), which indicated a potential effect of residential exposure to radon on the risk of lung cancer."
+    },
+    {
+     "pmid": "8978406",
+     "est": 1.14,
+     "lo": 1,
+     "hi": 1.3,
+     "power": -1,
+     "author": "Lubin",
+     "year": 1997,
+     "journal": "J Natl Cancer Inst",
+     "title": "Lung cancer risk from residential radon: meta-analysis of eight epidemiologic studies.",
+     "quote": "The combined trend in the RR was significantly different from zero (two-sided P = .03), and an estimated RR of 1.14 (95% CI = 1.0-1.3) at 150 Bq/m3 was found."
+    }
+   ]
+  },
+  {
+   "i": "pas",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "při stejné nehodě",
+    "in the same crash"
+   ],
+   "studies": [
+    {
+     "pmid": "12479905",
+     "est": 0.39,
+     "lo": 0.37,
+     "hi": 0.41,
+     "what": [
+      "smrt v autě s pásem proti bez pásu",
+      "death in a car with a belt vs without"
+     ],
+     "author": "Cummings",
+     "year": 2003,
+     "journal": "Accid Anal Prev",
+     "title": "Estimating seat belt effectiveness using matched-pair cohort methods.",
+     "quote": "Using US data for 1986-1998 fatal crashes, we employed matched-pair analysis methods to estimate that the relative risk of death among belted compared with unbelted occupants was 0.39 (95% confidence interval (CI) 0.37-0.41)."
+    },
+    {
+     "pmid": "11235796",
+     "est": 0.4,
+     "lo": 0.29,
+     "hi": 0.55,
+     "what": [
+      "úraz hlavy na kole s helmou proti bez helmy",
+      "head injury on a bike with a helmet vs without"
+     ],
+     "author": "Attewell",
+     "year": 2001,
+     "journal": "Accid Anal Prev",
+     "title": "Bicycle helmet efficacy: a meta-analysis.",
+     "quote": "Based on studies from several countries published in the period 1987-1998, the summary odds ratio estimate for efficacy is 0.40 (95% confidence interval 0.29, 0.55) for head injury, 0.42 (0.26, 0.67) for brain injury, 0.53 (0.39, 0.73) for facial injury and 0.27 (0.10, 0.71) for fatal injury."
+    },
+    {
+     "pmid": "11235796",
+     "est": 0.27,
+     "lo": 0.1,
+     "hi": 0.71,
+     "what": [
+      "smrt na kole s helmou proti bez helmy",
+      "death on a bike with a helmet vs without"
+     ],
+     "author": "Attewell",
+     "year": 2001,
+     "journal": "Accid Anal Prev",
+     "title": "Bicycle helmet efficacy: a meta-analysis.",
+     "quote": "Based on studies from several countries published in the period 1987-1998, the summary odds ratio estimate for efficacy is 0.40 (95% confidence interval 0.29, 0.55) for head injury, 0.42 (0.26, 0.67) for brain injury, 0.53 (0.39, 0.73) for facial injury and 0.27 (0.10, 0.71) for fatal injury."
+    }
+   ]
+  },
+  {
+   "i": "covidvax",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "očkovaní proti neočkovaným",
+    "vaccinated vs unvaccinated"
+   ],
+   "studies": [
+    {
+     "pmid": "41343214",
+     "est": 0.75,
+     "lo": 0.75,
+     "hi": 0.76,
+     "what": [
+      "28 milionů Francouzů, 4 roky",
+      "28 million people in France, 4 years"
+     ],
+     "author": "Semenzato",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "COVID-19 mRNA Vaccination and 4-Year All-Cause Mortality Among Adults Aged 18 to 59 Years in France.",
+     "quote": "Vaccinated individuals had a 74% lower risk of death from severe COVID-19 (weighted hazard ratio [wHR], 0.26 [95% CI, 0.22-0.30]) and a 25% lower risk of all-cause mortality (wHR, 0.75 [95% CI, 0.75-0.76]), with a similar association observed when excluding severe COVID-19 death."
+    }
+   ]
+  },
+  {
+   "i": "vape",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "jen e‑cigareta proti cigaretám",
+    "e-cigarettes only vs cigarettes"
+   ],
+   "studies": [
+    {
+     "pmid": "41702869",
+     "est": 0.76,
+     "lo": 0.58,
+     "hi": 0.99,
+     "what": [
+      "nemoci srdce a cév",
+      "heart and blood vessel disease"
+     ],
+     "author": "Glantz",
+     "year": 2026,
+     "journal": "Public Health Rep",
+     "title": "Comparison of e-Cigarette and Cigarette Use and Dual Use Associations With Disease: Updated Systematic Review and Meta-Analysis.",
+     "quote": "The ORs (95% CIs) for cardiovascular disease (0.76 [0.58-0.99]), stroke (0.62 [0.47-0.82]), asthma (0.84 [0.74-0.95]), chronic obstructive pulmonary disease (0.55 [0.40-0.76]), and fetal growth (0.64 [0.44-0.92]) were ≤1.0."
+    },
+    {
+     "pmid": "41702869",
+     "est": 0.55,
+     "lo": 0.4,
+     "hi": 0.76,
+     "what": [
+      "CHOPN",
+      "COPD"
+     ],
+     "author": "Glantz",
+     "year": 2026,
+     "journal": "Public Health Rep",
+     "title": "Comparison of e-Cigarette and Cigarette Use and Dual Use Associations With Disease: Updated Systematic Review and Meta-Analysis.",
+     "quote": "The ORs (95% CIs) for cardiovascular disease (0.76 [0.58-0.99]), stroke (0.62 [0.47-0.82]), asthma (0.84 [0.74-0.95]), chronic obstructive pulmonary disease (0.55 [0.40-0.76]), and fetal growth (0.64 [0.44-0.92]) were ≤1.0."
+    }
+   ]
+  },
+  {
+   "i": "filtr",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "proti lidem, kteří kávu nepijí",
+    "vs people who drink no coffee"
+   ],
+   "studies": [
+    {
+     "pmid": "32320635",
+     "est": 0.96,
+     "lo": 0.91,
+     "hi": 1.01,
+     "sex": "m",
+     "what": [
+      "bez filtru, muži",
+      "unfiltered, men"
+     ],
+     "quote": "The multivariate adjusted hazard ratios (HRs) for any death for men with no coffee consumption as reference were 0.85 (082-0.90) for filtered brew, 0.84 (0.79-0.89) for both brews, and 0.96 (0.91-1.01) for unfiltered brew.",
+     "author": "Tverdal",
+     "year": 2020,
+     "journal": "Eur J Prev Cardiol",
+     "title": "Coffee consumption and mortality from cardiovascular diseases and total mortality: Does the brewing method matter?"
+    },
+    {
+     "pmid": "32320635",
+     "est": 0.85,
+     "lo": 0.81,
+     "hi": 0.9,
+     "sex": "z",
+     "what": [
+      "filtrovaná, ženy",
+      "filtered, women"
+     ],
+     "quote": "For women, the corresponding figures were 0.85 (0.81-0.90), 0.79 (0.73-0.85), and 0.91 (0.86-0.96) for filtered, both brews, and unfiltered brew, respectively.",
+     "author": "Tverdal",
+     "year": 2020,
+     "journal": "Eur J Prev Cardiol",
+     "title": "Coffee consumption and mortality from cardiovascular diseases and total mortality: Does the brewing method matter?"
+    },
+    {
+     "pmid": "32320635",
+     "est": 0.91,
+     "lo": 0.86,
+     "hi": 0.96,
+     "sex": "z",
+     "what": [
+      "bez filtru, ženy",
+      "unfiltered, women"
+     ],
+     "quote": "For women, the corresponding figures were 0.85 (0.81-0.90), 0.79 (0.73-0.85), and 0.91 (0.86-0.96) for filtered, both brews, and unfiltered brew, respectively.",
+     "author": "Tverdal",
+     "year": 2020,
+     "journal": "Eur J Prev Cardiol",
+     "title": "Coffee consumption and mortality from cardiovascular diseases and total mortality: Does the brewing method matter?"
+    }
+   ]
   }
  ],
  "lab": [
@@ -11789,7 +13603,14 @@
      "title": "Walking for hypertension.",
      "quote": "Primary outcome We found moderate-certainty evidence suggesting that walking reduces systolic blood pressure (SBP) (MD -4.11 mmHg, 95% CI -5.22 to -3.01; 73 studies, n = 5060)."
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -4.11,
+    "lo": -5.22,
+    "hi": -3.01,
+    "pmid": "33630309"
+   }
   },
   {
    "i": "aerobni",
@@ -11827,7 +13648,14 @@
      "title": "Running to Lower Resting Blood Pressure: A Systematic Review and Meta-analysis.",
      "quote": "When trials were limited to those involving healthy subjects, the WMD in RBP decreased significantly [RSBP: - 4.2 mmHg (95% confidence intervals (95% CI) - 5.9 to - 2.4); RDBP: - 2.7 mmHg (95% CI - 4.2 to - 1.1)] and did not contain significant heterogeneity (RSBP: P = 0.67, I2 = 0.0%; DBP: P = 0.38, I2 = 7.2%)."
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -4.2,
+    "lo": -5.9,
+    "hi": -2.4,
+    "pmid": "31677122"
+   }
   },
   {
    "i": "sila",
@@ -12065,7 +13893,14 @@
      "title": "Effect of nut consumption on blood lipids: An updated systematic review and meta-analysis of randomized controlled trials.",
      "quote": "Overall, nut consumption resulted in moderate reductions in total cholesterol (mean difference, -0.14 mmol/L [95 % confidence interval, -0.18 to -0.10 mmol/L]) and LDL-C (-0.12 mmol/L [-0.14 to -0.09 mmol/L])"
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.12,
+    "lo": -0.14,
+    "hi": -0.09,
+    "pmid": "39638677"
+   }
   },
   {
    "i": "celozrnne",
@@ -12084,7 +13919,14 @@
      "title": "Whole-grain consumption and cardiometabolic risk: a meta-analysis of randomized trials.",
      "quote": "Each 48 g/day whole-grain intake was associated with reductions in body weight (MD: -.20 kg; 95% CI: -.31 to -.09; n = 41), waist circumference (-.22 cm; 95% CI: -.39 to -.06; n = 27), total cholesterol (-.10 mmol/L; 95% CI: -.13 to -.07; n = 54), and interleukin-6 (MD: -.12 pg/mL; 95% CI: -.23 to -.00; n = 12), with high certainty; low-density lipoprotein cholesterol (-.07 mmol/L; 95% CI: -.10 to -.05; n = 52)"
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.07,
+    "lo": -0.1,
+    "hi": -0.05,
+    "pmid": "42743912"
+   }
   },
   {
    "i": "vlaknina",
@@ -12103,7 +13945,14 @@
      "title": "Effect of psyllium (Plantago ovata) fiber on LDL cholesterol and alternative lipid targets, non-HDL cholesterol and apolipoprotein B: a systematic review and meta-analysis of randomized controlled trials.",
      "quote": "Supplementation of a median dose of ∼10.2 g psyllium significantly reduced LDL cholesterol (MD = -0.33 mmol/L; 95% CI: -0.38, -0.27 mmol/L; P < 0.00001), non-HDL cholesterol (MD = -0.39 mmol/L; 95% CI: -0.50, -0.27 mmol/L; P < 0.00001), and apoB (MD = -0.05 g/L; 95% CI: -0.08, -0.03 g/L; P < 0.0001)."
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.33,
+    "lo": -0.38,
+    "hi": -0.27,
+    "pmid": "30239559"
+   }
   },
   {
    "i": "lusteniny",
@@ -12122,7 +13971,14 @@
      "title": "Effect of Different Types of Whole Dietary Pulses on Established Therapeutic Lipid Targets for Cardiovascular Risk Reduction: An Updated Systematic Review and Dose-Response Meta-Analysis of Randomized Controlled Trials.",
      "quote": "Thirty-eight trials (52 trial comparisons, n=2095) with a median of 6 weeks and dose of 130 g/d (0.5-0.67 cup/d) showed that whole dietary pulses decreased low-density lipoprotein-cholesterol (mean difference, -0.14 mmol/L [95% CI, -0.19 to -0.08])"
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.14,
+    "lo": -0.19,
+    "hi": -0.08,
+    "pmid": "42132198"
+   }
   },
   {
    "i": "vegetarian",
@@ -12141,7 +13997,14 @@
      "title": "Vegetarian or vegan diets and blood lipids: a meta-analysis of randomized trials.",
      "quote": "Compared with the omnivorous group, the plant-based diets reduced total cholesterol, low-density lipoprotein cholesterol, and apolipoprotein B levels with mean differences of -0.34 mmol/L (95% confidence interval, -0.44, -0.23; P = 1 × 10-9), -0.30 mmol/L (-0.40, -0.19; P = 4 × 10-8), and -12.92 mg/dL (-22.63, -3.20; P = 0.01), respectively."
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.3,
+    "lo": -0.4,
+    "hi": -0.19,
+    "pmid": "37226630"
+   }
   },
   {
    "i": "upf",
@@ -12225,7 +14088,14 @@
      "title": "Effect of cocoa on blood pressure.",
      "quote": "Meta-analyses of the 40 treatment comparisons involving 1804 mainly healthy participants revealed a small but statistically significant blood pressure-reducing effect of flavanol-rich cocoa products compared with control in trials of two to 18 weeks duration (mean nine weeks):Mean difference systolic blood pressure (SBP) (95% confidence interval (CI): -1.76 (-3.09 to -0.43) mmHg, P = 0.009, n = 40 treatment comparisons, 1804 participants"
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -1.76,
+    "lo": -3.09,
+    "hi": -0.43,
+    "pmid": "28439881"
+   }
   },
   {
    "i": "caj",
@@ -12244,7 +14114,14 @@
      "title": "Effect of Green Tea on Blood Pressure in Healthy Individuals: A Meta-Analysis.",
      "quote": "The combined results of the studies showed that green tea was effective in lowering systolic and diastolic blood pressure in individuals (MD: -2.99, 95%; CI: -3.77 to -2.22; Z = 7.57; P < .00001; I2 = 0%, MD: -0.95, 95%; CI: -1.62 to -0.27; Z = 2.75; P = .006; I2 = 0%)."
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -2.99,
+    "lo": -3.77,
+    "hi": -2.22,
+    "pmid": "36689359"
+   }
   },
   {
    "i": "horcik",
@@ -12263,7 +14140,14 @@
      "title": "Magnesium Supplementation and Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
      "quote": "Magnesium intake resulted in a reduction in systolic BP of -2.81 mm Hg (95% CI, -4.32 to -1.29) and diastolic BP by -2.05 mm Hg (95% CI, -3.23 to -0.88) compared with placebo."
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -2.81,
+    "lo": -4.32,
+    "hi": -1.29,
+    "pmid": "41000008"
+   }
   },
   {
    "i": "limonady",
@@ -12339,7 +14223,14 @@
      "title": "Effectiveness of indoor air purification intervention in improving cardiovascular health: A systematic review and meta-analysis of randomized controlled trials.",
      "quote": "Systolic blood pressure (SBP) was significantly reduced after intervention (-2.28 (95% CI: -3.92, -0.64) mmHg)."
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -2.28,
+    "lo": -3.92,
+    "hi": -0.64,
+    "pmid": "34058577"
+   }
   },
   {
    "i": "meditace",
@@ -12550,7 +14441,14 @@
      "title": "Long-term use of probiotics for the management of office and ambulatory blood pressure: A systematic review and meta-analysis of randomized, controlled trials.",
      "quote": "Meta-analysis of 26 trials in 1624 participants demonstrated that probiotic consumption significantly decreased office systolic BP by 2.18 mmHg (95% confidence interval [CI], -3.41 to -0.94 mmHg) and diastolic BP by 1.07 mmHg (95% CI, -1.72 to -0.41 mmHg)."
     }
-   ]
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -2.18,
+    "lo": -3.41,
+    "hi": -0.94,
+    "pmid": "36655084"
+   }
   },
   {
    "i": "kurkuma",
@@ -12569,7 +14467,19 @@
      "title": "An Umbrella Review of Systematic Reviews and Meta-analyses of Randomized Controlled Trials Investigating the Effect of Curcumin Supplementation on Lipid Profiles.",
      "quote": "Curcumin significantly reduced TC, LDL-c, and TG, with mean differences (MDs) of -7.76 mg/dL (95% CI: -11.29, -4.22; I2 = 97%), -5.84 mg/dL (95% CI: -11.63, -0.05; I2 = 98%), and -13.15 mg/dL (95% CI: -17.31, -8.98; I2 = 94%), respectively"
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.151,
+    "lo": -0.3007,
+    "hi": -0.0013,
+    "mg": [
+     -5.84,
+     -11.63,
+     -0.05
+    ],
+    "pmid": "40044446"
+   }
   },
   {
    "i": "kava",
@@ -12588,7 +14498,14 @@
      "title": "Effect of coffee consumption on dyslipidemia: A meta-analysis of randomized controlled trials.",
      "quote": "The pooled results showed that coffee consumption significantly increased total cholesterol (TC) (WMD: 0.21 mmol/L, 95% CI: 0.04; 0.39, P = 0.017), triglyceride (TG) (WMD: 0.12 mmol/L, 95% CI: 0.03; 0.20, P = 0.006) and low-density lipoprotein (LDL-C) (WMD: 0.14 mmol/L, 95% CI: 0.05; 0.24, P = 0.003) while had no significant effect on high-density lipoprotein (HDL-C) (WMD: -0.01 mmol/L, 95% CI: -0.06; 0.04, P = 0.707)."
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": 0.14,
+    "lo": 0.05,
+    "hi": 0.24,
+    "pmid": "33239163"
+   }
   },
   {
    "i": "vejce",
@@ -12607,7 +14524,19 @@
      "title": "Effects of Egg Consumption on Blood Lipids: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
      "quote": "Overall, egg consumption increased total cholesterol (TC) by 5.60 mg/dL (95% CI: 3.11, 8.09; P<0.0001), low density lipoprotein-cholesterol (LDL-C) by 5.55 mg/dL (95% CI: 3.14, 7.69; P<0.0001) and high density lipoprotein-cholesterol (HDL-C) by 2.13 mg/dL (95% CI: 1.10, 3.16; P<0.0001) compared with the control group."
     }
-   ]
+   ],
+   "n": {
+    "by": "ldl",
+    "est": 0.1435,
+    "lo": 0.0812,
+    "hi": 0.1989,
+    "mg": [
+     5.55,
+     3.14,
+     7.69
+    ],
+    "pmid": "29111915"
+   }
   },
   {
    "i": "cervene",
@@ -12646,6 +14575,354 @@
      "quote": "In a meta-analysis of all 23 RCTs, collagen supplements significantly improved skin hydration, elasticity, and wrinkles. However, in the subgroup meta-analysis by funding source, studies not receiving funding from pharmaceutical companies revealed no effect of collagen supplements for improving skin hydration, elasticity, and wrinkles, while those receiving funding from pharmaceutical companies did show significant effects. Similarly, high-quality studies revealed no significant effect in all categories, while low-quality studies revealed a significant improvement in elasticity."
     }
    ]
+  },
+  {
+   "i": "vydrze",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Statické výdrže snížily horní tlak o 6,77, víc než jakýkoli jiný pohyb. Pokusy trvaly týdny.",
+    "Static holds lowered systolic pressure by 6.77 mmHg, more than any other exercise. The trials lasted weeks."
+   ],
+   "studies": [
+    {
+     "pmid": "24582191",
+     "author": "Carlson",
+     "year": 2014,
+     "journal": "Mayo Clin Proc",
+     "title": "Isometric exercise training for blood pressure management: a systematic review and meta-analysis.",
+     "quote": "The following reductions were observed after isometric exercise training: SBP-mean difference (MD), -6.77 mm Hg (95% CI, -7.93 to -5.62 mm Hg; P<.001); DBP-MD, -3.96 mm Hg (95% CI, -4.80 to -3.12 mm Hg; P<.001); and mean arterial pressure-MD, -3.94 mm Hg (95% CI, -4.73 to -3.16 mm Hg; P<.001)."
+    },
+    {
+     "pmid": "37491419",
+     "author": "Edwards",
+     "year": 2023,
+     "journal": "Br J Sports Med",
+     "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials.",
+     "quote": "Pairwise analyses demonstrated significant reductions in resting SBP and DBP following aerobic exercise training (-4.49/-2.53 mm Hg, p<0.001), dynamic resistance training (-4.55/-3.04 mm Hg, p<0.001), combined training (-6.04/-2.54 mm Hg, p<0.001), high-intensity interval training (-4.08/-2.50 mm Hg, p<0.001) and isometric exercise training (-8.24/-4.00 mm Hg, p<0.001)."
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -6.77,
+    "lo": -7.93,
+    "hi": -5.62,
+    "pmid": "24582191"
+   }
+  },
+  {
+   "i": "hmotnost",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Kdo má geny pro vyšší váhu, dožije se vysokého věku méně často.",
+    "People with genes for higher weight reach a very old age less often."
+   ],
+   "studies": [
+    {
+     "pmid": "33107078",
+     "author": "van Oort",
+     "year": 2021,
+     "journal": "J Intern Med",
+     "title": "Cardiovascular risk factors and lifestyle behaviours in relation to longevity: a Mendelian randomization study.",
+     "quote": "Risk factors associated with a lower odds of longevity included the following: genetic liability to type 2 diabetes (OR 0.88; 95% CI: 0.84;0.92), genetically predicted systolic and diastolic blood pressure (per 1-mmHg increase: 0.96; 0.94;0.97 and 0.95; 0.93;0.97), body mass index (per 1-SD increase: 0.80; 0.74;0.86), low-density lipoprotein cholesterol (per 1-SD increase: 0.75; 0.65;0.86) and smoking initiation (0.75; 0.66;0.85)."
+    }
+   ]
+  },
+  {
+   "i": "tlak",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Kdo má geny pro vyšší tlak, dožije se vysokého věku méně často.",
+    "People with genes for higher blood pressure reach a very old age less often."
+   ],
+   "studies": [
+    {
+     "pmid": "33107078",
+     "author": "van Oort",
+     "year": 2021,
+     "journal": "J Intern Med",
+     "title": "Cardiovascular risk factors and lifestyle behaviours in relation to longevity: a Mendelian randomization study.",
+     "quote": "Risk factors associated with a lower odds of longevity included the following: genetic liability to type 2 diabetes (OR 0.88; 95% CI: 0.84;0.92), genetically predicted systolic and diastolic blood pressure (per 1-mmHg increase: 0.96; 0.94;0.97 and 0.95; 0.93;0.97), body mass index (per 1-SD increase: 0.80; 0.74;0.86), low-density lipoprotein cholesterol (per 1-SD increase: 0.75; 0.65;0.86) and smoking initiation (0.75; 0.66;0.85)."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Kdo má geny, se kterými se snáz začne kouřit, dožije se vysokého věku méně často.",
+    "People with genes that make them more likely to start smoking reach a very old age less often."
+   ],
+   "studies": [
+    {
+     "pmid": "33107078",
+     "author": "van Oort",
+     "year": 2021,
+     "journal": "J Intern Med",
+     "title": "Cardiovascular risk factors and lifestyle behaviours in relation to longevity: a Mendelian randomization study.",
+     "quote": "Risk factors associated with a lower odds of longevity included the following: genetic liability to type 2 diabetes (OR 0.88; 95% CI: 0.84;0.92), genetically predicted systolic and diastolic blood pressure (per 1-mmHg increase: 0.96; 0.94;0.97 and 0.95; 0.93;0.97), body mass index (per 1-SD increase: 0.80; 0.74;0.86), low-density lipoprotein cholesterol (per 1-SD increase: 0.75; 0.65;0.86) and smoking initiation (0.75; 0.66;0.85)."
+    }
+   ]
+  },
+  {
+   "i": "statiny",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Vrozeně vyšší LDL cholesterol zkracuje život o 1,2 roku.",
+    "LDL cholesterol that is higher from birth shortens life by 1.2 years."
+   ],
+   "studies": [
+    {
+     "pmid": "33704808",
+     "author": "Daghlas",
+     "year": 2021,
+     "journal": "Br J Clin Pharmacol",
+     "title": "Low-density lipoprotein cholesterol and lifespan: A Mendelian randomization study.",
+     "quote": "A 1-standard deviation increase in genetically proxied LDL-c was associated with 1.2 years lower lifespan (95% confidence interval [CI] -1.55, -0.87; P = 3.83 × 10-12 )."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Geny ukazují, že alkohol zkracuje život i v malém množství. Ochrana od sklenky denně se nepotvrdila.",
+    "Genes show that alcohol shortens life even in small amounts. The protection from a glass a day did not hold up."
+   ],
+   "studies": [
+    {
+     "pmid": "39455599",
+     "author": "Jiesisibieke",
+     "year": 2024,
+     "journal": "Sci Rep",
+     "title": "Impact of Alcohol Consumption on Lifespan: a Mendelian randomization study in Europeans.",
+     "quote": "Alcohol consumption decreased lifespan overall (- 1.09 years (logged alcoholic drinks per week), - 1.89 to - 0.3) and in men (- 1.47 years, - 2.55 to - 0.38)"
+    },
+    {
+     "pmid": "38000378",
+     "author": "Millwood",
+     "year": 2023,
+     "journal": "Lancet Public Health",
+     "title": "Alcohol intake and cause-specific mortality: conventional and genetic evidence in a prospective cohort study of 512 000 adults in China.",
+     "quote": "There was no genetic evidence of protection from moderate drinking for all-cause and cause-specific mortality, including CVD."
+    }
+   ]
+  },
+  {
+   "i": "vitd",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro vyšší hladinu vitaminu D nežijí déle.",
+    "People with genes for higher vitamin D do not live longer."
+   ],
+   "studies": [
+    {
+     "pmid": "38048800",
+     "author": "Sofianopoulou",
+     "year": 2024,
+     "journal": "Lancet Diabetes Endocrinol",
+     "title": "Estimating dose-response relationships for vitamin D with coronary heart disease, stroke, and all-cause mortality: observational and Mendelian randomisation analyses.",
+     "quote": "In population-wide genetic analyses, there were no associations of genetically predicted 25(OH)D with coronary heart disease (odds ratio [OR] per 10 nmol/L higher genetically-predicted 25(OH)D concentration 0.98, 95% CI 0.95-1.01), stroke (1.01, [0.97-1.05]), or all-cause mortality (0.99, 0.95-1.02)."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny, se kterými vypijí víc kávy, nežijí déle ani kratčeji.",
+    "People whose genes make them drink more coffee live neither longer nor shorter lives."
+   ],
+   "studies": [
+    {
+     "pmid": "28031317",
+     "author": "Nordestgaard",
+     "year": 2016,
+     "journal": "Int J Epidemiol",
+     "title": "Coffee intake, cardiovascular disease and all-cause mortality: observational and Mendelian randomization analyses in 95 000-223 000 individuals.",
+     "quote": "Hazard ratios per caffeine intake allele were 1.02 (95% confidence interval: 1.00-1.03) for ischaemic heart disease, 1.02 (0.99-1.02) for ischaemic stroke, 1.02 (1.00-1.03) for ischaemic vascular disease, 1.02 (0.99-1.06) for cardiovascular mortality and 1.01 (0.99-1.03) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "mlecne",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny, které jim dovolí pít mléko, nežijí déle.",
+    "People whose genes let them drink milk do not live longer."
+   ],
+   "studies": [
+    {
+     "pmid": "29071499",
+     "author": "Bergholdt",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Lactase persistence, milk intake, and mortality in the Danish general population: a Mendelian randomization study.",
+     "quote": "Genetically, we found no associations between the lactase persistent LCT-13910 C/T genotype and all-cause or cause-specific mortality; per T-allele OR (95% CI) for all-cause mortality was 1.02 (0.97-1.06)."
+    }
+   ]
+  },
+  {
+   "i": "limonady",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "V Británii byl do roku 1953 cukr na příděl. Kdo se narodil těsně předtím, má cukrovku o 35 % méně často.",
+    "Sugar was rationed in Britain until 1953. People born just before it ended have 35% less diabetes."
+   ],
+   "studies": [
+    {
+     "pmid": "39480913",
+     "author": "Gracner",
+     "year": 2024,
+     "journal": "Science",
+     "title": "Exposure to sugar rationing in the first 1000 days of life protected against chronic disease.",
+     "quote": "We examined the impact of exposure to sugar restrictions within 1000 days after conception on type 2 diabetes and hypertension, leveraging quasi-experimental variation from the end of the United Kingdom's sugar rationing in September 1953."
+    },
+    {
+     "pmid": "39480913",
+     "author": "Gracner",
+     "year": 2024,
+     "journal": "Science",
+     "title": "Exposure to sugar rationing in the first 1000 days of life protected against chronic disease.",
+     "quote": "Using an event study design with UK Biobank data comparing adults conceived just before or after rationing ended, we found that early-life rationing reduced type 2 diabetes and hypertension risk by about 35 and 20% and delayed disease onset by 4 and 2 years, respectively."
+    }
+   ]
+  },
+  {
+   "i": "pasivni",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Po zákazech kouření na veřejnosti skončilo v nemocnici s infarktem o 12 % méně lidí.",
+    "After smoking bans in public places, 12% fewer people were admitted with a heart attack."
+   ],
+   "studies": [
+    {
+     "pmid": "25328861",
+     "author": "Jones",
+     "year": 2014,
+     "journal": "Curr Environ Health Rep",
+     "title": "Cardiovascular Events Following Smoke-Free Legislations: An Updated Systematic Review and Meta-Analysis.",
+     "quote": "Following the enactment of smoke-free legislations, there was a 12 % reduction in hospitalizations for acute coronary events (pooled RR: 0.88, 95 % CI: 0.85-0.90)."
+    }
+   ]
+  },
+  {
+   "i": "radon",
+   "kind": "who",
+   "way": "1",
+   "say": [
+    "Radon je prokázaný karcinogen.",
+    "Radon is a proven carcinogen."
+   ],
+   "studies": [
+    {
+     "pmid": "32723380",
+     "author": "Peng",
+     "year": 2020,
+     "journal": "BMC Cancer",
+     "title": "Low dose environmental radon exposure and breast tumor gene expression.",
+     "quote": "The International Agency for Research on Cancer classified radon and its decay-products as Group-1-human-carcinogens, and with the current knowledge they are linked specifically to lung cancer."
+    }
+   ]
+  },
+  {
+   "i": "vape",
+   "kind": "trial",
+   "way": "quit",
+   "say": [
+    "S e‑cigaretou s nikotinem přestalo kouřit víc lidí než s náplastí nebo žvýkačkou, poměr 1,61.",
+    "More people quit smoking with a nicotine e-cigarette than with patches or gum, ratio 1.61."
+   ],
+   "studies": [
+    {
+     "pmid": "42642048",
+     "author": "Lindson",
+     "year": 2026,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Electronic cigarettes for smoking cessation.",
+     "quote": "Nicotine EC result in increased quit rates compared to nicotine replacement therapy (NRT) (high-certainty evidence) (RR 1.61, 95% CI 1.23 to 2.12; I² = 55%; 11 studies, 4114 participants)."
+    }
+   ]
+  },
+  {
+   "i": "filtr",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Káva bez papírového filtru obsahuje kafestol. Je to látka z jídla, která zvyšuje cholesterol nejvíc ze všech.",
+    "Coffee made without a paper filter contains cafestol, the food compound that raises cholesterol the most."
+   ],
+   "studies": [
+    {
+     "pmid": "38892285",
+     "author": "Guercia",
+     "year": 2024,
+     "journal": "Int J Mol Sci",
+     "title": "On the Cholesterol Raising Effect of Coffee Diterpenes Cafestol and 16-O-Methylcafestol: Interaction with Farnesoid X Receptor.",
+     "quote": "The diterpene cafestol represents the most potent cholesterol-elevating compound known in the human diet, being responsible for more than 80% of the effect of coffee on serum lipids"
+    }
+   ]
+  },
+  {
+   "i": "filtr",
+   "kind": "trial",
+   "way": "ldlup",
+   "say": [
+    "Kdo pil vařenou kávu bez filtru, měl LDL cholesterol o 0,41 mmol/l vyšší než ten, kdo ji přes papír přelil.",
+    "People who drank boiled coffee had LDL cholesterol 0.41 mmol/l higher than those who had the same coffee poured through paper."
+   ],
+   "studies": [
+    {
+     "pmid": "2029499",
+     "author": "van Dusseldorp",
+     "year": 1991,
+     "journal": "Arterioscler Thromb",
+     "title": "Cholesterol-raising factor from boiled coffee does not pass a paper filter.",
+     "quote": "Serum total cholesterol levels rose by 0.42 mmol/l (16 mg/dl; 95% confidence interval [CI], 0.14-0.71), LDL cholesterol levels by 0.41 mmol/l (16 mg/dl; 95% CI, 0.16-0.66), and apolipoprotein B levels by 8.6 mg/dl (95% CI, 3.8-13.4) in those who consumed boiled coffee relative to those who consumed boiled and filtered coffee."
+    }
+   ]
+  },
+  {
+   "i": "hrt",
+   "kind": "trial",
+   "way": "clot",
+   "say": [
+    "Kdo začal do 10 let od přechodu, měl méně často infarkt, poměr 0,52. Krevní sraženiny ale častěji, poměr 1,74.",
+    "Women who started within 10 years of the menopause had fewer heart attacks, ratio 0.52, but more blood clots, ratio 1.74."
+   ],
+   "studies": [
+    {
+     "pmid": "25754617",
+     "author": "Boardman",
+     "year": 2015,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Hormone therapy for preventing cardiovascular disease in post-menopausal women.",
+     "quote": "Those who started hormone therapy less than 10 years after the menopause had lower mortality (RR 0.70, 95% CI 0.52 to 0.95, moderate quality evidence) and coronary heart disease (composite of death from cardiovascular causes and non-fatal myocardial infarction) (RR 0.52, 95% CI 0.29 to 0.96; moderate quality evidence), though they were still at increased risk of venous thromboembolism (RR 1.74, 95% CI 1.11 to 2.73, high quality evidence) compared to placebo or no treatment."
+    }
+   ]
   }
- ]
+ ],
+ "chain": {
+  "ldl": {
+   "pmid": "21067804",
+   "est": 0.9,
+   "lo": 0.87,
+   "hi": 0.93,
+   "author": "Baigent",
+   "year": 2010,
+   "journal": "Lancet",
+   "title": "Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials.",
+   "quote": "Across all 26 trials, all-cause mortality was reduced by 10% per 1.0 mmol/L LDL reduction (RR 0.90, 95% CI 0.87-0.93; p<0.0001), largely reflecting significant reductions in deaths due to coronary heart disease (RR 0.80, 99% CI 0.74-0.87; p<0.0001) and other cardiac causes (RR 0.89, 99% CI 0.81-0.98; p=0.002), with no significant effect on deaths due to stroke (RR 0.96, 95% CI 0.84-1.09; p=0.5) or other vascular causes (RR 0.98, 99% CI 0.81-1.18; p=0.8)."
+  }
+ }
 }

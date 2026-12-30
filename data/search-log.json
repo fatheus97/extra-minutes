@@ -321,7 +321,7 @@
    "usable": 8
   },
   "krem": {
-   "studies": 849,
+   "studies": 1047,
    "metas": 13,
    "usable": 4
   },
@@ -564,9 +564,74 @@
    "studies": 50,
    "metas": 2,
    "usable": 0
+  },
+  "vydrze": {
+   "studies": 556,
+   "metas": 32,
+   "usable": 0
+  },
+  "filtr": {
+   "studies": 125,
+   "metas": 3,
+   "usable": 0
+  },
+  "pravidelny": {
+   "studies": 365,
+   "metas": 7,
+   "usable": 0
+  },
+  "tma": {
+   "studies": 529,
+   "metas": 15,
+   "usable": 10
+  },
+  "denni": {
+   "studies": 202,
+   "metas": 4,
+   "usable": 2
+  },
+  "siesta": {
+   "studies": 410,
+   "metas": 28,
+   "usable": 15
+  },
+  "radon": {
+   "studies": 970,
+   "metas": 22,
+   "usable": 6
+  },
+  "pas": {
+   "studies": 435,
+   "metas": 5,
+   "usable": 0
+  },
+  "vape": {
+   "studies": 1440,
+   "metas": 39,
+   "usable": 9
+  },
+  "apnoe": {
+   "studies": 2980,
+   "metas": 124,
+   "usable": 20
+  },
+  "hrt": {
+   "studies": 7597,
+   "metas": 274,
+   "usable": 73
+  },
+  "psa": {
+   "studies": 6455,
+   "metas": 108,
+   "usable": 11
+  },
+  "covidvax": {
+   "studies": 153,
+   "metas": 9,
+   "usable": 4
   }
  },
- "uniqueMetas": 15230,
+ "uniqueMetas": 16078,
  "checked": "2026-12-30",
  "uniqueStudies": 255332
 }

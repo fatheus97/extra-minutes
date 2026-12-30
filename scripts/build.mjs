@@ -8,6 +8,7 @@ const { pool, correct, current } = M;
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const r = v => Math.round(v * 1e5) / 1e5;
+const BIG = { kv: 1100, nador: 610 };   // srdce a cévy, rakovina celkem: kódy WHO
 
 // Zkouška: pustíme model na otázky, které už někdo spočítal na lidech a publikoval.
 function checks(F, items, start) {
@@ -50,24 +51,33 @@ export function build() {
     return { hr: hr(list), ...(by && { by }), design: e.design, contrast: e.contrast, ...(e.own && { own: 1 }), studies: e.studies.map(s => cite(s, use.has(s))).sort((a, b) => (a.off ?? 0) - (b.off ?? 0)) };
   };
   const items = [];
+  // Účinek jedné jednotky dolů na úmrtnost: horní tlak o 1 mmHg (léky na tlak), LDL o 1 mmol/l (statiny).
+  const bp = result(current(ev.effects.find(e => e.i === 'tlak' && e.out === 'umrti').studies, year), 'rct', 1), ten = k => bp[k] / 10, ln = Math.log, { ldl } = ev.chain;
+  const per1 = { sbp: { logHR: ten('logHR'), lo: ten('lo'), hi: ten('hi') }, ldl: { logHR: ln(ldl.est), lo: ln(ldl.lo), hi: ln(ldl.hi) } };
   for (const { q, term, ...it } of INTERVENTIONS) {
     const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level && !e.info), per = death.filter(e => e.level);
     const info = death.find(e => e.info);   // studie neměřily délku života zdravých lidí po změně návyku: ukážeme je, minuty z nich nepočítáme
     // Jiný druh důkazu než studie na lidech: zařazení podle WHO, chemie, pokusy na zvířatech a buňkách. Do minut nevstupuje.
-    const lab = ev.lab.filter(l => l.i === it.id).map(({ kind, way, say, studies }) => ({ kind, way, say, studies: studies.map(s => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, q: s.quote })) }));
+    const raw = ev.lab.filter(l => l.i === it.id), lab = raw.map(({ kind, way, say, studies }) => ({ kind, way, say, studies: studies.map(s => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, q: s.quote })) }));
     const { src, ...lev } = LEVELS[it.id] ?? {};
+    // Dopočet z pokusů: o kolik návyk změnil tlak nebo cholesterol × co stejná změna dělá s úmrtností.
+    const n = raw.find(l => l.n)?.n, via = n && M.chain(n, per1[n.by]), calc = via && { by: n.by, v: n.est, logHR: r(via.logHR), lo: r(via.lo), hi: r(via.hi) };
+    // Vedlejší výsledky jen pro dopočet: srdce a cévy, rakovina celkem.
+    const big = Object.fromEntries(mine.filter(e => BIG[e.out]).map(e => { const { studies, ...x } = pack(e); return [e.out, { ...x, studies: studies.map(({ q, ...s }) => ({ ...s, q })) }]; }));
     items.push({
       ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
-      ...(lab.length && { lab }),
+      ...(lab.length && { lab }), ...(calc && { calc }), ...(Object.keys(big).length && { big }),
+      // Kde délku života nikdo neměřil a návyk má ve výčtu `calc`, je hlavním číslem dopočet, vždy jako slabý důkaz.
+      ...(it.calc && { hr: { ...calc, raw: calc.logHR, rawLo: calc.lo, rawHi: calc.hi, why: calc.hi < 0 ? null : 'unproven', grade: 1, k: 1 }, design: 'calc' }),
       ...(LEVELS[it.id] && { levels: lev }), ...(per.length && { per: Object.fromEntries(per.map(e => [e.level, pack(e).hr])), design: per[0].design }),
       ...(WHEN[it.id] && { when: WHEN[it.id] }), ...(PROF[it.id] && { prof: PROF[it.id] }), found: log.items[it.id],
-      dis: Object.fromEntries(mine.filter(e => e.out !== 'umrti').map(e => [e.out, pack(e)]))
+      dis: Object.fromEntries(mine.filter(e => e.out !== 'umrti' && !BIG[e.out]).map(e => [e.out, pack(e)]))
     });
   }
   return {
     updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: new Set(ev.effects.flatMap(e => current(e.studies, year).map(s => s.pmid))).size,
     bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, year),
-    causes: base.causes,
+    causes: { ...base.causes, big: BIG }, chain: ev.chain,
     diseases: DISEASES.filter(d => base.diseases[d.id]).map(({ q, term, ...d }) => ({ ...d, ...base.diseases[d.id] }))
   };
 }

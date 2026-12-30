@@ -228,6 +228,32 @@ export function gain(mu, age, base, item, all = []) {
   return { before, years, yearsLo: lo, yearsHi: hi, perDay: day(years), perDayLo: day(lo), perDayHi: day(hi), perUnit: unit(years), perUnitLo: unit(lo), perUnitHi: unit(hi) };
 }
 
+// Dopočet přes příčiny úmrtí. Rozdíl průměrných věků úmrtí nestačí: na mrtvici umírají lidé stejně staří jako na všechno ostatní.
+// V každém věku proto ubereme tolik úmrtí, kolik jich nemoc má krát o kolik ji návyk snižuje, a délku života spočítáme znovu.
+// cod[kód] = podíl příčiny na všech úmrtích po pětiletkách od 15 let (v desetitisícinách).
+// cuts = [{ c: kód, l: log poměru rizik, but: kódy, které už mají vlastní číslo }]
+export function throughCauses(mu, age, base, cod, cuts, ramp = 10) {
+  const b = total(base), part = (c, a) => { const x = cod?.[c]; return x ? x[Math.min(x.length - 1, Math.max(0, Math.floor((a - 15) / 5)))] / 1e4 : 0; };
+  const live = list => {
+    let alive = 1, years = 0;
+    for (let a = age; a < MAX_AGE; a++) {
+      const w = ageWeight(a + 0.5), r = w * rampWeight(a - age + 0.5, ramp);
+      const k = list.reduce((s, { c, l, but = [] }) => s - Math.max(0, part(c, a) - but.reduce((x, d) => x + part(d, a), 0)) * (1 - Math.exp(l * r)), 1);
+      const hazard = mu[a] * Math.exp(b * w) * k, dies = 1 - Math.exp(-hazard);
+      years += alive * (hazard > 1e-12 ? dies / hazard : 1); alive *= 1 - dies;
+    }
+    return years;
+  };
+  const before = live([]), years = live(cuts) - before;
+  return { years, perDay: perDay(years, before) };
+}
+// Dopočet přes tlak nebo cholesterol: co udělal návyk v pokusech s tlakem × co udělá stejný pokles s úmrtností (oboje z randomizovaných pokusů).
+// x = { est, lo, hi } změna v jednotkách, per = { logHR, lo, hi } účinek jedné jednotky dolů. Nejistoty obou kroků se sčítají.
+export function chain(x, per) {
+  const se = o => Math.abs(o.hi - o.lo) / (2 * 1.959964), l = -x.est * per.logHR, s = Math.hypot(x.est * se(per), per.logHR * se(x), se(x) * se(per));
+  return { logHR: l, lo: l - 1.959964 * s, hi: l + 1.959964 * s };
+}
+
 export function planGain(mu, age, base, items, all = []) {
   const b = total(base), before = remainingYears(mu, age, { base: b }), after = remainingYears(mu, age, { base: b, effects: combine(items, all) });
   return { before, after, years: after - before, perDay: perDay(after - before, before) };

@@ -31,7 +31,7 @@ test('odkazy mezi soubory sedí a oba jazyky jsou vyplněné', () => {
   const two = (v, w) => assert.ok(Array.isArray(v) && v.length === 2 && v.every(x => typeof x === 'string' && x.trim()), w);
   for (const i of INTERVENTIONS) { assert.ok(TEXT[i.id], 'chybí text ' + i.id); for (const k of ['dose', 'unit', 'say']) two(TEXT[i.id][k], i.id + '.' + k); two(i.name, i.id); }
   for (const k of Object.keys(TEXT)) assert.ok(I.has(k), 'text navíc ' + k);
-  for (const e of ev.effects) { assert.ok(I.has(e.i), e.i); assert.ok(e.out === 'umrti' || D.has(e.out) && base.diseases[e.out], e.out); two(e.contrast, `${e.i}/${e.out}`); }
+  for (const e of ev.effects) { assert.ok(I.has(e.i), e.i); assert.ok(['umrti', 'kv', 'nador'].includes(e.out) || D.has(e.out) && base.diseases[e.out], e.out); two(e.contrast, `${e.i}/${e.out}`); }
   for (const [k, d] of Object.entries(base.diseases)) for (const r of [d.risk, ...(d.inc ?? []), ...Object.values(d.places ?? {})]) assert.ok(r.m >= 0 && r.m < 1 && r.z >= 0 && r.z < 1 && r.m + r.z > 0, k);
 });
 test('žádná práce se v jednom srovnání nepočítá dvakrát', () => {
@@ -76,6 +76,7 @@ test('země: všechny mají úmrtnost, rizika i příjmovou skupinu', () => {
   for (const [f, c] of Object.entries(all)) {
     assert.ok([0, 1, 2, 3].includes(c.inc), f);
     for (const s of ['m', 'z']) for (const [id, v] of c.dead?.[s] ?? []) assert.ok(base.causes.names[id] && v > 0 && v < 1, `${f} příčina ${id}`);
+    for (const s of ['m', 'z']) for (const [id, v] of Object.entries(c.cod?.[s] ?? {})) assert.ok(v.length === 15 && v.every((x, k) => x >= 0 && x <= 1e4 && (id < 1100 || id > 1150 || x <= c.cod[s][1100][k] + 1)), `${f} podíl ${id}`);
     for (const s of ['m', 'z']) { assert.equal(c[s].length, c.y.length); for (const k of ['smoke', 'over', 'obese', 'diabetes', 'lazy', 'sbp']) assert.ok(c.risk[k][s] >= 0, f + k); }
     assert.ok(c.risk.pm.v > 1 && c.risk.pm.v < 150, f + ' prach');
   }
@@ -117,7 +118,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny'] };
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
   for (const l of ev.lab) {
@@ -130,6 +131,17 @@ test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z
     for (const say of l.say) for (const n of numbers(say.replace(/\b(E171|Q10)\b/g, ''))) assert.ok(said.has(n), `${id}: ${n} není v citaci`);
     if (l.kind === 'who') assert.ok(l.studies.some(s => /International Agency|IARC|group 1 carcinogen/i.test(s.quote)), id);
   }
+});
+test('dopočet: změna tlaku a cholesterolu stojí v citaci, obě poloviny výpočtu mají zdroj', () => {
+  const nums = s => (s.replace(/(?<!\d)\.(?=\d)/g, '0.').match(/\d+(\.\d+)?/g) ?? []).map(Number);
+  assert.ok(quoted(ev.chain.ldl.quote, ev.chain.ldl));
+  for (const l of ev.lab.filter(l => l.n)) {
+    const { by, mg, pmid, est, lo, hi } = l.n, q = l.studies.find(s => s.pmid === pmid).quote, k = mg ? 38.67 : 1;
+    assert.ok(['sbp', 'ldl'].includes(by) && lo < est && est < hi, l.i);
+    for (const v of mg ?? [est, lo, hi]) assert.ok(nums(q).includes(Math.abs(v)), `${l.i}: ${v} není v citaci`);
+    if (mg) assert.ok(Math.abs(mg[0] / k - est) < 1e-3, l.i);
+  }
+  for (const i of site.items.filter(i => INTERVENTIONS.find(x => x.id === i.id).calc)) assert.ok(i.calc && i.hr.grade === 1 && !i.studies.length, i.id);
 });
 test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
   for (const i of site.items) if (i.swap) {
