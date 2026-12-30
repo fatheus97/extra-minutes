@@ -161,12 +161,13 @@ function rows() {
 const when = i => `<small>${t.when} ${esc(low(i.when[L]))}</small>`;
 // Stručně nahoře: na co se zaměřit a co pustit z hlavy. Obojí má stejné místo.
 function brief() {
-  const best = [...P.sure, ...P.ask.filter(r => r.i.hr.grade > 1)].sort((a, b) => b.g.perDay - a.g.perDay).slice(0, 7), off = P.drop.slice(0, 7);
-  $('b-do').innerHTML = best.map(({ i, g }) => `<li><b>${esc(i.name[L])}${i.ask ? ` ${when(i)}` : ''}</b><span>${signed(g.perDay)}</span></li>`).join('');
+  // Návyk s podmínkou, kterou člověk nepotvrdil (kouření, samota, tlak…), do přehledu nepatří: nevíme, jestli se ho týká.
+  const sure = a => a.filter(r => !r.i.ask), best = P.sure.slice(0, 7), off = sure(P.drop).slice(0, 7);
+  $('b-do').innerHTML = best.map(({ i, g }) => `<li><b>${esc(i.name[L])}</b><span>${signed(g.perDay)}</span></li>`).join('');
   $('b-off').innerHTML = off.map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${i.hr ? t.zero : t.unprovenS}</span></li>`).join('');
-  const dunno = P.open.filter(x => x.i.top);
+  const dunno = sure(P.open).filter(x => x.i.top);
   $('b-open').innerHTML = dunno.length ? `${esc(fill(t.dunno, { l: list(dunno.map(x => low(x.i.name[L]))) }))} <a href="#open-box">${t.more3}</a>` : '';
-  const safe = [...P.care].sort((a, b) => (b.i.top ?? 0) - (a.i.top ?? 0)).slice(0, 6);
+  const safe = sure(P.care).sort((a, b) => (b.i.top ?? 0) - (a.i.top ?? 0)).slice(0, 6);
   $('b-safe').innerHTML = safe.map(({ i }) => `<li><b>${esc((i.thing ?? i.name)[L])}</b><span>${esc(i.swap[L])}</span></li>`).join('');
   $('b-safe-box').hidden = !safe.length; $('b-safe-all').textContent = fill(t.allSafe, { n: P.care.length });
   $('b-do-all').textContent = t.allDo; $('b-off-all').textContent = fill(t.allOff, { n: P.drop.length });

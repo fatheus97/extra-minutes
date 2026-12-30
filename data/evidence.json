@@ -1070,6 +1070,29 @@
      "journal": "Mol Nutr Food Res",
      "title": "Fiber consumption and all-cause, cardiovascular, and cancer mortalities: a systematic review and meta-analysis of cohort studies.",
      "quote": "For each 10 g/day increase in fiber intake, the pooled HR was estimated to be 0.89 (95% CI, 0.86-0.93) for all-cause mortality, 0.80 (95% CI, 0.72-0.88) for CHD mortality, and 0.66 (95% CI, 0.40-0.92) for IHD mortality, 0.91 (95% CI, 0.88-0.94) for cancer."
+    },
+    {
+     "pmid": "38011755",
+     "est": 0.77,
+     "lo": 0.73,
+     "hi": 0.82,
+     "author": "Ramezani",
+     "year": 2024,
+     "journal": "Clin Nutr",
+     "title": "Dietary fiber intake and all-cause and cause-specific mortality: An updated systematic review and meta-analysis of prospective cohort studies.",
+     "quote": "Random-effect meta-analysis shows that higher consumption of total dietary fiber, significantly decreased the risk of all-cause mortality, CVD-related mortality, and cancer-related mortality by 23, 26 and 22 % (HR:0.77; 95%CI (0.73,0.82), HR:0.74; 95%CI (0.71,0.77) and HR:0.78; 95%CI (0.68,0.87)), respectively."
+    },
+    {
+     "pmid": "37854351",
+     "est": 0.9,
+     "lo": 0.86,
+     "hi": 0.93,
+     "power": 1.5,
+     "author": "Yao",
+     "year": 2023,
+     "journal": "Front Nutr",
+     "title": "Dietary intake of total vegetable, fruit, cereal, soluble and insoluble fiber and risk of all-cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "The summary RR for all-cause, CVD and cancer mortality of dietary fiber was 0.90 (95% CI: 0.86,0.93), 0.87 (0.84,0.91), 0.91 (0.88,0.93), respectively."
     }
    ]
   },
@@ -2173,6 +2196,28 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Reduction in saturated fat intake for cardiovascular disease.",
      "quote": "We found little or no effect of reducing saturated fat on all-cause mortality (RR 0.96; 95% CI 0.90 to 1.03; 11 trials, 55,858 participants) or cardiovascular mortality (RR 0.95; 95% CI 0.80 to 1.12, 10 trials, 53,421 participants), both with GRADE moderate-quality evidence."
+    },
+    {
+     "pmid": "41397264",
+     "est": 0.96,
+     "lo": 0.88,
+     "hi": 1.06,
+     "author": "Steen",
+     "year": 2026,
+     "journal": "Ann Intern Med",
+     "title": "Effect of Interventions Aimed at Reducing or Modifying Saturated Fat Intake on Cholesterol, Mortality, and Major Cardiovascular Events : A Risk Stratified Systematic Review of Randomized Trials.",
+     "quote": "Risk stratified evidence provides low to moderate certainty that reducing saturated fat intake may result in a reduction in all-cause mortality (risk ratio [RR], 0.96 [95% CI, 0.88 to 1.06]), cardiovascular mortality (RR, 0.93 [CI, 0.77 to 1.11]), nonfatal myocardial infarction (MI) (RR, 0.86 [CI, 0.70 to 1.06]), and fatal and nonfatal stroke (RR, 0.83 [CI, 0.58 to 1.19])."
+    },
+    {
+     "pmid": "40416032",
+     "est": 1.01,
+     "lo": 0.89,
+     "hi": 1.14,
+     "author": "Yamada",
+     "year": 2025,
+     "journal": "JMA J",
+     "title": "Saturated Fat Restriction for Cardiovascular Disease Prevention: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+     "quote": "No significant differences in cardiovascular mortality (relative risk [RR] = 0.94, 95% confidence interval [CI]: 0.75-1.19), all-cause mortality (RR = 1.01, 95% CI: 0.89-1.14), myocardial infarction (RR = 0.85, 95% CI: 0.71-1.02), and coronary artery events (RR = 0.85, 95% CI: 0.65-1.11) were observed between the intervention and control groups."
     }
    ]
   },
@@ -2274,6 +2319,28 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Vitamin D supplementation for prevention of mortality in adults.",
      "quote": "Participants in the remaining 26 trials had vitamin D insufficiency (less than 20 ng/mL).Vitamin D decreased mortality in all 56 trials analysed together (5,920/47,472 (12.5%) vs 6,077/47,814 (12.7%); RR 0.97 (95% confidence interval (CI) 0.94 to 0.99); P = 0.02; I(2) = 0%)."
+    },
+    {
+     "pmid": "37111028",
+     "est": 0.95,
+     "lo": 0.91,
+     "hi": 0.99,
+     "author": "Ruiz-García",
+     "year": 2023,
+     "journal": "Nutrients",
+     "title": "Vitamin D Supplementation and Its Impact on Mortality and Cardiovascular Outcomes: Systematic Review and Meta-Analysis of 80 Randomized Clinical Trials.",
+     "quote": "Vitamin D supplementation was associated with a lower risk of ACM (OR: 0.95 [95%CI 0.91-0.99] p = 0.013)"
+    },
+    {
+     "pmid": "35727272",
+     "est": 0.96,
+     "lo": 0.91,
+     "hi": 1.02,
+     "author": "O'Connor",
+     "year": 2022,
+     "journal": "JAMA",
+     "title": "Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+     "quote": "Vitamin D use was not significantly associated with all-cause mortality (OR, 0.96 [95% CI, 0.91-1.02]; 27 RCTs [n=117 082])"
     }
    ]
   },
@@ -2372,6 +2439,18 @@
      "journal": "Am J Clin Nutr",
      "title": "Multivitamin-multimineral supplementation and mortality: a meta-analysis of randomized controlled trials.",
      "quote": "Across all studies, no effect of multivitamin-multimineral treatment on all-cause mortality (RR: 0.98; 95% CI: 0.94, 1.02) was observed."
+    },
+    {
+     "pmid": "35294969",
+     "est": 0.93,
+     "lo": 0.81,
+     "hi": 1.08,
+     "kind": "one",
+     "author": "Sesso",
+     "year": 2022,
+     "journal": "Am J Clin Nutr",
+     "title": "Multivitamins in the prevention of cancer and cardiovascular disease: the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial.",
+     "quote": "MVM use did not significantly affect all-cause mortality (HR: 0.93; 95% CI: 0.81, 1.08)"
     }
    ]
   },
@@ -2471,6 +2550,17 @@
      "journal": "J Nutr Sci Vitaminol (Tokyo)",
      "title": "Meta-analysis: low-dose intake of vitamin E combined with other vitamins or minerals may decrease all-cause mortality.",
      "quote": "Neither vitamin E intake alone (RR=1.01; 95% CI, 0.97 to 1.04; p=0.77) nor vitamin E intake combined with other agents (RR=0.97; 95% CI, 0.89 to 1.06; p=0.55) was correlated with all-cause mortality."
+    },
+    {
+     "pmid": "35727272",
+     "est": 1.02,
+     "lo": 0.97,
+     "hi": 1.07,
+     "author": "O'Connor",
+     "year": 2022,
+     "journal": "JAMA",
+     "title": "Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+     "quote": "Vitamin E was not significantly associated with all-cause mortality (OR, 1.02 [95% CI, 0.97-1.07]; 9 RCTs [n=107 772])"
     }
    ]
   },
@@ -2590,6 +2680,17 @@
      "journal": "Eur J Intern Med",
      "title": "Efficacy of folic acid supplementation in cardiovascular disease prevention: an updated meta-analysis of randomized controlled trials.",
      "quote": "Pooling the RRs showed that folic acid supplementation was not associated with any significant change in the risk of CVD (RR 0.98, 0.95 to 1.02; p=0.36), CHD (RR 1.03, 0.98 to 1.08; p=0.23), and all-cause mortality (RR 1.00, 0.96 to 1.04; p=0.92), but was linked to a decreasing trend in stroke risk (RR 0.93, 0.86 to 1.00; p=0.05)."
+    },
+    {
+     "pmid": "28816346",
+     "est": 1.01,
+     "lo": 0.96,
+     "hi": 1.06,
+     "author": "Martí-Carvajal",
+     "year": 2017,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Homocysteine-lowering interventions for preventing cardiovascular events.",
+     "quote": "Compared with placebo, there were no differences in effects of homocysteine-lowering interventions on myocardial infarction (homocysteine-lowering = 7.1% versus placebo = 6.0%; RR 1.02, 95% confidence interval (CI) 0.95 to 1.10, I2 = 0%, 12 trials; N = 46,699; Bayes factor 1.04, high-quality evidence), death from any cause (homocysteine-lowering = 11.7% versus placebo = 12.3%, RR 1.01, 95% CI 0.96 to 1.06, I2 = 0%, 11 trials, N = 44,817"
     }
    ]
   },
@@ -3603,8 +3704,8 @@
    "out": "umrti",
    "design": "rct",
    "contrast": [
-    "horní tlak o 10 nižší díky lékům",
-    "systolic pressure 10 mmHg lower on medication"
+    "léky na vysoký tlak, horní tlak zhruba o 10 nižší",
+    "medication for high blood pressure, systolic about 10 mmHg lower"
    ],
    "auto": [
     {
@@ -3622,6 +3723,39 @@
      "journal": "Lancet",
      "title": "Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis.",
      "quote": "Every 10 mm Hg reduction in systolic blood pressure significantly reduced the risk of major cardiovascular disease events (relative risk [RR] 0.80, 95% CI 0.77-0.83), coronary heart disease (0.83, 0.78-0.88), stroke (0.73, 0.68-0.77), and heart failure (0.72, 0.67-0.78), which, in the populations studied, led to a significant 13% reduction in all-cause mortality (0.87, 0.84-0.91)."
+    },
+    {
+     "pmid": "39263736",
+     "est": 0.89,
+     "lo": 0.79,
+     "hi": 0.99,
+     "author": "Whelton",
+     "year": 2024,
+     "journal": "Hypertension",
+     "title": "Optimal Antihypertensive Systolic Blood Pressure: A Systematic Review and Meta-Analysis.",
+     "quote": "Compared with an SBP target of ≥130 mm Hg, an SBP target of <130 mm Hg significantly reduced major CVD (HR, 0.78 [95% CI, 0.70-0.87]) and all-cause mortality (HR, 0.89 [95% CI, 0.79-0.99])."
+    },
+    {
+     "pmid": "41065416",
+     "est": 0.91,
+     "lo": 0.85,
+     "hi": 0.97,
+     "author": "Musini",
+     "year": 2025,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Pharmacotherapy for hypertension in adults 60 years or older.",
+     "quote": "Antihypertensive drug treatment reduced all-cause mortality (10% with treatment versus 11% with control; RR 0.91, 95% CI 0.85 to 0.97; 13 studies, 25,932 participants; high-certainty evidence)"
+    },
+    {
+     "pmid": "30903690",
+     "est": 0.88,
+     "lo": 0.81,
+     "hi": 0.94,
+     "author": "Murad",
+     "year": 2019,
+     "journal": "J Clin Endocrinol Metab",
+     "title": "Antihypertensive Agents in Older Adults: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
+     "quote": "In individuals 65 years or older, antihypertensive therapy was associated with a reduction in all-cause mortality [relative risk: 0.88 (95% CI: 0.81 to 0.94); high certainty evidence; mean follow-up 31 months], cardiovascular mortality, myocardial infarction, heart failure, stroke, and chronic kidney disease."
     }
    ]
   },
@@ -3726,6 +3860,17 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Screening for breast cancer with mammography.",
      "quote": "The trials with adequate randomisation did not find an effect of screening on total cancer mortality, including breast cancer, after 10 years (RR 1.02, 95% CI 0.95 to 1.10) or on all-cause mortality after 13 years (RR 0.99, 95% CI 0.95 to 1.03).Total numbers of lumpectomies and mastectomies were significantly larger in the screened grou …"
+    },
+    {
+     "pmid": "39702409",
+     "est": 0.99,
+     "lo": 0.98,
+     "hi": 1,
+     "author": "Bennett",
+     "year": 2024,
+     "journal": "Syst Rev",
+     "title": "Screening for breast cancer: a systematic review update to inform the Canadian Task Force on Preventive Health Care guideline.",
+     "quote": "For all-cause mortality, RCT data from the prior review reported a non-significant relative reduction in the risk of all-cause mortality of screening mammography for a general population of 1% (RR 0.99, 95% CI 0.98 to 1.00)."
     }
    ]
   },
@@ -10289,6 +10434,303 @@
      "journal": "Cancer Causes Control",
      "title": "Association between rice consumption and risk of cancer incidence in the California Teachers Study.",
      "quote": "The adjusted hazard ratios (95% CI) comparing the highest versus lowest rice intake quartiles were 1.07 (1.00-1.15); 0.87 (0.72-1.04); 0.95 (0.66-1.37); 1.11 (0.81-1.52) and 1.07 (0.72-1.59) for breast, lung, pancreatic, bladder, and kidney cancers, respectively."
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejvíc čokolády proti žádné nebo skoro žádné",
+    "most chocolate vs none or almost none"
+   ],
+   "studies": [
+    {
+     "pmid": "36549566",
+     "est": 0.9,
+     "lo": 0.84,
+     "hi": 0.97,
+     "kind": "one",
+     "sex": "z",
+     "author": "Sun",
+     "year": 2023,
+     "journal": "J Acad Nutr Diet",
+     "title": "Chocolate Consumption in Relation to All-Cause and Cause-Specific Mortality in Women: The Women's Health Initiative.",
+     "quote": "After adjustment for a variety of covariates, compared with no chocolate consumption, the HRs (95% CI) for all-cause mortality were 0.95 (0.92 to 0.98), 0.93 (0.89 to 0.96), 0.97 (0.90 to 1.04), and 0.90 (0.84 to 0.97) for <1 serving/wk, 1 to 3 servings/wk, 4 to 6 servings/wk, and ≥1 serving/d of chocolate consumption, respectively (P for trend = .02)."
+    },
+    {
+     "pmid": "34329196",
+     "est": 0.87,
+     "lo": 0.82,
+     "hi": 0.93,
+     "kind": "one",
+     "author": "Zhong",
+     "year": 2021,
+     "journal": "Aging (Albany NY)",
+     "title": "Chocolate consumption and all-cause and cause-specific mortality in a US population: a post hoc analysis of the PLCO cancer screening trial.",
+     "quote": "Compared with no regular chocolate consumption, the maximally adjusted hazard ratios of all-cause mortality were 0.89 [95% confidence interval (CI) 0.84-0.94], 0.84 (95% CI 0.79-0.90), 0.86 (95% CI 0.81-0.93), and 0.87 (95% CI 0.82-0.93) for >0-0.5 servings/week, >0.5-1 serving/week, >1-2 servings/week, and >2 servings/week, respectively (Ptrend = 0.009)."
+    },
+    {
+     "pmid": "35460393",
+     "est": 0.88,
+     "lo": 0.85,
+     "hi": 0.92,
+     "kind": "one",
+     "sex": "m",
+     "full": "PMC11329947",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "Eur J Epidemiol",
+     "title": "Relationship between chocolate consumption and overall and cause-specific mortality, systematic review and updated meta-analysis.",
+     "quote": "Model 3 1.00 0.91 (0.87, 0.95) 0.89 (0.85, 0.93) 0.89 (0.86, 0.93) 0.88 (0.85, 0.92)"
+    }
+   ]
+  },
+  {
+   "i": "taichi",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kdo cvičí tai-či nebo jógu proti tomu, kdo ne, při stejném ostatním pohybu",
+    "people who do tai chi or yoga vs those who do not, at the same level of other exercise"
+   ],
+   "studies": [
+    {
+     "pmid": "35380607",
+     "est": 0.89,
+     "lo": 0.72,
+     "hi": 1.09,
+     "kind": "one",
+     "author": "Lee",
+     "year": 2022,
+     "journal": "Age Ageing",
+     "title": "Association of Tai Chi exercise with physical and neurocognitive functions, frailty, quality of life and mortality in older adults: Singapore Longitudinal Ageing Study.",
+     "quote": "Lower odds of mortality risk (HR = 0.89, 95%CI = 0.72-1.09) were not significant after controlling for socioeconomic, behavioural and health factors."
+    },
+    {
+     "pmid": "41850268",
+     "est": 0.49,
+     "lo": 0.26,
+     "hi": 0.91,
+     "kind": "one",
+     "author": "Sherman",
+     "year": 2026,
+     "journal": "J Phys Act Health",
+     "title": "Adding Yoga to Physical Activity Guidelines Reduces Mortality Risk Compared With Meeting Guidelines Alone.",
+     "quote": "In the fully adjusted models, the active/yoga group had 51% lower risk of mortality compared with active/no yoga (hazard ratio: 0.49; 95% CI, 0.26-0.91), whereas the inactive/no yoga group had 77% higher risk compared with active/no yoga (hazard ratio: 1.77; 95% CI, 1.12-2.80)."
+    },
+    {
+     "pmid": "26645512",
+     "est": 0.82,
+     "lo": 0.39,
+     "hi": 1.72,
+     "kind": "one",
+     "author": "Loprinzi",
+     "year": 2015,
+     "journal": "Complement Ther Med",
+     "title": "Yoga participation and all-cause mortality: National prospective cohort study.",
+     "quote": "However, after adjusting for age, the association was attenuated and no longer statistically significant (HR(adjusted)=0.82; 95% CI: 0.39-1.72; P=.60)."
+    }
+   ]
+  },
+  {
+   "i": "kognitivni",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kdo skoro denně čte nebo jinak namáhá hlavu proti tomu, kdo ne",
+    "reading or other mental activity almost daily vs not"
+   ],
+   "info": 1,
+   "people": "few",
+   "studies": [
+    {
+     "pmid": "31588027",
+     "est": 0.86,
+     "lo": 0.8,
+     "hi": 0.91,
+     "kind": "one",
+     "full": "PMC8019061",
+     "author": "Li",
+     "year": 2020,
+     "journal": "J Am Med Dir Assoc",
+     "title": "Leisure Activities and All-Cause Mortality Among the Chinese Oldest-Old Population: A Prospective Community-Based Cohort Study.",
+     "quote": "reading books or newspapers (HR: 0.86, 95% CI: 0.80–0.91)",
+     "what": [
+      "všechna úmrtí, čtení skoro denně proti nikdy, lidé nad 80 v Číně",
+      "all deaths, reading almost daily vs never, people over 80 in China"
+     ]
+    },
+    {
+     "pmid": "33836660",
+     "est": 0.72,
+     "lo": 0.54,
+     "hi": 0.97,
+     "kind": "one",
+     "author": "Liu",
+     "year": 2021,
+     "journal": "BMC Geriatr",
+     "title": "Cognitive leisure activity and all-cause mortality in older adults: a 4-year community-based cohort.",
+     "quote": "A strong association was noted between the CLA score and all-cause mortality (adjusted hazard ratio [HR] = 0.72, 95% confidence intervals [CI]: 0.54-0.97, P = 0.028).",
+     "what": [
+      "všechna úmrtí, víc činností pro hlavu, lidé od 60 let ve městě v Číně",
+      "all deaths, more mental activities, people over 60 in a Chinese city"
+     ]
+    },
+    {
+     "pmid": "18441272",
+     "est": 0.44,
+     "lo": 0.23,
+     "hi": 0.84,
+     "kind": "one",
+     "author": "Jacobs",
+     "year": 2008,
+     "journal": "J Gerontol B Psychol Sci Soc Sci",
+     "title": "Reading daily predicts reduced mortality among men from a cohort of community-dwelling 70-year-olds.",
+     "quote": "The hazard ratio for mortality over the 8-year follow-up among men was significantly reduced (hazard ratio = 0.44, 95% confidence interval = 0.23-0.84) after we adjusted for numerous social, medical, and health parameters.",
+     "what": [
+      "všechna úmrtí, čtení denně, sedmdesátiletí muži v Jeruzalémě",
+      "all deaths, daily reading, men aged 70 in Jerusalem"
+     ]
+    }
+   ]
+  },
+  {
+   "i": "ginkgo",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "doplněk proti placebu",
+    "supplement vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "19017911",
+     "est": 1.04,
+     "lo": 0.85,
+     "hi": 1.26,
+     "kind": "one",
+     "full": "PMC2823569",
+     "author": "DeKosky",
+     "year": 2008,
+     "journal": "JAMA",
+     "title": "Ginkgo biloba for prevention of dementia: a randomized controlled trial.",
+     "quote": "The mortality rate was similar in the 2 treatment groups (Table 3) (HR, 1.04; 95% CI, 0.85–1.26; P = .72)."
+    },
+    {
+     "pmid": "22959217",
+     "est": 0.94,
+     "lo": 0.69,
+     "hi": 1.28,
+     "kind": "one",
+     "author": "Vellas",
+     "year": 2012,
+     "journal": "Lancet Neurol",
+     "title": "Long-term use of standardised Ginkgo biloba extract for the prevention of Alzheimer's disease (GuidAge): a randomised placebo-controlled trial.",
+     "quote": "76 participants in the ginkgo group died compared with 82 participants in the placebo group (0.94, 0.69-1.28; p=0.68)."
+    }
+   ]
+  },
+  {
+   "i": "sauna",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "sauna 3krát až 7krát týdně proti nejvýš dvakrát, muži z východního Finska",
+    "3 to 7 saunas a week vs 2 or fewer, men from eastern Finland"
+   ],
+   "studies": [
+    {
+     "pmid": "36255556",
+     "est": 0.86,
+     "lo": 0.76,
+     "hi": 0.97,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí",
+      "all deaths"
+     ],
+     "author": "Kunutsor",
+     "year": 2022,
+     "journal": "Eur J Epidemiol",
+     "title": "Inflammation, sauna bathing, and all-cause mortality in middle-aged and older Finnish men: a cohort study.",
+     "quote": "Comparing high vs low FSB, the multivariable-adjusted HR (95% CI) for all-cause mortality was 0.86 (0.76-0.97)."
+    }
+   ]
+  },
+  {
+   "i": "zuby",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "méně časté čištění proti častějšímu, Čína",
+    "brushing less often vs more, China"
+   ],
+   "studies": [
+    {
+     "pmid": "38968002",
+     "est": 1.16,
+     "lo": 1.1,
+     "hi": 1.22,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, jednou denně proti dvakrát",
+      "all deaths, once a day vs twice"
+     ],
+     "author": "Zhou",
+     "year": 2024,
+     "journal": "J Glob Health",
+     "title": "Association of oral health with all-cause and cause-specific mortality in older Chinese adults: A 14-year follow-up of the Guangzhou Biobank Cohort study.",
+     "quote": "Specially, the adjusted HR (95% CI) (vs. ≥ twice/d) was 1.16 (1.10, 1.22) (P < 0.001) for brushing once/d and 1.27 (1.00, 1.61) (P = 0.048) for < once/d."
+    },
+    {
+     "pmid": "34152010",
+     "est": 1.25,
+     "lo": 1.21,
+     "hi": 1.28,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, skoro nikdy proti pravidelně",
+      "all deaths, rarely or never vs regularly"
+     ],
+     "author": "Zhuang",
+     "year": 2021,
+     "journal": "Eur J Clin Invest",
+     "title": "Associations of toothbrushing behaviour with risks of vascular and nonvascular diseases in Chinese adults.",
+     "quote": "Those who did not brush teeth also had increased risk of cancer (1.09, 1.04-1.14), chronic obstructive pulmonary disease (COPD) (1.12, 1.05-1.20), liver cirrhosis (1.25, 1.09-1.44) and all-cause death (1.25, 1.21-1.28) but not type 2 diabetes (0.94, 0.86-1.03) and chronic kidney disease (0.98, 0.81-1.18)."
+    }
+   ]
+  },
+  {
+   "i": "q10",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "doplněk proti placebu, jen lidé se srdečním selháním",
+    "supplement vs placebo, only people with heart failure"
+   ],
+   "studies": [
+    {
+     "pmid": "39462324",
+     "est": 0.64,
+     "lo": 0.48,
+     "hi": 0.85,
+     "what": [
+      "všechna úmrtí",
+      "all deaths"
+     ],
+     "author": "Xu",
+     "year": 2024,
+     "journal": "BMC Cardiovasc Disord",
+     "title": "Efficacy and safety of coenzyme Q10 in heart failure: a meta-analysis of randomized controlled trials.",
+     "quote": "In total, 33 studies were included in this meta-analysis, which showed that all-cause mortality [RR = 0.64, 95% CI (0.48, 0.85), P = 0.002; GRADE: moderate quality]"
     }
    ]
   }

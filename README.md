@@ -20,6 +20,8 @@ Jiné druhy důkazů (`lab` v `data/evidence.json`): `who` = zařazení karcinog
 
 Hranice (`LEAST` a `shelf` v `site/model.js`): co přidá míň než 5 minut denně, u slabého důkazu míň než 10, je nula. Zbytek se dělí na čtyři police: „levná jistota“ (škoda má důkaz, jen ne v minutách, a v `data/text.mjs` je výměna zadarmo, `swap`), „pusť z hlavy“ (změřeno a nic, drobné, nebo `calm` = to, čeho se lidé bojí, se ve studiích na lidech celkově neukázalo), „smysl to má“ (sráží riziko nemoci aspoň o 5 %, nebo `good`) a „neví se“. `top` = mluví se o tom nejvíc, v přehledu nahoře má přednost.
 
+Přehled nahoře (`brief` v `site/app.js`) ukazuje jen to, co se týká každého, nebo co člověk sám potvrdil. Podmíněné návyky (samota, kouření, vysoký tlak…) čekají v části „Jen když se tě to týká“.
+
 Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `data/text.mjs`, texty appky v `site/i18n.js`.
 
 ## Aktualizace
