@@ -24,6 +24,7 @@ test('celková úmrtnost', () => {
 test('ověření citace', () => {
   const t = 'was 0·80 (95% CI 0·75-0·86) in';
   assert.ok(quoted(t, { est: 0.8, lo: 0.75, hi: 0.86 })); assert.ok(!quoted(t, { est: 0.81, lo: 0.75, hi: 0.86 }));
+  assert.ok(quoted('HR = .85, 95% CI = .82, .89', { est: 0.85, lo: 0.82, hi: 0.89 })); assert.ok(!quoted('HR = 1.85, 95% CI = 1.82, 1.89', { est: 0.85, lo: 0.82, hi: 0.89 }));   // bez nuly před čárkou
 });
 test('PubMed XML', () => {
   const [a] = parseArticles('<PubmedArticle><PMID Version="1">123</PMID><Article><Journal><JournalIssue><PubDate><Year>2020</Year></PubDate></JournalIssue><ISOAbbreviation>BMJ</ISOAbbreviation></Journal><ArticleTitle>Nuts &amp; <i>death</i></ArticleTitle><Abstract><AbstractText Label="A">One.</AbstractText><AbstractText>P &lt; 1.</AbstractText></Abstract><AuthorList><Author><LastName>Aune</LastName></Author></AuthorList><PublicationTypeList><PublicationType UI="x">Meta-Analysis</PublicationType></PublicationTypeList></Article></PubmedArticle>');

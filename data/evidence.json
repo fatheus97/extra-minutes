@@ -341,6 +341,43 @@
      "journal": "BMJ Med",
      "title": "Physical activity types, variety, and mortality: results from two prospective cohort studies.",
      "quote": "… 0.94) for jogging, 0.87 (0.80 to 0.93) for running, 0.96 (0.93 to 0.99) for bicycling, 1.01 (0.97 to 1.05) for swimming, 0.85 (0.80 to 0.89) for tennis or squash, 0.90 (0.87 to 0.93) for climbing stairs, 0.86 (0.84 to 0.89) for rowing or callisthenics, and 0.87 (0.82 to 0.91) for weight training or resistance exercises."
+    },
+    {
+     "pmid": "35228201",
+     "est": 0.85,
+     "lo": 0.79,
+     "hi": 0.93,
+     "full": "PMC9209691",
+     "author": "Momma",
+     "year": 2022,
+     "journal": "Br J Sports Med",
+     "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies.",
+     "quote": "Muscle-strengthening activities were associated with a 15% lower risk of all-cause mortality (RR 0.85; 95% CI 0.79 to 0.93; p<0.001) (figure 2)."
+    },
+    {
+     "pmid": "38831478",
+     "est": 0.94,
+     "lo": 0.93,
+     "hi": 0.96,
+     "kind": "one",
+     "author": "Shailendra",
+     "year": 2024,
+     "journal": "Int J Epidemiol",
+     "title": "Weight training and risk of all-cause, cardiovascular disease and cancer mortality among older adults.",
+     "quote": "Engaging in any weight training (vs none) was associated with lower risks of all-cause (HR = 0.94; 95% CI = 0.93-0.96), CVD (HR = 0.92; 95% CI = 0.90-0.95) and cancer mortality (HR = 0.95; 95% CI = 0.92-0.98)."
+    },
+    {
+     "pmid": "42230125",
+     "est": 0.87,
+     "lo": 0.81,
+     "hi": 0.95,
+     "kind": "one",
+     "same": 1,
+     "author": "Zhang",
+     "year": 2026,
+     "journal": "Br J Sports Med",
+     "title": "Long-term resistance training with all-cause and cause-specific mortality: assessing dose-response and joint associations with aerobic physical activity.",
+     "quote": "Compared with no resistance training, 90-119 min/week of resistance training was associated with a 13% lower risk of all-cause mortality (HR 0.87, 95% CI 0.81 to 0.95), 19% lower risk of cardiovascular mortality (HR 0.81, 95% CI 0.67 to 0.97) and 27% lower risk of neurological disease mortality (HR 0.73, 95% CI 0.58 to 0.92), adjusting for aerobic activity."
     }
    ]
   },
@@ -431,6 +468,34 @@
      "journal": "Int J Behav Nutr Phys Act",
      "title": "Systematic review and meta-analysis of reduction in all-cause mortality from walking and cycling and shape of dose response relationship.",
      "quote": "Walking (18 results from 14 studies) and cycling (8 results from 7 studies) were shown to reduce the risk of all-cause mortality, adjusted for other PA. For a standardised dose of 11.25 MET.hours per week (or 675 MET.minutes per week), the reduction in risk for ACM was 11% (95% CI = 4 to 17%) for walking and 10% (95% CI = 6 to 13%) for cycling."
+    },
+    {
+     "pmid": "33034873",
+     "est": 0.79,
+     "lo": 0.69,
+     "hi": 0.89,
+     "as": [
+      21,
+      11,
+      31
+     ],
+     "author": "Dutheil",
+     "year": 2020,
+     "journal": "Sports Med",
+     "title": "Protective Effect on Mortality of Active Commuting to Work: A Systematic Review and Meta-analysis.",
+     "quote": "For stratification by type of commuting, walking decreased significantly all-cause mortality by 13% (1-25%), and cycling decreased significantly both all-cause mortality by 21% (11-31%) and cardiovascular mortality by 33% (10-55%) (p < 0.001)."
+    },
+    {
+     "pmid": "40018109",
+     "est": 0.53,
+     "lo": 0.38,
+     "hi": 0.73,
+     "kind": "one",
+     "author": "Friel",
+     "year": 2024,
+     "journal": "BMJ Public Health",
+     "title": "Health benefits of pedestrian and cyclist commuting: evidence from the Scottish Longitudinal Study.",
+     "quote": "Compared with non-active commuting, cyclist commuting was associated with lower all-cause mortality risk (HR 0.53, 95% CI 0.38 to 0.73)"
     }
    ]
   },
@@ -605,6 +670,44 @@
      "journal": "Eur J Public Health",
      "title": "The effects of cigarette smoking on the associations between sitting time and all-cause mortality: a meta-analysis.",
      "quote": "Generally, during follow-up sitting time showed a dose-response relationship with all-cause mortality, with each 1 h increment of sitting time per day accounting for hazard ratio (HR) of mortality 1.02 (95%CI, 1.02-1.03)."
+    },
+    {
+     "pmid": "31886810",
+     "est": 1.03,
+     "lo": 1.02,
+     "hi": 1.03,
+     "power": -4,
+     "author": "Zhao",
+     "year": 2020,
+     "journal": "J Nutr Health Aging",
+     "title": "The Dose-Response Associations of Sedentary Time with Chronic Diseases and the Risk for All-Cause Mortality Affected by Different Health Status: A Systematic Review and Meta-Analysis.",
+     "quote": "Sitting time showed dose-response associations with CVD, cancer, and all-cause mortality, with each 1-hour increment of sitting time daily accounting for HRs 1.04 (95% CIs 1.02-1.07), 1.01 (1.00-1.02), and 1.03 (1.02-1.03), respectively."
+    },
+    {
+     "pmid": "41881552",
+     "est": 1.013,
+     "lo": 1.01,
+     "hi": 1.017,
+     "power": -8,
+     "kind": "one",
+     "author": "Huang",
+     "year": 2026,
+     "journal": "J Epidemiol Community Health",
+     "title": "Replacing sedentary behaviour with physical activity and all-cause mortality in older adults: two-cohort study in China and the UK.",
+     "quote": "Longer SB (per 30 min/day increase) was associated with a higher risk of all-cause mortality in both cohorts (CKB: HR 1.013, 95% CI 1.010 to 1.017; UKB: HR 1.012, 95% CI 1.009 to 1.015)."
+    },
+    {
+     "pmid": "41881552",
+     "est": 1.012,
+     "lo": 1.009,
+     "hi": 1.015,
+     "power": -8,
+     "kind": "one",
+     "author": "Huang",
+     "year": 2026,
+     "journal": "J Epidemiol Community Health",
+     "title": "Replacing sedentary behaviour with physical activity and all-cause mortality in older adults: two-cohort study in China and the UK.",
+     "quote": "Longer SB (per 30 min/day increase) was associated with a higher risk of all-cause mortality in both cohorts (CKB: HR 1.013, 95% CI 1.010 to 1.017; UKB: HR 1.012, 95% CI 1.009 to 1.015)."
     }
    ]
   },
@@ -1228,6 +1331,19 @@
      "journal": "Br J Nutr",
      "title": "Red/processed meat consumption and non-cancer-related outcomes in humans: umbrella review.",
      "quote": "The highest dose-response/50 g increase in processed meat consumption at 95 % confident levels was 1.37, 95 % CI (1.22, 1.55) for T2DM, 1.27, 95 % CI (1.09, 1.49) for CHD, 1.17, 95 % CI (1.02, 1.34) for stroke, 1.15, 95 % CI (1.11, 1.19) for all-cause mortality and 1.08, 95 % CI (1.02, 1.14) for heart failure."
+    },
+    {
+     "pmid": "32011623",
+     "est": 1.03,
+     "lo": 1.02,
+     "hi": 1.05,
+     "power": -3.5,
+     "kind": "one",
+     "author": "Zhong",
+     "year": 2020,
+     "journal": "JAMA Intern Med",
+     "title": "Associations of Processed Meat, Unprocessed Red Meat, Poultry, or Fish Intake With Incident Cardiovascular Disease and All-Cause Mortality.",
+     "quote": "Intake of processed meat (adjusted HR, 1.03 [95% CI, 1.02-1.05]; adjusted ARD, 0.90% [95% CI, 0.43%-1.38%]) or unprocessed red meat (adjusted HR, 1.03 [95% CI, 1.01-1.05]; adjusted ARD, 0.76% [95% CI, 0.19%-1.33%]) was significantly associated with all-cause mortality."
     }
    ]
   },
@@ -1270,6 +1386,43 @@
      "journal": "Nutr J",
      "title": "Sweetened beverages and cardiovascular outcomes: an umbrella review of mortality and health outcomes.",
      "quote": "SSB intake was linked to a 9% higher overall mortality risk (RR: 1.09; 95% CI: 1.07 to 1.11) and a 10% increased CVD mortality risk (RR: 1.10; 95% CI: 1.07 to 1.13)."
+    },
+    {
+     "pmid": "37006931",
+     "est": 1.08,
+     "lo": 1.06,
+     "hi": 1.09,
+     "power": -1,
+     "full": "PMC10050372",
+     "author": "Li",
+     "year": 2023,
+     "journal": "Front Nutr",
+     "title": "Consumption of sugar sweetened beverages, artificially sweetened beverages and fruit juices and risk of type 2 diabetes, hypertension, cardiovascular disease, and mortality: A meta-analysis.",
+     "quote": "The test for linear dose–response analysis revealed that all-cause mortality increased by 8% for each serving/d increase in SSB intake (RR: 1.08; 95% CI, 1.06, 1.09; Pnonlinearity = 0.98; Figure 3)."
+    },
+    {
+     "pmid": "34444794",
+     "est": 1.1,
+     "lo": 0.97,
+     "hi": 1.26,
+     "power": -1,
+     "author": "Meng",
+     "year": 2021,
+     "journal": "Nutrients",
+     "title": "Sugar- and Artificially Sweetened Beverages Consumption Linked to Type 2 Diabetes, Cardiovascular Diseases, and All-Cause Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "With each additional SSB and ASB serving per day, the risk increased by 27% (RR: 1.27, 95%CI: 1.15-1.41, I2 = 80.8%) and 13% (95%CI: 1.03-1.25, I2 = 78.7%) for T2D, 9% (RR: 1.09, 95%CI: 1.07-1.12, I2 = 42.7%) and 8% (RR: 1.08, 95%CI: 1.04-1.11, I2 = 45.5%) for CVDs, and 10% (RR: 1.10, 95%CI: 0.97-1.26, I2 = 86.3%) and 7% (RR: 1.07, 95%CI: 0.91-1.25, I2 = 76.9%) for all-cause mortality."
+    },
+    {
+     "pmid": "32529512",
+     "est": 1.04,
+     "lo": 1.01,
+     "hi": 1.07,
+     "power": -1.32,
+     "author": "Qin",
+     "year": 2020,
+     "journal": "Eur J Epidemiol",
+     "title": "Sugar and artificially sweetened beverages and risk of obesity, type 2 diabetes mellitus, hypertension, and all-cause mortality: a dose-response meta-analysis of prospective cohort studies.",
+     "quote": "For each 250-mL/d increase in SSB and ASB intake, the risk increased by 12% (RR = 1.12, 95% CI 1.05-1.19, I2 = 67.7%) and 21% (RR = 1.21, 95% CI 1.09-1.35, I2 = 47.2%) for obesity, 19% (RR = 1.19, 95% CI 1.13-1.25, I2 = 82.4%) and 15% (RR = 1.15, 95% CI 1.05-1.26, I2 = 92.6%) for T2DM, 10% (RR = 1.10, 95% CI 1.06-1.14, I2 = 58.4%) and 8% (RR = 1.08, 95% CI 1.06-1.10, I2 = 24.3%) for hypertension, and 4% (RR = 1.04, 95% CI 1.01-1.07, I2 = 58.0%) and 6% (RR = 1.06, 95% CI 1.02-1.10, I2 = 80.8%) for all-cause mortality"
     }
    ]
   },
@@ -1533,6 +1686,19 @@
      "journal": "Am J Clin Nutr",
      "title": "Food groups and risk of all-cause mortality: a systematic review and meta-analysis of prospective studies.",
      "quote": "… 95% CI: 0.89, 0.95), vegetables (RR: 0.96; 95% CI: 0.95, 0.98), fruits (RR: 0.94; 95% CI: 0.92, 0.97), nuts (RR: 0.76; 95% CI: 0.69, 0.84), and fish (RR: 0.93; 95% CI: 0.88, 0.98), the risk of all-cause mortality decreased; higher intake of red meat (RR: 1.10; 95% CI: 1.04, 1.18) and processed meat (RR: 1.23; 95% CI: 1.12, 1.36) was associated with an increased risk of all-caus …"
+    },
+    {
+     "pmid": "32011623",
+     "est": 1.03,
+     "lo": 1.01,
+     "hi": 1.05,
+     "power": -3.1,
+     "kind": "one",
+     "author": "Zhong",
+     "year": 2020,
+     "journal": "JAMA Intern Med",
+     "title": "Associations of Processed Meat, Unprocessed Red Meat, Poultry, or Fish Intake With Incident Cardiovascular Disease and All-Cause Mortality.",
+     "quote": "Intake of processed meat (adjusted HR, 1.03 [95% CI, 1.02-1.05]; adjusted ARD, 0.90% [95% CI, 0.43%-1.38%]) or unprocessed red meat (adjusted HR, 1.03 [95% CI, 1.01-1.05]; adjusted ARD, 0.76% [95% CI, 0.19%-1.33%]) was significantly associated with all-cause mortality."
     }
    ]
   },
@@ -1646,6 +1812,56 @@
      "journal": "Crit Rev Food Sci Nutr",
      "title": "Plant-based diets and risk of disease mortality: a systematic review and meta-analysis of cohort studies.",
      "quote": "The hazard ratios (HRs) for the highest compared to the lowest category of adherence to the PBDs were 0.90 (95% confidence interval [CI]: 0.82, 0.99; I2 = 91%, n = 12) for all-cause and 0.77 (95% CI: 0.70, 0.86; I2 = 36%, n = 8) for coronary heart disease (CHD) mortality."
+    },
+    {
+     "pmid": "39507899",
+     "est": 0.84,
+     "lo": 0.79,
+     "hi": 0.89,
+     "author": "Tan",
+     "year": 2024,
+     "journal": "Front Nutr",
+     "title": "Plant-based diet and risk of all-cause mortality: a systematic review and meta-analysis.",
+     "quote": "The results of the meta-analysis of 14 articles revealed that a plant-based diet (PDI) can reduce cancer mortality (RR = 0.88, [95% CI 0.79-0.98], τ2: 0.02, I2: 84.71%), cardiovascular disease (CVD) mortality (RR = 0.81, [95% CI 0.76-0.86], τ2: 0.00, I2: 49.25%) and mortality (RR = 0.84, [95% CI 0.79-0.89], τ2: 0.01, I2: 81.99%) risk."
+    },
+    {
+     "pmid": "39804038",
+     "est": 0.83,
+     "lo": 0.8,
+     "hi": 0.87,
+     "kind": "one",
+     "solo": 2025,
+     "author": "Xu",
+     "year": 2025,
+     "journal": "Food Funct",
+     "title": "A plant-based diet index and all-cause and cause-specific mortality: a prospective study.",
+     "quote": "Comparing the highest versus lowest quintiles of the PDI, the multivariable-adjusted HR of all-cause mortality was 0.83 (95% CI 0.80-0.87, P for trend < 0.001)."
+    },
+    {
+     "pmid": "40222451",
+     "est": 0.87,
+     "lo": 0.81,
+     "hi": 0.93,
+     "kind": "one",
+     "solo": 2025,
+     "author": "Yuan",
+     "year": 2025,
+     "journal": "Am J Clin Nutr",
+     "title": "Plant-based diets and mortality in Black and low-income Americans: findings from a large prospective cohort study.",
+     "quote": "Compared with the lowest quintile, the highest quintile of PDI (HR = 0.87, 95% CI: 0.81, 0.93) and hPDI (HR = 0.82, 95% CI: 0.76, 0.89) was associated with reduced all-cause mortality (both Ptrend < 0.001)."
+    },
+    {
+     "pmid": "41811621",
+     "est": 0.88,
+     "lo": 0.83,
+     "hi": 0.93,
+     "kind": "one",
+     "same": 1,
+     "author": "Xu",
+     "year": 2026,
+     "journal": "Geroscience",
+     "title": "Associations of adherence to the EAT-Lancet and plant-based diets with mortality and life expectancy: two nationwide cohort studies.",
+     "quote": "After full adjustment, the hazard ratio (HR) for all-cause mortality when comparing the highest versus lowest tertiles was 0.87 (95% CI 0.82-0.92) for ELD-I, 0.88 (0.83-0.93) for PDI, 0.90 (0.85-0.95) for hPDI, and 1.14 (1.02-1.21) for uPDI in the UK Biobank; equivalent HRs in the US NHANES were 0.71 (0.65-0.78), 0.71 (0.64-0.78), 0.83 (0.73-0.94), and 1.44 (1.32-1.57), respectively."
     }
    ]
   },
@@ -1774,6 +1990,19 @@
      "journal": "J Public Health (Oxf)",
      "title": "Association between intake of sweetened beverages with all-cause and cause-specific mortality: a systematic review and meta-analysis.",
      "quote": "… with a higher risk of all-cause mortality (hazard ratio [HR], 1.12; 95% confidence interval [CI], 1.06-1.19, P < 0.001; and cardiovascular disease [CVD] mortality [HR 1.20, 95% CI, 1.05-1.38, P < 0.001]), and high ASBs consumption showed similar result (HR 1.12, 95% CI, 1.04-1.21, P = 0.001 for all-cause mortality and HR 1.23, 95% CI, 1.00-1.50, P = 0.049 for CVD mortality), bo …"
+    },
+    {
+     "pmid": "37006931",
+     "est": 1.12,
+     "lo": 1.04,
+     "hi": 1.21,
+     "power": -1,
+     "full": "PMC10050372",
+     "author": "Li",
+     "year": 2023,
+     "journal": "Front Nutr",
+     "title": "Consumption of sugar sweetened beverages, artificially sweetened beverages and fruit juices and risk of type 2 diabetes, hypertension, cardiovascular disease, and mortality: A meta-analysis.",
+     "quote": "The pooled RRs for the comparison of the highest to the lowest consumption category for all-cause mortality were 1.11 for SSBs (95% CI: 1.05, 1.16; Pheterogeneity < 0.001; I2 = 74.8%; n = 14; Figure 2; Supplementary Figure 12), 1.12 for ASBs (95% CI: 1.04, 1.21; Pheterogeneity < 0.001; I2 = 81.9%; n = 7; Figure 2; Supplementary Figure 13)"
     }
    ]
   },
@@ -2487,6 +2716,31 @@
      "journal": "Sci Rep",
      "title": "Nighttime sleep duration, 24-hour sleep duration and risk of all-cause mortality among adults: a meta-analysis of prospective cohort studies.",
      "quote": "Compared with 7 hours/day, the RRs (95% CIs) of all-cause mortality were 1.07 (1.03-1.13), 1.04 (1.01-1.07), 1.01 (1.00-1.02), 1.07 (1.06-1.09), 1.21 (1.18-1.24), 1.37 (1.32-1.42) and 1.55 (1.47-1.63) for 4, 5,  …"
+    },
+    {
+     "pmid": "27067616",
+     "est": 1.06,
+     "lo": 1.03,
+     "hi": 1.09,
+     "power": -1,
+     "author": "Liu",
+     "year": 2017,
+     "journal": "Sleep Med Rev",
+     "title": "Sleep duration and risk of all-cause mortality: A flexible, non-linear, meta-regression of 40 prospective cohort studies.",
+     "quote": "A J-shaped association between sleep duration and all-cause mortality was present: compared with 7 h of sleep (reference for 24-h sleep duration), both shortened and prolonged sleep durations were associated with increased risk of all-cause mortality (4 h: relative risk [RR] = 1.05; 95% confidence interval [CI] = 1.02-1.07; 5 h: RR = 1.06; 95% CI = 1.03-1.09; 6 h: RR = 1.04; 95% CI = 1.03-1.06"
+    },
+    {
+     "pmid": "38066693",
+     "est": 1.29,
+     "lo": 1.09,
+     "hi": 1.52,
+     "power": -1,
+     "kind": "one",
+     "author": "Saint-Maurice",
+     "year": 2024,
+     "journal": "Sleep",
+     "title": "Associations between actigraphy-measured sleep duration, continuity, and timing with mortality in the UK Biobank.",
+     "quote": "For example, when compared to sleep durations of 7.0 hrs/d, durations of 5 hrs/d were associated with a 29% higher risk for all-cause mortality (HR: 1.29 [1.09, 1.52])."
     }
    ]
   },
@@ -2715,6 +2969,19 @@
      "journal": "Lancet Healthy Longev",
      "title": "Hearing loss, hearing-aid use, and mortality risk: individual participant data meta-analysis of population-based studies from Australia, Iceland, and the USA and a replication study from Norway.",
      "quote": "Current use of hearing aids was associated with reduced all-cause mortality risk [0.91 (95% CI 0.83-0.99)] and reduced CVD-related mortality [0.85 (0.73-0.99)]."
+    },
+    {
+     "pmid": "38183998",
+     "est": 0.76,
+     "lo": 0.6,
+     "hi": 0.95,
+     "kind": "one",
+     "same": 1,
+     "author": "Choi",
+     "year": 2024,
+     "journal": "Lancet Healthy Longev",
+     "title": "Association between hearing aid use and mortality in adults with hearing loss in the USA: a mortality follow-up study of a cross-sectional cohort.",
+     "quote": "Among individuals with hearing loss, the adjusted mortality risk was lower among regular hearing aid users in comparison with never users (adjusted HR 0.76 [0.60-0.95]) accounting for demographics, hearing levels, and medical history."
     }
    ]
   },
@@ -2750,6 +3017,19 @@
      "journal": "Sleep Med",
      "title": "Night-shift work increases morbidity of breast cancer and all-cause mortality: a meta-analysis of 16 prospective cohort studies.",
      "quote": "Night-shift work was associated with an increased risk of cardiovascular death (RR 1.027, 95% CI 1.001-1.053), and all-cause death 1.253 (95% CI 0.786-1.997)."
+    },
+    {
+     "pmid": "42596889",
+     "est": 1.23,
+     "lo": 1.07,
+     "hi": 1.41,
+     "power": -1,
+     "kind": "one",
+     "author": "Huang",
+     "year": 2026,
+     "journal": "J Glob Health",
+     "title": "Role of Life's Essential 8 in the association of night shift work with cardiovascular disease and mortality: a prospective cohort study of UK Biobank participants.",
+     "quote": "Compared with day workers, usual/permanent night shifts had higher risks of CVD (hazard ratio (HR) = 1.24; 95% confidence interval (CI) = 1.18-1.31), all-cause mortality (HR = 1.23; 95% CI = 1.07-1.41), AF (HR = 1.31; 95% CI = 1.13-1.51), and MI (HR = 1.29; 95% CI = 1.09-1.51), but not cardiovascular mortality."
     }
    ]
   },
@@ -2844,6 +3124,17 @@
      "journal": "Prev Med",
      "title": "Purpose in life and 8-year mortality by gender and race/ethnicity among older adults in the U.S.",
      "quote": "There was modest evidence that the highest level of purpose (versus lowest quartile) was associated with even lower risk of all-cause mortality among women (risk ratio = 0.66, 95% confidence interval: 0.56, 0.77) compared to men (risk ratio = 0.80, 95% confidence interval: 0.69, 0.93; p-value for multiplicative effect modification =0.07)."
+    },
+    {
+     "pmid": "42417009",
+     "est": 0.85,
+     "lo": 0.82,
+     "hi": 0.89,
+     "author": "Sutin",
+     "year": 2026,
+     "journal": "Psychol Med",
+     "title": "Purpose in life and mortality: A meta-analysis of the published literature and individual-participant data of 488,765 participants followed for up to 32 years.",
+     "quote": "The association was attenuated but persisted, controlling for behavioral and clinical risk factors for mortality (meta-analytic HR = .85, 95% CI = .82, .89), or depression (meta-analytic HR = .91, 95% CI = .88, .94)."
     }
    ]
   },
@@ -3017,6 +3308,56 @@
      "journal": "Am J Epidemiol",
      "title": "Attendance at Religious Services, Prayer, Religious Coping, and Religious/Spiritual Identity as Predictors of All-Cause Mortality in the Black Women's Health Study.",
      "quote": "After control for numerous demographic and health covariates, together with other R/S variables, attending religious services several times per week was associated with a substantially lower mortality rate ratio (mortality rate ratio = 0.64, 95% confidence interval: 0.51, 0.80) relative to never attending services."
+    },
+    {
+     "pmid": "29261682",
+     "est": 0.6,
+     "lo": 0.53,
+     "hi": 0.68,
+     "kind": "one",
+     "author": "Idler",
+     "year": 2017,
+     "journal": "PLoS One",
+     "title": "Religion, a social determinant of mortality? A 10-year follow-up of the Health and Retirement Study.",
+     "quote": "After adjustment for confounders, attendance at religious services had a dose-response relationship with mortality, such that respondents who attended frequently had a 40% lower hazard of mortality (HR = 0.60, 95% CI 0.53-0.68) compared with those who never attended."
+    },
+    {
+     "pmid": "31289078",
+     "est": 0.92,
+     "lo": 0.86,
+     "hi": 0.98,
+     "kind": "one",
+     "full": "PMC6629397",
+     "author": "Wen",
+     "year": 2019,
+     "journal": "BMJ Open",
+     "title": "Does religious involvement affect mortality in low-income Americans? A prospective cohort study.",
+     "quote": "Religious service attendance Never Reference Reference Reference <1/week 0.97 (0.92 to 1.02) 0.172 1.02 (0.97 to 1.07) 0.426 1.03 (0.98 to 1.09) 0.258 1/week 0.89 (0.85 to 0.95) <0.001 1.00 (0.95 to 1.06) 0.921 1.02 (0.96 to 1.08) 0.462 >1/week 0.76 (0.72 to 0.81) <0.001 0.90 (0.84 to 0.95) <0.001 0.92 (0.86 to 0.98)"
+    },
+    {
+     "pmid": "36054189",
+     "est": 0.53,
+     "lo": 0.35,
+     "hi": 0.79,
+     "kind": "one",
+     "author": "Bruce",
+     "year": 2022,
+     "journal": "PLoS One",
+     "title": "Religious service attendance and mortality among older Black men.",
+     "quote": "Participants with the most frequent religious service attendance had a 47% reduction of all-cause mortality risk compared their peer who did not attend religious services at all (HR 0.53, CI 0.35-0.79) in the fully adjusted model"
+    },
+    {
+     "pmid": "37635991",
+     "est": 0.89,
+     "lo": 0.73,
+     "hi": 1.09,
+     "kind": "one",
+     "full": "PMC10458674",
+     "author": "Lindström",
+     "year": 2023,
+     "journal": "SSM Popul Health",
+     "title": "Religious service attendance and mortality: A population-based prospective cohort study in southern Sweden.",
+     "quote": "In the final model 5, a HRR 0.89 (0.73–1.09) was observed after adjustment for all twelve social participation items."
     }
    ]
   },
@@ -3051,6 +3392,46 @@
      "journal": "Soc Sci Med",
      "title": "Marital status and mortality in the elderly: a systematic review and meta-analysis.",
      "quote": "When the overall meta-analysis was repeated with an extremely conservative approach and including eight non-significant comparisons, which were initially excluded because of data unavailable, the marriage protective influence remained significant, although the effect size was reduced (RR=0.94; 0.92-0.95)."
+    },
+    {
+     "pmid": "32161813",
+     "est": 1.46,
+     "lo": 1.33,
+     "hi": 1.61,
+     "power": -1,
+     "sex": "m",
+     "full": "PMC7047380",
+     "author": "Wang",
+     "year": 2020,
+     "journal": "Glob Health Res Policy",
+     "title": "Sex differences in the association between marital status and the risk of cardiovascular, cancer, and all-cause mortality: a systematic review and meta-analysis of 7,881,040 individuals.",
+     "quote": "Compared with married individuals, the pooled RRs of all-cause mortality for non-married individuals were higher in both men and women (RR for men, 1.46, 95% CI, 1.33–1.61, P < 0.001; RR for women, 1.22, 1.12–1.33, P < 0.001; Fig. 2)."
+    },
+    {
+     "pmid": "32161813",
+     "est": 1.22,
+     "lo": 1.12,
+     "hi": 1.33,
+     "power": -1,
+     "sex": "z",
+     "full": "PMC7047380",
+     "author": "Wang",
+     "year": 2020,
+     "journal": "Glob Health Res Policy",
+     "title": "Sex differences in the association between marital status and the risk of cardiovascular, cancer, and all-cause mortality: a systematic review and meta-analysis of 7,881,040 individuals.",
+     "quote": "Compared with married individuals, the pooled RRs of all-cause mortality for non-married individuals were higher in both men and women (RR for men, 1.46, 95% CI, 1.33–1.61, P < 0.001; RR for women, 1.22, 1.12–1.33, P < 0.001; Fig. 2)."
+    },
+    {
+     "pmid": "38598956",
+     "est": 0.84,
+     "lo": 0.8,
+     "hi": 0.87,
+     "kind": "one",
+     "author": "Liao",
+     "year": 2024,
+     "journal": "Postgrad Med J",
+     "title": "Comprehensively evaluating the relationships between marital status and other family factors with cardiovascular disease and long-term overall mortality in the elderly: a study of 48 510 Chinese individuals.",
+     "quote": "According to the retrospective cohort analysis, living with a spouse significantly reduced overall mortality (adjusted HR 0.84, 95% CI 0.80-0.87), irrespective of marital relationship quality."
     }
    ]
   },
@@ -8808,6 +9189,97 @@
      "journal": "Arthritis Res Ther",
      "title": "Cigarette smoking and risk of rheumatoid arthritis: a dose-response meta-analysis.",
      "quote": "Compared to never smokers, the risk of developing RA increased by 26% (RR = 1.26, 95% CI 1.14 to 1.39) among those who smoked 1 to 10 pack-years and doubled among those with more than 20 pack-years (RR for 21 to 30 pack years = 1.94, 95% CI 1.65 to 2.27)."
+    }
+   ]
+  },
+  {
+   "i": "chripka",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "contrast": [
+    "očkovaní proti neočkovaným, jen lidé s nemocným srdcem",
+    "vaccinated vs unvaccinated, only people with heart disease"
+   ],
+   "studies": [
+    {
+     "pmid": "42636951",
+     "est": 0.75,
+     "lo": 0.64,
+     "hi": 0.89,
+     "author": "Hon",
+     "year": 2026,
+     "journal": "Am Heart J",
+     "title": "Comparative effectiveness of influenza vaccination dosing strategies for cardiovascular protection: A systematic review and network meta-analysis of randomized controlled trials.",
+     "quote": "In the pairwise analysis, SD-IIV was associated with a significantly lower risk of the composite cardiovascular endpoint (RR, 0.74; 95% confidence interval [CI], 0.61-0.90), all-cause death (RR, 0.75; 95% CI, 0.64-0.89), cardiovascular death (RR, 0.63; 95% CI, 0.42-0.93), and myocardial infarction (RR, 0.76; 95% CI, 0.62-0.94) compared with no vaccination."
+    },
+    {
+     "pmid": "39710016",
+     "est": 0.58,
+     "lo": 0.4,
+     "hi": 0.84,
+     "author": "Liu",
+     "year": 2025,
+     "journal": "Travel Med Infect Dis",
+     "title": "Association between influenza vaccination and prognosis in patients with ischemic heart disease: A systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "The use of influenza vaccine reduced the risk of major adverse cardiovascular events (risk ratio [RR] = 0.67, 95% confidence interval [CI] 0.52-0.87, number-needed-to-treat [NNT] of 37, high certainty), cardiovascular death (RR = 0.55, 95% CI 0.35-0.87, moderate certainty), all-cause mortality (RR = 0.58, 95% CI 0.40-0.84, high certainty) and myocardial infarction (MI) (RR = 0.66, 95% CI 0.46-0.93, high certainty) in patients with IHD compared with control."
+    },
+    {
+     "pmid": "38267331",
+     "est": 0.85,
+     "lo": 0.61,
+     "hi": 1.17,
+     "author": "Liu",
+     "year": 2024,
+     "journal": "Vaccine",
+     "title": "The association between influenza vaccination, cardiovascular mortality and hospitalization: A living systematic review and prospective meta-analysis.",
+     "quote": "In RCTs, influenza vaccine was not significantly associated with lower all-cause mortality (RR, 0.85; 95 %CI, 0.61-1.17), cardiovascular death (RR, 0.80; 95 %CI, 0.60-1.07), or CVD hospitalization (RR, 0.69; 95 %CI, 0.47-1.02)."
+    },
+    {
+     "pmid": "37370193",
+     "est": 0.72,
+     "lo": 0.54,
+     "hi": 0.95,
+     "author": "Modin",
+     "year": 2023,
+     "journal": "Eur J Heart Fail",
+     "title": "Influenza vaccination and cardiovascular events in patients with ischaemic heart disease and heart failure: A meta-analysis.",
+     "quote": "Influenza vaccination was associated with a reduced incidence of the primary composite endpoint (random effects HR [rHR] 0.74, 95% confidence interval [CI] 0.63-0.88, p < 0.001, I2 = 52%), cardiovascular death (rHR 0.63, 95% CI 0.42-0.95, p = 0.028, I2 = 58%) and all-cause death (rHR 0.72, 95% CI 0.54-0.95, p = 0.0227, I2 = 52%)."
+    },
+    {
+     "pmid": "36809811",
+     "est": 0.56,
+     "lo": 0.38,
+     "hi": 0.84,
+     "author": "Barbetta",
+     "year": 2023,
+     "journal": "Am J Med",
+     "title": "Influenza Vaccination as Prevention Therapy for Stable Coronary Artery Disease and Acute Coronary Syndrome: A Meta-Analysis of Randomized Trials.",
+     "quote": "Influenza vaccination significantly reduced the risk for all-cause mortality (relative risk [RR] = 0.56; 95% confidence interval [CI], 0.38-0.84), cardiovascular mortality (RR = 0.54; 95% CI, 0.37-0.80), major acute cardiovascular events (RR = 0.66; 95% CI, 0.49-0.88), and acute coronary syndrome (RR = 0.63; 95% CI, 0.44-0.89)."
+    }
+   ]
+  },
+  {
+   "i": "prace",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "do 40 hodin týdně proti 55 a více",
+    "up to 40 hours a week vs 55 or more"
+   ],
+   "studies": [
+    {
+     "pmid": "42291227",
+     "est": 1.2,
+     "lo": 0.85,
+     "hi": 1.7,
+     "power": -1,
+     "full": "PMC13259624",
+     "author": "Shen",
+     "year": 2026,
+     "journal": "iScience",
+     "title": "Long working hours and mortality outcomes: A systematic review with outcome-specific evidence synthesis.",
+     "quote": "with comparable overall HR were included in the secondary meta-analysis, which yielded a pooled HR of 1.20 (95% CI 0.85–1.70), indicating no statistically significant association between long working hours and all-cause mortality."
     }
    ]
   }

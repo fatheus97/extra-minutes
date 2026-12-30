@@ -56,6 +56,9 @@ test('úrovně, podmínky a výchozí stav: platná id, dva jazyky, rostoucí c�
   // U každého návyku je vidět, odkud se zisk počítá: stupnice, věta „teď“, podmínka, nebo hodnota země.
   for (const i of site.items.filter(i => i.hr && !i.hr.why)) if (i.hr.logHR < 0) assert.ok(i.levels || i.from || i.when || i.air, 'chybí výchozí stav: ' + i.id);
 });
+test('data jen o nemocných se ukážou, ale minuty z nich nejsou', () => {
+  for (const e of ev.effects.filter(e => e.info)) { const i = site.items.find(i => i.id === e.i); assert.equal(i.hr, null); assert.equal(i.studies.length, e.studies.length); assert.deepEqual(i.contrast, e.contrast); }
+});
 test('minuty „za den“ jen u toho, co se dělá denně', () => {
   for (const i of INTERVENTIONS) {
     const u = TEXT[i.id].unit;

@@ -51,10 +51,11 @@ export function build() {
   };
   const items = [];
   for (const { q, term, ...it } of INTERVENTIONS) {
-    const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level), per = death.filter(e => e.level);
+    const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level && !e.info), per = death.filter(e => e.level);
+    const info = death.find(e => e.info);   // silná data, ale jen o nemocných: ukážeme studie, minuty z nich nepočítáme
     const { src, ...lev } = LEVELS[it.id] ?? {};
     items.push({
-      ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: per[0] ? per.flatMap(e => e.studies.map(s => cite(s, true))) : [] }),
+      ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast }) }),
       ...(LEVELS[it.id] && { levels: lev }), ...(per.length && { per: Object.fromEntries(per.map(e => [e.level, pack(e).hr])), design: per[0].design }),
       ...(WHEN[it.id] && { when: WHEN[it.id] }), ...(PROF[it.id] && { prof: PROF[it.id] }), found: log.items[it.id],
       dis: Object.fromEntries(mine.filter(e => e.out !== 'umrti').map(e => [e.out, pack(e)]))

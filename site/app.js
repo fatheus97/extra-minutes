@@ -103,7 +103,7 @@ function detail(i, g, tiny) {
     out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(tiny ? t.tiny : t[hr.why] ?? t.tiny, v));
   }
   const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
-  return `<details><summary>${i.studies.length ? t.why : t.whyNot}</summary><div class="in">${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}</div></details>`;
+  return `<details><summary>${hr ? t.why : t.whyNot}</summary><div class="in">${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}</div></details>`;
 }
 const btn = (i, kind, on, text) => `<button type="button" class="have" data-${kind}="${i.id}" aria-pressed="${on}">${text}</button>`;
 const at = i => (i.levels.num ? `${nf(i.cur.v)} ${i.levels.num[L]}` : i.cur.l[L]);

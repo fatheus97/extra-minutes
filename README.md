@@ -14,6 +14,7 @@ Odkud a kam: studie srovnává dva stavy (2 000 a 7 000 kroků). `data/levels.mj
 Tamtéž jsou návyky s podmínkou (`WHEN`), které stojí stranou, dokud je člověk nepotvrdí.
 
 Duplicity (`current` v `site/model.js`): metaanalýzy sdílejí původní studie. Práce s `same` má tytéž lidi jako jiná v seznamu a nepočítá se. Jednotlivá studie se počítá, jen když je novější než všechny metaanalýzy, nebo má `solo` (rok, do kterého je ověřeno, že v žádné není). Malá studie s širokým rozmezím ustoupí přesnější. Přehled přehledů vypadne, jsou-li aspoň dvě běžné metaanalýzy. Jsou-li aspoň tři práce mladší deseti let, vypadnou starší. V appce zůstanou vidět s poznámkou, že se nepočítají.
+Ze studie s více modely se bere číslo s nejúplnější úpravou. `info` u záznamu = pokusy jen na nemocných: studie se ukážou, minuty z nich nejsou.
 
 Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `data/text.mjs`, texty appky v `site/i18n.js`.
 

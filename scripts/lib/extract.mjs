@@ -39,7 +39,7 @@ export const isAllCause = s => ALLCAUSE.test(s);
 // Objeví se přesně tahle trojice čísel v textu? Pojistka proti překlepu i vymyšlenému číslu.
 export function quoted(text, { est, lo, hi }) {
   const t = text.replace(/·/g, '.');
-  const f = v => String(v).replace('.', '\\.') + '0*';
+  const f = v => String(v).replace(/^0\./, '0?.').replace('.', '\\.') + '0*';   // časopisy v psychologii píšou .85 bez nuly
   return new RegExp(`(?<![\\d.])${f(est)}(?!\\d)[\\s\\S]{0,60}?(?<![\\d.])${f(lo)}(?!\\d)[\\s\\S]{0,14}?(?<![\\d.])${f(hi)}(?!\\d)`).test(t);
 }
 
