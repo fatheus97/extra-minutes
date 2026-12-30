@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { effects, isAllCause, quoted } from '../scripts/lib/extract.mjs';
+import { parseArticles } from '../scripts/lib/pubmed.mjs';
+const first = s => { const [e] = effects(s); return e && [e.est, e.lo, e.hi]; };
+
+test('běžné zápisy', () => {
+  assert.deepEqual(first('Lower all-cause mortality (HR 0.73, 95% CI 0.68 to 0.79) was seen.'), [0.73, 0.68, 0.79]);
+  assert.deepEqual(first('The summary relative risk was 0.78 (95% CI: 0.72-0.84).'), [0.78, 0.72, 0.84]);
+  assert.deepEqual(first('Hazard ratio, 0.90; 95% CI, 0.86-0.94; P < .001.'), [0.9, 0.86, 0.94]);
+  assert.deepEqual(first('all-cause mortality (hazard ratio 0·53 [95% CI 0·46-0·60])'), [0.53, 0.46, 0.6]);
+  assert.deepEqual(first('risk ratio [RR] = 0.85 [95% confidence interval (CI): 0.79, 0.93]'), [0.85, 0.79, 0.93]);
+});
+test('nesmysly se zahodí', () => {
+  assert.equal(first('HR 0.73, 95% CI 0.88 to 0.99'), undefined);
+  assert.equal(first('The mean age was 45.2 (12.1 to 60.4) years.'), undefined);
+});
+test('víc odhadů v jedné větě', () => {
+  assert.equal(effects('RR 0.79 (95% CI 0.70-0.90) for CHD and RR 0.85 (95% CI 0.80-0.91) for cancer.').length, 2);
+});
+test('celková úmrtnost', () => {
+  assert.ok(isAllCause('risk of all-cause mortality')); assert.ok(!isAllCause('cancer mortality'));
+});
+test('ověření citace', () => {
+  const t = 'was 0·80 (95% CI 0·75-0·86) in';
+  assert.ok(quoted(t, { est: 0.8, lo: 0.75, hi: 0.86 })); assert.ok(!quoted(t, { est: 0.81, lo: 0.75, hi: 0.86 }));
+});
+test('PubMed XML', () => {
+  const [a] = parseArticles('<PubmedArticle><PMID Version="1">123</PMID><Article><Journal><JournalIssue><PubDate><Year>2020</Year></PubDate></JournalIssue><ISOAbbreviation>BMJ</ISOAbbreviation></Journal><ArticleTitle>Nuts &amp; <i>death</i></ArticleTitle><Abstract><AbstractText Label="A">One.</AbstractText><AbstractText>P &lt; 1.</AbstractText></Abstract><AuthorList><Author><LastName>Aune</LastName></Author></AuthorList><PublicationTypeList><PublicationType UI="x">Meta-Analysis</PublicationType></PublicationTypeList></Article></PubmedArticle>');
+  assert.deepEqual([a.pmid, a.title, a.year, a.journal, a.author, a.abstract, a.types[0]], ['123', 'Nuts & death', 2020, 'BMJ', 'Aune', 'One. P < 1.', 'Meta-Analysis']);
+});

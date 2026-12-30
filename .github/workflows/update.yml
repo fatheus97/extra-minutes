@@ -1,0 +1,43 @@
+name: Aktualizace studií
+# Každý měsíc. Půlročně by stačilo, jenže GitHub plánované joby po 60 dnech bez commitu vypíná.
+on:
+  schedule:
+    - cron: '23 3 4 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency: aktualizace
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/search.mjs
+      - id: up
+        run: node scripts/update.mjs
+      - run: npm test
+      - name: Uložit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BIG: ${{ steps.up.outputs.big }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data.json
+          git diff --cached --quiet && exit 0
+          if [ "$BIG" = "true" ]; then
+            b="aktualizace-$(date +%Y-%m-%d)"
+            git switch -c "$b"
+            git commit -qm "Nové studie: velká změna, zkontrolovat"
+            git push -u origin "$b"
+            gh pr create --title "Nové studie výrazně mění čísla" --body-file data/novinky.md
+          else
+            git commit -qm "Nové studie $(date +%Y-%m-%d)"
+            git push
+            gh workflow run pages.yml
+          fi

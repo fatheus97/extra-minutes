@@ -1,0 +1,530 @@
+{
+ "diseases": {
+  "ichs": {
+   "risk": {
+    "m": 0.486,
+    "z": 0.317
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10023892/",
+   "source": "Lloyd-Jones 1999, Lancet",
+   "note": [
+    "Celoživotní riziko od 40 let, USA.",
+    "Lifetime risk from age 40, USA."
+   ]
+  },
+  "mrtvice": {
+   "risk": {
+    "m": 0.247,
+    "z": 0.251
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30575491/",
+   "source": "Feigin 2018, NEJM",
+   "note": [
+    "Celoživotní riziko od 25 let podle oblasti světa.",
+    "Lifetime risk from age 25 by world region."
+   ],
+   "inc": [
+    {
+     "m": 0.235,
+     "z": 0.235
+    },
+    {
+     "m": 0.247,
+     "z": 0.251
+    },
+    {
+     "m": 0.247,
+     "z": 0.251
+    },
+    {
+     "m": 0.132,
+     "z": 0.132
+    }
+   ],
+   "places": {
+    "CZE": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "SVK": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "POL": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "HUN": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "SVN": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "HRV": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "BIH": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "SRB": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "MKD": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "MNE": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "ALB": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "BGR": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "ROU": {
+     "m": 0.317,
+     "z": 0.317
+    },
+    "RUS": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "UKR": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "BLR": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "MDA": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "EST": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "LVA": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "LTU": {
+     "m": 0.316,
+     "z": 0.316
+    },
+    "CHN": {
+     "m": 0.388,
+     "z": 0.388
+    },
+    "PRK": {
+     "m": 0.388,
+     "z": 0.388
+    },
+    "TWN": {
+     "m": 0.388,
+     "z": 0.388
+    },
+    "BDI": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "COM": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "DJI": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "ERI": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "ETH": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "KEN": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "MDG": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "MWI": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "MOZ": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "RWA": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "SOM": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "SSD": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "TZA": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "UGA": {
+     "m": 0.118,
+     "z": 0.118
+    },
+    "ZMB": {
+     "m": 0.118,
+     "z": 0.118
+    }
+   }
+  },
+  "selhani": {
+   "risk": {
+    "m": 0.33,
+    "z": 0.29
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15351160/",
+   "source": "Bleumink 2004, Eur Heart J",
+   "note": [
+    "Celoživotní riziko od 55 let, Nizozemsko.",
+    "Lifetime risk from age 55, Netherlands."
+   ]
+  },
+  "fibrilace": {
+   "risk": {
+    "m": 0.309,
+    "z": 0.309
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38631726/",
+   "source": "Vinter 2024, BMJ",
+   "note": [
+    "Celoživotní riziko od 45 let, Dánsko.",
+    "Lifetime risk from age 45, Denmark."
+   ]
+  },
+  "hypertenze": {
+   "risk": {
+    "m": 0.9,
+    "z": 0.9
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11866648/",
+   "source": "Vasan 2002, JAMA",
+   "note": [
+    "Celoživotní riziko od 55 let, USA.",
+    "Lifetime risk from age 55, USA."
+   ]
+  },
+  "cukrovka": {
+   "risk": {
+    "m": 0.313,
+    "z": 0.313
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26575606/",
+   "source": "Ligthart 2016, Lancet Diabetes Endocrinol",
+   "note": [
+    "Celoživotní riziko od 45 let, Nizozemsko.",
+    "Lifetime risk from age 45, Netherlands."
+   ]
+  },
+  "ledviny": {
+   "risk": {
+    "m": 0.413,
+    "z": 0.413
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27358274/",
+   "source": "McMahon 2017, Nephrol Dial Transplant",
+   "note": [
+    "Riziko od 50 do 90 let, USA.",
+    "Risk from age 50 to 90, USA."
+   ]
+  },
+  "demence": {
+   "risk": {
+    "m": 0.35,
+    "z": 0.48
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39806070/",
+   "source": "Fang 2025, Nat Med",
+   "note": [
+    "Celoživotní riziko od 55 let, USA.",
+    "Lifetime risk from age 55, USA."
+   ]
+  },
+  "parkinson": {
+   "risk": {
+    "m": 0.067,
+    "z": 0.067
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19188574/",
+   "source": "Driver 2009, Neurology",
+   "note": [
+    "Celoživotní riziko od 45 let, měřeno na amerických mužích.",
+    "Lifetime risk from age 45, measured in American men."
+   ]
+  },
+  "deprese": {
+   "risk": {
+    "m": 0.228,
+    "z": 0.228
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17473902/",
+   "source": "Bonnewyn 2007",
+   "note": [
+    "Celoživotní riziko poruch nálady, Belgie.",
+    "Lifetime risk of mood disorders, Belgium."
+   ]
+  },
+  "plice": {
+   "risk": {
+    "m": 0.0529,
+    "z": 0.0529
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39602315/",
+   "source": "Li 2024, Chin Med J",
+   "note": [
+    "Celoživotní riziko podle vyspělosti země.",
+    "Lifetime risk by level of development."
+   ],
+   "inc": [
+    {
+     "m": 0.0529,
+     "z": 0.0529
+    },
+    {
+     "m": 0.0472,
+     "z": 0.0472
+    },
+    {
+     "m": 0.0095,
+     "z": 0.0095
+    },
+    {
+     "m": 0.0033,
+     "z": 0.0033
+    }
+   ]
+  },
+  "strevo": {
+   "risk": {
+    "m": 0.0517,
+    "z": 0.0517
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42565540/",
+   "source": "Li 2026, Cancer Biol Med",
+   "note": [
+    "Celoživotní riziko podle vyspělosti země.",
+    "Lifetime risk by level of development."
+   ],
+   "inc": [
+    {
+     "m": 0.0517,
+     "z": 0.0517
+    },
+    {
+     "m": 0.0275,
+     "z": 0.0275
+    },
+    {
+     "m": 0.0072,
+     "z": 0.0072
+    },
+    {
+     "m": 0.0057,
+     "z": 0.0057
+    }
+   ]
+  },
+  "prs": {
+   "risk": {
+    "m": 0,
+    "z": 0.1037
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42482396/",
+   "source": "Kong 2026, Cancer Biol Med",
+   "note": [
+    "Celoživotní riziko podle vyspělosti země.",
+    "Lifetime risk by level of development."
+   ],
+   "inc": [
+    {
+     "m": 0,
+     "z": 0.1037
+    },
+    {
+     "m": 0,
+     "z": 0.0442
+    },
+    {
+     "m": 0,
+     "z": 0.0296
+    },
+    {
+     "m": 0,
+     "z": 0.0291
+    }
+   ]
+  },
+  "prostata": {
+   "risk": {
+    "m": 0.133,
+    "z": 0
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26224061/",
+   "source": "Lloyd 2015, BMC Med",
+   "note": [
+    "Celoživotní riziko bílých mužů v Anglii. Celosvětový průměr je 4,65 %.",
+    "Lifetime risk of white men in England. The world average is 4.65%."
+   ]
+  },
+  "chopn": {
+   "risk": {
+    "m": 0.297,
+    "z": 0.256
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21907862/",
+   "source": "Gershon 2011, Lancet",
+   "note": [
+    "Riziko do 80 let, Kanada.",
+    "Risk to age 80, Canada."
+   ]
+  },
+  "zlomenina": {
+   "risk": {
+    "m": 0.046,
+    "z": 0.121
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21557096/",
+   "source": "Hopkins 2012, Osteoporos Int",
+   "note": [
+    "Celoživotní riziko od 50 let, Kanada.",
+    "Lifetime risk from age 50, Canada."
+   ]
+  },
+  "artroza": {
+   "risk": {
+    "m": 0.447,
+    "z": 0.447
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18759314/",
+   "source": "Murphy 2008, Arthritis Rheum",
+   "note": [
+    "Riziko do 85 let, USA.",
+    "Risk to age 85, USA."
+   ]
+  },
+  "deloha": {
+   "risk": {
+    "m": 0,
+    "z": 0.0273
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161917/",
+   "source": "Chen 2026, Arch Public Health",
+   "note": [
+    "Celoživotní riziko v bohatých (2,73 %) a chudých (0,39 %) zemích, mezi tím dopočteno.",
+    "Lifetime risk in high-income (2.73%) and low-income (0.39%) countries, interpolated in between."
+   ],
+   "inc": [
+    {
+     "m": 0,
+     "z": 0.0273
+    },
+    {
+     "m": 0,
+     "z": 0.0143
+    },
+    {
+     "m": 0,
+     "z": 0.0075
+    },
+    {
+     "m": 0,
+     "z": 0.0039
+    }
+   ]
+  },
+  "cipek": {
+   "risk": {
+    "m": 0,
+    "z": 0.0088
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161917/",
+   "source": "Chen 2026, Arch Public Health",
+   "note": [
+    "Celoživotní riziko v bohatých (0,88 %) a chudých (2,95 %) zemích, mezi tím dopočteno.",
+    "Lifetime risk in high-income (0.88%) and low-income (2.95%) countries, interpolated in between."
+   ],
+   "inc": [
+    {
+     "m": 0,
+     "z": 0.0088
+    },
+    {
+     "m": 0,
+     "z": 0.0132
+    },
+    {
+     "m": 0,
+     "z": 0.0197
+    },
+    {
+     "m": 0,
+     "z": 0.0295
+    }
+   ]
+  },
+  "oparn": {
+   "risk": {
+    "m": 0.3,
+    "z": 0.3
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29431387/",
+   "source": "Saguil 2017, Am Fam Physician",
+   "note": [
+    "Celoživotní riziko, USA.",
+    "Lifetime risk, USA."
+   ]
+  },
+  "embolie": {
+   "risk": {
+    "m": 0.081,
+    "z": 0.081
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26597668/",
+   "source": "Bell 2016, Am J Med",
+   "note": [
+    "Celoživotní riziko od 45 let, USA.",
+    "Lifetime risk from age 45, USA."
+   ]
+  },
+  "revma": {
+   "risk": {
+    "m": 0.017,
+    "z": 0.036
+   },
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21360492/",
+   "source": "Crowson 2011, Arthritis Rheum",
+   "note": [
+    "Celoživotní riziko dospělých, USA.",
+    "Adult lifetime risk, USA."
+   ]
+  }
+ }
+}

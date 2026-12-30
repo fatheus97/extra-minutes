@@ -1,0 +1,14 @@
+{
+  "name": "minuty-navic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kolik minut života ti co přidá, spočítáno z metaanalýz.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "search": "node scripts/search.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server 8080 -d site"
+  }
+}

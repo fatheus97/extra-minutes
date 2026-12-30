@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Minuty navíc</title>
+<meta name="claude:search" content="Kalkulačka délky života česky a anglicky pro 235 zemí. Zadáš zemi, pohlaví, věk a případně váhu, tlak, kouření, pohyb a alkohol, a uvidíš, kolik minut života ti přidá každý běh, hrst ořechů nebo tabletka vitaminu D. Čísla jsou spočítaná z metaanalýz s odkazy na PubMed. Červený plakát s mřížkou let života, žebříček návyků, přehled 22 nemocí. Life expectancy calculator of habits, supplements and disease risk.">
+<meta name="description" content="Kolik minut života ti přidá běh, ořechy nebo vitamin D. Spočítáno z metaanalýz, bez registrace.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap cols">
+    <div class="ask">
+      <div class="lang" id="lang" role="group"><button type="button" lang="cs" data-l="cs">Česky</button><button type="button" lang="en" data-l="en">English</button></div>
+      <h1 data-t="h1"></h1>
+      <p class="lead" data-t="lead"></p>
+      <form id="me">
+        <div class="basic">
+          <label class="f where" for="country"><span data-t="country"></span><select id="country"></select></label>
+          <fieldset class="seg"><legend data-t="sex"></legend>
+            <label><input type="radio" name="sex" id="sex-m" value="m"><span data-t="m"></span></label>
+            <label><input type="radio" name="sex" id="sex-z" value="z"><span data-t="z"></span></label>
+          </fieldset>
+          <label class="f age" for="age"><span><span data-t="age"></span> <output id="age-out" for="age"></output></span>
+            <input type="range" id="age" min="18" max="95" step="1"></label>
+        </div>
+        <details id="more"><summary><b data-t="more"></b> <span id="more-n"></span></summary>
+          <div class="extra">
+            <label class="f" for="smoke"><span data-t="smoke"></span><select id="smoke"></select></label>
+            <label class="f" for="active"><span data-t="active"></span><select id="active"></select></label>
+            <label class="f" for="drink"><span data-t="drink"></span><select id="drink" aria-describedby="drink-hint"></select></label>
+            <label class="f" for="height"><span><span data-t="height"></span> (cm)</span><input type="number" id="height" inputmode="numeric" min="120" max="230"></label>
+            <label class="f" for="weight"><span><span data-t="weight"></span> (kg)</span><input type="number" id="weight" inputmode="decimal" min="30" max="300"></label>
+            <label class="f" for="sbp"><span><span data-t="sbp"></span> (mmHg)</span><input type="number" id="sbp" inputmode="numeric" min="80" max="240"></label>
+            <fieldset class="ills"><legend id="ill-l"></legend>
+              <label><input type="checkbox" id="diabetes"><span></span></label>
+              <label><input type="checkbox" id="mi"><span></span></label>
+              <label><input type="checkbox" id="stroke"><span></span></label>
+              <label><input type="checkbox" id="healthy"><span data-t="illNone"></span></label>
+            </fieldset>
+            <p class="hint"><span id="drink-hint" data-t="drinkHint"></span> <span data-t="avg"></span> <span id="missing"></span></p>
+          </div>
+        </details>
+      </form>
+      <p class="left"><strong id="left"></strong> <span data-t="left"></span></p>
+      <div class="plus" id="plan" aria-live="polite"></div>
+    </div>
+    <div class="years" id="years" role="img"></div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="navyky">
+    <div class="wrap">
+      <h2 data-t="hWorth"></h2>
+      <p class="sub" data-t="sWorth"></p>
+      <div class="chips scroll" id="chips" role="group"></div>
+      <div id="list"></div>
+      <div id="weak-box"><h3 class="sec" data-t="hWeak"></h3><p class="sub" data-t="sWeak"></p><div id="weak"></div></div>
+      <div id="have-box"><h3 class="sec" data-t="hHave"></h3><div id="have"></div></div>
+    </div>
+  </section>
+
+  <section class="band dim" id="nic">
+    <div class="wrap">
+      <h2 data-t="hZero"></h2>
+      <p class="sub" data-t="sZero"></p>
+      <div id="zeros"></div>
+    </div>
+  </section>
+
+  <section class="band" id="nemoci">
+    <div class="wrap">
+      <h2 data-t="hIll"></h2>
+      <label class="pick" for="disease"><span data-t="pick"></span><select id="disease"></select></label>
+      <div class="cols ill">
+        <div>
+          <p class="big" id="d-head"></p>
+          <div class="hundred" id="hundred" role="img"></div>
+          <p class="small" id="d-src"></p>
+        </div>
+        <div id="d-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band red" id="priciny" hidden>
+    <div class="wrap">
+      <h2 data-t="hDie"></h2>
+      <p class="sub" id="c-sub"></p>
+      <div id="causes"></div>
+    </div>
+  </section>
+
+  <section class="band" id="vypocet">
+    <div class="wrap">
+      <h2 data-t="hHow"></h2>
+      <div class="facts" id="facts"></div>
+      <div class="prose" id="method"></div>
+      <h3 data-t="hCheck"></h3>
+      <p class="sub" data-t="sCheck"></p>
+      <table class="stack"><thead><tr id="cols"></tr></thead><tbody id="checks"></tbody></table>
+      <p class="small note" data-t="foodNote"></p>
+    </div>
+  </section>
+</main>
+
+<aside class="band ad" id="ad" hidden></aside>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p id="donate" hidden></p>
+    <p data-t="foot"></p>
+    <p class="small"><span data-t="foot2"></span> <span id="updated"></span></p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

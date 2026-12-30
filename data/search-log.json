@@ -1,0 +1,457 @@
+{
+ "items": {
+  "kroky": {
+   "studies": 2328,
+   "metas": 95,
+   "usable": 10
+  },
+  "aerobni": {
+   "studies": 71845,
+   "metas": 2650,
+   "usable": 293
+  },
+  "beh": {
+   "studies": 8300,
+   "metas": 122,
+   "usable": 3
+  },
+  "sila": {
+   "studies": 6423,
+   "metas": 723,
+   "usable": 10
+  },
+  "kolo": {
+   "studies": 8357,
+   "metas": 138,
+   "usable": 9
+  },
+  "rakety": {
+   "studies": 838,
+   "metas": 18,
+   "usable": 0
+  },
+  "schody": {
+   "studies": 1168,
+   "metas": 21,
+   "usable": 1
+  },
+  "sezeni": {
+   "studies": 4901,
+   "metas": 217,
+   "usable": 43
+  },
+  "plavani": {
+   "studies": 8558,
+   "metas": 53,
+   "usable": 1
+  },
+  "taichi": {
+   "studies": 5318,
+   "metas": 793,
+   "usable": 15
+  },
+  "tempo": {
+   "studies": 9441,
+   "metas": 503,
+   "usable": 19
+  },
+  "stredomorska": {
+   "studies": 5021,
+   "metas": 251,
+   "usable": 64
+  },
+  "orechy": {
+   "studies": 2275,
+   "metas": 121,
+   "usable": 28
+  },
+  "ovozel": {
+   "studies": 4780,
+   "metas": 164,
+   "usable": 43
+  },
+  "celozrnne": {
+   "studies": 2122,
+   "metas": 123,
+   "usable": 25
+  },
+  "vlaknina": {
+   "studies": 3853,
+   "metas": 165,
+   "usable": 36
+  },
+  "lusteniny": {
+   "studies": 7610,
+   "metas": 145,
+   "usable": 13
+  },
+  "ryby": {
+   "studies": 1272,
+   "metas": 118,
+   "usable": 49
+  },
+  "olivovy": {
+   "studies": 2259,
+   "metas": 51,
+   "usable": 10
+  },
+  "kava": {
+   "studies": 2240,
+   "metas": 247,
+   "usable": 106
+  },
+  "uzeniny": {
+   "studies": 1475,
+   "metas": 162,
+   "usable": 39
+  },
+  "limonady": {
+   "studies": 1501,
+   "metas": 122,
+   "usable": 35
+  },
+  "upf": {
+   "studies": 967,
+   "metas": 71,
+   "usable": 38
+  },
+  "sul": {
+   "studies": 234,
+   "metas": 18,
+   "usable": 3
+  },
+  "alkohol": {
+   "studies": 32333,
+   "metas": 849,
+   "usable": 195
+  },
+  "caj": {
+   "studies": 3539,
+   "metas": 203,
+   "usable": 82
+  },
+  "cervene": {
+   "studies": 2458,
+   "metas": 175,
+   "usable": 46
+  },
+  "vejce": {
+   "studies": 279,
+   "metas": 44,
+   "usable": 16
+  },
+  "vegetarian": {
+   "studies": 2631,
+   "metas": 129,
+   "usable": 33
+  },
+  "chilli": {
+   "studies": 224,
+   "metas": 11,
+   "usable": 5
+  },
+  "sladidla": {
+   "studies": 416,
+   "metas": 50,
+   "usable": 21
+  },
+  "mlecne": {
+   "studies": 1472,
+   "metas": 146,
+   "usable": 57
+  },
+  "kakao": {
+   "studies": 167,
+   "metas": 19,
+   "usable": 5
+  },
+  "maslo": {
+   "studies": 5799,
+   "metas": 124,
+   "usable": 58
+  },
+  "snidane": {
+   "studies": 348,
+   "metas": 14,
+   "usable": 10
+  },
+  "vitd": {
+   "studies": 7257,
+   "metas": 581,
+   "usable": 119
+  },
+  "omega3": {
+   "studies": 5050,
+   "metas": 484,
+   "usable": 67
+  },
+  "multivit": {
+   "studies": 1104,
+   "metas": 41,
+   "usable": 10
+  },
+  "antiox": {
+   "studies": 9039,
+   "metas": 337,
+   "usable": 73
+  },
+  "vapnik": {
+   "studies": 1376,
+   "metas": 103,
+   "usable": 38
+  },
+  "horcik": {
+   "studies": 943,
+   "metas": 55,
+   "usable": 20
+  },
+  "bvit": {
+   "studies": 2103,
+   "metas": 178,
+   "usable": 38
+  },
+  "vitc": {
+   "studies": 1493,
+   "metas": 136,
+   "usable": 20
+  },
+  "selen": {
+   "studies": 1619,
+   "metas": 85,
+   "usable": 21
+  },
+  "glukosamin": {
+   "studies": 2083,
+   "metas": 62,
+   "usable": 3
+  },
+  "q10": {
+   "studies": 2013,
+   "metas": 60,
+   "usable": 3
+  },
+  "ginkgo": {
+   "studies": 1468,
+   "metas": 84,
+   "usable": 7
+  },
+  "kreatin": {
+   "studies": 174,
+   "metas": 7,
+   "usable": 0
+  },
+  "nmn": {
+   "studies": 6730,
+   "metas": 79,
+   "usable": 0
+  },
+  "probio": {
+   "studies": 8577,
+   "metas": 566,
+   "usable": 51
+  },
+  "kurkuma": {
+   "studies": 8817,
+   "metas": 146,
+   "usable": 3
+  },
+  "kolagen": {
+   "studies": 140,
+   "metas": 6,
+   "usable": 0
+  },
+  "koureni": {
+   "studies": 19015,
+   "metas": 606,
+   "usable": 132
+  },
+  "spanek": {
+   "studies": 6770,
+   "metas": 244,
+   "usable": 69
+  },
+  "sauna": {
+   "studies": 231,
+   "metas": 1,
+   "usable": 0
+  },
+  "hmotnost": {
+   "studies": 16942,
+   "metas": 662,
+   "usable": 49
+  },
+  "zuby": {
+   "studies": 2544,
+   "metas": 72,
+   "usable": 5
+  },
+  "pes": {
+   "studies": 347,
+   "metas": 9,
+   "usable": 5
+  },
+  "zelen": {
+   "studies": 1357,
+   "metas": 44,
+   "usable": 12
+  },
+  "vzduch": {
+   "studies": 4975,
+   "metas": 204,
+   "usable": 46
+  },
+  "pasivni": {
+   "studies": 3140,
+   "metas": 156,
+   "usable": 42
+  },
+  "sluch": {
+   "studies": 755,
+   "metas": 18,
+   "usable": 4
+  },
+  "nocni": {
+   "studies": 2175,
+   "metas": 96,
+   "usable": 37
+  },
+  "prace": {
+   "studies": 349,
+   "metas": 24,
+   "usable": 7
+  },
+  "krem": {
+   "studies": 849,
+   "metas": 13,
+   "usable": 4
+  },
+  "helma": {
+   "studies": 291,
+   "metas": 6,
+   "usable": 1
+  },
+  "vztahy": {
+   "studies": 17533,
+   "metas": 296,
+   "usable": 31
+  },
+  "smysl": {
+   "studies": 772,
+   "metas": 15,
+   "usable": 3
+  },
+  "optimismus": {
+   "studies": 5727,
+   "metas": 48,
+   "usable": 2
+  },
+  "kognitivni": {
+   "studies": 2928,
+   "metas": 214,
+   "usable": 2
+  },
+  "meditace": {
+   "studies": 9949,
+   "metas": 759,
+   "usable": 5
+  },
+  "manzelstvi": {
+   "studies": 20598,
+   "metas": 302,
+   "usable": 54
+  },
+  "dobrovolnik": {
+   "studies": 493,
+   "metas": 6,
+   "usable": 0
+  },
+  "vira": {
+   "studies": 1691,
+   "metas": 16,
+   "usable": 1
+  },
+  "stres": {
+   "studies": 28602,
+   "metas": 703,
+   "usable": 27
+  },
+  "hudba": {
+   "studies": 2145,
+   "metas": 22,
+   "usable": 1
+  },
+  "tlak": {
+   "studies": 10232,
+   "metas": 426,
+   "usable": 96
+  },
+  "statiny": {
+   "studies": 27860,
+   "metas": 1375,
+   "usable": 425
+  },
+  "chripka": {
+   "studies": 4442,
+   "metas": 161,
+   "usable": 47
+  },
+  "kolono": {
+   "studies": 10830,
+   "metas": 262,
+   "usable": 36
+  },
+  "mamograf": {
+   "studies": 13092,
+   "metas": 200,
+   "usable": 21
+  },
+  "opar": {
+   "studies": 1382,
+   "metas": 43,
+   "usable": 15
+  },
+  "hpv": {
+   "studies": 6174,
+   "metas": 106,
+   "usable": 6
+  },
+  "pneumokok": {
+   "studies": 2987,
+   "metas": 74,
+   "usable": 19
+  },
+  "covid": {
+   "studies": 4651,
+   "metas": 98,
+   "usable": 13
+  },
+  "ct": {
+   "studies": 3968,
+   "metas": 68,
+   "usable": 26
+  },
+  "cervix": {
+   "studies": 15155,
+   "metas": 236,
+   "usable": 28
+  },
+  "prohlidky": {
+   "studies": 1302,
+   "metas": 7,
+   "usable": 4
+  },
+  "aspirin": {
+   "studies": 1133,
+   "metas": 114,
+   "usable": 37
+  },
+  "sglt": {
+   "studies": 9941,
+   "metas": 1051,
+   "usable": 300
+  }
+ },
+ "uniqueMetas": 17374,
+ "checked": "2026-12-30",
+ "uniqueStudies": 457584
+}

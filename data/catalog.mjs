@@ -1,0 +1,151 @@
+// Co appka hodnotí. Čísla tu nejsou: ta jsou v evidence.json a každé musí mít PMID.
+// q      = výraz pro PubMed
+// term   = regulární výraz, který musí být ve větě s výsledkem, aby se odhad vůbec bral v úvahu
+// perWeek= kolik dávek týdně odpovídá srovnání ve studiích
+// time   = kolik minut jedna dávka zabere (u pohybu, sauny apod.)
+// ramp   = za kolik let účinek naběhne naplno
+
+export const GROUPS = {
+  pohyb: ['Pohyb', 'Movement'], jidlo: ['Jídlo a pití', 'Food and drink'], doplnky: ['Doplňky stravy', 'Supplements'],
+  navyky: ['Návyky a prostředí', 'Habits and surroundings'], hlava: ['Hlava a vztahy', 'Mind and people'], prevence: ['U lékaře', 'At the doctor']
+};
+
+export const INTERVENTIONS = [
+  // Pohyb
+  { id: 'kroky', group: 'pohyb', name: ['Chůze', 'Walking'], q: '("daily steps"[tiab] OR "step count"[tiab] OR "steps per day"[tiab] OR "steps/day"[tiab])', term: 'steps?', perWeek: 7, time: 50, ramp: 10 },
+  { id: 'aerobni', group: 'pohyb', name: ['Svižný pohyb', 'Brisk exercise'], q: '("physical activity"[tiab] OR "aerobic exercise"[tiab] OR "leisure-time physical activity"[tiab])', term: 'physical activity|exercise|MET|min', perWeek: 5, time: 30, ramp: 10 },
+  { id: 'beh', group: 'pohyb', name: ['Běh', 'Running'], q: '(running[tiab] OR jogging[tiab] OR runners[tiab])', term: 'run(ning|ners)?|jogg', perWeek: 2, time: 30, ramp: 10 },
+  { id: 'sila', group: 'pohyb', name: ['Posilování', 'Strength training'], q: '("resistance training"[tiab] OR "strength training"[tiab] OR "muscle-strengthening"[tiab] OR "weight training"[tiab])', term: 'resistance|strength|weight training', perWeek: 2, time: 30, ramp: 10 },
+  { id: 'kolo', group: 'pohyb', name: ['Jízda na kole', 'Cycling'], q: '(cycling[tiab] OR bicycling[tiab] OR cyclists[tiab])', term: 'cycl', perWeek: 5, time: 20, ramp: 10 },
+  { id: 'rakety', group: 'pohyb', name: ['Tenis, badminton, squash', 'Tennis, badminton, squash'], q: '("racquet sports"[tiab] OR "racket sports"[tiab] OR tennis[tiab] OR badminton[tiab])', term: 'racquet|racket|tennis', perWeek: 2, time: 60, ramp: 10 },
+  { id: 'schody', group: 'pohyb', name: ['Schody místo výtahu', 'Stairs instead of the lift'], q: '("stair climbing"[tiab] OR "climbing stairs"[tiab])', term: 'stair', perWeek: 7, time: 3, ramp: 10 },
+  { id: 'sezeni', group: 'pohyb', name: ['Míň sezení', 'Sitting less'], q: '("sedentary behavior"[tiab] OR "sedentary behaviour"[tiab] OR "sedentary time"[tiab] OR "sitting time"[tiab])', term: 'sedentary|sitting', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'plavani', group: 'pohyb', name: ['Plavání', 'Swimming'], q: '(swimming[tiab] OR swimmers[tiab])', term: 'swim', perWeek: 2, time: 45, ramp: 10 },
+  { id: 'taichi', group: 'pohyb', name: ['Tai-či a jóga', 'Tai chi and yoga'], q: '("tai chi"[tiab] OR "tai ji"[tiab] OR yoga[tiab])', term: 'tai|yoga', perWeek: 3, time: 45, ramp: 10 },
+
+  // Jídlo a pití
+  { id: 'stredomorska', group: 'jidlo', name: ['Středomořská strava', 'Mediterranean diet'], q: '("Mediterranean diet"[tiab])', term: 'mediterranean', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'orechy', group: 'jidlo', name: ['Hrst ořechů', 'A handful of nuts'], q: '(nuts[tiab] OR "nut consumption"[tiab] OR "nut intake"[tiab])', term: 'nuts?', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'ovozel', group: 'jidlo', name: ['Ovoce a zelenina', 'Fruit and vegetables'], q: '("fruit and vegetable"[tiab] OR "fruits and vegetables"[tiab])', term: 'fruit|vegetable', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'celozrnne', group: 'jidlo', name: ['Celozrnné místo bílého', 'Whole grain instead of white'], q: '("whole grain"[tiab] OR "whole grains"[tiab] OR wholegrain[tiab])', term: 'whole.?grain', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'vlaknina', group: 'jidlo', name: ['Vláknina', 'Fibre'], q: '("dietary fiber"[tiab] OR "dietary fibre"[tiab] OR "fiber intake"[tiab] OR "fibre intake"[tiab])', term: 'fib(er|re)', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'lusteniny', group: 'jidlo', name: ['Luštěniny', 'Beans and lentils'], q: '(legumes[tiab] OR "legume consumption"[tiab] OR beans[tiab] OR pulses[tiab])', term: 'legume|bean|pulse', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'ryby', group: 'jidlo', name: ['Ryby', 'Fish'], q: '("fish consumption"[tiab] OR "fish intake"[tiab])', term: 'fish', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'olivovy', group: 'jidlo', name: ['Olivový olej', 'Olive oil'], q: '("olive oil"[tiab])', term: 'olive', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'kava', group: 'jidlo', name: ['Káva', 'Coffee'], q: '("coffee consumption"[tiab] OR "coffee intake"[tiab] OR "coffee drinking"[tiab])', term: 'coffee', perWeek: 24.5, time: 0, ramp: 10 },
+  { id: 'uzeniny', group: 'jidlo', name: ['Bez uzenin', 'No processed meat'], q: '("processed meat"[tiab])', term: 'processed (red )?meat', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'limonady', group: 'jidlo', name: ['Bez slazených nápojů', 'No sugary drinks'], q: '("sugar-sweetened beverages"[tiab] OR "sugar sweetened beverages"[tiab] OR "soft drinks"[tiab])', term: 'sugar.?sweetened|soft drink|SSB', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'upf', group: 'jidlo', name: ['Míň průmyslového jídla', 'Less ultra-processed food'], q: '("ultra-processed"[tiab] OR ultraprocessed[tiab])', term: 'ultra.?processed|UPF', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'sul', group: 'jidlo', name: ['Draselná sůl místo běžné', 'Potassium salt instead of regular'], q: '("salt substitute"[tiab] OR "salt substitutes"[tiab] OR "salt substitution"[tiab] OR "potassium-enriched salt"[tiab])', term: 'salt', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'alkohol', group: 'jidlo', name: ['Pít míň alkoholu', 'Drinking less alcohol'], q: '("alcohol consumption"[tiab] OR "alcohol intake"[tiab] OR "alcohol drinking"[tiab])', term: 'alcohol|drink|g(rams)? (per|/|a) ?day', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'caj', group: 'jidlo', name: ['Zelený čaj', 'Green tea'], q: '("green tea"[tiab] OR "tea consumption"[tiab] OR "tea drinking"[tiab])', term: 'tea\\b', perWeek: 35, time: 0, ramp: 10 },
+  { id: 'cervene', group: 'jidlo', name: ['Míň červeného masa', 'Less red meat'], q: '("red meat"[tiab])', term: 'red meat', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'vejce', group: 'jidlo', name: ['Míň vajec', 'Fewer eggs'], q: '("egg consumption"[tiab] OR "egg intake"[tiab])', term: 'egg', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'vegetarian', group: 'jidlo', name: ['Rostlinná strava', 'Plant-based diet'], q: '(vegetarian*[tiab] OR "plant-based diet"[tiab] OR "plant-based diets"[tiab] OR vegan[tiab])', term: 'vegetarian|plant.based|vegan', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'chilli', group: 'jidlo', name: ['Chilli a pálivé jídlo', 'Chilli and spicy food'], q: '("spicy food"[tiab] OR "chili pepper"[tiab] OR "chilli"[tiab] OR "hot red chili"[tiab])', term: 'spicy|chil', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'sladidla', group: 'jidlo', name: ['Bez umělých sladidel', 'No artificial sweeteners'], q: '("artificial sweeteners"[tiab] OR "artificially sweetened"[tiab] OR "non-sugar sweeteners"[tiab])', term: 'sweeten', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'mlecne', group: 'jidlo', name: ['Mléko a jogurt', 'Milk and yoghurt'], q: '("dairy consumption"[tiab] OR "milk consumption"[tiab] OR yogurt[tiab] OR "dairy intake"[tiab])', term: 'dairy|milk|yog', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'kakao', group: 'jidlo', name: ['Hořká čokoláda', 'Dark chocolate'], q: '("chocolate consumption"[tiab] OR "chocolate intake"[tiab] OR "cocoa flavanols"[tiab])', term: 'chocolate|cocoa', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'maslo', group: 'jidlo', name: ['Rostlinný tuk místo másla', 'Plant fat instead of butter'], q: '("saturated fat"[tiab] OR "polyunsaturated fat"[tiab] OR "linoleic acid"[tiab])', term: 'fat|linoleic', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'snidane', group: 'jidlo', name: ['Snídaně', 'Breakfast'], q: '("skipping breakfast"[tiab] OR "breakfast skipping"[tiab] OR "breakfast consumption"[tiab])', term: 'breakfast', perWeek: 7, time: 5, ramp: 10 },
+
+  // Doplňky
+  { id: 'vitd', group: 'doplnky', name: ['Vitamin D', 'Vitamin D'], q: '("vitamin D"[tiab] AND (supplement*[tiab] OR cholecalciferol[tiab]))', term: 'vitamin D|D3', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'omega3', group: 'doplnky', name: ['Omega-3 v kapslích', 'Omega-3 capsules'], q: '(("omega-3"[tiab] OR "n-3 fatty acids"[tiab] OR "fish oil"[tiab] OR LCn3[tiab]) AND (supplement*[tiab] OR trial*[tiab]))', term: 'omega|n-3|fish oil|LCn3|EPA|DHA', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'multivit', group: 'doplnky', name: ['Multivitamin', 'Multivitamin'], q: '(multivitamin*[tiab])', term: 'multivitamin|MVM', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'antiox', group: 'doplnky', name: ['Betakaroten a vitamin E', 'Beta-carotene and vitamin E'], q: '("beta-carotene"[tiab] OR "beta carotene"[tiab] OR "vitamin E"[tiab] OR "antioxidant supplements"[tiab])', term: 'carotene|vitamin E|antioxidant', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'vapnik', group: 'doplnky', name: ['Vápník', 'Calcium'], q: '("calcium supplementation"[tiab] OR "calcium supplements"[tiab])', term: 'calcium', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'horcik', group: 'doplnky', name: ['Hořčík z jídla', 'Magnesium from food'], q: '("magnesium intake"[tiab] OR "dietary magnesium"[tiab] OR "magnesium supplementation"[tiab])', term: 'magnesium', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'bvit', group: 'doplnky', name: ['Kyselina listová a vitaminy B', 'Folic acid and B vitamins'], q: '(("folic acid"[tiab] OR "B vitamins"[tiab]) AND supplement*[tiab])', term: 'folic|B vitamin', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'vitc', group: 'doplnky', name: ['Vitamin C', 'Vitamin C'], q: '("vitamin C"[tiab] AND supplement*[tiab])', term: 'vitamin C', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'selen', group: 'doplnky', name: ['Selen', 'Selenium'], q: '(selenium[tiab] AND supplement*[tiab])', term: 'selenium', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'glukosamin', group: 'doplnky', name: ['Glukosamin', 'Glucosamine'], q: '(glucosamine[tiab])', term: 'glucosamine', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'q10', group: 'doplnky', name: ['Koenzym Q10', 'Coenzyme Q10'], q: '("coenzyme Q10"[tiab] OR ubiquinone[tiab])', term: 'Q10|ubiquin', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'ginkgo', group: 'doplnky', name: ['Ginkgo', 'Ginkgo'], q: '(ginkgo[tiab])', term: 'ginkgo', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'kreatin', group: 'doplnky', name: ['Kreatin', 'Creatine'], q: '("creatine supplementation"[tiab])', term: 'creatine', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'nmn', group: 'doplnky', name: ['NMN, NAD a resveratrol', 'NMN, NAD and resveratrol'], q: '("nicotinamide mononucleotide"[tiab] OR "nicotinamide riboside"[tiab] OR resveratrol[tiab])', term: 'nicotinamide|resveratrol', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'probio', group: 'doplnky', name: ['Probiotika', 'Probiotics'], q: '(probiotics[tiab])', term: 'probiotic', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'kurkuma', group: 'doplnky', name: ['Kurkuma', 'Turmeric'], q: '(curcumin[tiab] OR turmeric[tiab])', term: 'curcumin|turmeric', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'kolagen', group: 'doplnky', name: ['Kolagen', 'Collagen'], q: '("collagen supplementation"[tiab] OR "collagen peptides"[tiab])', term: 'collagen', perWeek: 7, time: 0, ramp: 5 },
+
+  // Návyky
+  { id: 'koureni', group: 'navyky', name: ['Přestat kouřit', 'Quit smoking'], q: '("smoking cessation"[tiab] OR "quitting smoking"[tiab] OR "former smokers"[tiab] OR "current smokers"[tiab])', term: 'smok', perWeek: 7, time: 0, ramp: 20, disName: ['Nekouřit', 'Not smoking'], for: { smoke: ['current'] } },
+  { id: 'spanek', group: 'navyky', name: ['Spát 7 až 8 hodin', 'Sleep 7 to 8 hours'], q: '("sleep duration"[tiab] OR "short sleep"[tiab])', term: 'sleep', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'sauna', group: 'navyky', name: ['Sauna', 'Sauna'], q: '(sauna[tiab])', term: 'sauna', perWeek: 5, time: 20, ramp: 10 },
+  { id: 'hmotnost', group: 'navyky', name: ['Zhubnout při obezitě', 'Lose weight if obese'], q: '("weight loss"[tiab] AND (obes*[tiab] OR overweight[tiab]))', term: 'weight', perWeek: 7, time: 0, ramp: 5, disName: ['Nebýt obézní', 'Not being obese'], for: { bmi: 30 } },
+  { id: 'zuby', group: 'navyky', name: ['Čištění zubů', 'Brushing teeth'], q: '(toothbrushing[tiab] OR "tooth brushing"[tiab] OR "oral hygiene"[tiab])', term: 'brush|oral hygiene', perWeek: 14, time: 3, ramp: 10 },
+  { id: 'pes', group: 'navyky', name: ['Mít psa', 'Having a dog'], q: '("dog ownership"[tiab] OR "pet ownership"[tiab] OR "dog owners"[tiab])', term: 'dog|pet', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'zelen', group: 'navyky', name: ['Bydlet u zeleně', 'Living near greenery'], q: '(greenness[tiab] OR "green space"[tiab] OR "green spaces"[tiab])', term: 'green', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'vzduch', group: 'navyky', name: ['Čistší vzduch', 'Cleaner air'], q: '("PM2.5"[tiab] OR "fine particulate matter"[tiab])', term: 'PM|particulate', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'pasivni', group: 'navyky', name: ['Nedýchat cizí kouř', 'No second-hand smoke'], q: '("secondhand smoke"[tiab] OR "second-hand smoke"[tiab] OR "passive smoking"[tiab] OR "environmental tobacco smoke"[tiab])', term: 'second.?hand|passive|environmental tobacco', perWeek: 7, time: 0, ramp: 10, for: { smoke: ['never', 'former'] } },
+  { id: 'sluch', group: 'navyky', name: ['Naslouchátko při nedoslýchavosti', 'Hearing aid for hearing loss'], q: '("hearing aids"[tiab] OR "hearing aid"[tiab])', term: 'hearing', perWeek: 7, time: 0, ramp: 10, for: { min: 40 } },
+  { id: 'nocni', group: 'navyky', name: ['Bez nočních směn', 'No night shifts'], q: '("shift work"[tiab] OR "night shift"[tiab])', term: 'shift', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'prace', group: 'navyky', name: ['Pracovat pod 55 hodin týdně', 'Working under 55 hours a week'], q: '("long working hours"[tiab])', term: 'working hours', perWeek: 7, time: 0, ramp: 10 },
+
+  // Hlava
+  { id: 'vztahy', group: 'hlava', name: ['Nežít v izolaci', 'Not living in isolation'], q: '("social isolation"[tiab] OR loneliness[tiab] OR "social relationships"[tiab])', term: 'isolat|lonel|social', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'smysl', group: 'hlava', name: ['Mít pro co žít', 'Having a purpose'], q: '("purpose in life"[tiab] OR "sense of purpose"[tiab])', term: 'purpose', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'optimismus', group: 'hlava', name: ['Optimismus', 'Optimism'], q: '(optimism[tiab])', term: 'optimis', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'kognitivni', group: 'hlava', name: ['Namáhat hlavu', 'Using your head'], q: '("cognitive training"[tiab] OR "cognitive activity"[tiab] OR "cognitive leisure"[tiab] OR "mentally stimulating"[tiab])', term: 'cognitive|mental', perWeek: 7, time: 30, ramp: 10 },
+  { id: 'meditace', group: 'hlava', name: ['Meditace', 'Meditation'], q: '(meditation[tiab] OR mindfulness[tiab])', term: 'meditat|mindful', perWeek: 7, time: 15, ramp: 10 },
+  { id: 'manzelstvi', group: 'hlava', name: ['Žít s partnerem', 'Living with a partner'], q: '("marital status"[tiab] OR unmarried[tiab] OR "living alone"[tiab])', term: 'marital|married|alone', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'dobrovolnik', group: 'hlava', name: ['Dobrovolničení', 'Volunteering'], q: '(volunteering[tiab])', term: 'volunteer', perWeek: 1, time: 120, ramp: 10 },
+  { id: 'vira', group: 'hlava', name: ['Víra a náboženský život', 'Faith and religious life'], q: '("religious service"[tiab] OR "religious services"[tiab] OR religiosity[tiab] OR "religious attendance"[tiab])', term: 'relig', perWeek: 1, time: 60, ramp: 10 },
+  { id: 'hudba', group: 'hlava', name: ['Mít koníčka', 'Having a hobby'], q: '(hobbies[tiab] OR hobby[tiab] OR "leisure activities"[tiab])', term: 'hobb|leisure', perWeek: 7, time: 0, ramp: 10 },
+
+  // Prevence
+  { id: 'tlak', group: 'prevence', name: ['Srazit vysoký tlak', 'Bring down high blood pressure'], q: '("blood pressure lowering"[tiab] OR "blood-pressure-lowering"[tiab] OR "antihypertensive treatment"[tiab])', term: 'blood pressure|mm ?Hg|antihypertens', perWeek: 7, time: 0, ramp: 2, for: { sbp: 135 } },
+  { id: 'statiny', group: 'prevence', name: ['Srazit LDL cholesterol', 'Bring down LDL cholesterol'], q: '(statin[tiab] OR statins[tiab] OR "LDL cholesterol lowering"[tiab])', term: 'statin|LDL', perWeek: 7, time: 0, ramp: 2, for: { min: 40, max: 75 } },
+  { id: 'chripka', group: 'prevence', name: ['Očkování proti chřipce', 'Flu shot'], q: '("influenza vaccination"[tiab] OR "influenza vaccine"[tiab] OR "flu vaccine"[tiab])', term: 'influenza|vaccin', perWeek: 7 / 365.25, time: 30, ramp: 0 },
+  { id: 'kolono', group: 'prevence', name: ['Vyšetření střeva endoskopem', 'Bowel scope screening'], q: '((colonoscopy[tiab] OR sigmoidoscopy[tiab] OR "fecal immunochemical"[tiab] OR "fecal occult blood"[tiab]) AND screening[tiab])', term: 'screening|colonoscop|sigmoidoscop', perWeek: 7 / 3652.5, time: 0, ramp: 10, for: { min: 45, max: 75 }, once: true },
+  { id: 'mamograf', group: 'prevence', name: ['Mamograf', 'Mammogram'], q: '((mammography[tiab] OR mammographic[tiab]) AND screening[tiab])', term: 'mammogra|screening', perWeek: 7 / 730.5, time: 0, ramp: 10, for: { sex: 'z', min: 40, max: 75 } },
+  { id: 'opar', group: 'prevence', name: ['Očkování proti pásovému oparu', 'Shingles vaccine'], q: '("zoster vaccine"[tiab] OR "zoster vaccination"[tiab] OR "shingles vaccination"[tiab] OR "shingles vaccine"[tiab])', term: 'zoster|shingles|vaccin', perWeek: 0.000958, time: 30, ramp: 2, for: { min: 50 } },
+  { id: 'hpv', group: 'prevence', name: ['Očkování proti HPV', 'HPV vaccine'], q: '("HPV vaccination"[tiab] OR "HPV vaccine"[tiab] OR "human papillomavirus vaccination"[tiab])', term: 'HPV|papilloma|vaccin', perWeek: 0.000383, time: 60, ramp: 2, for: { max: 45 } },
+  { id: 'ct', group: 'prevence', name: ['CT plic pro kuřáky', 'Lung CT for smokers'], q: '("low-dose computed tomography"[tiab] OR "low-dose CT"[tiab] OR LDCT[tiab])', term: 'LDCT|low-dose|screening', perWeek: 0.019165, time: 60, ramp: 2, for: { smoke: ['current', 'former'], min: 50, max: 80 } },
+  { id: 'cervix', group: 'prevence', name: ['Cytologie u gynekologa', 'Cervical smear'], q: '("cervical screening"[tiab] OR "cervical cancer screening"[tiab] OR "Pap smear"[tiab])', term: 'screening|smear|cytolog', perWeek: 0.006393, time: 30, ramp: 2, for: { sex: 'z', min: 25, max: 65 } },
+  { id: 'prohlidky', group: 'prevence', name: ['Preventivní prohlídky', 'General health checks'], q: '("health checks"[tiab] OR "general health check"[tiab] OR "health check-ups"[tiab])', term: 'health check', perWeek: 0.009582, time: 60, ramp: 2 },
+  { id: 'aspirin', group: 'prevence', name: ['Aspirin pro zdravé', 'Aspirin for healthy people'], q: '(aspirin[tiab] AND "primary prevention"[tiab])', term: 'aspirin', perWeek: 7, time: 0, ramp: 2, for: { min: 40 } },
+];
+
+// Nemoci. V appce zůstanou jen ty, pro které existuje spolehlivé celoživotní riziko i aspoň jeden prokázaný návyk. q = výraz pro PubMed, term = regulární výraz ve větě.
+export const DISEASES = [
+  { id: 'ichs', name: ['Infarkt a ischemická choroba srdeční', 'Heart attack and coronary disease'], q: '("coronary heart disease"[tiab] OR "myocardial infarction"[tiab] OR "ischemic heart disease"[tiab] OR "ischaemic heart disease"[tiab])', term: 'coronary|myocardial infarction|isch(a)?emic heart|CHD' },
+  { id: 'mrtvice', name: ['Mrtvice', 'Stroke'], q: '(stroke[tiab])', term: 'stroke' },
+  { id: 'selhani', name: ['Srdeční selhání', 'Heart failure'], q: '("heart failure"[tiab])', term: 'heart failure' },
+  { id: 'fibrilace', name: ['Fibrilace síní', 'Atrial fibrillation'], q: '("atrial fibrillation"[tiab])', term: 'atrial fibrillation' },
+  { id: 'hypertenze', name: ['Vysoký krevní tlak', 'High blood pressure'], q: '(hypertension[tiab])', term: 'hypertension' },
+  { id: 'cukrovka', name: ['Cukrovka 2. typu', 'Type 2 diabetes'], q: '("type 2 diabetes"[tiab])', term: 'diabetes|T2D' },
+  { id: 'ledviny', name: ['Chronické onemocnění ledvin', 'Chronic kidney disease'], q: '("chronic kidney disease"[tiab])', term: 'kidney|CKD' },
+  { id: 'demence', name: ['Demence', 'Dementia'], q: '(dementia[tiab] OR alzheimer*[tiab])', term: 'dementia|alzheimer' },
+  { id: 'parkinson', name: ['Parkinsonova nemoc', 'Parkinson\'s disease'], q: '("Parkinson\'s disease"[tiab] OR "Parkinson disease"[tiab])', term: 'parkinson' },
+  { id: 'deprese', name: ['Deprese', 'Depression'], q: '(depression[tiab] OR "depressive disorder"[tiab])', term: 'depress' },
+  { id: 'plice', name: ['Rakovina plic', 'Lung cancer'], q: '("lung cancer"[tiab])', term: 'lung cancer' },
+  { id: 'strevo', name: ['Rakovina tlustého střeva', 'Bowel cancer'], q: '("colorectal cancer"[tiab] OR "colon cancer"[tiab])', term: 'colorectal|colon cancer|CRC' },
+  { id: 'prs', name: ['Rakovina prsu', 'Breast cancer'], q: '("breast cancer"[tiab])', term: 'breast cancer', sex: 'z' },
+  { id: 'prostata', name: ['Rakovina prostaty', 'Prostate cancer'], q: '("prostate cancer"[tiab])', term: 'prostate cancer', sex: 'm' },
+  { id: 'jatra', name: ['Rakovina jater', 'Liver cancer'], q: '("liver cancer"[tiab] OR "hepatocellular carcinoma"[tiab])', term: 'liver cancer|hepatocellular|HCC' },
+  { id: 'mechyr', name: ['Rakovina močového měchýře', 'Bladder cancer'], q: '("bladder cancer"[tiab])', term: 'bladder' },
+  { id: 'chopn', name: ['CHOPN', 'COPD'], q: '("chronic obstructive pulmonary disease"[tiab] OR COPD[tiab])', term: 'COPD|obstructive pulmonary' },
+  { id: 'pneumonie', name: ['Zápal plic', 'Pneumonia'], q: '(pneumonia[tiab])', term: 'pneumonia' },
+  { id: 'zlomenina', name: ['Zlomenina krčku', 'Hip fracture'], q: '("hip fracture"[tiab] OR "hip fractures"[tiab])', term: 'hip fracture' },
+  { id: 'artroza', name: ['Artróza kolene', 'Knee osteoarthritis'], q: '("knee osteoarthritis"[tiab] OR "osteoarthritis"[tiab])', term: 'osteoarthritis' },
+  { id: 'slinivka', name: ['Rakovina slinivky', 'Pancreatic cancer'], q: '("pancreatic cancer"[tiab])', term: 'pancrea' },
+  { id: 'zaludek', name: ['Rakovina žaludku', 'Stomach cancer'], q: '("gastric cancer"[tiab] OR "stomach cancer"[tiab])', term: 'gastric|stomach' },
+  { id: 'ledvinar', name: ['Rakovina ledvin', 'Kidney cancer'], q: '("renal cell carcinoma"[tiab] OR "kidney cancer"[tiab])', term: 'renal cell|kidney cancer' },
+  { id: 'deloha', name: ['Rakovina dělohy', 'Womb cancer'], q: '("endometrial cancer"[tiab])', term: 'endometri', sex: 'z' },
+  { id: 'cipek', name: ['Rakovina děložního čípku', 'Cervical cancer'], q: '("cervical cancer"[tiab])', term: 'cervical', sex: 'z' },
+  { id: 'vajecniky', name: ['Rakovina vaječníků', 'Ovarian cancer'], q: '("ovarian cancer"[tiab])', term: 'ovar', sex: 'z' },
+  { id: 'melanom', name: ['Melanom', 'Melanoma'], q: '(melanoma[tiab])', term: 'melanoma' },
+  { id: 'jicen', name: ['Rakovina jícnu', 'Oesophageal cancer'], q: '("esophageal cancer"[tiab] OR "oesophageal cancer"[tiab] OR "esophageal squamous cell carcinoma"[tiab])', term: '(o)?esophag' },
+  { id: 'dna', name: ['Dna', 'Gout'], q: '(gout[tiab])', term: 'gout' },
+  { id: 'kameny', name: ['Ledvinové kameny', 'Kidney stones'], q: '("kidney stones"[tiab] OR nephrolithiasis[tiab])', term: 'stone|nephrolith' },
+  { id: 'jaterni', name: ['Ztučnělá játra', 'Fatty liver'], q: '("fatty liver"[tiab] OR "liver cirrhosis"[tiab])', term: 'fatty liver|cirrhosis|NAFLD' },
+  { id: 'uzkost', name: ['Úzkost', 'Anxiety'], q: '(anxiety[tiab])', term: 'anxi' },
+  { id: 'pady', name: ['Pády ve stáří', 'Falls in old age'], q: '("falls"[tiab] AND (older[tiab] OR elderly[tiab]))', term: '\\bfall' },
+  { id: 'oparn', name: ['Pásový opar', 'Shingles'], q: '("herpes zoster"[tiab])', term: 'zoster' },
+  { id: 'oci', name: ['Makulární degenerace', 'Macular degeneration'], q: '("macular degeneration"[tiab])', term: 'macular' },
+  { id: 'embolie', name: ['Žilní trombóza a embolie', 'Blood clots'], q: '("venous thromboembolism"[tiab])', term: 'thromboembol|VTE' },
+  { id: 'erekce', name: ['Poruchy erekce', 'Erectile dysfunction'], q: '("erectile dysfunction"[tiab])', term: 'erectile', sex: 'm' },
+  { id: 'revma', name: ['Revmatoidní artritida', 'Rheumatoid arthritis'], q: '("rheumatoid arthritis"[tiab])', term: 'rheumatoid' },
+  { id: 'zada', name: ['Bolesti zad', 'Low back pain'], q: '("low back pain"[tiab])', term: 'back pain' }
+];

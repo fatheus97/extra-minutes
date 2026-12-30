@@ -1,1 +1,41 @@
-# extra-minutes
+# Minuty navíc
+
+Kolik minut života ti přidá běh, hrst ořechů nebo vitamin D. Česky a anglicky, pro 235 zemí, bez registrace.
+Statická stránka bez závislostí: `site/`. Data počítají skripty v `scripts/`.
+
+## Jak to funguje
+
+1. `scripts/search.mjs` projde PubMed: každý návyk × úmrtí a nemoci. Stáhne abstrakty metaanalýz a vytáhne poměry rizik.
+2. `data/evidence.json` drží ověřená čísla: studie, odhad, interval, srovnání a věta, ve které číslo stojí. Test hlídá, že číslo v té větě opravdu je.
+3. `scripts/build.mjs` studie spojí, u pozorovacích strhne 9 % za zkreslení a zapíše `site/data.json`.
+4. `site/model.js` v prohlížeči pustí poměr rizik na úmrtnostní tabulku země, pohlaví a ročníku a převede ho na minuty.
+
+Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `data/text.mjs`, texty appky v `site/i18n.js`.
+
+## Aktualizace
+
+`.github/workflows/update.yml` běží každý měsíc. Nová metaanalýza projde sama jen tehdy, když jde o stejné srovnání, obecnou populaci a jednoznačné číslo.
+Zbytek vypíše do `data/novinky.md`. Když se výsledek hodně pohne nebo časopis použitou práci stáhl, otevře pull request a čeká na člověka.
+
+Úmrtnost a rizikové faktory zemí se mění pomalu, `scripts/countries.py` stačí pustit jednou za dva roky (Python, soubor `mx1dt.rda` z balíčku wpp2024).
+
+## Spuštění
+
+```
+npm test
+npm run build
+npm run serve
+```
+
+Na GitHubu: Settings → Pages → Source: GitHub Actions. Zdarma to jde jen z veřejného repozitáře.
+
+## Peníze
+
+`site/config.json`: `donateUrl` ukáže tlačítko na příspěvek, `adsenseClient` a `adsenseSlot` zapnou reklamu. Prázdné = vypnuto.
+Reklama v EU potřebuje souhlas s cookies. Zapni v AdSense vlastní lištu Googlu (Privacy & messaging).
+
+## Zdroje a licence dat
+
+PubMed (NLM). UN World Population Prospects 2024, CC BY 3.0 IGO. WHO Global Health Observatory: rizikové faktory zemí; před zapnutím reklamy zkontroluj podmínky WHO pro komerční použití. Příjmové skupiny zemí: Natural Earth. Písmo Archivo, SIL OFL.
+
+Minuty jsou průměr za velkou skupinu lidí, ne lékařská rada.
