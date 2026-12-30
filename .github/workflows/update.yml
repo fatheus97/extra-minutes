@@ -7,6 +7,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
   actions: write
 concurrency: aktualizace
 jobs:
@@ -17,6 +18,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      # Abstrakty z minula, ať se 17 tisíc prací nestahuje každý měsíc znovu.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/articles.json
+          key: abstrakty-${{ github.run_id }}
+          restore-keys: abstrakty-
       - run: node scripts/search.mjs
       - id: up
         run: node scripts/update.mjs
@@ -35,7 +42,9 @@ jobs:
             git switch -c "$b"
             git commit -qm "Nové studie: velká změna, zkontrolovat"
             git push -u origin "$b"
-            gh pr create --title "Nové studie výrazně mění čísla" --body-file data/novinky.md
+            # Nový repozitář nemusí mít povolené pull requesty z Actions, pak aspoň otevřeme issue.
+            gh pr create --title "Nové studie výrazně mění čísla" --body-file data/novinky.md ||
+              gh issue create --title "Nové studie výrazně mění čísla, zkontroluj větev $b" --body-file data/novinky.md
           else
             git commit -qm "Nové studie $(date +%Y-%m-%d)"
             git push
