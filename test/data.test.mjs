@@ -98,3 +98,19 @@ test('automat odmítne pacienty, jiné srovnání i divoké číslo', () => {
   const w = 'The risk of all-cause mortality per 28 g/day of nuts was RR 0.30 (95% CI 0.25-0.36).';
   assert.equal(accept(C({ sentence: w, est: .3, lo: .25, hi: .36 }), E, w), null);
 });
+test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu nenašla, a pochybnost má zdroj', () => {
+  for (const i of site.items) {
+    if (i.calm) {
+      assert.equal(i.hr, null, i.id);
+      assert.ok(i.studies.length, `${i.id} nemá čím doložit, že škoda není`);
+      for (const s of i.studies) assert.ok(s.lo <= 1, `${i.id}: ${s.pmid} škodu našla`);
+    }
+    for (const [pmid, name] of i.more ?? []) assert.ok(/^\d+$/.test(pmid) && /\d{4}/.test(name), i.id);
+  }
+  for (const e of ev.effects) {
+    for (const s of e.studies) if (s.what) assert.ok(e.info && s.what.length === 2 && s.what.every(x => x.trim()), `${e.i} ${s.pmid}`);
+    if (!e.doubt) continue;
+    const i = site.items.find(i => i.id === e.i), hr = e.out === 'umrti' ? i.hr : i.dis[e.out].hr;
+    assert.equal(hr.logHR, 0); assert.ok(i.more.some(([p]) => p === e.doubt), `${e.i}: rozbor není vidět v appce`);
+  }
+});

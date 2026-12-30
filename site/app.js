@@ -1,4 +1,4 @@
-import { cohort, personBase, habitBase, fit, gain, planGain, diseaseRisk, diseaseShift } from './model.js';
+import { cohort, personBase, habitBase, fit, gain, planGain, diseaseRisk, diseaseShift, worth, shelf, LEAST } from './model.js';
 import { T } from './i18n.js';
 
 const $ = id => document.getElementById(id);
@@ -58,14 +58,21 @@ function compute() {
   // Kdo o kouření nic neřekl, tomu ukážeme zisk kuřáka z kuřákova výchozího stavu.
   const from = i => (i.ask && i.id === 'koureni' ? { ...base, ...personBase({ ...p, smoke: 'current' }, D.factors, C.risk) } : base);
   const rows = items.filter(i => i.hr?.logHR < 0).map(i => ({ i, g: gain(mu, p.age, from(i), i, items) }));
-  // Míň než minuta denně je v mezích šumu, to do žebříčku nepatří.
-  const good = rows.filter(r => r.g.perDay >= 1).sort((a, b) => b.g.perDay - a.g.perDay), mine = good.filter(r => !r.i.ask), sure = r => r.i.hr.grade > 1;
+  // Drobnosti a nejisté drobky do žebříčku nepatří.
+  const good = rows.filter(r => worth(r.i.hr.grade, r.g.perDay)).sort((a, b) => b.g.perDay - a.g.perDay), mine = good.filter(r => !r.i.ask), sure = r => r.i.hr.grade > 1;
   // Co drží návyk, který už člověk má: kolik by ztratil, kdyby přestal.
   const keeps = i => { const l = i.had; return !i.levels && l < 0 ? gain(mu, p.age, base, { ...i, hr: { logHR: l, lo: l, hi: l } }, items.map(x => (x.id === i.id ? { ...x, had: 0 } : x))).perDay : 0; };
+  // Co se do žebříčku nedostalo. U návyků s úrovněmi si pamatujeme, jestli je účinek malý celý, nebo ho má člověk většinu za sebou.
+  const rest = items.filter(i => !i.have && !good.some(r => r.i.id === i.id)).map(i => {
+    const most = i.levels && i.hr?.logHR < 0 && worth(i.full.grade, gain(mu, p.age, from(i), { ...i, hr: i.full }, items).perDay);
+    const own = i.levels && (S.lv[i.id] !== undefined || S.ex[i.id] !== undefined || (i.prof && S[i.prof])), ill = bestIll(i);
+    return { i, tiny: i.hr?.logHR < 0, most, own, ill, shelf: shelf(i, ill?.l) };
+  });
+  const near = rest.filter(x => x.most && x.own), out = k => rest.filter(x => x.shelf === k && !near.includes(x)).sort((a, b) => (b.i.top ?? 0) - (a.i.top ?? 0));
   P = {
     p, mu, base, items, sure: mine.filter(sure), weak: mine.filter(r => !sure(r)), ask: good.filter(r => r.i.ask),
-    have: items.filter(i => i.have).map(i => ({ i, keeps: keeps(i) })),
-    zero: items.filter(i => !i.have && !good.some(r => r.i.id === i.id)).map(i => ({ i, tiny: i.hr?.logHR < 0 })),
+    have: [...items.filter(i => i.have).map(i => ({ i, keeps: keeps(i) })), ...near],
+    drop: out('drop'), good: out('good'), open: out('open'),
     plan: mine.filter(r => S.plan.includes(r.i.id)).map(r => r.i)
   };
 }
@@ -88,11 +95,13 @@ const link = s => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/">${e
 function studies(a) {
   return '<ul>' + a.map(s => {
     const tags = [s.off && t.off, s.sex && t.only[s.sex], s.p && (s.p === -1 ? t.flip : t.power), s.full && t.full, s.auto && t.auto].filter(Boolean);
-    return `<li${s.off ? ' class="off"' : ''}>${link(s)}: ${fill(t.rr, { e: nf(s.est, 2), lo: nf(s.lo, 2), hi: nf(s.hi, 2) })}${tags.length ? `, ${tags.join(', ')}` : ''}<q lang="en">${esc(s.q)}</q></li>`;
+    return `<li${s.off ? ' class="off"' : ''}>${link(s)}: ${s.w ? `${esc(s.w[L])}, ` : ''}${fill(t.rr, { e: nf(s.est, 2), lo: nf(s.lo, 2), hi: nf(s.hi, 2) })}${tags.length ? `, ${tags.join(', ')}` : ''}<q lang="en">${esc(s.q)}</q></li>`;
   }).join('') + '</ul>';
 }
-function detail(i, g, tiny) {
+function detail(i, g, tiny, most, ill) {
   const out = [], hr = i.full;
+  // Procenta u nemoci mají vlastní studie, ty patří nahoru.
+  const sick = ill ? `<p>${esc(ill.d.name[L])}: ${fill(t.lower, { p: pct(ill.l) })}. ${fill(t.contrast, { c: esc(ill.e.contrast[L]) })}</p>${studies(ill.e.studies)}${hr || i.studies.length ? `<p><b>${t.life}</b></p>` : ''}` : '';
   if (g) {
     out.push(fill(g.yearsLo > 0 ? t.total : t.totalWeak, { y: span(g.years), lo: span(Math.max(0, g.yearsLo)), hi: span(g.yearsHi) }) +
       (i.time ? ' ' + fill(g.perUnit > i.time ? t.net : t.loss, { t: i.time, n: time(g.perUnit - i.time) }) : ''));
@@ -100,10 +109,10 @@ function detail(i, g, tiny) {
     out.push(t['g' + hr.grade]);
   } else if (hr) {
     const v = { r: nf(Math.exp(hr.raw), 2), lo: nf(Math.exp(hr.rawLo), 2), hi: nf(Math.exp(hr.rawHi), 2) };
-    out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(tiny ? t.tiny : t[hr.why] ?? t.tiny, v));
-  }
+    out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(most ? t.most : tiny ? t.tiny : t[hr.why] ?? t.tiny, { ...v, m: hr.grade > 1 ? LEAST.firm : LEAST.weak }));
+  } else if (i.studies.length) out.push(t.other);
   const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
-  return `<details><summary>${hr ? t.why : t.whyNot}</summary><div class="in">${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}</div></details>`;
+  return `<details><summary>${hr || ill ? t.why : t.whyNot}</summary><div class="in">${sick}${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}${i.more ? `<p class="small">${t.further} ${i.more.map(([p, n]) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p)}/">${esc(n)}</a>`).join(', ')}.</p>` : ''}</div></details>`;
 }
 const btn = (i, kind, on, text) => `<button type="button" class="have" data-${kind}="${i.id}" aria-pressed="${on}">${text}</button>`;
 const at = i => (i.levels.num ? `${nf(i.cur.v)} ${i.levels.num[L]}` : i.cur.l[L]);
@@ -131,14 +140,28 @@ function rows() {
   const show = (id, a, max) => { const h = a.filter(r => !S.group || r.i.group === S.group).map(r => row(r, max)).join(''); $(id).innerHTML = h; if ($(id + '-box')) $(id + '-box').hidden = !h; };
   show('list', P.sure, max); show('ask', P.ask, most(P.ask)); show('weak', P.weak, max);
   $('have-box').hidden = !P.have.length;
-  $('have').innerHTML = P.have.map(({ i, keeps }) => `<div class="got"><b>${esc(i.name[L])}</b><span>${keeps >= 1 ? fill(t.keeps, { t: signed(keeps) }) : ''}</span>${i.levels ? pick(i) : btn(i, 'h', true, t.doing)}</div>`).join('');
+  $('have').innerHTML = P.have.map(({ i, keeps, most }) => `<div class="got"><b>${esc(i.name[L])}</b><span>${most ? t.near : Math.round(keeps) >= LEAST.firm ? fill(t.keeps, { t: signed(keeps) }) : ''}</span>${i.levels ? pick(i) : btn(i, 'h', true, t.doing)}</div>`).join('');
+}
+const when = i => `<small>${t.when} ${esc(low(i.when[L]))}</small>`;
+// Stručně nahoře: na co se zaměřit a co pustit z hlavy. Obojí má stejné místo.
+function brief() {
+  const best = [...P.sure, ...P.ask.filter(r => r.i.hr.grade > 1)].sort((a, b) => b.g.perDay - a.g.perDay).slice(0, 7), off = P.drop.slice(0, 7);
+  $('b-do').innerHTML = best.map(({ i, g }) => `<li><b>${esc(i.name[L])}${i.ask ? ` ${when(i)}` : ''}</b><span>${signed(g.perDay)}</span></li>`).join('');
+  $('b-off').innerHTML = off.map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${i.hr ? t.zero : t.unprovenS}</span></li>`).join('');
+  const dunno = P.open.filter(x => x.i.top);
+  $('b-open').innerHTML = dunno.length ? `${esc(fill(t.dunno, { l: list(dunno.map(x => low(x.i.name[L]))) }))} <a href="#open-box">${t.more3}</a>` : '';
+  $('b-do-all').textContent = t.allDo; $('b-off-all').textContent = fill(t.allOff, { n: P.drop.length });
 }
 function zeros() {
-  const kind = x => (x.i.hr?.logHR > 0 ? 0 : x.i.hr ? 1 : 2);
-  $('zeros').innerHTML = P.zero.map((x, n) => ({ ...x, n })).sort((a, b) => kind(a) - kind(b) || a.n - b.n).map(({ i, tiny }) => {
-    const harm = i.hr?.logHR > 0, g = harm && gain(P.mu, P.p.age, P.base, i, P.items);
-    return `<div class="zero"><div class="n"><b>${harm ? signed(g.perUnit) : i.hr ? t.zero : '?'}</b>${harm ? `<span>${esc(i.unit[L])}</span>` : ''}</div><div><h3>${esc(i.name[L])}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p></div>${detail(i, null, tiny)}</div>`;
-  }).join('');
+  const draw = (id, a) => {
+    $(id).innerHTML = a.map(({ i, tiny, most, ill }) => {
+      const harm = i.hr?.logHR > 0, g = harm && gain(P.mu, P.p.age, P.base, i, P.items), help = id === 'good' && ill;
+      const n = harm ? signed(g.perUnit) : help ? `−${pct(ill.l)}` : id === 'open' ? '?' : i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u = harm ? i.unit[L] : help ? low(ill.d.name[L]) : '';
+      return `<div class="zero"><div class="n"><b${/\d|\?/.test(n) ? '' : ' class="w"'}>${n}</b>${u ? `<span>${esc(u)}</span>` : ''}</div><div><h3>${esc(i.name[L])}${i.ask ? ` ${when(i)}` : ''}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p></div>${detail(i, null, tiny, most, help && ill)}</div>`;
+    }).join('');
+    $(id + '-box').hidden = !a.length;
+  };
+  draw('zeros', P.drop); draw('good', P.good); draw('open', P.open);
 }
 
 const iso3 = () => places.find(p => p[0] === S.cc)[1];
@@ -150,11 +173,14 @@ function lifeRisk(d, p = P.p) {
 }
 const man = c => `<svg class="${c}" viewBox="0 0 20 34" aria-hidden="true"><circle cx="10" cy="6" r="5"/><path d="M3 13h14v12h-3v8H6v-8H3z"/></svg>`;
 const count = v => nf(v, v < 9.95 ? 1 : 0);
+const illCut = (i, id) => { const e = i.dis[id], hr = e.by?.[S.sex] ?? e.hr; return { e, hr, l: hr.logHR * (!e.own && (i.levels || i.air || i.for?.sbp) ? i.part : 1) }; };
+// Před čím návyk prokazatelně chrání nejvíc.
+const bestIll = i => D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => ({ d, ...illCut(i, d.id) })).filter(x => x.hr.grade > 1 && x.l < 0).sort((a, b) => a.l - b.l)[0];
 // Účinek návyku na nemoc. U návyků s úrovněmi jen ta část, která člověku ještě chybí.
 function onIll(i, id) {
-  const e = i.dis[id], hr = e.by?.[S.sex] ?? e.hr, scaled = !e.own && (i.levels || i.air || i.for?.sbp);
+  const { e, hr, l } = illCut(i, id);
   const text = i.ask ? i.when[L] : i.levels && !e.own && i.goal !== null ? `${at(i)} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : e.contrast[L];
-  return { e, hr, l: hr.logHR * (scaled ? i.part : 1), text };
+  return { e, hr, l, text };
 }
 function disease() {
   const all = D.diseases.filter(d => !d.sex || d.sex === S.sex).sort((a, b) => a.name[L].localeCompare(b.name[L], t.loc));
@@ -198,13 +224,14 @@ function words() {
   t = T[S.lang]; L = S.lang === 'cs' ? 0 : 1;
   document.documentElement.lang = S.lang; document.title = t.title;
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = t[e.dataset.t];
+  $('s-zero').textContent = fill(t.sZero, { f: LEAST.firm, w: LEAST.weak });
   $('lang').setAttribute('aria-label', t.lang); $('chips').setAttribute('aria-label', t.group);
   for (const b of $('lang').children) b.setAttribute('aria-pressed', b.dataset.l === S.lang);
   $('country').innerHTML = places.map(p => [p[0], placeName(p[0])]).sort((a, b) => a[1].localeCompare(b[1], t.loc)).map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join('');
   for (const k of ['diabetes', 'mi', 'stroke']) $(k).nextElementSibling.textContent = t.ills[k];
   $('facts').innerHTML = [D.uniqueStudies, D.uniqueMetas, D.used].map((n, k) => `<div><b>${nf(n)}</b>${t.facts[k]}</div>`).join('');
   const src = (u, n) => (u ? ` <a href="${/^\d+$/.test(u) ? `https://pubmed.ncbi.nlm.nih.gov/${u}/` : u}">${esc(n)}</a>` : '');
-  $('method').innerHTML = t.method.map(([h, x, u, n]) => `<p><b>${h}</b>${fill(x, { b: nf((D.bias.ratio - 1) * 100) })}${src(u, n)}</p>`).join('');
+  $('method').innerHTML = t.method.map(([h, x, u, n]) => `<p><b>${h}</b>${fill(x, { b: nf((D.bias.ratio - 1) * 100), f: LEAST.firm, w: LEAST.weak })}${src(u, n)}</p>`).join('');
   $('cols').innerHTML = t.cols.map(c => `<th>${c}</th>`).join('');
   const yrs = (a, whole = a.every(Number.isInteger)) => a.map(v => nf(v, whole ? 0 : 1)).join(` ${t.and} `) + ' ' + (whole ? t.yrsN(a.at(-1)) : t.yrs);
   $('checks').innerHTML = D.checks.map(c => `<tr><td>${t.checks[c.id]}</td><td data-l="${t.cols[1]}">${yrs(c.pub)}${src(c.pmid, c.src)}</td><td data-l="${t.cols[2]}">${yrs(c.ours, false)}</td></tr>`).join('');
@@ -229,7 +256,7 @@ function form() {
 // Překreslení nesmí zavřít otevřené podrobnosti ani ztratit fokus.
 function render() {
   const open = [...document.querySelectorAll('.row details[open]')].map(d => d.parentElement.dataset.id);
-  compute(); form(); hero(); rows(); zeros(); disease(); causes(); save();
+  compute(); form(); hero(); brief(); rows(); zeros(); disease(); causes(); save();
   for (const id of open) { const d = document.querySelector(`.row[data-id="${id}"] details`); if (d) d.open = true; }
 }
 

@@ -71,6 +71,19 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:#ff
 @media(max-width:819px){.years{grid-template-columns:repeat(20,minmax(0,1fr));gap:3px}.years i{padding:2px 0 0 2px;font-size:.625rem;color:transparent!important}}
 @media(max-width:560px){.basic{grid-template-columns:auto minmax(0,1fr)}.where{grid-column:1/-1}.extra{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* přehled: na co se zaměřit a co pustit z hlavy */
+#prehled{padding-bottom:0}
+.duo{display:grid;gap:36px clamp(28px,5vw,72px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.duo ol,.duo ul{list-style:none;margin:16px 0 6px;padding:0}
+.duo li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;border-top:1px solid var(--line);padding:9px 0}
+.duo li b{font-weight:600;font-size:1.06rem}
+.duo li span{font-weight:800;font-stretch:84%;font-size:1.25rem;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--soft)}
+#b-open{grid-column:1/-1;margin:0;max-width:none}
+#b-do span{color:var(--mark)}
+.duo>div>a{display:inline-grid;align-items:center;min-height:44px;font-weight:600}
+small{font-size:.875rem;font-weight:400;color:var(--soft)}
+
 /* žebříček */
 .chips{display:flex;gap:8px;margin:0 0 12px;padding:3px}
 .chips button{flex:none;min-height:44px;padding:0 16px;font:600 1rem Archivo,Arial,sans-serif;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}
@@ -115,6 +128,7 @@ summary{cursor:pointer;font-size:.9375rem;color:var(--soft);padding:10px 0;width
 .zero{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:0 20px;border-top:1px solid var(--line);padding:14px 0}
 .zero .n span{display:block;font-size:.8125rem;color:var(--soft)}
 .zero .n b{white-space:nowrap;font-weight:800;font-stretch:84%;font-size:1.75rem;line-height:1.1}
+.zero .n .w{white-space:normal;font-size:1.0625rem;font-stretch:88%;line-height:1.3}
 .ex{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .way input,.got input{width:4.4em;cursor:text;text-align:right;-moz-appearance:textfield;appearance:textfield}
 .way input::-webkit-inner-spin-button,.got input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}

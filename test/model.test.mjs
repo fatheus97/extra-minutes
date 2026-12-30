@@ -157,3 +157,19 @@ test('rozpor jen ve velikosti není „neprokázáno“, rozpor ve směru ano', 
   const a = { est: .55, lo: .5, hi: .605 }, b = { est: .95, lo: .92, hi: .981 }, c = { est: 1.02, lo: .95, hi: 1.095 };
   assert.ok(m.correct(m.pool([a, b]), 'cohort', 1.09).proven); assert.ok(!m.correct(m.pool([a, c]), 'cohort', 1.09).proven);
 });
+test('hranice: drobnosti jsou nula, slabý důkaz musí přidat dvakrát tolik', () => {
+  assert.ok(m.worth(2, m.LEAST.firm) && m.worth(3, m.LEAST.firm) && !m.worth(2, m.LEAST.firm - 1));
+  assert.ok(m.worth(1, m.LEAST.weak) && !m.worth(1, m.LEAST.weak - 1) && m.LEAST.weak > m.LEAST.firm);
+});
+test('police: škoda a změřená nula ven z hlavy, očkování a screening ne, nezměřené se neví', () => {
+  const nul = (lo, why = 'unproven') => ({ hr: { logHR: 0 }, full: { why, rawLo: Math.log(lo) } });
+  assert.equal(m.shelf({ hr: { logHR: 0.05 }, good: 1 }), 'drop');
+  assert.equal(m.shelf(nul(0.95)), 'drop');
+  assert.equal(m.shelf(nul(0.7)), 'open');
+  assert.equal(m.shelf(nul(0.7, 'doubt')), 'drop');
+  assert.equal(m.shelf(nul(0.95), Math.log(0.8)), 'good');
+  assert.equal(m.shelf(nul(0.95), Math.log(0.97)), 'drop');
+  assert.equal(m.shelf({ hr: null }), 'open');
+  assert.equal(m.shelf({ hr: null, calm: 1 }), 'drop');
+  assert.equal(m.shelf({ hr: null, good: 1 }), 'good');
+});

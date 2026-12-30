@@ -4,10 +4,14 @@
 // perWeek= kolik dávek týdně odpovídá srovnání ve studiích
 // time   = kolik minut jedna dávka zabere (u pohybu, sauny apod.)
 // ramp   = za kolik let účinek naběhne naplno
+// calm   = délku života nikdo neměřil, ale to, čeho se lidé bojí, se ve studiích na lidech celkově neukázalo: můžeš to pustit z hlavy
+// good   = život neprodlouží, ale smysl má i bez záznamu o nemoci v evidence.json (pády, zuby, sluch)
+// top    = o čem se mluví nejvíc, v přehledu nahoře má přednost
 
 export const GROUPS = {
   pohyb: ['Pohyb', 'Movement'], jidlo: ['Jídlo a pití', 'Food and drink'], doplnky: ['Doplňky stravy', 'Supplements'],
-  navyky: ['Návyky a prostředí', 'Habits and surroundings'], hlava: ['Hlava a vztahy', 'Mind and people'], prevence: ['U lékaře', 'At the doctor']
+  navyky: ['Návyky a prostředí', 'Habits and surroundings'], hlava: ['Hlava a vztahy', 'Mind and people'], prevence: ['U lékaře', 'At the doctor'],
+  strach: ['Chemie a strašáci', 'Chemicals and scares']
 };
 
 export const INTERVENTIONS = [
@@ -20,8 +24,8 @@ export const INTERVENTIONS = [
   { id: 'rakety', group: 'pohyb', name: ['Tenis, badminton, squash', 'Tennis, badminton, squash'], q: '("racquet sports"[tiab] OR "racket sports"[tiab] OR tennis[tiab] OR badminton[tiab])', term: 'racquet|racket|tennis', perWeek: 2, time: 60, ramp: 10 },
   { id: 'schody', group: 'pohyb', name: ['Schody místo výtahu', 'Stairs instead of the lift'], q: '("stair climbing"[tiab] OR "climbing stairs"[tiab])', term: 'stair', perWeek: 7, time: 3, ramp: 10 },
   { id: 'sezeni', group: 'pohyb', name: ['Míň sezení', 'Sitting less'], q: '("sedentary behavior"[tiab] OR "sedentary behaviour"[tiab] OR "sedentary time"[tiab] OR "sitting time"[tiab])', term: 'sedentary|sitting', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'plavani', group: 'pohyb', name: ['Plavání', 'Swimming'], q: '(swimming[tiab] OR swimmers[tiab])', term: 'swim', perWeek: 2, time: 45, ramp: 10 },
-  { id: 'taichi', group: 'pohyb', name: ['Tai-či a jóga', 'Tai chi and yoga'], q: '("tai chi"[tiab] OR "tai ji"[tiab] OR yoga[tiab])', term: 'tai|yoga', perWeek: 3, time: 45, ramp: 10 },
+  { id: 'plavani', group: 'pohyb', good: 1, name: ['Plavání', 'Swimming'], q: '(swimming[tiab] OR swimmers[tiab])', term: 'swim', perWeek: 2, time: 45, ramp: 10 },
+  { id: 'taichi', group: 'pohyb', good: 1, name: ['Tai-či a jóga', 'Tai chi and yoga'], q: '("tai chi"[tiab] OR "tai ji"[tiab] OR yoga[tiab])', term: 'tai|yoga', perWeek: 3, time: 45, ramp: 10 },
 
   // Jídlo a pití
   { id: 'stredomorska', group: 'jidlo', name: ['Středomořská strava', 'Mediterranean diet'], q: '("Mediterranean diet"[tiab])', term: 'mediterranean', perWeek: 7, time: 0, ramp: 10 },
@@ -39,8 +43,8 @@ export const INTERVENTIONS = [
   { id: 'sul', group: 'jidlo', name: ['Draselná sůl místo běžné', 'Potassium salt instead of regular'], q: '("salt substitute"[tiab] OR "salt substitutes"[tiab] OR "salt substitution"[tiab] OR "potassium-enriched salt"[tiab])', term: 'salt', perWeek: 7, time: 0, ramp: 5 },
   { id: 'alkohol', group: 'jidlo', name: ['Pít míň alkoholu', 'Drinking less alcohol'], q: '("alcohol consumption"[tiab] OR "alcohol intake"[tiab] OR "alcohol drinking"[tiab])', term: 'alcohol|drink|g(rams)? (per|/|a) ?day', perWeek: 7, time: 0, ramp: 10 },
   { id: 'caj', group: 'jidlo', name: ['Čaj', 'Tea'], q: '("green tea"[tiab] OR "tea consumption"[tiab] OR "tea drinking"[tiab])', term: 'tea\\b', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'cervene', group: 'jidlo', name: ['Míň červeného masa', 'Less red meat'], q: '("red meat"[tiab])', term: 'red meat', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'vejce', group: 'jidlo', name: ['Míň vajec', 'Fewer eggs'], q: '("egg consumption"[tiab] OR "egg intake"[tiab])', term: 'egg', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'cervene', group: 'jidlo', top: 1, name: ['Míň červeného masa', 'Less red meat'], q: '("red meat"[tiab])', term: 'red meat', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'vejce', group: 'jidlo', top: 1, name: ['Míň vajec', 'Fewer eggs'], q: '("egg consumption"[tiab] OR "egg intake"[tiab])', term: 'egg', perWeek: 7, time: 0, ramp: 10 },
   { id: 'vegetarian', group: 'jidlo', name: ['Rostlinná strava', 'Plant-based diet'], q: '(vegetarian*[tiab] OR "plant-based diet"[tiab] OR "plant-based diets"[tiab] OR vegan[tiab])', term: 'vegetarian|plant.based|vegan', perWeek: 7, time: 0, ramp: 10 },
   { id: 'chilli', group: 'jidlo', name: ['Chilli a pálivé jídlo', 'Chilli and spicy food'], q: '("spicy food"[tiab] OR "chili pepper"[tiab] OR "chilli"[tiab] OR "hot red chili"[tiab])', term: 'spicy|chil', perWeek: 7, time: 0, ramp: 10 },
   { id: 'sladidla', group: 'jidlo', name: ['Bez umělých sladidel', 'No artificial sweeteners'], q: '("artificial sweeteners"[tiab] OR "artificially sweetened"[tiab] OR "non-sugar sweeteners"[tiab])', term: 'sweeten', perWeek: 7, time: 0, ramp: 10 },
@@ -48,11 +52,12 @@ export const INTERVENTIONS = [
   { id: 'kakao', group: 'jidlo', name: ['Hořká čokoláda', 'Dark chocolate'], q: '("chocolate consumption"[tiab] OR "chocolate intake"[tiab] OR "cocoa flavanols"[tiab])', term: 'chocolate|cocoa', perWeek: 7, time: 0, ramp: 10 },
   { id: 'maslo', group: 'jidlo', name: ['Rostlinný tuk místo másla', 'Plant fat instead of butter'], q: '("saturated fat"[tiab] OR "polyunsaturated fat"[tiab] OR "linoleic acid"[tiab])', term: 'fat|linoleic', perWeek: 7, time: 0, ramp: 10 },
   { id: 'snidane', group: 'jidlo', name: ['Snídaně', 'Breakfast'], q: '("skipping breakfast"[tiab] OR "breakfast skipping"[tiab] OR "breakfast consumption"[tiab])', term: 'breakfast', perWeek: 7, time: 5, ramp: 10 },
+  { id: 'pust', group: 'jidlo', name: ['Přerušovaný půst', 'Intermittent fasting'], q: '("intermittent fasting"[tiab] OR "time-restricted eating"[tiab] OR "time-restricted feeding"[tiab])', term: 'fasting|time-restricted', perWeek: 7, time: 0, ramp: 10 },
 
   // Doplňky
-  { id: 'vitd', group: 'doplnky', name: ['Vitamin D', 'Vitamin D'], q: '("vitamin D"[tiab] AND (supplement*[tiab] OR cholecalciferol[tiab]))', term: 'vitamin D|D3', perWeek: 7, time: 0, ramp: 5 },
-  { id: 'omega3', group: 'doplnky', name: ['Omega-3 v kapslích', 'Omega-3 capsules'], q: '(("omega-3"[tiab] OR "n-3 fatty acids"[tiab] OR "fish oil"[tiab] OR LCn3[tiab]) AND (supplement*[tiab] OR trial*[tiab]))', term: 'omega|n-3|fish oil|LCn3|EPA|DHA', perWeek: 7, time: 0, ramp: 5 },
-  { id: 'multivit', group: 'doplnky', name: ['Multivitamin', 'Multivitamin'], q: '(multivitamin*[tiab])', term: 'multivitamin|MVM', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'vitd', group: 'doplnky', top: 1, name: ['Vitamin D', 'Vitamin D'], q: '("vitamin D"[tiab] AND (supplement*[tiab] OR cholecalciferol[tiab]))', term: 'vitamin D|D3', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'omega3', group: 'doplnky', top: 1, name: ['Omega-3 v kapslích', 'Omega-3 capsules'], q: '(("omega-3"[tiab] OR "n-3 fatty acids"[tiab] OR "fish oil"[tiab] OR LCn3[tiab]) AND (supplement*[tiab] OR trial*[tiab]))', term: 'omega|n-3|fish oil|LCn3|EPA|DHA', perWeek: 7, time: 0, ramp: 5 },
+  { id: 'multivit', group: 'doplnky', top: 1, name: ['Multivitamin', 'Multivitamin'], q: '(multivitamin*[tiab])', term: 'multivitamin|MVM', perWeek: 7, time: 0, ramp: 5 },
   { id: 'antiox', group: 'doplnky', name: ['Betakaroten', 'Beta-carotene'], q: '("beta-carotene"[tiab] OR "beta carotene"[tiab] OR "antioxidant supplements"[tiab])', term: 'carotene|antioxidant', perWeek: 7, time: 0, ramp: 5 },
   { id: 'vite', group: 'doplnky', name: ['Vitamin E', 'Vitamin E'], q: '("vitamin E"[tiab] OR tocopherol[tiab]) AND supplement*[tiab]', term: 'vitamin E|tocopherol|antioxidant', perWeek: 7, time: 0, ramp: 5 },
   { id: 'vapnik', group: 'doplnky', name: ['Vápník', 'Calcium'], q: '("calcium supplementation"[tiab] OR "calcium supplements"[tiab])', term: 'calcium', perWeek: 7, time: 0, ramp: 5 },
@@ -74,14 +79,15 @@ export const INTERVENTIONS = [
   { id: 'spanek', group: 'navyky', name: ['Spát dost', 'Getting enough sleep'], q: '("sleep duration"[tiab] OR "short sleep"[tiab])', term: 'sleep', perWeek: 7, time: 0, ramp: 10 },
   { id: 'sauna', group: 'navyky', name: ['Sauna', 'Sauna'], q: '(sauna[tiab])', term: 'sauna', perWeek: 5, time: 20, ramp: 10 },
   { id: 'hmotnost', group: 'navyky', name: ['Zhubnout při obezitě', 'Lose weight if obese'], q: '("weight loss"[tiab] AND (obes*[tiab] OR overweight[tiab]))', term: 'weight', perWeek: 7, time: 0, ramp: 5, disName: ['Nebýt obézní', 'Not being obese'], for: { bmi: 30 } },
-  { id: 'zuby', group: 'navyky', name: ['Čištění zubů', 'Brushing teeth'], q: '(toothbrushing[tiab] OR "tooth brushing"[tiab] OR "oral hygiene"[tiab])', term: 'brush|oral hygiene', perWeek: 14, time: 3, ramp: 10 },
+  { id: 'zuby', group: 'navyky', good: 1, name: ['Čištění zubů', 'Brushing teeth'], q: '(toothbrushing[tiab] OR "tooth brushing"[tiab] OR "oral hygiene"[tiab])', term: 'brush|oral hygiene', perWeek: 14, time: 3, ramp: 10 },
   { id: 'pes', group: 'navyky', name: ['Mít psa', 'Having a dog'], q: '("dog ownership"[tiab] OR "pet ownership"[tiab] OR "dog owners"[tiab])', term: 'dog|pet', perWeek: 7, time: 0, ramp: 10 },
   { id: 'zelen', group: 'navyky', name: ['Bydlet u zeleně', 'Living near greenery'], q: '(greenness[tiab] OR "green space"[tiab] OR "green spaces"[tiab])', term: 'green', perWeek: 7, time: 0, ramp: 10 },
-  { id: 'vzduch', group: 'navyky', air: true, name: ['Čistší vzduch', 'Cleaner air'], q: '("PM2.5"[tiab] OR "fine particulate matter"[tiab])', term: 'PM|particulate', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'vzduch', group: 'navyky', good: 1, air: true, name: ['Čistší vzduch', 'Cleaner air'], q: '("PM2.5"[tiab] OR "fine particulate matter"[tiab])', term: 'PM|particulate', perWeek: 7, time: 0, ramp: 10 },
   { id: 'pasivni', group: 'navyky', name: ['Nedýchat cizí kouř', 'No second-hand smoke'], q: '("secondhand smoke"[tiab] OR "second-hand smoke"[tiab] OR "passive smoking"[tiab] OR "environmental tobacco smoke"[tiab])', term: 'second.?hand|passive|environmental tobacco', perWeek: 7, time: 0, ramp: 10, for: { smoke: ['never', 'former'] } },
-  { id: 'sluch', group: 'navyky', name: ['Naslouchátko při nedoslýchavosti', 'Hearing aid for hearing loss'], q: '("hearing aids"[tiab] OR "hearing aid"[tiab])', term: 'hearing', perWeek: 7, time: 0, ramp: 10, for: { min: 40 } },
+  { id: 'sluch', group: 'navyky', good: 1, name: ['Naslouchátko při nedoslýchavosti', 'Hearing aid for hearing loss'], q: '("hearing aids"[tiab] OR "hearing aid"[tiab])', term: 'hearing', perWeek: 7, time: 0, ramp: 10, for: { min: 40 } },
   { id: 'nocni', group: 'navyky', name: ['Bez nočních směn', 'No night shifts'], q: '("shift work"[tiab] OR "night shift"[tiab])', term: 'shift', perWeek: 7, time: 0, ramp: 10 },
   { id: 'prace', group: 'navyky', name: ['Pracovat pod 55 hodin týdně', 'Working under 55 hours a week'], q: '("long working hours"[tiab])', term: 'working hours', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'otuzovani', group: 'navyky', name: ['Otužování a ledová voda', 'Cold plunges'], q: '("cold water immersion"[tiab] OR "cold-water immersion"[tiab] OR "winter swimming"[tiab] OR "cold exposure"[tiab])', term: 'cold', perWeek: 7, time: 0, ramp: 10 },
 
   // Hlava
   { id: 'vztahy', group: 'hlava', name: ['Nežít v izolaci', 'Not living in isolation'], q: '("social isolation"[tiab] OR loneliness[tiab] OR "social relationships"[tiab])', term: 'isolat|lonel|social', perWeek: 7, time: 0, ramp: 10 },
@@ -99,13 +105,27 @@ export const INTERVENTIONS = [
   { id: 'statiny', group: 'prevence', name: ['Srazit LDL cholesterol', 'Bring down LDL cholesterol'], q: '(statin[tiab] OR statins[tiab] OR "LDL cholesterol lowering"[tiab])', term: 'statin|LDL', perWeek: 7, time: 0, ramp: 2, for: { min: 40, max: 75 } },
   { id: 'chripka', group: 'prevence', name: ['Očkování proti chřipce', 'Flu shot'], q: '("influenza vaccination"[tiab] OR "influenza vaccine"[tiab] OR "flu vaccine"[tiab])', term: 'influenza|vaccin', perWeek: 7 / 365.25, time: 30, ramp: 0 },
   { id: 'kolono', group: 'prevence', name: ['Vyšetření střeva endoskopem', 'Bowel scope screening'], q: '((colonoscopy[tiab] OR sigmoidoscopy[tiab] OR "fecal immunochemical"[tiab] OR "fecal occult blood"[tiab]) AND screening[tiab])', term: 'screening|colonoscop|sigmoidoscop', perWeek: 7 / 3652.5, time: 0, ramp: 10, for: { min: 45, max: 75 } },
-  { id: 'mamograf', group: 'prevence', name: ['Mamograf', 'Mammogram'], q: '((mammography[tiab] OR mammographic[tiab]) AND screening[tiab])', term: 'mammogra|screening', perWeek: 7 / 730.5, time: 0, ramp: 10, for: { sex: 'z', min: 40, max: 75 } },
+  { id: 'mamograf', group: 'prevence', good: 1, name: ['Mamograf', 'Mammogram'], q: '((mammography[tiab] OR mammographic[tiab]) AND screening[tiab])', term: 'mammogra|screening', perWeek: 7 / 730.5, time: 0, ramp: 10, for: { sex: 'z', min: 40, max: 75 } },
   { id: 'opar', group: 'prevence', name: ['Očkování proti pásovému oparu', 'Shingles vaccine'], q: '("zoster vaccine"[tiab] OR "zoster vaccination"[tiab] OR "shingles vaccination"[tiab] OR "shingles vaccine"[tiab])', term: 'zoster|shingles|vaccin', perWeek: 0.000958, time: 30, ramp: 2, for: { min: 50 } },
-  { id: 'hpv', group: 'prevence', name: ['Očkování proti HPV', 'HPV vaccine'], q: '("HPV vaccination"[tiab] OR "HPV vaccine"[tiab] OR "human papillomavirus vaccination"[tiab])', term: 'HPV|papilloma|vaccin', perWeek: 0.000383, time: 60, ramp: 2, for: { max: 45 } },
-  { id: 'ct', group: 'prevence', name: ['CT plic pro kuřáky', 'Lung CT for smokers'], q: '("low-dose computed tomography"[tiab] OR "low-dose CT"[tiab] OR LDCT[tiab])', term: 'LDCT|low-dose|screening', perWeek: 0.019165, time: 60, ramp: 2, for: { smoke: ['current', 'former'], min: 50, max: 80 } },
+  { id: 'hpv', group: 'prevence', good: 1, name: ['Očkování proti HPV', 'HPV vaccine'], q: '("HPV vaccination"[tiab] OR "HPV vaccine"[tiab] OR "human papillomavirus vaccination"[tiab])', term: 'HPV|papilloma|vaccin', perWeek: 0.000383, time: 60, ramp: 2, for: { max: 45 } },
+  { id: 'ct', group: 'prevence', good: 1, name: ['CT plic pro kuřáky', 'Lung CT for smokers'], q: '("low-dose computed tomography"[tiab] OR "low-dose CT"[tiab] OR LDCT[tiab])', term: 'LDCT|low-dose|screening', perWeek: 0.019165, time: 60, ramp: 2, for: { smoke: ['current', 'former'], min: 50, max: 80 } },
   { id: 'cervix', group: 'prevence', name: ['Cytologie u gynekologa', 'Cervical smear'], q: '("cervical screening"[tiab] OR "cervical cancer screening"[tiab] OR "Pap smear"[tiab])', term: 'screening|smear|cytolog', perWeek: 0.006393, time: 30, ramp: 2, for: { sex: 'z', min: 25, max: 65 } },
   { id: 'prohlidky', group: 'prevence', name: ['Preventivní prohlídky', 'General health checks'], q: '("health checks"[tiab] OR "general health check"[tiab] OR "health check-ups"[tiab])', term: 'health check', perWeek: 0.009582, time: 60, ramp: 2 },
   { id: 'aspirin', group: 'prevence', name: ['Aspirin pro zdravé', 'Aspirin for healthy people'], q: '(aspirin[tiab] AND "primary prevention"[tiab])', term: 'aspirin', perWeek: 7, time: 0, ramp: 2, for: { min: 40 } },
+  // Strašáci a chemie: o čem se hodně mluví. Většinou bez čísla o délce života, tak ukazujeme, co studie opravdu měřily.
+  { id: 'bio', group: 'strach', calm: 1, top: 1, name: ['Bio potraviny', 'Organic food'], q: '("organic food"[tiab] OR "organic foods"[tiab] OR "organic diet"[tiab])', term: 'organic (food|diet|fruit|veg)', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'mobil', group: 'strach', calm: 1, top: 1, name: ['Záření z mobilu a vysílačů', 'Radiation from phones and masts'], q: '("mobile phone use"[tiab] OR "cell phone use"[tiab] OR "mobile phones"[tiab] OR "radiofrequency electromagnetic"[tiab] OR "radiofrequency fields"[tiab])', term: 'phone|radiofrequency|RF-EMF', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'lepek', group: 'strach', top: 1, name: ['Bezlepkově bez celiakie', 'Gluten-free without coeliac disease'], q: '("gluten intake"[tiab] OR "gluten consumption"[tiab] OR "dietary gluten"[tiab] OR "gluten-free diet"[tiab])', term: 'gluten', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'oleje', group: 'strach', top: 1, name: ['Vyhýbat se semínkovým olejům', 'Avoiding seed oils'], q: '("seed oil"[tiab] OR "seed oils"[tiab] OR "omega-6"[tiab] OR "linoleic acid"[tiab])', term: 'omega-6|linoleic|seed oil', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'deodorant', group: 'strach', calm: 1, name: ['Deodorant s hliníkem', 'Aluminium deodorant'], q: '(deodorant*[tiab] OR antiperspirant*[tiab])', term: 'deodorant|antiperspirant', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'fluorid', group: 'strach', name: ['Fluorid ve vodě', 'Fluoride in water'], q: '(fluoridation[tiab] OR "fluoride exposure"[tiab] OR "fluoridated water"[tiab])', term: 'fluorid', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'akrylamid', group: 'strach', name: ['Připálený toast a hranolky', 'Burnt toast and chips'], q: '(acrylamide[tiab])', term: 'acrylamide', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'barveni', group: 'strach', calm: 1, name: ['Barvení vlasů', 'Hair dye'], q: '("hair dye"[tiab] OR "hair dyes"[tiab])', term: 'hair dye', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'mikroplasty', group: 'strach', top: 1, name: ['Mikroplasty', 'Microplastics'], q: '(microplastic*[tiab] OR nanoplastic*[tiab])', term: 'microplastic|nanoplastic', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'plasty', group: 'strach', top: 1, name: ['Plastové obaly a nádobí', 'Plastic packaging and dishes'], q: '("bisphenol A"[tiab] OR phthalate*[tiab])', term: 'bisphenol|BPA|phthalate', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'pesticidy', group: 'strach', top: 1, name: ['Pesticidy v jídle', 'Pesticides in food'], q: '("pesticide residue"[tiab] OR "pesticide residues"[tiab] OR "pesticide exposure"[tiab] OR glyphosate[tiab])', term: 'pesticid|glyphosate', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'pfas', group: 'strach', name: ['Nepřilnavé pánve a PFAS', 'Non-stick pans and PFAS'], q: '(PFAS[tiab] OR perfluoroalkyl[tiab] OR PFOA[tiab] OR PFOS[tiab])', term: 'PFAS|perfluoro|PFOA|PFOS', perWeek: 7, time: 0, ramp: 10 },
+  { id: 'ecka', group: 'strach', name: ['Éčka a konzervanty', 'Food additives and preservatives'], q: '("food additive"[tiab] OR "food additives"[tiab] OR emulsifiers[tiab])', term: 'additive|emulsifier|preservative', perWeek: 7, time: 0, ramp: 10 },
 ];
 
 // Nemoci. V appce zůstanou jen ty, pro které existuje spolehlivé celoživotní riziko i aspoň jeden prokázaný návyk. q = výraz pro PubMed, term = regulární výraz ve větě.

@@ -193,6 +193,21 @@ export function habitBase(all) {
   return [...new Set(mine.map(i => i.group))].reduce((s, g) => s + rank(mine.filter(i => i.group === g).map(i => i.had)), 0);
 }
 
+// Kolik minut denně musí návyk přidat, aby stálo za to se jím zabývat. Míň zaokrouhlujeme na nulu, u slabého důkazu chceme dvojnásobek.
+export const LEAST = { firm: 5, weak: 10 };
+export const worth = (grade, minutes) => Math.round(minutes) >= (grade > 1 ? LEAST.firm : LEAST.weak);
+
+// Kam patří návyk, který se do žebříčku nedostal:
+//  good = život neprodlouží, ale chrání před nemocí nebo má jiný prokázaný smysl (cut = o kolik sráží riziko nemoci, log)
+//  open = nikdo to nezměřil, nebo se studie rozcházejí tak, že nejde vyloučit ani o pětinu míň úmrtí
+//  drop = změřeno a nic, nebo tak málo, že si s tím nemusíš lámat hlavu
+export function shelf(i, cut = 0) {
+  if (i.hr?.logHR > 0) return 'drop';
+  if (i.good || cut <= Math.log(0.95)) return 'good';
+  if (!i.hr) return i.calm ? 'drop' : 'open';
+  return i.full.why === 'unproven' && i.full.rawLo < Math.log(0.8) ? 'open' : 'drop';
+}
+
 const total = b => (typeof b === 'number' ? b : sum(b));
 const perDay = (years, left) => years * MIN_PER_YEAR / (left * 365.25);
 // Kolik let a minut zvyk přidá konkrétnímu člověku.

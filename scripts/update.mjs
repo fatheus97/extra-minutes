@@ -47,7 +47,7 @@ if (process.argv[1]?.endsWith('update.mjs')) {
     for (const out of c.out) {
       const e = ev.effects.find(e => e.i === c.i && e.out === out && !e.level);
       if (!e) continue;
-      const ok = !e.studies.some(s => s.pmid === c.pmid) && kinds.get(`${c.i}/${out}/${c.pmid}`)?.size === 1 && fits(c, e);
+      const ok = !e.info && !e.doubt && !e.studies.some(s => s.pmid === c.pmid) && kinds.get(`${c.i}/${out}/${c.pmid}`)?.size === 1 && fits(c, e);
       if (ok) {
         const { pmid, est, lo, hi, year, author, journal, title } = c;
         e.studies.push({ pmid, est, lo, hi, ...(ok.power !== 1 && { power: ok.power }), ...(/umbrella review(?! and (updated )?(systematic review and )?meta)/i.test(title) && { kind: 'umbrella' }), author, year, journal, title, quote: c.sentence, auto: true });

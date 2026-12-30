@@ -454,6 +454,81 @@
    "studies": 2222,
    "metas": 144,
    "usable": 31
+  },
+  "pust": {
+   "studies": 1266,
+   "metas": 57,
+   "usable": 1
+  },
+  "otuzovani": {
+   "studies": 881,
+   "metas": 14,
+   "usable": 2
+  },
+  "bio": {
+   "studies": 63,
+   "metas": 2,
+   "usable": 1
+  },
+  "mobil": {
+   "studies": 1166,
+   "metas": 26,
+   "usable": 1
+  },
+  "lepek": {
+   "studies": 554,
+   "metas": 10,
+   "usable": 1
+  },
+  "oleje": {
+   "studies": 4897,
+   "metas": 92,
+   "usable": 25
+  },
+  "deodorant": {
+   "studies": 99,
+   "metas": 4,
+   "usable": 1
+  },
+  "fluorid": {
+   "studies": 181,
+   "metas": 4,
+   "usable": 2
+  },
+  "akrylamid": {
+   "studies": 728,
+   "metas": 9,
+   "usable": 4
+  },
+  "barveni": {
+   "studies": 185,
+   "metas": 9,
+   "usable": 4
+  },
+  "mikroplasty": {
+   "studies": 1139,
+   "metas": 10,
+   "usable": 0
+  },
+  "plasty": {
+   "studies": 2461,
+   "metas": 29,
+   "usable": 8
+  },
+  "pesticidy": {
+   "studies": 1598,
+   "metas": 39,
+   "usable": 9
+  },
+  "pfas": {
+   "studies": 1495,
+   "metas": 62,
+   "usable": 17
+  },
+  "ecka": {
+   "studies": 817,
+   "metas": 1,
+   "usable": 0
   }
  },
  "uniqueMetas": 15230,

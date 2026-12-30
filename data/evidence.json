@@ -2656,7 +2656,8 @@
      "title": "Glucosamine Use and Its Association with Colorectal Cancer and Mortality: A Systematic Review and Meta-Analysis.",
      "quote": "Glucosamine use was also associated with lower all-cause mortality in 4 studies (pooled HR 0.84, 95% CI 0.76 to 0.94; I² = 65%), lower cardiovascular mortality in 4 studies (pooled HR 0.82, 95% CI 0.75 to 0.89; I² = 44%), and a modest reduction in overall cancer mortality in 4 studies (pooled HR 0.94, 95% CI 0.91 to 0.98; I² = 7%)."
     }
-   ]
+   ],
+   "doubt": "36029480"
   },
   {
    "i": "koureni",
@@ -8320,7 +8321,8 @@
      "title": "Glucosamine Use and Its Association with Colorectal Cancer and Mortality: A Systematic Review and Meta-Analysis.",
      "quote": "Glucosamine use was associated with a lower incidence of colorectal cancer across 5 studies (pooled HR 0.87, 95% CI 0.82 to 0.92; I² = 36%)."
     }
-   ]
+   ],
+   "doubt": "36029480"
   },
   {
    "i": "alkohol",
@@ -9408,6 +9410,593 @@
      "journal": "iScience",
      "title": "Long working hours and mortality outcomes: A systematic review with outcome-specific evidence synthesis.",
      "quote": "with comparable overall HR were included in the secondary meta-analysis, which yielded a pooled HR of 1.20 (95% CI 0.85–1.70), indicating no statistically significant association between long working hours and all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "bio",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "rakovina: víc bio potravin proti míň",
+    "cancer: more organic food vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "24675385",
+     "est": 1.03,
+     "lo": 0.99,
+     "hi": 1.07,
+     "kind": "one",
+     "what": [
+      "jakákoli rakovina, bio skoro vždy proti nikdy",
+      "any cancer, organic usually or always vs never"
+     ],
+     "author": "Bradbury",
+     "year": 2014,
+     "journal": "Br J Cancer",
+     "title": "Organic food consumption and the incidence of cancer in a large prospective study of women in the United Kingdom.",
+     "quote": "Consumption of organic food was not associated with a reduction in the incidence of all cancer (n=53 769 cases in total) (RR for usually/always vs never=1.03, 95% confidence interval (CI): 0.99-1.07), soft tissue sarcoma (RR=1.37, 95% CI: 0.82-2.27), or breast cancer (RR=1.09, 95% CI: 1.02-1.15)"
+    },
+    {
+     "pmid": "30422212",
+     "est": 0.75,
+     "lo": 0.63,
+     "hi": 0.88,
+     "kind": "one",
+     "what": [
+      "jakákoli rakovina, nejvíc bio proti nejmíň",
+      "any cancer, most vs least organic food"
+     ],
+     "author": "Baudry",
+     "year": 2018,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Frequency of Organic Food Consumption With Cancer Risk: Findings From the NutriNet-Santé Prospective Cohort Study.",
+     "quote": "High organic food scores were inversely associated with the overall risk of cancer (hazard ratio for quartile 4 vs quartile 1, 0.75; 95% CI, 0.63-0.88; P for trend = .001; absolute risk reduction, 0.6%; hazard ratio for a 5-point increase, 0.92; 95% CI, 0.88-0.96)."
+    },
+    {
+     "pmid": "41862000",
+     "est": 0.98,
+     "lo": 0.95,
+     "hi": 1,
+     "kind": "one",
+     "what": [
+      "jakákoli rakovina, 100 g ovoce a zeleniny denně v bio místo běžné",
+      "any cancer, 100 g of fruit and vegetables a day as organic instead of regular"
+     ],
+     "author": "Berlivet",
+     "year": 2026,
+     "journal": "Am J Clin Nutr",
+     "title": "Consumption of organic compared with conventional fruits and vegetables in relation to cancer risk: findings from the NutriNet-Santé cohort study.",
+     "quote": "Substituting conventional with organic F&V was associated with a lower risk of overall cancer {hazard ratio (HR) [95% confidence interval (CI)] for a 100 g/d substitution = 0.98 (0.95, 1.00)} and a lower risk of postmenopausal breast cancer [HR (95% CI) for a 100 g/d substitution = 0.90 (0.85, 0.96)], whereas no association was detected for other cancer locations."
+    }
+   ]
+  },
+  {
+   "i": "mobil",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "nádory mozku: víc telefonování proti míň",
+    "brain tumours: more phone use vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "39241333",
+     "est": 1.01,
+     "lo": 0.89,
+     "hi": 1.13,
+     "what": [
+      "gliom, telefonuje proti netelefonuje",
+      "glioma, phone users vs non-users"
+     ],
+     "author": "Karipidis",
+     "year": 2024,
+     "journal": "Environ Int",
+     "title": "The effect of exposure to radiofrequency fields on cancer risk in the general and working population: A systematic review of human observational studies - Part I: Most researched outcomes.",
+     "quote": "RF-EMF exposure from mobile phones (ever or regular use vs no or non-regular use) was not associated with an increased risk of glioma [meta-estimate of the relative risk (mRR) = 1.01, 95 % CI = 0.89-1.13)"
+    },
+    {
+     "pmid": "38458118",
+     "est": 1,
+     "lo": 0.98,
+     "hi": 1.02,
+     "kind": "one",
+     "what": [
+      "gliom, na každých 100 hodin telefonování",
+      "glioma, per 100 hours of calls"
+     ],
+     "author": "Feychting",
+     "year": 2024,
+     "journal": "Environ Int",
+     "title": "Mobile phone use and brain tumour risk - COSMOS, a prospective cohort study.",
+     "quote": "The adjusted HR per 100 regression-calibrated cumulative hours of mobile phone call-time was 1.00 (95 % CI 0.98-1.02) for glioma, 1.01 (95 % CI 0.96-1.06) for meningioma, and 1.02 (95 % CI 0.99-1.06) for acoustic neuroma."
+    }
+   ]
+  },
+  {
+   "i": "deodorant",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "rakovina prsu: kdo ho používá proti tomu, kdo ne",
+    "breast cancer: users vs non-users"
+   ],
+   "studies": [
+    {
+     "pmid": "39324502",
+     "est": 0.96,
+     "lo": 0.78,
+     "hi": 1.17,
+     "what": [
+      "rakovina prsu",
+      "breast cancer"
+     ],
+     "author": "Trinh",
+     "year": 2024,
+     "journal": "Cancer Invest",
+     "title": "Use of Antiperspirant Products and Risk of Breast Cancer: A Meta-Analysis of Case-Control Studies.",
+     "quote": "In the meta-analysis of seven case-control studies, we found no association between the use of underarm antiperspirants or deodorants and the risk of breast cancer (OR = 0.96, 95%CI 0.78-1.17; I2 = 60.0%)."
+    }
+   ]
+  },
+  {
+   "i": "akrylamid",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "víc akrylamidu v jídle proti míň, ženy",
+    "more acrylamide in food vs less, women"
+   ],
+   "studies": [
+    {
+     "pmid": "37783439",
+     "est": 1.05,
+     "lo": 1.01,
+     "hi": 1.1,
+     "kind": "one",
+     "what": [
+      "úmrtí na rakovinu, na jednu směrodatnou odchylku příjmu",
+      "cancer deaths, per standard deviation of intake"
+     ],
+     "author": "Marques",
+     "year": 2024,
+     "journal": "Sci Total Environ",
+     "title": "Association between dietary intake of acrylamide and increased risk of mortality in women: Evidence from the E3N prospective cohort.",
+     "quote": "In the fully adjusted model, we found a non-linear association between acrylamide dietary intake and all-cause mortality and a linear positive association with cardiovascular disease (HR per one STD increment [95%CI]: 1.11 [1.02; 1.21]), all-cancer (HR [95%CI]: 1.05 [1.01; 1.10]) and lung cancer (HR [95%CI]: 1.22 [1.09; 1.38]) mortality, while we observed no association with breast (HR [95%CI]: 0.94 [0.86; 1.03]) and colorectal (HR [95%CI]: 1.12 [0.97; 1.29]) cancer mortality."
+    },
+    {
+     "pmid": "37783439",
+     "est": 1.11,
+     "lo": 1.02,
+     "hi": 1.21,
+     "kind": "one",
+     "what": [
+      "úmrtí na srdce a cévy, na jednu směrodatnou odchylku příjmu",
+      "cardiovascular deaths, per standard deviation of intake"
+     ],
+     "author": "Marques",
+     "year": 2024,
+     "journal": "Sci Total Environ",
+     "title": "Association between dietary intake of acrylamide and increased risk of mortality in women: Evidence from the E3N prospective cohort.",
+     "quote": "In the fully adjusted model, we found a non-linear association between acrylamide dietary intake and all-cause mortality and a linear positive association with cardiovascular disease (HR per one STD increment [95%CI]: 1.11 [1.02; 1.21]), all-cancer (HR [95%CI]: 1.05 [1.01; 1.10]) and lung cancer (HR [95%CI]: 1.22 [1.09; 1.38]) mortality, while we observed no association with breast (HR [95%CI]: 0.94 [0.86; 1.03]) and colorectal (HR [95%CI]: 1.12 [0.97; 1.29]) cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "barveni",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "kdo si barví vlasy trvalou barvou proti tomu, kdo ne, ženy",
+    "permanent hair dye users vs non-users, women"
+   ],
+   "studies": [
+    {
+     "pmid": "32878860",
+     "est": 0.96,
+     "lo": 0.91,
+     "hi": 1.02,
+     "kind": "one",
+     "what": [
+      "úmrtí na rakovinu",
+      "cancer deaths"
+     ],
+     "author": "Zhang",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Personal use of permanent hair dyes and cancer risk and mortality in US women: prospective cohort study.",
+     "quote": "Additionally, ever users did not have an increased risk of most specific cancers (cutaneous squamous cell carcinoma, bladder cancer, melanoma, estrogen receptor positive breast cancer, progesterone receptor positive breast cancer, hormone receptor positive breast cancer, brain cancer, colorectal cancer, kidney cancer, lung cancer, and most of the major subclasses and histological subtypes of hematopoietic cancer) or cancer related death (n=4860; 0.96, 0.91 to 1.02)."
+    },
+    {
+     "pmid": "32878860",
+     "est": 0.98,
+     "lo": 0.96,
+     "hi": 1.01,
+     "kind": "one",
+     "what": [
+      "jakýkoli pevný nádor",
+      "any solid cancer"
+     ],
+     "author": "Zhang",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Personal use of permanent hair dyes and cancer risk and mortality in US women: prospective cohort study.",
+     "quote": "Ever users of permanent hair dyes had no significant increases in risk of solid cancers (n=20 805, excluding non-melanoma skin cancers; hazard ratio 0.98, 95% confidence interval 0.96 to 1.01) or hematopoietic cancers overall (n=1807; 1.00, 0.91 to 1.10) compared with non-users."
+    }
+   ]
+  },
+  {
+   "i": "mikroplasty",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "plast v nánosu tepny proti žádnému, lidé po operaci",
+    "plastic in the artery plaque vs none, people after surgery"
+   ],
+   "studies": [
+    {
+     "pmid": "38446676",
+     "est": 4.53,
+     "lo": 2,
+     "hi": 10.27,
+     "kind": "one",
+     "what": [
+      "infarkt, mrtvice nebo úmrtí",
+      "heart attack, stroke or death"
+     ],
+     "author": "Marfella",
+     "year": 2024,
+     "journal": "N Engl J Med",
+     "title": "Microplastics and Nanoplastics in Atheromas and Cardiovascular Events.",
+     "quote": "Patients in whom MNPs were detected within the atheroma were at higher risk for a primary end-point event than those in whom these substances were not detected (hazard ratio, 4.53; 95% confidence interval, 2.00 to 10.27; P<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "plasty",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "nejvíc proti nejmíň v moči",
+    "highest vs lowest level in urine"
+   ],
+   "studies": [
+    {
+     "pmid": "32804211",
+     "est": 1.49,
+     "lo": 1.01,
+     "hi": 2.19,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, BPA",
+      "all deaths, BPA"
+     ],
+     "author": "Bao",
+     "year": 2020,
+     "journal": "JAMA Netw Open",
+     "title": "Association Between Bisphenol A Exposure and Risk of All-Cause and Cause-Specific Mortality in US Adults.",
+     "quote": "After adjustment for age, sex, race/ethnicity, socioeconomic status, dietary and lifestyle factors, body mass index, and urinary creatinine levels, the hazard ratio comparing the highest vs lowest tertile of urinary BPA levels was 1.49 (95% CI, 1.01-2.19) for all-cause mortality"
+    },
+    {
+     "pmid": "36807039",
+     "est": 1.21,
+     "lo": 0.98,
+     "hi": 1.49,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, BPA, víc let téhož průzkumu",
+      "all deaths, BPA, more years of the same survey"
+     ],
+     "author": "Chen",
+     "year": 2023,
+     "journal": "Environ Sci Pollut Res Int",
+     "title": "Association of urinary bisphenol A with cardiovascular and all-cause mortality: National Health and Nutrition Examination Survey (NHANES) 2003-2016.",
+     "quote": "Compared to the lowest BPA/Cr quartile group, the adjusted HRs of the highest BPA/Cr quartile group were 1.76 (95% CI, 1.23-2.52) for cardiovascular mortality and 1.21 (95% CI, 0.98-1.49) for all-cause mortality."
+    },
+    {
+     "pmid": "34654571",
+     "est": 1.48,
+     "lo": 1.19,
+     "hi": 1.86,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, ftaláty",
+      "all deaths, phthalates"
+     ],
+     "author": "Trasande",
+     "year": 2022,
+     "journal": "Environ Pollut",
+     "title": "Phthalates and attributable mortality: A population-based longitudinal cohort study and cost analysis.",
+     "quote": "Hazard ratios (HR) for continuous HMW and DEHP metabolites were 1.14 (95% CI 1.06-1.23) and 1.10 (95% CI 1.03-1.19), respectively, with consistently higher mortality in the third tertile (1.48, 95% CI 1.19-1.86; and 1.42, 95% CI 1.13-1.78)."
+    }
+   ]
+  },
+  {
+   "i": "pesticidy",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "víc pesticidů v jídle nebo v moči proti míň",
+    "more pesticides in food or urine vs fewer"
+   ],
+   "studies": [
+    {
+     "pmid": "34894487",
+     "est": 0.64,
+     "lo": 0.59,
+     "hi": 0.68,
+     "kind": "one",
+     "as": [
+      36,
+      32,
+      41
+     ],
+     "what": [
+      "všechna úmrtí, ovoce a zelenina s malými zbytky, 4 porce denně proti méně než jedné",
+      "all deaths, low-residue produce, 4 servings a day vs under one"
+     ],
+     "author": "Sandoval-Insausti",
+     "year": 2022,
+     "journal": "Environ Int",
+     "title": "Intake of fruits and vegetables according to pesticide residue status in relation to all-cause and disease-specific mortality: Results from three prospective cohort studies.",
+     "quote": "In multivariable-adjusted analyses, participants who consumed ≥4 servings/day of low-pesticide-residue FVs had 36% (95% CI: 32%-41%) lower mortality risk compared to participants who consumed <1 serving/day."
+    },
+    {
+     "pmid": "34894487",
+     "est": 0.93,
+     "lo": 0.81,
+     "hi": 1.07,
+     "kind": "one",
+     "what": [
+      "totéž s velkými zbytky",
+      "the same with high residues"
+     ],
+     "author": "Sandoval-Insausti",
+     "year": 2022,
+     "journal": "Environ Int",
+     "title": "Intake of fruits and vegetables according to pesticide residue status in relation to all-cause and disease-specific mortality: Results from three prospective cohort studies.",
+     "quote": "The corresponding estimate for high-pesticide residue FV intake was 0.93 (95% CI: 0.81-1.07)."
+    },
+    {
+     "pmid": "38008011",
+     "est": 0.82,
+     "lo": 0.75,
+     "hi": 0.9,
+     "kind": "one",
+     "what": [
+      "úmrtí na srdce a cévy, nejvíc pesticidů v jídle proti nejmíň",
+      "cardiovascular deaths, most vs fewest pesticides in food"
+     ],
+     "author": "Åkesson",
+     "year": 2023,
+     "journal": "Environ Int",
+     "title": "Associations between dietary pesticide residue mixture exposure and mortality in a population-based prospective cohort of men and women.",
+     "quote": "Comparing extreme quintiles of Dietary Pesticide Hazard Index, the highest category was inversely associated with CVD mortality HR, 0.82 (95 % CI, 0.75-0.90) and with cancer mortality HR 0.82 (95 % CI 0.75-0.91)."
+    },
+    {
+     "pmid": "31886824",
+     "est": 1.56,
+     "lo": 1.08,
+     "hi": 2.26,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, pyretroidy v moči, nejvíc proti nejmíň",
+      "all deaths, pyrethroids in urine, highest vs lowest"
+     ],
+     "author": "Bao",
+     "year": 2020,
+     "journal": "JAMA Intern Med",
+     "title": "Association Between Exposure to Pyrethroid Insecticides and Risk of All-Cause and Cause-Specific Mortality in the General US Adult Population.",
+     "quote": "After adjustment for age, sex, race/ethnicity, socioeconomic status, dietary and lifestyle factors, body mass index, and urinary creatinine levels, the hazard ratios for all-cause mortality, cardiovascular disease mortality, and cancer mortality among participants with the highest tertile compared with those with the lowest tertile of urinary 3-phenoxybenzoic acid levels were 1.56 (95% CI, 1.08-2.26)"
+    },
+    {
+     "pmid": "40155766",
+     "est": 1.4,
+     "lo": 1.09,
+     "hi": 1.8,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, glyfosát v moči, na každý 1 ng/ml",
+      "all deaths, glyphosate in urine, per 1 ng/ml"
+     ],
+     "author": "Chen",
+     "year": 2025,
+     "journal": "Sci Rep",
+     "title": "The relationship between urinary glyphosate and all-cause and specific-cause mortality: a prospective study.",
+     "quote": "Each 1 ng/ml increase in urinary GLY was associated with a 40% increased risk of all-cause mortality (Hazard ratio (HR) 1.40, 95% confidence interval (CI) 1.09-1.80), and an 50% increased risk of all-cause mortality in High group compared with Low group (HR 1.50, 95% CI 1.05-2.14)."
+    }
+   ]
+  },
+  {
+   "i": "pfas",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "víc PFAS v krvi proti míň",
+    "more PFAS in blood vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "43238698",
+     "est": 0.83,
+     "lo": 0.77,
+     "hi": 0.9,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, směs šesti PFAS při běžných hladinách v USA",
+      "all deaths, a mix of six PFAS at ordinary US levels"
+     ],
+     "author": "Olarewaju",
+     "year": 2026,
+     "journal": "J Xenobiot",
+     "title": "Joint Associations of Per- and Polyfluoroalkyl Substance Mixtures with All-Cause, Cardiovascular and Cancer Mortality.",
+     "quote": "All-cause mortality was inversely associated (0.83, 0.77 to 0.90), and survey weighting left the estimate unchanged (0.82, 0.74 to 0.90)."
+    },
+    {
+     "pmid": "42691635",
+     "est": 1.25,
+     "lo": 1.05,
+     "hi": 1.5,
+     "kind": "one",
+     "what": [
+      "úmrtí na rakovinu mozku, lidé z okolí chemičky",
+      "brain cancer deaths, people near a chemical plant"
+     ],
+     "author": "Tan",
+     "year": 2026,
+     "journal": "Environ Int",
+     "title": "Mortality study of a PFOA-exposed cohort in the mid-Ohio Valley.",
+     "quote": "We found a positive significant trend (p < 0.05) in underlying cause of death analyses between the log cumulative serum level and brain cancer [HR 1.25 (1.05, 1.50)] and a suggestive but non-statistically significant association with bladder cancer [HR 1.17 (0.98, 1.39)."
+    }
+   ]
+  },
+  {
+   "i": "ecka",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "víc přídatných látek proti míň",
+    "more additives vs fewer"
+   ],
+   "studies": [
+    {
+     "pmid": "41500678",
+     "est": 1.16,
+     "lo": 1.07,
+     "hi": 1.26,
+     "kind": "one",
+     "what": [
+      "jakákoli rakovina, konzervanty",
+      "any cancer, preservatives"
+     ],
+     "author": "Hasenböhler",
+     "year": 2026,
+     "journal": "BMJ",
+     "title": "Intake of food additive preservatives and incidence of cancer: results from the NutriNet-Santé prospective cohort.",
+     "quote": "Higher intakes of several preservatives were associated with higher cancer incidence: total non-antioxidants with overall cancer (hazard ratio for higher v non-consumers or lower consumers 1.16 (95% confidence interval (CI) 1.07 to 1.26); absolute risk of cancer at age 60 years, respectively, 13.3%, 12.1%)"
+    },
+    {
+     "pmid": "41181840",
+     "est": 1.24,
+     "lo": 1.1,
+     "hi": 1.39,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí, barviva",
+      "all deaths, colourings"
+     ],
+     "author": "Krost",
+     "year": 2025,
+     "journal": "EClinicalMedicine",
+     "title": "Association of 37 markers of ultra-processing with all-cause mortality: a prospective cohort study in the UK Biobank.",
+     "quote": "Five MUP categories were significantly (linear P < 0.05) related to all-cause mortality and the following HRs (confidence interval (CI)) were observed relative to the HR-nadir: flavour (40% versus 10 %TFI (HR-nadir); HR (CI) 1.20 (1.08 to 1.33); P < 0.0011), flavour enhancer (2% versus 0 %TFI; 1.07 (1.00 to 1.16); P = 0.025), colouring agent (20% versus 3 %TFI; 1.24 (1.10 to 1.39); P < 0.0001), sweetener (20% versus 0 %TFI; 1.14 (1.06 to 1.23); P < 0.0043), and varieties of sugar (10% versus 4 %TFI; 1.10 (1.03 to 1.16); P = 0.025)."
+    }
+   ]
+  },
+  {
+   "i": "pust",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "contrast": [
+    "první jídlo až po poledni proti 7. až 8. hodině",
+    "first meal after noon vs 7 to 8 am"
+   ],
+   "studies": [
+    {
+     "pmid": "42538400",
+     "est": 1.29,
+     "lo": 1.1,
+     "hi": 1.51,
+     "kind": "one",
+     "what": [
+      "všechna úmrtí",
+      "all deaths"
+     ],
+     "author": "Hu",
+     "year": 2026,
+     "journal": "Eur J Clin Nutr",
+     "title": "Meal timing and eating window with all-cause and cardiovascular mortality and life expectancy: population-based cohort study.",
+     "quote": "Compared with a first meal within 7:00-8:00, the hazard ratios (HRs) and 95% CIs of all-cause mortality were 1.10 (1.02-1.18), 1.19 (1.05-1.34), and 1.29 (1.10-1.51) for a first meal within 8:00-10:00, 10:00-12:00, and after 12:00, respectively."
+    }
+   ]
+  },
+  {
+   "i": "lepek",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "víc lepku proti míň, lidé bez celiakie",
+    "more gluten vs less, people without coeliac disease"
+   ],
+   "studies": [
+    {
+     "pmid": "33382415",
+     "est": 1,
+     "lo": 1,
+     "hi": 1.01,
+     "kind": "one",
+     "author": "Behrendt",
+     "year": 2021,
+     "journal": "J Nutr",
+     "title": "Gluten Intake and All-Cause and Cause-Specific Mortality: Prospective Findings from the UK Biobank.",
+     "quote": "Gluten intake was not significantly associated with all-cause mortality after adjusting for confounders (HR: 1.00; 95% CI: 1.00, 1.01; P = 0.59)."
+    }
+   ]
+  },
+  {
+   "i": "oleje",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "víc omega-6 ze semínkových olejů proti méně",
+    "more omega-6 from seed oils vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "30488422",
+     "est": 1,
+     "lo": 0.88,
+     "hi": 1.12,
+     "author": "Hooper",
+     "year": 2018,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Omega-6 fats for the primary and secondary prevention of cardiovascular disease.",
+     "quote": "we found low-quality evidence that increased intake of omega-6 fats may make little or no difference to all-cause mortality (risk ratio (RR) 1.00, 95% confidence interval (CI) 0.88 to 1.12, 740 deaths, 4506 randomised, 10 trials) or CVD events (RR 0.97, 95% CI 0.81 to 1.15, 1404 people experienced events of 4962 randomised, 7 trials)."
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "kdo posiluje proti tomu, kdo ne",
+    "strength training vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "35228201",
+     "est": 0.83,
+     "lo": 0.77,
+     "hi": 0.89,
+     "full": "PMC9209691",
+     "author": "Momma",
+     "year": 2022,
+     "journal": "Br J Sports Med",
+     "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies.",
+     "quote": "Muscle-strengthening activities were associated with a 17% lower incidence of diabetes (RR 0.83; 0.77 to 0.89; p<0.001)"
     }
    ]
   }

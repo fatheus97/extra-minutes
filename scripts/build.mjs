@@ -42,9 +42,9 @@ export function result(studies, design, bias) {
 
 export function build() {
   const ev = J('data/evidence.json'), base = J('data/baseline.json'), log = J('data/search-log.json'), year = +log.checked.slice(0, 4);
-  const cite = (s, on) => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, est: s.est, lo: s.lo, hi: s.hi, q: s.quote, ...(s.power && { p: s.power }), ...(s.sex && { sex: s.sex }), ...(s.full && { full: 1 }), ...(s.auto && { auto: 1 }), ...(!on && { off: 1 }) });
+  const cite = (s, on) => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, est: s.est, lo: s.lo, hi: s.hi, q: s.quote, ...(s.power && { p: s.power }), ...(s.sex && { sex: s.sex }), ...(s.what && { w: s.what }), ...(s.full && { full: 1 }), ...(s.auto && { auto: 1 }), ...(!on && { off: 1 }) });
   const pack = e => {
-    const use = new Set(current(e.studies, year)), list = e.studies.filter(s => use.has(s)), hr = a => result(a, e.design, ev.bias.ratio);
+    const use = new Set(current(e.studies, year)), list = e.studies.filter(s => use.has(s)), hr = a => { const h = result(a, e.design, ev.bias.ratio); return e.doubt && !h.why ? { ...h, logHR: 0, why: 'doubt' } : h; };   // doubt = odborný rozbor vysvětlil celý účinek zkreslením
     // Když studie rozlišují pohlaví, má každé svoje číslo. Společné práce se počítají do obou.
     const by = list.some(s => s.sex) ? { m: hr(list.filter(s => s.sex !== 'z')), z: hr(list.filter(s => s.sex !== 'm')) } : null;
     return { hr: hr(list), ...(by && { by }), design: e.design, contrast: e.contrast, ...(e.own && { own: 1 }), studies: e.studies.map(s => cite(s, use.has(s))).sort((a, b) => (a.off ?? 0) - (b.off ?? 0)) };
@@ -52,7 +52,7 @@ export function build() {
   const items = [];
   for (const { q, term, ...it } of INTERVENTIONS) {
     const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level && !e.info), per = death.filter(e => e.level);
-    const info = death.find(e => e.info);   // silná data, ale jen o nemocných: ukážeme studie, minuty z nich nepočítáme
+    const info = death.find(e => e.info);   // studie neměřily délku života zdravých lidí po změně návyku: ukážeme je, minuty z nich nepočítáme
     const { src, ...lev } = LEVELS[it.id] ?? {};
     items.push({
       ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast }) }),
