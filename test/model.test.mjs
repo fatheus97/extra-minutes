@@ -177,6 +177,7 @@ test('jistota škody: rozhoduje WHO a studie na lidech, ne počet bublin, a vým
   const who = way => ({ kind: 'who', way }), bio = { kind: 'bio', way: 'harm' };
   assert.equal(m.danger({}), 0);
   assert.equal(m.danger({ lab: [{ kind: 'bio', way: 'none' }] }), 0);
+  assert.equal(m.danger({ lab: [{ kind: 'trial', way: 'ldlup' }] }), 0);
   assert.equal(m.danger({ lab: [who('1')] }), 3);
   assert.equal(m.danger({ lab: [who('2A')] }), 2);
   assert.equal(m.danger({ lab: [bio], people: 'harm' }), 2);

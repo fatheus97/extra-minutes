@@ -9,6 +9,7 @@ import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
 import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
 import { current, danger } from '../site/model.js';
+import { T } from '../site/i18n.js';
 
 const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
 const ev = J('data/evidence.json'), base = J('data/baseline.json'), site = J('site/data.json');
@@ -115,12 +116,14 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
   }
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
-  const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'] };
+  const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
-  const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
+  const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
   for (const l of ev.lab) {
     const id = `${l.i}/${l.kind}`;
     assert.ok(ids.has(l.i) && ways[l.kind]?.includes(l.way), id);
+    for (const lang of ['cs', 'en']) assert.ok(T[lang].kind[l.kind] && (l.kind === 'who' ? T[lang].who : T[lang].way)[l.way], `${id}: bublina ${lang}`);
     assert.ok(l.say.length === 2 && l.say.every(x => x.trim()) && l.studies.length, id);
     for (const s of l.studies) assert.ok(/^\d+$/.test(s.pmid) && s.quote && s.author && s.year && s.title && !/^RETRACT/i.test(s.title), `${id} ${s.pmid}`);
     const said = new Set(l.studies.flatMap(s => [...numbers(s.quote), String(s.year)]).flatMap(n => [n, String(Math.round(+n))]));

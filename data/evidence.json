@@ -3183,6 +3183,18 @@
      "journal": "Lancet Healthy Longev",
      "title": "Association between hearing aid use and mortality in adults with hearing loss in the USA: a mortality follow-up study of a cross-sectional cohort.",
      "quote": "Among individuals with hearing loss, the adjusted mortality risk was lower among regular hearing aid users in comparison with never users (adjusted HR 0.76 [0.60-0.95]) accounting for demographics, hearing levels, and medical history."
+    },
+    {
+     "pmid": "39703992",
+     "est": 0.7,
+     "lo": 0.63,
+     "hi": 0.77,
+     "kind": "one",
+     "author": "Dement",
+     "year": 2025,
+     "journal": "Am J Ind Med",
+     "title": "Hearing Loss Is Associated With Increased Mortality in a Cohort of Older Construction Trades Workers.",
+     "quote": "Hearing aid users were at 30% reduced risk of mortality compared to those not using hearing aids (HR = 0.70, 95% CI = 0.63-0.77)."
     }
    ]
   },
@@ -3231,6 +3243,46 @@
      "journal": "J Glob Health",
      "title": "Role of Life's Essential 8 in the association of night shift work with cardiovascular disease and mortality: a prospective cohort study of UK Biobank participants.",
      "quote": "Compared with day workers, usual/permanent night shifts had higher risks of CVD (hazard ratio (HR) = 1.24; 95% confidence interval (CI) = 1.18-1.31), all-cause mortality (HR = 1.23; 95% CI = 1.07-1.41), AF (HR = 1.31; 95% CI = 1.13-1.51), and MI (HR = 1.29; 95% CI = 1.09-1.51), but not cardiovascular mortality."
+    },
+    {
+     "pmid": "36438211",
+     "est": 1.44,
+     "lo": 1.06,
+     "hi": 1.95,
+     "kind": "one",
+     "power": -1,
+     "author": "Esquirol",
+     "year": 2022,
+     "journal": "Front Public Health",
+     "title": "Exposure to environmental occupational constraints and all-cause mortality: Results for men and women from a 20-year follow-up prospective cohort, the VISAT study. Be aware of shift-night workers!",
+     "quote": "Shift work and night work confirmed a high risk of mortality whatever the adjustments and notably when the other occupational exposures were taking into account, with, respectively: HR: 1.38 (1.01-1.91) and 1.44 (1.06-1.95)."
+    },
+    {
+     "pmid": "39254778",
+     "est": 1.12,
+     "lo": 1.07,
+     "hi": 1.18,
+     "kind": "one",
+     "power": -1,
+     "same": 1,
+     "author": "Chang",
+     "year": 2025,
+     "journal": "J Gen Intern Med",
+     "title": "Night Shift Work Associates with All-Cause and Cause-Specific Mortality: A Large Prospective Cohort Study.",
+     "quote": "Compared with that of day workers, the adjusted hazard of all-cause mortality was increased by 12.0% (hazard ratio [HR], 1.12; 95% confidence interval [CI], 1.07-1.18) in shift workers, particularly in those with no or rare night shifts (approximately 16.1%; HR, 1.16; 95% CI, 1.08-1.25) and those with irregular night shifts (approximately 9.2%; HR, 1.09; 95% CI, 1.00-1.19)."
+    },
+    {
+     "pmid": "42701914",
+     "est": 1.52,
+     "lo": 1.09,
+     "hi": 2.13,
+     "kind": "one",
+     "power": -1,
+     "author": "Wang",
+     "year": 2026,
+     "journal": "Int Arch Occup Environ Health",
+     "title": "Shift work, accelerated biological aging and mortality risk in US adults: a national prospective cohort study.",
+     "quote": "Shift work was associated with significantly increased all-cause mortality after full adjustment (HR = 1.52; 95% CI 1.09-2.13)."
     }
    ]
   },
@@ -3572,6 +3624,18 @@
      "journal": "SSM Popul Health",
      "title": "Religious service attendance and mortality: A population-based prospective cohort study in southern Sweden.",
      "quote": "In the final model 5, a HRR 0.89 (0.73–1.09) was observed after adjustment for all twelve social participation items."
+    },
+    {
+     "pmid": "37372699",
+     "est": 0.76,
+     "lo": 0.66,
+     "hi": 0.88,
+     "kind": "one",
+     "author": "Boylan",
+     "year": 2023,
+     "journal": "Int J Environ Res Public Health",
+     "title": "Do Purpose in Life and Social Support Mediate the Association between Religiousness/Spirituality and Mortality? Evidence from the MIDUS National Sample.",
+     "quote": "Cox regression models showed that attending religious services more than weekly and approximately weekly was associated with a lower mortality risk compared to never attending in the adjusted models (>weekly vs. never, HR (95% CI) = 0.72 (0.61, 0.85); weekly vs. never, HR (95% CI) = 0.76 (0.66, 0.88))."
     }
    ]
   },
@@ -11705,6 +11769,881 @@
      "journal": "Nat Commun",
      "title": "D-Glucosamine supplementation extends life span of nematodes and of ageing mice.",
      "quote": "Unlike other calorie restriction mimetics, such as 2-deoxyglucose, GlcN extends life span of ageing C57BL/6 mice, which show an induction of mitochondrial biogenesis, lowered blood glucose levels, enhanced expression of several murine amino-acid transporters, as well as increased amino-acid catabolism."
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Chůze snížila horní tlak asi o 4.",
+    "Walking lowered systolic pressure by about 4 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "33630309",
+     "author": "Lee",
+     "year": 2021,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Walking for hypertension.",
+     "quote": "Primary outcome We found moderate-certainty evidence suggesting that walking reduces systolic blood pressure (SBP) (MD -4.11 mmHg, 95% CI -5.22 to -3.01; 73 studies, n = 5060)."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Vytrvalostní trénink snížil horní tlak o 4,49.",
+    "Aerobic training lowered systolic pressure by 4.49 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "37491419",
+     "author": "Edwards",
+     "year": 2023,
+     "journal": "Br J Sports Med",
+     "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials.",
+     "quote": "Pairwise analyses demonstrated significant reductions in resting SBP and DBP following aerobic exercise training (-4.49/-2.53 mm Hg, p<0.001), dynamic resistance training (-4.55/-3.04 mm Hg, p<0.001), combined training (-6.04/-2.54 mm Hg, p<0.001), high-intensity interval training (-4.08/-2.50 mm Hg, p<0.001) and isometric exercise training (-8.24/-4.00 mm Hg, p<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "beh",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Zdravým lidem, kteří začali běhat, klesl horní tlak o 4,2.",
+    "In healthy people who took up running, systolic pressure fell by 4.2 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "31677122",
+     "author": "Igarashi",
+     "year": 2020,
+     "journal": "Sports Med",
+     "title": "Running to Lower Resting Blood Pressure: A Systematic Review and Meta-analysis.",
+     "quote": "When trials were limited to those involving healthy subjects, the WMD in RBP decreased significantly [RSBP: - 4.2 mmHg (95% confidence intervals (95% CI) - 5.9 to - 2.4); RDBP: - 2.7 mmHg (95% CI - 4.2 to - 1.1)] and did not contain significant heterogeneity (RSBP: P = 0.67, I2 = 0.0%; DBP: P = 0.38, I2 = 7.2%)."
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Posilování snížilo horní tlak o 4,55, výdrže jako dřep u zdi dokonce o 8,24.",
+    "Strength training lowered systolic pressure by 4.55 mmHg, static holds such as the wall squat by 8.24."
+   ],
+   "studies": [
+    {
+     "pmid": "37491419",
+     "author": "Edwards",
+     "year": 2023,
+     "journal": "Br J Sports Med",
+     "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials.",
+     "quote": "Pairwise analyses demonstrated significant reductions in resting SBP and DBP following aerobic exercise training (-4.49/-2.53 mm Hg, p<0.001), dynamic resistance training (-4.55/-3.04 mm Hg, p<0.001), combined training (-6.04/-2.54 mm Hg, p<0.001), high-intensity interval training (-4.08/-2.50 mm Hg, p<0.001) and isometric exercise training (-8.24/-4.00 mm Hg, p<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "kolo",
+   "kind": "trial",
+   "way": "fit",
+   "say": [
+    "Malý pokus: kdo začal do práce jezdit na kole, zvedl kondici o 10,5 %. Ostatním klesla.",
+    "A small trial: people who started cycling to work gained 10.5% in fitness. The others lost some."
+   ],
+   "studies": [
+    {
+     "pmid": "40179036",
+     "author": "Novis",
+     "year": 2025,
+     "journal": "Eur J Sport Sci",
+     "title": "Effects of Commuter Cycling on Physical Activity, Cardiometabolic Health and Body Composition.",
+     "quote": "max increased in CYC (10.5 ± 16.2%), decreased in CON (-2.8 ± 12.3%) (p = 0.03)."
+    }
+   ]
+  },
+  {
+   "i": "schody",
+   "kind": "trial",
+   "way": "fit",
+   "say": [
+    "Mladým mužům s obezitou zvedlo rychlé chození po schodech kondici z 38,7 na 41,6 ml/kg/min. Bez schodů klesla. Pokus byl malý.",
+    "Brisk stair climbing raised fitness in young men with obesity from 38.7 to 41.6 ml/kg/min. Without stairs it fell. The trial was small."
+   ],
+   "studies": [
+    {
+     "pmid": "40087042",
+     "author": "Han",
+     "year": 2025,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Effect of brief intense stair climbing on cardiorespiratory fitness and metabolic risk factors in inactive young men with obesity: A randomized controlled trial.",
+     "quote": "There was significant group x time effect on CRF, such that the stair climbing exercise group had significant improvements in VO2peak (pre: 38.7 ± 5.2 versus post: 41.6 ± 5.7 ml/kg/min, P < 0.01) and exercise duration (pre: 10.4 ± 1.8 versus post: 12.1 ± 1.9 min, P < 0.01) during a maximal treadmill test, but with decreases in VO2peak and no change in the exercise duration the control group."
+    }
+   ]
+  },
+  {
+   "i": "rakety",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Lidem s vysokým tlakem ho 12 týdnů plážového tenisu snížilo o 6.",
+    "In people with high blood pressure, 12 weeks of beach tennis lowered it by 6 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "39248124",
+     "author": "Ferrari",
+     "year": 2024,
+     "journal": "J Hypertens",
+     "title": "Recreational beach tennis training reduces ambulatory blood pressure in adults with hypertension: a randomized clinical trial.",
+     "quote": "In the beach tennis group, night-time systolic (-9 mmHg, P = 0.023), diastolic (-4 mmHg, P = 0.026), and mean arterial pressure (-7 mmHg, P = 0.023) decreased after 12 weeks of training. The office SBP/DBP (-6 mmHg, P = 0.016/-6 mmHg, P = 0.001) also decreased in the beach tennis group."
+    }
+   ]
+  },
+  {
+   "i": "plavani",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "V jednom pokusu plavání horní tlak snížilo ze 131 na 122. V druhém byl po plavání o 4,4 vyšší než po chůzi.",
+    "In one trial swimming lowered systolic pressure from 131 to 122. In another it ended up 4.4 mmHg higher than with walking."
+   ],
+   "studies": [
+    {
+     "pmid": "22244035",
+     "author": "Nualnim",
+     "year": 2012,
+     "journal": "Am J Cardiol",
+     "title": "Effects of swimming training on blood pressure and vascular function in adults >50 years of age.",
+     "quote": "Casual systolic BP decreased significantly from 131 ± 3 to 122 ± 4 mm Hg in the swimming training group."
+    },
+    {
+     "pmid": "16508577",
+     "author": "Cox",
+     "year": 2006,
+     "journal": "J Hypertens",
+     "title": "Blood pressure rise with swimming versus walking in older women: the Sedentary Women Exercise Adherence Trial 2 (SWEAT 2).",
+     "quote": "After adjustment for initial BP, age, hypertension treatment status and change in weight, swimming increased supine and standing systolic BP relative to walking by 4.4 mmHg (1.2, 7.5) (P = 0.008) and 6.0 mmHg (2.6, 9.5) (P = 0.001), respectively."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "kind": "trial",
+   "way": "sugar",
+   "say": [
+    "Kdo sezení přerušoval krátkou chůzí, měl po jídle nižší cukr než ten, kdo jen seděl.",
+    "People who broke up sitting with short walks had lower blood sugar after meals than those who just sat."
+   ],
+   "studies": [
+    {
+     "pmid": "35147898",
+     "author": "Buffey",
+     "year": 2022,
+     "journal": "Sports Med",
+     "title": "The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis.",
+     "quote": "A meta-analysis of seven acute, 1-day randomised crossover trials that sampled mixed-sex adults (aged > 18 years) who were predominately overweight or participants with obesity found that standing as an interruption to prolonged sitting significantly reduced postprandial glucose (∆ = - 0.31, 95% CI - 0.60, - 0.03; z = - 2.15, p < 0.04) but had no significant effect on insulin or SBP. Light-intensity walking was shown to significantly attenuate postprandial glucose (∆ = - 0.72, 95% CI - 1.03, - 0.41; z = - 4.57, p < 0.001) and insulin (∆ = - 0.83, 95% CI - 1.18, - 0.48; z = - 4.66, p < 0.001) compared to continued sitting."
+    }
+   ]
+  },
+  {
+   "i": "taichi",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Tai-či snížilo horní tlak o 6,14. U jógy vyšlo 7,95, ale to je důkaz velmi nízké kvality.",
+    "Tai chi lowered systolic pressure by 6.14 mmHg. For yoga it was 7.95, but that is very low quality evidence."
+   ],
+   "studies": [
+    {
+     "pmid": "41617914",
+     "author": "Liu",
+     "year": 2026,
+     "journal": "Sci Rep",
+     "title": "A systematic review and meta-analysis of the mechanism of action of Tai Chi on cardiovascular disease: evidence map of aerobic and mind-body exercise pathways.",
+     "quote": "Tai Chi significantly reduced systolic blood pressure (MD -6.14 mmHg, 95% CI -8.44 to -3.84) and diastolic blood pressure (MD -3.45 mmHg, 95% CI -4.50 to -2.40)."
+    },
+    {
+     "pmid": "40367243",
+     "author": "Geiger",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "A systematic review and meta-analysis of yoga for arterial hypertension.",
+     "quote": "Very low quality of evidence was found for positive effects of yoga on systolic blood pressure (SBP, 26 RCTs, n = 2007; MD = -7.95 mmHg, 95% CI = -10.24 to -5.66, p < 0.01), diastolic blood pressure (DBP, 23 RCTs, n = 1836; MD = -4.93 mmHg, 95% CI = -6.25 to -3.60, p < 0.01) and heart rate (HR, 14 RCTs, n = 1118; MD = -4.43 mmHg, 95% CI = -7.36 to -1.50, p < 0.01) compared to waitlist control."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "trial",
+   "way": "cvd",
+   "say": [
+    "Infarkt, mrtvici nebo smrt na srdce mělo 3,8 % lidí s olivovým olejem, 3,4 % s ořechy a 4,4 % bez diety. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně.",
+    "A heart attack, stroke or cardiac death hit 3.8% of people given olive oil, 3.4% given nuts and 4.4% without the diet. Some people there were not assigned at random, but the result was similar without them."
+   ],
+   "studies": [
+    {
+     "pmid": "29897866",
+     "author": "Estruch",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+     "quote": "A primary end-point event occurred in 288 participants; there were 96 events in the group assigned to a Mediterranean diet with extra-virgin olive oil (3.8%), 83 in the group assigned to a Mediterranean diet with nuts (3.4%), and 109 in the control group (4.4%). In the intention-to-treat analysis including all the participants and adjusting for baseline characteristics and propensity scores, the hazard ratio was 0.69 (95% confidence interval [CI], 0.53 to 0.91) for a Mediterranean diet with extra-virgin olive oil and 0.72 (95% CI, 0.54 to 0.95) for a Mediterranean diet with nuts, as compared with the control diet."
+    },
+    {
+     "pmid": "29897866",
+     "author": "Estruch",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+     "quote": "Results were similar after the omission of 1588 participants whose study-group assignments were known or suspected to have departed from the protocol."
+    }
+   ]
+  },
+  {
+   "i": "olivovy",
+   "kind": "trial",
+   "way": "cvd",
+   "say": [
+    "Středomořská strava s olivovým olejem: infarkt, mrtvici nebo smrt na srdce mělo 3,8 % lidí. V kontrolní skupině 4,4 %. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně.",
+    "On a Mediterranean diet with olive oil 3.8% had a heart attack, stroke or cardiac death. In the control group it was 4.4%. Some people there were not assigned at random, but the result was similar without them."
+   ],
+   "studies": [
+    {
+     "pmid": "29897866",
+     "author": "Estruch",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+     "quote": "A primary end-point event occurred in 288 participants; there were 96 events in the group assigned to a Mediterranean diet with extra-virgin olive oil (3.8%), 83 in the group assigned to a Mediterranean diet with nuts (3.4%), and 109 in the control group (4.4%). In the intention-to-treat analysis including all the participants and adjusting for baseline characteristics and propensity scores, the hazard ratio was 0.69 (95% confidence interval [CI], 0.53 to 0.91) for a Mediterranean diet with extra-virgin olive oil and 0.72 (95% CI, 0.54 to 0.95) for a Mediterranean diet with nuts, as compared with the control diet."
+    },
+    {
+     "pmid": "29897866",
+     "author": "Estruch",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+     "quote": "Results were similar after the omission of 1588 participants whose study-group assignments were known or suspected to have departed from the protocol."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "kind": "trial",
+   "way": "cvd",
+   "say": [
+    "Středomořská strava s ořechy: infarkt, mrtvici nebo smrt na srdce mělo 3,4 % lidí. V kontrolní skupině 4,4 %. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně. LDL cholesterol ořechy snižují o 0,12 mmol/l.",
+    "On a Mediterranean diet with nuts 3.4% had a heart attack, stroke or cardiac death. In the control group it was 4.4%. Some people there were not assigned at random, but the result was similar without them. Nuts lower LDL cholesterol by 0.12 mmol/l."
+   ],
+   "studies": [
+    {
+     "pmid": "29897866",
+     "author": "Estruch",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+     "quote": "A primary end-point event occurred in 288 participants; there were 96 events in the group assigned to a Mediterranean diet with extra-virgin olive oil (3.8%), 83 in the group assigned to a Mediterranean diet with nuts (3.4%), and 109 in the control group (4.4%). In the intention-to-treat analysis including all the participants and adjusting for baseline characteristics and propensity scores, the hazard ratio was 0.69 (95% confidence interval [CI], 0.53 to 0.91) for a Mediterranean diet with extra-virgin olive oil and 0.72 (95% CI, 0.54 to 0.95) for a Mediterranean diet with nuts, as compared with the control diet."
+    },
+    {
+     "pmid": "29897866",
+     "author": "Estruch",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+     "quote": "Results were similar after the omission of 1588 participants whose study-group assignments were known or suspected to have departed from the protocol."
+    },
+    {
+     "pmid": "39638677",
+     "author": "Nishi",
+     "year": 2025,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Effect of nut consumption on blood lipids: An updated systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Overall, nut consumption resulted in moderate reductions in total cholesterol (mean difference, -0.14 mmol/L [95 % confidence interval, -0.18 to -0.10 mmol/L]) and LDL-C (-0.12 mmol/L [-0.14 to -0.09 mmol/L])"
+    }
+   ]
+  },
+  {
+   "i": "celozrnne",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Celozrnné snížilo LDL cholesterol jen o 0,07 mmol/l. To je málo.",
+    "Whole grains lowered LDL cholesterol by only 0.07 mmol/l. That is little."
+   ],
+   "studies": [
+    {
+     "pmid": "42743912",
+     "author": "Naghshi",
+     "year": 2026,
+     "journal": "Eur Heart J",
+     "title": "Whole-grain consumption and cardiometabolic risk: a meta-analysis of randomized trials.",
+     "quote": "Each 48 g/day whole-grain intake was associated with reductions in body weight (MD: -.20 kg; 95% CI: -.31 to -.09; n = 41), waist circumference (-.22 cm; 95% CI: -.39 to -.06; n = 27), total cholesterol (-.10 mmol/L; 95% CI: -.13 to -.07; n = 54), and interleukin-6 (MD: -.12 pg/mL; 95% CI: -.23 to -.00; n = 12), with high certainty; low-density lipoprotein cholesterol (-.07 mmol/L; 95% CI: -.10 to -.05; n = 52)"
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Psyllium, rozpustná vláknina, snížilo LDL cholesterol o 0,33 mmol/l.",
+    "Psyllium, a soluble fibre, lowered LDL cholesterol by 0.33 mmol/l."
+   ],
+   "studies": [
+    {
+     "pmid": "30239559",
+     "author": "Jovanovski",
+     "year": 2018,
+     "journal": "Am J Clin Nutr",
+     "title": "Effect of psyllium (Plantago ovata) fiber on LDL cholesterol and alternative lipid targets, non-HDL cholesterol and apolipoprotein B: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Supplementation of a median dose of ∼10.2 g psyllium significantly reduced LDL cholesterol (MD = -0.33 mmol/L; 95% CI: -0.38, -0.27 mmol/L; P < 0.00001), non-HDL cholesterol (MD = -0.39 mmol/L; 95% CI: -0.50, -0.27 mmol/L; P < 0.00001), and apoB (MD = -0.05 g/L; 95% CI: -0.08, -0.03 g/L; P < 0.0001)."
+    }
+   ]
+  },
+  {
+   "i": "lusteniny",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Luštěniny snížily LDL cholesterol o 0,14 mmol/l.",
+    "Pulses lowered LDL cholesterol by 0.14 mmol/l."
+   ],
+   "studies": [
+    {
+     "pmid": "42132198",
+     "author": "Back",
+     "year": 2026,
+     "journal": "J Am Heart Assoc",
+     "title": "Effect of Different Types of Whole Dietary Pulses on Established Therapeutic Lipid Targets for Cardiovascular Risk Reduction: An Updated Systematic Review and Dose-Response Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Thirty-eight trials (52 trial comparisons, n=2095) with a median of 6 weeks and dose of 130 g/d (0.5-0.67 cup/d) showed that whole dietary pulses decreased low-density lipoprotein-cholesterol (mean difference, -0.14 mmol/L [95% CI, -0.19 to -0.08])"
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Vegetariánská nebo veganská strava snížila LDL cholesterol o 0,30 mmol/l.",
+    "A vegetarian or vegan diet lowered LDL cholesterol by 0.30 mmol/l."
+   ],
+   "studies": [
+    {
+     "pmid": "37226630",
+     "author": "Koch",
+     "year": 2023,
+     "journal": "Eur Heart J",
+     "title": "Vegetarian or vegan diets and blood lipids: a meta-analysis of randomized trials.",
+     "quote": "Compared with the omnivorous group, the plant-based diets reduced total cholesterol, low-density lipoprotein cholesterol, and apolipoprotein B levels with mean differences of -0.34 mmol/L (95% confidence interval, -0.44, -0.23; P = 1 × 10-9), -0.30 mmol/L (-0.40, -0.19; P = 4 × 10-8), and -12.92 mg/dL (-22.63, -3.20; P = 0.01), respectively."
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "kind": "trial",
+   "way": "eat",
+   "say": [
+    "Na průmyslovém jídle snědli lidé o 508 kcal denně víc a za dva týdny přibrali 0,9 kg.",
+    "On ultra-processed food people ate 508 kcal a day more and gained 0.9 kg in two weeks."
+   ],
+   "studies": [
+    {
+     "pmid": "31105044",
+     "author": "Hall",
+     "year": 2019,
+     "journal": "Cell Metab",
+     "title": "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake.",
+     "quote": "Energy intake was greater during the ultra-processed diet (508 ± 106 kcal/day; p = 0.0001), with increased consumption of carbohydrate (280 ± 54 kcal/day; p < 0.0001) and fat (230 ± 53 kcal/day; p = 0.0004), but not protein (-2 ± 12 kcal/day; p = 0.85). Weight changes were highly correlated with energy intake (r = 0.8, p < 0.0001), with participants gaining 0.9 ± 0.3 kg (p = 0.009) during the ultra-processed diet and losing 0.9 ± 0.3 kg (p = 0.007) during the unprocessed diet."
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Kdo snídani vynechal, zhubl o 0,66 kg, ale LDL cholesterol mu stoupl asi o 10 mg/dl.",
+    "People who skipped breakfast lost 0.66 kg, but their LDL cholesterol rose by about 10 mg/dl."
+   ],
+   "studies": [
+    {
+     "pmid": "38089630",
+     "author": "Yu",
+     "year": 2023,
+     "journal": "Front Endocrinol (Lausanne)",
+     "title": "Effect of skipping breakfast on cardiovascular risk factors: a grade-assessed systematic review and meta-analysis of randomized controlled trials and prospective cohort studies.",
+     "quote": "Final integrated results demonstrated that breakfast omission significantly decreased the body weight (mean difference = -0.66, 95% CI: -1.09 to -0.24, p = 0.002, I2 = 0.0) and increased the level of serum low-density lipoprotein cholesterol (LDL-C) (mean difference = 9.89, 95% CI: 5.14 to 14.63, p = 0.000, I2 = 17.3)."
+    }
+   ]
+  },
+  {
+   "i": "chilli",
+   "kind": "trial",
+   "way": "tiny",
+   "say": [
+    "Kapsaicin z chilli pomohl zhubnout jen 0,51 kg. Horní tlak nezměnil.",
+    "Capsaicin from chilli took off only 0.51 kg. It did not change systolic pressure."
+   ],
+   "studies": [
+    {
+     "pmid": "36938807",
+     "author": "Zhang",
+     "year": 2023,
+     "journal": "Br J Nutr",
+     "title": "The effects of capsaicin intake on weight loss among overweight and obese subjects: a systematic review and meta-analysis of randomised controlled trials.",
+     "quote": "Compared with the control group, the supplementation of capsaicin resulted in significant reduction on BMI (WMD: -0.25 kg/m2, 95 % CI = -0.35, -0.15 kg/m2, P < 0.05), body weight (BW) (WMD: -0.51 kg, 95 % CI = -0.86, -0.15 kg, P < 0.05) and waist circumference (WC) (WMD: -1.12 cm, 95 % CI = -2.00, -0.24 cm, P < 0.05)."
+    },
+    {
+     "pmid": "33129596",
+     "author": "Amini",
+     "year": 2021,
+     "journal": "Clin Nutr",
+     "title": "The effects of capsinoids and fermented red pepper paste supplementation on blood pressure: A systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Capsinoids and FRPP resulted in significant reduction in DBP (Weighted mean differences (WMD): -1.90 mmHg; 95% CI, -3.72 to -0.09, P = 0.04) but no significant change in SBP (WMD: 0.55 mmHg, 95% CI: -1.45, 2.55, P = 0.588)."
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Kakao bohaté na flavanoly snížilo horní tlak asi o 2.",
+    "Flavanol-rich cocoa lowered systolic pressure by about 2 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "28439881",
+     "author": "Ried",
+     "year": 2017,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Effect of cocoa on blood pressure.",
+     "quote": "Meta-analyses of the 40 treatment comparisons involving 1804 mainly healthy participants revealed a small but statistically significant blood pressure-reducing effect of flavanol-rich cocoa products compared with control in trials of two to 18 weeks duration (mean nine weeks):Mean difference systolic blood pressure (SBP) (95% confidence interval (CI): -1.76 (-3.09 to -0.43) mmHg, P = 0.009, n = 40 treatment comparisons, 1804 participants"
+    }
+   ]
+  },
+  {
+   "i": "caj",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Zelený čaj snížil zdravým lidem horní tlak asi o 3.",
+    "Green tea lowered systolic pressure in healthy people by about 3 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "36689359",
+     "author": "Yıldırım Ayaz",
+     "year": 2023,
+     "journal": "Altern Ther Health Med",
+     "title": "Effect of Green Tea on Blood Pressure in Healthy Individuals: A Meta-Analysis.",
+     "quote": "The combined results of the studies showed that green tea was effective in lowering systolic and diastolic blood pressure in individuals (MD: -2.99, 95%; CI: -3.77 to -2.22; Z = 7.57; P < .00001; I2 = 0%, MD: -0.95, 95%; CI: -1.62 to -0.27; Z = 2.75; P = .006; I2 = 0%)."
+    }
+   ]
+  },
+  {
+   "i": "horcik",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Doplňky hořčíku snížily horní tlak o 2,81.",
+    "Magnesium supplements lowered systolic pressure by 2.81 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "41000008",
+     "author": "Argeros",
+     "year": 2025,
+     "journal": "Hypertension",
+     "title": "Magnesium Supplementation and Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Magnesium intake resulted in a reduction in systolic BP of -2.81 mm Hg (95% CI, -4.32 to -1.29) and diastolic BP by -2.05 mm Hg (95% CI, -3.23 to -0.88) compared with placebo."
+    }
+   ]
+  },
+  {
+   "i": "limonady",
+   "kind": "trial",
+   "way": "kg",
+   "say": [
+    "Kdo vyměnil slazené nápoje za nápoje bez cukru, zhubl o 1,06 kg.",
+    "People who swapped sugary drinks for sugar-free ones lost 1.06 kg."
+   ],
+   "studies": [
+    {
+     "pmid": "35285920",
+     "author": "McGlynn",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Low- and No-Calorie Sweetened Beverages as a Replacement for Sugar-Sweetened Beverages With Body Weight and Cardiometabolic Risk: A Systematic Review and Meta-analysis.",
+     "quote": "Substitution of LNCSBs for SSBs was associated with reduced body weight (MD, -1.06 kg; 95% CI, -1.71 to -0.41 kg), body mass index (MD, -0.32; 95% CI, -0.58 to -0.07), percentage of body fat (MD, -0.60%; 95% CI, -1.03% to -0.18%), and intrahepatocellular lipid (SMD, -0.42; 95% CI, -0.70 to -0.14)."
+    }
+   ]
+  },
+  {
+   "i": "sladidla",
+   "kind": "trial",
+   "way": "nokg",
+   "say": [
+    "Na váze dopadly nápoje se sladidly stejně jako voda.",
+    "For weight, drinks with sweeteners did no worse than water."
+   ],
+   "studies": [
+    {
+     "pmid": "35285920",
+     "author": "McGlynn",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Low- and No-Calorie Sweetened Beverages as a Replacement for Sugar-Sweetened Beverages With Body Weight and Cardiometabolic Risk: A Systematic Review and Meta-analysis.",
+     "quote": "There was also no association found between substituting LNCSBs for water with any outcome except glycated hemoglobin A1c (MD, 0.21%; 95% CI, 0.02% to 0.40%) and systolic blood pressure (MD, -2.63 mm Hg; 95% CI, -4.71 to -0.55 mm Hg)."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "trial",
+   "way": "eat",
+   "say": [
+    "Lidé s krátkým spánkem si ho protáhli o 1,2 hodiny a snědli o 270 kcal denně míň.",
+    "Short sleepers who slept 1.2 hours longer ate 270 kcal a day less."
+   ],
+   "studies": [
+    {
+     "pmid": "35129580",
+     "author": "Tasali",
+     "year": 2022,
+     "journal": "JAMA Intern Med",
+     "title": "Effect of Sleep Extension on Objectively Assessed Energy Intake Among Adults With Overweight in Real-life Settings: A Randomized Clinical Trial.",
+     "quote": "Sleep duration was increased by approximately 1.2 hours per night (95% CI, 1.0 to 1.4 hours; P < .001) in the sleep extension group vs the control group. The sleep extension group had a significant decrease in energy intake compared with the control group (-270 kcal/d; 95% CI, -393 to -147 kcal/d; P < .001)."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Čistička vzduchu doma snížila horní tlak o 2,28.",
+    "An air purifier at home lowered systolic pressure by 2.28 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "34058577",
+     "author": "Xia",
+     "year": 2021,
+     "journal": "Sci Total Environ",
+     "title": "Effectiveness of indoor air purification intervention in improving cardiovascular health: A systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Systolic blood pressure (SBP) was significantly reduced after intervention (-2.28 (95% CI: -3.92, -0.64) mmHg)."
+    }
+   ]
+  },
+  {
+   "i": "meditace",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Lidem se zvýšeným tlakem ho meditace snížila asi o 9. Pokusy jsou ale malé.",
+    "In people with raised blood pressure meditation lowered it by about 9 mmHg. The trials are small, though."
+   ],
+   "studies": [
+    {
+     "pmid": "38350849",
+     "author": "Chen",
+     "year": 2024,
+     "journal": "BMC Cardiovasc Disord",
+     "title": "Effect of mindfulness-based interventions on people with prehypertension or hypertension: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Pooled effect sizes indicated reductions in systolic blood pressure (MD = - 9.12, 95% CI [- 12.18, - 6.05], p < 0.001), diastolic blood pressure (MD = - 5.66, 95% CI [- 8.88, - 2.43], p < 0.001), anxiety (SMD = - 4.10; 95% CI [- 6.49, - 1.71], p < 0.001), depression (SMD = - 1.70, 95%CI [- 2.95, - 0.44], p < 0.001) and perceived stress (SMD = - 5.91, 95%CI [- 8.74, - 3.09], p < 0.001) at post-intervention."
+    }
+   ]
+  },
+  {
+   "i": "sluch",
+   "kind": "trial",
+   "way": "nomem",
+   "say": [
+    "Naslouchátka za 3 roky nezpomalila zhoršování paměti a myšlení. Pomoct mohla jen lidem s vyšším rizikem.",
+    "Over 3 years hearing aids did not slow the decline of memory and thinking. They may help only people at higher risk."
+   ],
+   "studies": [
+    {
+     "pmid": "37478886",
+     "author": "Lin",
+     "year": 2023,
+     "journal": "Lancet",
+     "title": "Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial.",
+     "quote": "In the primary analysis combining the ARIC and de novo cohorts, 3-year cognitive change (in SD units) was not significantly different between the hearing intervention and health education control groups (-0.200 [95% CI -0.256 to -0.144] in the hearing intervention group and -0.202 [-0.258 to -0.145] in the control group; difference 0.002 [-0.077 to 0.081]; p=0.96)."
+    },
+    {
+     "pmid": "37478886",
+     "author": "Lin",
+     "year": 2023,
+     "journal": "Lancet",
+     "title": "Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial.",
+     "quote": "These findings suggest that a hearing intervention might reduce cognitive change over 3 years in populations of older adults at increased risk for cognitive decline but not in populations at decreased risk for cognitive decline."
+    }
+   ]
+  },
+  {
+   "i": "kognitivni",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Trénink rychlosti snížil riziko demence, poměr rizik 0,71. Trénink paměti a logiky ne.",
+    "Speed training cut the risk of dementia, hazard ratio 0.71. Memory and reasoning training did not."
+   ],
+   "studies": [
+    {
+     "pmid": "29201994",
+     "author": "Edwards",
+     "year": 2017,
+     "journal": "Alzheimers Dement (N Y)",
+     "title": "Speed of processing training results in lower risk of dementia.",
+     "quote": "Speed training resulted in reduced risk of dementia (hazard ratio [HR] 0.71, 95% confidence interval [CI] 0.50-0.998, P = .049) compared to control, but memory and reasoning training did not (HR 0.79, 95% CI 0.57-1.11, P = .177 and HR 0.79, 95% CI 0.56-1.10, P = .163, respectively)."
+    }
+   ]
+  },
+  {
+   "i": "sauna",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Sauna po cvičení snížila horní tlak o 8,0 proti cvičení bez ní. Pokus měl jen 47 lidí.",
+    "A sauna after exercise lowered systolic pressure by 8.0 mmHg compared with exercise alone. The trial had only 47 people."
+   ],
+   "studies": [
+    {
+     "pmid": "35785965",
+     "author": "Lee",
+     "year": 2022,
+     "journal": "Am J Physiol Regul Integr Comp Physiol",
+     "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function: a multi-arm, randomized controlled trial.",
+     "quote": "Participants (n = 47) aged 49 ± 9 with low physical activity levels and at least one traditional cardiovascular disease (CVD) risk factor were randomly assigned (1:1:1) to guideline-based regular exercise and 15-min postexercise sauna (EXS), guideline-based regular exercise (EXE), or control (CON) for 8 wk."
+    },
+    {
+     "pmid": "35785965",
+     "author": "Lee",
+     "year": 2022,
+     "journal": "Am J Physiol Regul Integr Comp Physiol",
+     "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function: a multi-arm, randomized controlled trial.",
+     "quote": "EXS displayed greater change in CRF (+2.7 mL/kg/min; 95% CI, +0.2 to +5.3 mL/kg/min), lower systolic BP (-8.0 mmHg; 95% CI, -14.6 to -1.4 mmHg), and lower total cholesterol levels compared with EXE."
+    }
+   ]
+  },
+  {
+   "i": "otuzovani",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Stres byl nižší až za 12 hodin po ponoření. Hned po něm stoupl zánět a imunita se nezměnila.",
+    "Stress was lower only 12 hours after the plunge. Inflammation rose right after it and immunity did not change."
+   ],
+   "studies": [
+    {
+     "pmid": "39879231",
+     "author": "Cain",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+     "quote": "The meta-analysis revealed significant increases in inflammation immediately (SMD: 1.03, [95% CI: 0.37, 1.68], p < 0.01) and 1 hour post CWI (SMD: 1.26, [95% CI: 0.59, 1.94], p < 0.01), indicating an acute inflammatory response."
+    },
+    {
+     "pmid": "39879231",
+     "author": "Cain",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+     "quote": "A significant reduction in stress was observed 12 hours post-CWI (SMD: -1.00, [95% CI: -1.40, -0.61], p < 0.01), however, no significant effects on stress were detected immediately (SMD: -0.09 [95% CI: -0.45, 0.63], p > 0.05), 1 hour (SMD: -0.29 [95% CI: -0.66, 0.08], p > 0.05), 24 hours (SMD: -0.06 [95% CI: -0.50, 0.38], p > 0.05), or 48 hours (SMD: 0.09 [95% CI: -0.28, 0.46], p > 0.05) post-exposure."
+    },
+    {
+     "pmid": "39879231",
+     "author": "Cain",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+     "quote": "While meta-analysis showed no significant effects on immune function immediately (SMD: -0.16 [95% CI: -0.82, 0.51], p > 0.05) or 1 hour (SMD: -0.18 [95% CI: -1.09, 0.74], p > 0.05) post-CWI"
+    }
+   ]
+  },
+  {
+   "i": "pust",
+   "kind": "trial",
+   "way": "kg",
+   "say": [
+    "Hubne se s ním. Proti obyčejnému hlídání kalorií pomohlo víc jen jíst obden, a to o 1,29 kg.",
+    "It does take weight off. Compared with plain calorie counting only alternate-day fasting did better, by 1.29 kg."
+   ],
+   "studies": [
+    {
+     "pmid": "40533200",
+     "author": "Semnani-Azad",
+     "year": 2025,
+     "journal": "BMJ",
+     "title": "Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors: systematic review and network meta-analysis of randomised clinical trials.",
+     "quote": "Compared with continuous energy restriction, alternate day fasting was the only form of intermittent fasting diet strategy to show benefit in body weight reduction (mean difference -1.29 kg (95% CI -1.99 to -0.59), moderate certainty of evidence)."
+    },
+    {
+     "pmid": "40533200",
+     "author": "Semnani-Azad",
+     "year": 2025,
+     "journal": "BMJ",
+     "title": "Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors: systematic review and network meta-analysis of randomised clinical trials.",
+     "quote": "Estimates were similar among trials with less than 24 weeks follow-up (n=76); however, moderate-to-long-term trials (≥24 weeks, n=17) only showed benefits in weight reduction in diet strategies compared with ad-libitum."
+    }
+   ]
+  },
+  {
+   "i": "kreatin",
+   "kind": "trial",
+   "way": "power",
+   "say": [
+    "K posilování přidal 11,35 kg na nohy a 4,43 kg na horní polovinu těla.",
+    "On top of strength training it added 11.35 kg to leg lifts and 4.43 kg to upper body lifts."
+   ],
+   "studies": [
+    {
+     "pmid": "39519498",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Nutrients",
+     "title": "Effects of Creatine Supplementation and Resistance Training on Muscle Strength Gains in Adults <50 Years of Age: A Systematic Review and Meta-Analysis.",
+     "quote": "In comparison with a placebo, creatine supplementation combined with resistance training significantly increased upper-body (WMD = 4.43 kg, p < 0.001) and lower-body strength (WMD = 11.35 kg, p < 0.001)."
+    }
+   ]
+  },
+  {
+   "i": "nmn",
+   "kind": "trial",
+   "way": "none",
+   "say": [
+    "Na cukr ani cholesterol NMN nemělo vliv.",
+    "NMN had no effect on blood sugar or cholesterol."
+   ],
+   "studies": [
+    {
+     "pmid": "39531138",
+     "author": "Chen",
+     "year": 2024,
+     "journal": "Curr Diab Rep",
+     "title": "Effects of Nicotinamide Mononucleotide on Glucose and Lipid Metabolism in Adults: A Systematic Review and Meta-analysis of Randomised Controlled Trials.",
+     "quote": "Based on the small number of RCTs involving mainly relatively healthy adults, short-term supplementation of NMN of 250-2000 mg/d did not show significantly positive impacts on glucose control and lipid profile."
+    }
+   ]
+  },
+  {
+   "i": "probio",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Probiotika snížila horní tlak o 2,18.",
+    "Probiotics lowered systolic pressure by 2.18 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "36655084",
+     "author": "Zhao",
+     "year": 2023,
+     "journal": "Food Sci Nutr",
+     "title": "Long-term use of probiotics for the management of office and ambulatory blood pressure: A systematic review and meta-analysis of randomized, controlled trials.",
+     "quote": "Meta-analysis of 26 trials in 1624 participants demonstrated that probiotic consumption significantly decreased office systolic BP by 2.18 mmHg (95% confidence interval [CI], -3.41 to -0.94 mmHg) and diastolic BP by 1.07 mmHg (95% CI, -1.72 to -0.41 mmHg)."
+    }
+   ]
+  },
+  {
+   "i": "kurkuma",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Kurkumin snížil LDL cholesterol o 5,84 mg/dl, rozmezí ale sahá skoro k nule.",
+    "Curcumin lowered LDL cholesterol by 5.84 mg/dl, but the range reaches almost to zero."
+   ],
+   "studies": [
+    {
+     "pmid": "40044446",
+     "author": "Unhapipatpong",
+     "year": 2025,
+     "journal": "Nutr Rev",
+     "title": "An Umbrella Review of Systematic Reviews and Meta-analyses of Randomized Controlled Trials Investigating the Effect of Curcumin Supplementation on Lipid Profiles.",
+     "quote": "Curcumin significantly reduced TC, LDL-c, and TG, with mean differences (MDs) of -7.76 mg/dL (95% CI: -11.29, -4.22; I2 = 97%), -5.84 mg/dL (95% CI: -11.63, -0.05; I2 = 98%), and -13.15 mg/dL (95% CI: -17.31, -8.98; I2 = 94%), respectively"
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "kind": "trial",
+   "way": "ldlup",
+   "say": [
+    "Má to i háček: káva zvedla LDL cholesterol o 0,14 mmol/l.",
+    "There is a catch: coffee raised LDL cholesterol by 0.14 mmol/l."
+   ],
+   "studies": [
+    {
+     "pmid": "33239163",
+     "author": "Du",
+     "year": 2020,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Effect of coffee consumption on dyslipidemia: A meta-analysis of randomized controlled trials.",
+     "quote": "The pooled results showed that coffee consumption significantly increased total cholesterol (TC) (WMD: 0.21 mmol/L, 95% CI: 0.04; 0.39, P = 0.017), triglyceride (TG) (WMD: 0.12 mmol/L, 95% CI: 0.03; 0.20, P = 0.006) and low-density lipoprotein (LDL-C) (WMD: 0.14 mmol/L, 95% CI: 0.05; 0.24, P = 0.003) while had no significant effect on high-density lipoprotein (HDL-C) (WMD: -0.01 mmol/L, 95% CI: -0.06; 0.04, P = 0.707)."
+    }
+   ]
+  },
+  {
+   "i": "vejce",
+   "kind": "trial",
+   "way": "ldlup",
+   "say": [
+    "Vejce zvedla LDL cholesterol asi o 6 mg/dl. To je málo.",
+    "Eggs raised LDL cholesterol by about 6 mg/dl. That is little."
+   ],
+   "studies": [
+    {
+     "pmid": "29111915",
+     "author": "Rouhani",
+     "year": 2018,
+     "journal": "J Am Coll Nutr",
+     "title": "Effects of Egg Consumption on Blood Lipids: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
+     "quote": "Overall, egg consumption increased total cholesterol (TC) by 5.60 mg/dL (95% CI: 3.11, 8.09; P<0.0001), low density lipoprotein-cholesterol (LDL-C) by 5.55 mg/dL (95% CI: 3.14, 7.69; P<0.0001) and high density lipoprotein-cholesterol (HDL-C) by 2.13 mg/dL (95% CI: 1.10, 3.16; P<0.0001) compared with the control group."
+    }
+   ]
+  },
+  {
+   "i": "cervene",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "Bez hovězího nebo s menší porcí byl LDL cholesterol nižší jen o 2,7 mg/dl.",
+    "With little or no beef, LDL cholesterol was only 2.7 mg/dl lower."
+   ],
+   "studies": [
+    {
+     "pmid": "39649475",
+     "author": "Sanders",
+     "year": 2024,
+     "journal": "Curr Dev Nutr",
+     "title": "Beef Consumption and Cardiovascular Disease Risk Factors: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+     "quote": "Beef consumption had a small but significant effect on LDL-cholesterol (0.11; 95% CI: 0.008, 0.20; P = 0.03), corresponding to ∼2.7 mg/dL higher LDL-cholesterol in diets containing more beef than that in low-beef or -o beef comparator diets."
+    }
+   ]
+  },
+  {
+   "i": "kolagen",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Pleť zlepšil jen v pokusech placených výrobci. V nezávislých a kvalitních nic.",
+    "It improved skin only in trials paid for by the makers. In independent and high-quality ones it did nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "40324552",
+     "author": "Myung",
+     "year": 2025,
+     "journal": "Am J Med",
+     "title": "Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "In a meta-analysis of all 23 RCTs, collagen supplements significantly improved skin hydration, elasticity, and wrinkles. However, in the subgroup meta-analysis by funding source, studies not receiving funding from pharmaceutical companies revealed no effect of collagen supplements for improving skin hydration, elasticity, and wrinkles, while those receiving funding from pharmaceutical companies did show significant effects. Similarly, high-quality studies revealed no significant effect in all categories, while low-quality studies revealed a significant improvement in elasticity."
     }
    ]
   }

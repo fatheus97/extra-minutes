@@ -108,12 +108,17 @@ function tags(i, { g, tiny, ill, shelf } = {}) {
   else if (hr && !hr.why) add(i.design, tiny ? t.way.tiny : t.proof[hr.grade], 'nil');
   else if (hr) { const clash = hr.why === 'unproven' && hr.rawLo < Math.log(0.8); add(i.design, clash ? t.way.mixed : t.way.none, clash ? 'half' : 'nil'); }
   else if (i.people) add(i.design ?? 'people', t.way[i.people], { none: 'nil', harm: 'bad', help: 'yes' }[i.people] ?? 'half');
-  else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
+  else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : trials(i).length ? t.way.nolife : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
   if (ill) add(ill.e.design, t.way.ill, 'yes');
-  for (const l of i.lab ?? []) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', none: 'nil', mixed: 'half' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', none: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half' }[l.way] ?? 'yes');
   return out.length ? `<span class="tags">${out.join('')}</span>` : '';
 }
-const labs = i => (i.lab ? `<p><b>${t.labHead}</b></p>` + i.lab.map(l => `<div><p>${t.kind[l.kind]} ${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : '');
+// Pokusy na lidech mají vlastní nadpis, chemie a zvířata jsou až za nimi.
+const trials = (i, yes = true) => (i.lab ?? []).filter(l => (l.kind === 'trial') === yes);
+const labs = i => [true, false].map(trial => {
+  const a = trials(i, trial);
+  return a.length ? `<p><b>${trial ? t.trialHead : t.labHead}</b></p>` + a.map(l => `<div><p>${trial ? '' : `${t.kind[l.kind]} `}${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : '';
+}).join('');
 function detail(i, g, tiny, most, ill) {
   const out = [], hr = i.full;
   // Procenta u nemoci mají vlastní studie, ty patří nahoru.
@@ -176,7 +181,7 @@ function zeros() {
   const draw = (id, a) => {
     $(id).innerHTML = a.map(({ i, tiny, most, ill, clash, shelf }) => {
       const harm = i.hr?.logHR > 0, g = harm && gain(P.mu, P.p.age, P.base, i, P.items), help = id === 'good' && ill;
-      const n = harm ? signed(g.perUnit) : help ? `−${pct(ill.l)}` : id === 'care' ? t.danger[danger(i)] : id === 'open' ? clash ? t.clash : i.people || Object.keys(i.dis).length ? t.scarce : t.blank : i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u = harm ? i.unit[L] : help ? low(ill.d.name[L]) : id === 'care' ? t.unsized : '';
+      const n = harm ? signed(g.perUnit) : help ? `−${pct(ill.l)}` : id === 'care' ? t.danger[danger(i)] : id === 'open' ? clash ? t.clash : i.people || Object.keys(i.dis).length || trials(i).length ? t.scarce : t.blank : i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u = harm ? i.unit[L] : help ? low(ill.d.name[L]) : id === 'care' ? t.unsized : '';
       return `<div class="zero"><div class="n"><b${/\d/.test(n) ? '' : ' class="w"'}>${n}</b>${u ? `<span>${esc(u)}</span>` : ''}</div><div><h3>${esc((id === 'care' && i.thing || i.name)[L])}${i.ask ? ` ${when(i)}` : ''}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p>${i.swap ? `<p class="swap"><b>${t.swap}</b> ${esc(i.swap[L])}.</p>` : ''}${tags(i, { tiny, ill: help && ill, shelf })}</div>${detail(i, null, tiny, most, help && ill)}</div>`;
     }).join('');
     $(id + '-box').hidden = !a.length;
