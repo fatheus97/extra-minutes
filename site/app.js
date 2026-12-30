@@ -29,7 +29,7 @@ const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 const nf = (v, d = 0) => v.toLocaleString(t.loc, { minimumFractionDigits: d, maximumFractionDigits: d });
 const list = a => new Intl.ListFormat(t.loc, { type: 'conjunction' }).format(a);
 const unit = (n, u) => new Intl.NumberFormat(t.loc, { style: 'unit', unit: u, unitDisplay: 'long', maximumFractionDigits: 0 }).format(n);
-const low = s => (/^[A-ZÁ-Ž][a-zá-ž]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+const low = s => (/^\p{Lu}[\p{Ll} ]/u.test(s) && !/^Mediterranean/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
 const placeName = cc => { try { return new Intl.DisplayNames([S.lang], { type: 'region' }).of(cc); } catch { return cc; } };
 const year = n => fill(t.years[0], { n: nf(n, 1) });
 
@@ -73,7 +73,7 @@ function hero() {
   const g = planGain(P.mu, P.p.age, P.base, P.plan, P.had);
   $('left').textContent = year(g.before);
   $('plan').innerHTML = P.plan.length
-    ? `<p>${fill(t.plan, { y: esc(span(g.years)), d: esc(time(g.perDay)) })}</p><p class="mine">${fill(t.planList, { l: esc(list(P.plan.map(i => low(i.name[L])))) })}</p>`
+    ? `<p>${fill(t.plan, { y: esc(span(g.years)), d: esc(time(g.perDay)) })}</p><p class="mine">${fill(t.planList, { l: esc(P.plan.map(i => low(i.name[L])).join(', ')) })}</p>`
     : `<p>${t.planNone}</p>`;
   const end = S.age + g.before, plus = S.age + g.after, last = Math.round(plus);
   let h = '';
@@ -168,11 +168,13 @@ function disease() {
 
 function causes() {
   const c = C.dead; $('priciny').hidden = !c; if (!c) return;
-  const top = c[S.sex].slice(0, 10), max = top[0][1];
+  const top = c[S.sex], max = top[0][1], pool = [...P.items, ...D.items.filter(i => i.id === 'koureni' && !S.smoke)];
   $('c-sub').innerHTML = `${fill(t.sDie, { w: S.sex === 'm' ? t.men : t.women, c: esc(placeName(S.cc)), y: c.y })} <a href="${esc(D.causes.url)}">${esc(D.causes.source)}</a>`;
   $('causes').innerHTML = top.map(([id, v]) => {
-    const k = D.causes.names[id], best = k.dis && P.items.filter(i => i.dis[k.dis]?.hr.logHR < 0).sort((a, b) => a.dis[k.dis].hr.logHR - b.dis[k.dis].hr.logHR).slice(0, 3);
-    return `<div class="cause"><b>${esc(k.name[L])}</b><strong>${share(v)}</strong><div><i style="width:${v / max * 100}%"></i></div>${best?.length ? `<span>${fill(t.dieDo, { l: esc(list(best.map(i => low(i.name[L])))) })}</span>` : ''}</div>`;
+    const k = D.causes.names[id];
+    const best = k.dis ? pool.filter(i => i.dis[k.dis]?.hr.logHR < 0).sort((a, b) => a.dis[k.dis].hr.logHR - b.dis[k.dis].hr.logHR).slice(0, 3) : [];
+    const say = k.tip ? k.tip[L] : best.length ? fill(t.dieDo, { l: best.map(i => low((i.disName ?? i.name)[L])).join(', ') }) : '';
+    return `<div class="cause"><b>${esc(k.name[L])}</b><strong>${share(v)}</strong><div><i style="width:${v / max * 100}%"></i></div>${say ? `<span>${esc(say)}</span>` : ''}</div>`;
   }).join('');
 }
 

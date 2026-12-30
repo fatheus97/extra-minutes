@@ -47,6 +47,7 @@ test('země: všechny mají úmrtnost, rizika i příjmovou skupinu', () => {
   assert.ok(Object.keys(all).length > 200);
   for (const [f, c] of Object.entries(all)) {
     assert.ok([0, 1, 2, 3].includes(c.inc), f);
+    for (const s of ['m', 'z']) for (const [id, v] of c.dead?.[s] ?? []) assert.ok(base.causes.names[id] && v > 0 && v < 1, `${f} příčina ${id}`);
     for (const s of ['m', 'z']) { assert.equal(c[s].length, c.y.length); for (const k of ['smoke', 'over', 'obese', 'diabetes', 'lazy', 'sbp']) assert.ok(c.risk[k][s] >= 0, f + k); }
   }
 });

@@ -54,6 +54,7 @@ export function build() {
   return {
     updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: used.size,
     bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, +log.checked.slice(0, 4)),
+    causes: base.causes,
     diseases: DISEASES.filter(d => base.diseases[d.id]).map(({ q, term, ...d }) => ({ ...d, ...base.diseases[d.id] }))
   };
 }

@@ -17,7 +17,7 @@ Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `da
 `.github/workflows/update.yml` běží každý měsíc. Nová metaanalýza projde sama jen tehdy, když jde o stejné srovnání, obecnou populaci a jednoznačné číslo.
 Zbytek vypíše do `data/novinky.md`. Když se výsledek hodně pohne nebo časopis použitou práci stáhl, otevře pull request a čeká na člověka.
 
-Úmrtnost a rizikové faktory zemí se mění pomalu, `scripts/countries.py` stačí pustit jednou za dva roky (Python, soubor `mx1dt.rda` z balíčku wpp2024).
+Úmrtnost a rizikové faktory zemí se mění pomalu, `scripts/countries.py` stačí pustit jednou za dva roky (Python, soubor `mx1dt.rda` z balíčku wpp2024) a po něm `scripts/causes.py` na příčiny úmrtí.
 
 ## Spuštění
 
@@ -36,6 +36,6 @@ Reklama v EU potřebuje souhlas s cookies. Zapni v AdSense vlastní lištu Googl
 
 ## Zdroje a licence dat
 
-PubMed (NLM). UN World Population Prospects 2024, CC BY 3.0 IGO. WHO Global Health Observatory: rizikové faktory zemí; před zapnutím reklamy zkontroluj podmínky WHO pro komerční použití. Příjmové skupiny zemí: Natural Earth. Písmo Archivo, SIL OFL.
+PubMed (NLM). UN World Population Prospects 2024, CC BY 3.0 IGO. WHO Global Health Observatory a Global Health Estimates: rizikové faktory a příčiny úmrtí zemí; před zapnutím reklamy zkontroluj podmínky WHO pro komerční použití. Příjmové skupiny zemí: Natural Earth. Písmo Archivo, SIL OFL.
 
 Minuty jsou průměr za velkou skupinu lidí, ne lékařská rada.

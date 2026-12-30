@@ -28,8 +28,8 @@ export const T = {
     min: 'min', s: 's', h: 'h', zero: '0 min',
     hIll: 'Jak se vyhnout nemocem', pick: 'Nemoc', illHead: 'Ze 100 {w} jako ty ji během života dostane {n}.', illHeadAvg: 'Ze 100 {w} ji během života dostane {n}.', men: 'mužů', women: 'žen', illLess: '{h}: o {n} méně.', whoSmoke: ', kteří kouří,', whoSmokez: ', které kouří,', whoBig: ' s obezitou',
     of100: '{n} ze 100', lower: 'riziko o {p} nižší', higher: 'riziko o {p} vyšší', goneS: 'po očištění nic', unprovenS: 'neprokázáno', illStudies: 'Studie k této nemoci', illNone2: 'Pro tuhle nemoc jsme u tvého nastavení nenašli návyk s dost spolehlivým číslem.', illAria: '{n} ze 100 onemocní, {s} z nich návyk ušetří.', shifted: 'Upraveno podle toho, co jsi o sobě vyplnil.', shiftedz: 'Upraveno podle toho, co jsi o sobě vyplnila.',
-    hDie: 'Na co se umírá', sDie: 'Podíl na všech úmrtích {w}, {c}, {y}.', dieDo: 'Riziko nejvíc sráží: {l}.',
-    hHow: 'Jak ta čísla vznikla', facts: ['studií v PubMedu odpovídá hledání', 'metaanalýz jsme stáhli a prošli', 'jich vstupuje do výpočtu, každá s odkazem'],
+    hDie: 'Na co se umírá', sDie: 'Podíl na úmrtích {w} od 30 let, {c}, {y}.', dieDo: 'Riziko nejvíc sráží: {l}.',
+    hHow: 'Jak ta čísla vznikla', facts: ['studií v PubMedu odpovídá hledání', 'metaanalýz jsme stáhli a strojově prošli', 'prací vstupuje do výpočtu, každá s odkazem'],
     method: [
       ['Od studie k minutám', 'Metaanalýza řekne, o kolik procent míň umírají lidé, kteří něco dělají. My to pustíme na úmrtnostní tabulku tvé země, pohlaví a ročníku rok po roku až do 110 let. Rozdíl v délce života pak rozpočítáme na jednotlivé dny a dávky.'],
       ['Víc studií, jedno číslo', 'Když je metaanalýz víc, spojíme je váženým průměrem: přesnější má větší váhu. Protože často počítají se stejnými lidmi, nejistotu kvůli jejich počtu nezmenšujeme.'],
@@ -44,7 +44,7 @@ export const T = {
     checks: { smoke: 'O kolik let připraví kouření celý život', quit: 'Přestat kouřit ve 40 a v 50', move: 'Hodně pohybu proti žádnému, od 40', five: 'Pět zdravých návyků proti žádnému, od 50, muži a ženy', ill: 'Dvě z nemocí cukrovka, infarkt, mrtvice v 60', food: 'Úplná změna jídelníčku od 20, muži a ženy' },
     foodNote: 'U jídla se lišíme schválně. Autoři sečetli všechny potraviny naplno. Lidé, kteří středomořskou stravu drží nejpoctivěji, ale umírají jen asi o pětinu méně často než ti, kteří ji nedrží. Z toho 13 let nevychází.', yrs: 'roku', yrsN: n => (n === 1 ? 'rok' : n < 5 ? 'roky' : 'let'), and: 'a',
     donate: 'Přispět na provoz', ad: 'Reklama',
-    foot: 'Minuty jsou průměr za velkou skupinu lidí, ne předpověď pro tebe. Appka nenahrazuje lékaře. Léky nenasazuj ani nevysazuj podle webu.', foot2: 'Bez registrace. Nastavení zůstává jen v tvém prohlížeči.', updated: 'Studie naposledy zkontrolovány {d}.', fail: 'Data se nepodařilo načíst. Zkus stránku obnovit.'
+    foot: 'Minuty jsou průměr za velkou skupinu lidí, ne předpověď pro tebe. Appka nenahrazuje lékaře. Léky nenasazuj ani nevysazuj podle webu. Čísla z uvedených studií sestavila umělá inteligence a žádný lékař je nerecenzoval.', foot2: 'Bez registrace. Nastavení zůstává jen v tvém prohlížeči.', updated: 'Studie naposledy zkontrolovány {d}.', fail: 'Data se nepodařilo načíst. Zkus stránku obnovit.'
   },
   en: {
     title: 'Extra minutes', loc: 'en-GB',
@@ -74,8 +74,8 @@ export const T = {
     min: 'min', s: 's', h: 'h', zero: '0 min',
     hIll: 'How to dodge diseases', pick: 'Disease', illHead: 'Of 100 {w} like you, {n} will get it in their lifetime.', illHeadAvg: 'Of 100 {w}, {n} will get it in their lifetime.', men: 'men', women: 'women', illLess: '{h}: {n} fewer.', whoSmoke: ' who smoke', whoSmokez: ' who smoke', whoBig: ' with obesity',
     of100: '{n} in 100', lower: '{p} lower risk', higher: '{p} higher risk', goneS: 'nothing after correction', unprovenS: 'not proven', illStudies: 'Studies on this disease', illNone2: 'For your settings we found no habit with a reliable enough number for this disease.', illAria: '{n} in 100 get ill, the habit spares {s} of them.', shifted: 'Adjusted to what you told us about yourself.', shiftedz: 'Adjusted to what you told us about yourself.',
-    hDie: 'What people die of', sDie: 'Share of all deaths of {w}, {c}, {y}.', dieDo: 'What cuts the risk most: {l}.',
-    hHow: 'How the numbers were made', facts: ['PubMed studies match the search', 'meta-analyses downloaded and screened', 'of them feed the calculation, each with a link'],
+    hDie: 'What people die of', sDie: 'Share of deaths of {w} aged 30 and over, {c}, {y}.', dieDo: 'What cuts the risk most: {l}.',
+    hHow: 'How the numbers were made', facts: ['PubMed studies match the search', 'meta-analyses downloaded and machine-screened', 'papers feed the calculation, each with a link'],
     method: [
       ['From study to minutes', 'A meta-analysis says by what percentage fewer people die if they do something. We run that through the life table of your country, sex and birth year, year by year up to age 110. The difference in lifespan is then split into days and doses.'],
       ['Many studies, one number', 'When there are several meta-analyses we take a weighted average: the more precise one counts more. Because they often include the same people, we do not shrink the uncertainty for having more of them.'],
@@ -90,6 +90,6 @@ export const T = {
     checks: { smoke: 'Years lost to lifelong smoking', quit: 'Quitting smoking at 40 and at 50', move: 'Lots of exercise vs none, from 40', five: 'Five healthy habits vs none, from 50, men and women', ill: 'Two of diabetes, heart attack, stroke at 60', food: 'A complete change of diet from 20, men and women' },
     foodNote: 'On food we differ on purpose. The authors added up every food in full. But people who follow a Mediterranean diet most closely die only about a fifth less often than those who do not. That does not add up to 13 years.', yrs: 'years', yrsN: n => (n === 1 ? 'year' : 'years'), and: 'and',
     donate: 'Chip in for running costs', ad: 'Advertisement',
-    foot: 'Minutes are an average over a large group of people, not a prediction for you. This app does not replace a doctor. Do not start or stop medication because of a website.', foot2: 'No sign-up. Your settings stay in your browser only.', updated: 'Studies last checked on {d}.', fail: 'The data could not be loaded. Try refreshing the page.'
+    foot: 'Minutes are an average over a large group of people, not a prediction for you. This app does not replace a doctor. Do not start or stop medication because of a website. The numbers were compiled from the cited studies by an AI and have not been reviewed by a doctor.', foot2: 'No sign-up. Your settings stay in your browser only.', updated: 'Studies last checked on {d}.', fail: 'The data could not be loaded. Try refreshing the page.'
   }
 };

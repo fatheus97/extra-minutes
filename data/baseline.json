@@ -526,5 +526,311 @@
     "Adult lifetime risk, USA."
    ]
   }
+ },
+ "causes": {
+  "source": "WHO Global Health Estimates",
+  "url": "https://www.who.int/data/global-health-estimates",
+  "names": {
+   "1130": {
+    "name": [
+     "Infarkt a ischemická choroba srdeční",
+     "Heart attack and ischaemic heart disease"
+    ],
+    "dis": "ichs"
+   },
+   "1140": {
+    "name": [
+     "Mrtvice",
+     "Stroke"
+    ],
+    "dis": "mrtvice"
+   },
+   "1530": {
+    "name": [
+     "Dopravní nehody",
+     "Road crashes"
+    ]
+   },
+   "1120": {
+    "name": [
+     "Srdce poškozené vysokým tlakem",
+     "Heart disease from high blood pressure"
+    ],
+    "dis": "hypertenze"
+   },
+   "1270": {
+    "name": [
+     "Nemoci ledvin",
+     "Kidney disease"
+    ],
+    "dis": "ledviny"
+   },
+   "1230": {
+    "name": [
+     "Cirhóza jater",
+     "Liver cirrhosis"
+    ]
+   },
+   "1180": {
+    "name": [
+     "CHOPN",
+     "COPD"
+    ],
+    "dis": "chopn"
+   },
+   "390": {
+    "name": [
+     "Zápal plic",
+     "Pneumonia and other lung infections"
+    ]
+   },
+   "30": {
+    "name": [
+     "Tuberkulóza",
+     "Tuberculosis"
+    ]
+   },
+   "800": {
+    "name": [
+     "Cukrovka",
+     "Diabetes"
+    ],
+    "dis": "cukrovka"
+   },
+   "700": {
+    "name": [
+     "Rakovina prsu",
+     "Breast cancer"
+    ],
+    "dis": "prs"
+   },
+   "680": {
+    "name": [
+     "Rakovina plic",
+     "Lung cancer"
+    ],
+    "dis": "plice"
+   },
+   "650": {
+    "name": [
+     "Rakovina tlustého střeva",
+     "Bowel cancer"
+    ],
+    "dis": "strevo"
+   },
+   "760": {
+    "name": [
+     "Lymfomy a myelom",
+     "Lymphoma and myeloma"
+    ]
+   },
+   "751": {
+    "name": [
+     "Nádory mozku",
+     "Brain cancer"
+    ]
+   },
+   "660": {
+    "name": [
+     "Rakovina jater",
+     "Liver cancer"
+    ]
+   },
+   "950": {
+    "name": [
+     "Demence",
+     "Dementia"
+    ],
+    "dis": "demence"
+   },
+   "730": {
+    "name": [
+     "Rakovina vaječníků",
+     "Ovarian cancer"
+    ]
+   },
+   "100": {
+    "name": [
+     "HIV a AIDS",
+     "HIV/AIDS"
+    ]
+   },
+   "740": {
+    "name": [
+     "Rakovina prostaty",
+     "Prostate cancer"
+    ],
+    "dis": "prostata"
+   },
+   "710": {
+    "name": [
+     "Rakovina děložního čípku",
+     "Cervical cancer"
+    ],
+    "dis": "cipek"
+   },
+   "220": {
+    "name": [
+     "Malárie",
+     "Malaria"
+    ]
+   },
+   "110": {
+    "name": [
+     "Průjmové nemoci",
+     "Diarrhoeal diseases"
+    ]
+   },
+   "420": {
+    "name": [
+     "Těhotenství a porod",
+     "Pregnancy and childbirth"
+    ]
+   },
+   "170": {
+    "name": [
+     "Zánět mozkových blan",
+     "Meningitis"
+    ]
+   },
+   "1550": {
+    "name": [
+     "Pády",
+     "Falls"
+    ]
+   },
+   "395": {
+    "name": [
+     "Covid-19",
+     "COVID-19"
+    ]
+   },
+   "670": {
+    "name": [
+     "Rakovina slinivky",
+     "Pancreatic cancer"
+    ]
+   },
+   "1610": {
+    "name": [
+     "Sebevražda",
+     "Suicide"
+    ],
+    "tip": [
+     "Je ti mizerně a myslíš na konec? Zavolej hned: v Česku 116 123, zdarma a nonstop. Pro jiné země findahelpline.com.",
+     "Feeling awful and thinking of ending it? Call someone now. Find your country’s line at findahelpline.com (Czechia: 116 123)."
+    ]
+   },
+   "1190": {
+    "name": [
+     "Astma",
+     "Asthma"
+    ]
+   },
+   "1110": {
+    "name": [
+     "Revmatická choroba srdce",
+     "Rheumatic heart disease"
+    ]
+   },
+   "1330": {
+    "name": [
+     "Nemoci kůže",
+     "Skin diseases"
+    ]
+   },
+   "1620": {
+    "name": [
+     "Násilí mezi lidmi",
+     "Interpersonal violence"
+    ]
+   },
+   "860": {
+    "name": [
+     "Závislost na alkoholu",
+     "Alcohol use disorder"
+    ]
+   },
+   "1150": {
+    "name": [
+     "Nemoci srdečního svalu",
+     "Heart muscle disease"
+    ]
+   },
+   "640": {
+    "name": [
+     "Rakovina žaludku",
+     "Stomach cancer"
+    ]
+   },
+   "1630": {
+    "name": [
+     "Válka",
+     "War"
+    ]
+   },
+   "870": {
+    "name": [
+     "Drogy",
+     "Drug use"
+    ]
+   },
+   "720": {
+    "name": [
+     "Rakovina dělohy",
+     "Womb cancer"
+    ],
+    "dis": "deloha"
+   },
+   "1580": {
+    "name": [
+     "Přírodní katastrofy",
+     "Natural disasters"
+    ]
+   },
+   "750": {
+    "name": [
+     "Rakovina močového měchýře",
+     "Bladder cancer"
+    ]
+   },
+   "620": {
+    "name": [
+     "Rakovina úst a hltanu",
+     "Mouth and throat cancer"
+    ]
+   },
+   "630": {
+    "name": [
+     "Rakovina jícnu",
+     "Oesophageal cancer"
+    ]
+   },
+   "1220": {
+    "name": [
+     "Žaludeční vředy",
+     "Peptic ulcer"
+    ]
+   },
+   "1570": {
+    "name": [
+     "Utonutí",
+     "Drowning"
+    ]
+   },
+   "960": {
+    "name": [
+     "Parkinsonova nemoc",
+     "Parkinson’s disease"
+    ],
+    "dis": "parkinson"
+   },
+   "1575": {
+    "name": [
+     "Úrazy stroji a předměty",
+     "Injuries from machines and objects"
+    ]
+   }
+  }
  }
 }
