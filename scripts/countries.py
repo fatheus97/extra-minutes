@@ -38,11 +38,18 @@ import statistics as st
 # Příjmová skupina země (0 bohatá … 3 chudá), z Natural Earth. Rozhoduje, které riziko rakoviny a mrtvice platí.
 import urllib.request
 geo = json.load(urllib.request.urlopen('https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson'))
+# Roční průměr prachu PM2,5 (WHO), vážený počtem obyvatel.
+air = {}
+with urllib.request.urlopen('https://ghoapi.azureedge.net/api/SDGPM25', timeout=120) as r:
+    for x in json.load(r)['value']:
+        if x['SpatialDimType'] == 'COUNTRY' and x['Dim1'].endswith('_TOTL') and x['NumericValue'] is not None and x['TimeDim'] >= air.get(x['SpatialDim'], (0,))[0]: air[x['SpatialDim']] = (x['TimeDim'], round(x['NumericValue'], 1))
+air_med = round(st.median(v[1] for v in air.values()), 1)
 inc = {f['properties']['ADM0_A3']: f['properties']['INCOME_GRP'] for f in geo['features']} | {f['properties']['ISO_A3_EH']: f['properties']['INCOME_GRP'] for f in geo['features']}
 INC = {**{k: 0 if v[0] in '12' else int(v[0]) - 2 for k, v in inc.items()}, **dict.fromkeys('BES GIB GLP GUF MTQ MYT REU'.split(), 0), 'TKL': 2}
 med = {k: {s: round(st.median(v[1] for (_, x), v in b.items() if x == s), 4) for s in 'mz'} | {'y': 0} for k, b in W.items()}
 for a3, d in all_.items():
     for k in WHO: d['risk'].setdefault(k, med[k])
+    y, v = air.get(a3, (0, air_med)); d['risk']['pm'] = {'v': v, 'y': y}
     d['inc'] = INC[a3]
 # Jeden soubor na počáteční písmeno kódu země: prohlížeč stáhne jen ten svůj.
 for x in sorted({a[0] for a in all_}):

@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync, appendFileSync, existsSync } from 'node:fs';
 import { build } from './build.mjs';
 import { INTERVENTIONS } from '../data/catalog.mjs';
-import { quoted, nearestOutcome } from './lib/extract.mjs';
+import { quoted, nearestOutcome, aligned } from './lib/extract.mjs';
 import { articles, retracted } from './lib/pubmed.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
@@ -17,8 +17,9 @@ export function accept(c, e, abstract) {
   const rule = (e.auto ?? []).find(r => new RegExp(r.re, 'i').test(c.sentence));
   if (!rule || e.design === 'rct' && !/randomi[sz]ed|trial/i.test(c.title + abstract)) return null;
   if (!TERM[c.i].test(c.title) || !TERM[c.i].test(c.sentence) || PATIENTS.test(c.title)) return null;
-  // Výčty („0,89 pro 1 šálek, 0,87 pro 3“, „long and short“, „respectively“) stroj spolehlivě nerozdělí.
-  if (/respectively|exceed|\blong\b.*\bshort\b|\bshort\b.*\blong\b|joint|combined with/i.test(c.sentence) || nearestOutcome(abstract, c) !== 'all') return null;
+  // Výčty („0,89 pro 1 šálek, 0,87 pro 3“, „long and short“) stroj spolehlivě nerozdělí. „Respectively“ jen tehdy, když sedí počet výsledků a čísel.
+  if (/exceed|\blong\b.*\bshort\b|\bshort\b.*\blong\b|joint|combined with/i.test(c.sentence)) return null;
+  if ((/respectively/i.test(c.sentence) ? aligned(c.sentence, c) : nearestOutcome(abstract, c)) !== 'all') return null;
   const p = rule.power ?? 1, l = Math.log(c.est) * p;
   // Meze: spojený účinek na úmrtnost u jednoho návyku nebývá pod 0,45 ani nad 1,3 a příliš široký interval nic neřekne.
   if (l < Math.log(0.45) || l > Math.log(1.3) || Math.log(c.hi / c.lo) * Math.abs(p) > 0.7) return null;
@@ -33,7 +34,7 @@ if (process.argv[1]?.endsWith('update.mjs')) {
   const used = [...new Set(ev.effects.flatMap(e => e.studies.map(s => s.pmid)))];
   const bad = new Set((await articles(used)).filter(retracted).map(a => a.pmid));
   for (const e of ev.effects) e.studies = e.studies.filter(s => !bad.has(s.pmid) || !gone.push(`${e.i}/${e.out}: ${s.author} ${s.year}`));
-  ev.effects = ev.effects.filter(e => e.studies.length || e.days);
+  ev.effects = ev.effects.filter(e => e.studies.length);
 
   // Práce, která nabízí víc různých použitelných čísel, není jednoznačná. Tu ať rozhodne člověk.
   const fits = (c, e) => accept(c, e, arts[c.pmid].abstract), kinds = new Map();
@@ -49,7 +50,7 @@ if (process.argv[1]?.endsWith('update.mjs')) {
       const ok = !e.studies.some(s => s.pmid === c.pmid) && kinds.get(`${c.i}/${out}/${c.pmid}`)?.size === 1 && fits(c, e);
       if (ok) {
         const { pmid, est, lo, hi, year, author, journal, title } = c;
-        e.studies.push({ pmid, est, lo, hi, ...(ok.power !== 1 && { power: ok.power }), author, year, journal, title, quote: c.sentence, auto: true });
+        e.studies.push({ pmid, est, lo, hi, ...(ok.power !== 1 && { power: ok.power }), ...(/umbrella review(?! and meta)/i.test(title) && { kind: 'umbrella' }), author, year, journal, title, quote: c.sentence, auto: true });
         added.push(`${c.i}: ${author} ${year}, ${est} (${lo}–${hi})`);
       } else queue.push(c);
     }

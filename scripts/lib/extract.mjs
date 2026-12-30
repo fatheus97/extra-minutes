@@ -11,18 +11,24 @@ export function sentences(text) {
   return text.replace(/·/g, '.').split(/(?<=[a-z)\]%0-9][.?!])\s+(?=[A-Z(])/);
 }
 
+// Výčet na konci věty: „RRs for CHD, stroke and all-cause mortality were 0.81 (0.75-0.87), 0.91 (0.84-0.99) and 0.77 (0.73-0.81), respectively“.
+const LISTED = new RegExp('(?<![\\d.])' + NUM + '\\s*[\\[(]\\s*(?:95\\s?%\\s*CIs?\\s*[:=,]?\\s*)?' + NUM + '\\s*(?:-|–|—|−|to|,)\\s*' + NUM + '\\s*[\\])]', 'g');
+const RATIO = /\b(RRs?|HRs?|ORs?|SRRs?|(?:relative|hazard|risk|odds|rate) (?:risks?|ratios?))\b/i;
+const sane = (est, lo, hi) => {
+  if (!(lo > 0 && lo <= est && est <= hi && hi < 30 && hi > lo)) return false;
+  // Interval musí být zhruba souměrný v logaritmu, jinak jsme spojili čísla, která k sobě nepatří.
+  const a = Math.log(est / lo), b = Math.log(hi / est);
+  return Math.abs(a - b) <= 0.35 * (a + b) + 0.02;
+};
+const listed = s => (/respectively/i.test(s) && RATIO.test(s) ? [...s.matchAll(LISTED)].map(m => ({ est: +m[1], lo: +m[2], hi: +m[3], at: m.index })) : []);
+
 export function effects(text) {
   const out = [];
   for (const s of sentences(text)) {
     EFFECT.lastIndex = 0;
-    for (let m; (m = EFFECT.exec(s));) {
-      const [est, lo, hi] = [m[2], m[3], m[4]].map(Number);
-      if (!(lo > 0 && lo <= est && est <= hi && hi < 30 && hi > lo)) continue;
-      // Interval musí být zhruba souměrný v logaritmu, jinak jsme spojili čísla, která k sobě nepatří.
-      const a = Math.log(est / lo), b = Math.log(hi / est);
-      if (Math.abs(a - b) > 0.35 * (a + b) + 0.02) continue;
-      out.push({ est, lo, hi, measure: m[1], at: m.index, sentence: s.trim() });
-    }
+    const seen = new Set(), add = (est, lo, hi, measure, at) => { const k = `${est} ${lo} ${hi}`; if (sane(est, lo, hi) && !seen.has(k)) { seen.add(k); out.push({ est, lo, hi, measure, at, sentence: s.trim() }); } };
+    for (let m; (m = EFFECT.exec(s));) add(+m[2], +m[3], +m[4], m[1], m.index);
+    for (const m of listed(s)) add(m.est, m.lo, m.hi, s.match(RATIO)[1], m.at);
   }
   return out;
 }
@@ -35,6 +41,14 @@ export function quoted(text, { est, lo, hi }) {
   const t = text.replace(/·/g, '.');
   const f = v => String(v).replace('.', '\\.') + '0*';
   return new RegExp(`(?<![\\d.])${f(est)}(?!\\d)[\\s\\S]{0,60}?(?<![\\d.])${f(lo)}(?!\\d)[\\s\\S]{0,14}?(?<![\\d.])${f(hi)}(?!\\d)`).test(t);
+}
+
+// Ve výčtu s „respectively“ patří n-té číslo n-tému výsledku. Platí jen tehdy, když jich je stejně.
+const NAMED = /all[- ]cause mortality|total mortality|overall mortality|(?:mortality|death) from (?:all|any) causes?|(?:CVD|CHD|cancer|cardiovascular(?: disease)?|coronary heart disease|stroke|heart failure)(?:\s*\([A-Z]+\))?(?: mortality| incidence)?/gi;
+export function aligned(sentence, { est, lo, hi }) {
+  const nums = listed(sentence.replace(/·/g, '.')), k = nums.findIndex(n => n.est === est && n.lo === lo && n.hi === hi); if (k < 0) return null;
+  const names = [...sentence.slice(0, nums[0].at).matchAll(NAMED)].map(m => m[0]);
+  return names.length === nums.length ? (isAllCause(names[k]) || /^(total|overall)|(all|any) cause/i.test(names[k]) ? 'all' : 'other') : null;
 }
 
 // Které zmínce výsledku číslo patří? Hledá poslední zmínku ve větě před číslem.

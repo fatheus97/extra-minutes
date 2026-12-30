@@ -52,16 +52,6 @@ test('korekce táhne k nule, nikdy přes ni, a RCT nechává být', () => {
 test('neprůkazný výsledek se pozná', () => {
   assert.equal(m.correct({ logHR: Math.log(0.98), se: 0.03 }, 'rct', 1.09).proven, false);
 });
-test('kuřák a nekuřák dají dohromady průměr', () => {
-  const s = 0.24, l = Math.log(2.8);
-  near(s * Math.exp(m.mixBase(s, l, true)) + (1 - s) * Math.exp(m.mixBase(s, l, false)), 1, 1e-12);
-});
-test('kombinace: v jedné skupině se účinky nesčítají naplno', () => {
-  const i = (group, l) => ({ group, ramp: 0, hr: { logHR: l } });
-  const sum = a => m.combine(a).reduce((s, e) => s + e.logHR, 0);
-  near(sum([i('a', -0.2), i('a', -0.1)]), -0.25, 1e-12);
-  near(sum([i('a', -0.2), i('b', -0.1)]), -0.3, 1e-12);
-});
 test('riziko nemoci zůstává mezi 0 a 100', () => {
   const r = m.diseaseRisk(0.9, Math.log(1.8)); assert.ok(r.with < 100 && r.with > 90);
   near(m.diseaseRisk(0.05, Math.log(0.5)).with, 2.53, 0.01);
@@ -89,41 +79,71 @@ test('průměr populace přes kouření zůstane jedna', () => {
   const r = k => Math.exp(m.personBase({ sex: 'm', smoke: k }, F, C).smoke);
   near(0.3 * r('current') + 0.2 * r('former') + 0.5 * r('never'), 1, 1e-12);
 });
-test('kdo už cvičí, získá dalším cvičením míň', () => {
-  const run = { group: 'pohyb', ramp: 0, perWeek: 2, hr: { logHR: -0.2, lo: -0.3, hi: -0.1 } };
-  const g = active => m.gain(mu, 40, 0, run, m.moving({ sex: 'm', active }, F, C)).years;
-  assert.ok(g('lots') < g('none') * 0.7);
-  assert.ok(g(undefined) < g('none') && g(undefined) >= g('lots'));
-});
-test('co už člověk dělá, se podruhé nepočítá', () => {
-  const i = l => ({ group: 'a', ramp: 0, hr: { logHR: l } });
-  near(m.combine([i(-0.1)], [i(-0.2)])[0].logHR, -0.05, 1e-12);
-  near(m.combine([i(-0.2)], [i(-0.1)])[0].logHR, -0.15, 1e-12);
-  near(m.combine([i(-0.2), i(-0.1)])[0].logHR, m.combine([i(-0.2)])[0].logHR + m.combine([i(-0.1)], [i(-0.2)])[0].logHR, 1e-12);
-});
-test('fit: návyk jen pro toho, komu platí', () => {
-  const p = { sex: 'm', age: 40 };
-  assert.equal(m.fit({ for: { sex: 'z' } }, p), null);
-  assert.equal(m.fit({ for: { smoke: ['current'] } }, { ...p, smoke: 'never' }), null);
-  assert.equal(m.fit({ for: { smoke: ['current'] } }, p), null);
-  assert.equal(m.fit({ for: { bmi: 30 } }, { ...p, height: 180, weight: 75 }), null);
-  assert.ok(m.fit({ for: { bmi: 30 } }, p));
-  const t = { for: { sbp: 135 }, hr: { logHR: -0.1, lo: -0.2, hi: -0.05 } };
-  assert.equal(m.fit(t, { ...p, sbp: 125 }), null);
-  near(m.fit(t, { ...p, sbp: 155 }).hr.logHR, -0.3, 1e-12);
-  const a = { levels: { heavy: { hr: { logHR: -0.1 } }, max: { hr: { logHR: -0.3 } } } };
-  assert.equal(m.fit(a, { ...p, drink: 'light' }), null);
-  assert.equal(m.fit(a, { ...p, drink: 'max' }).hr.logHR, -0.3);
-});
-test('pevné dny z pokusu projdou beze změny', () => {
-  const g = m.gain(mu, 55, 0, { group: 'lekar', days: { est: 110, lo: 0, hi: 274 }, perWeek: 7 });
-  near(g.years, 110 / 365.25, 1e-12); near(g.perUnit, 110 * 1440, 1e-6); near(g.yearsLo, 0, 1e-12);
-  near(m.planGain(mu, 55, 0, [{ days: { est: 110 } }]).years, 110 / 365.25, 1e-12);
-});
 test('nemoc: průměr populace přes kouření a váhu sedí, znaménka taky', () => {
   const r = { koureni: Math.log(1 / 8), hmotnost: Math.log(1 / 2), aerobni: Math.log(0.8) };
   const k = s => Math.exp(m.diseaseShift({ sex: 'm', smoke: s }, r, C));
   near(0.3 * k('current') + 0.2 * k('former') + 0.5 * k('never'), 1, 1e-12);
   assert.ok(m.diseaseShift({ sex: 'm', height: 180, weight: 120 }, r, C) > 0 && m.diseaseShift({ sex: 'm', height: 180, weight: 70 }, r, C) < 0);
   assert.equal(m.diseaseShift({ sex: 'm' }, r, C), 0);
+});
+
+const hr = (l, w = .05) => ({ logHR: l, lo: l - w, hi: l + w });
+const steps = { id: 'kroky', group: 'pohyb', ramp: 0, perWeek: 7, time: 30, hr: hr(-0.4), levels: { now: 2, goals: [3], at: [{ x: 0, t: 20 }, { x: .4, t: 35 }, { x: .7, t: 50 }, { x: 1, t: 70 }] } };
+const me = { sex: 'm', age: 40 };
+test('úrovně: počítá se jen zbývající část účinku ze studie', () => {
+  const f = m.fit(steps, me);
+  near(f.hr.logHR, -0.4 * .3, 1e-12, 'typický člověk'); near(f.had, 0, 1e-12); assert.equal(f.time, 20); assert.ok(!f.have);
+  const low = m.fit(steps, { ...me, lv: { kroky: 0 } });
+  near(low.hr.logHR, -0.4, 1e-12, 'od nuly platí celé srovnání'); near(low.had, 0.28, 1e-12, 'a výchozí riziko je vyšší'); assert.equal(low.time, 50);
+  const top = m.fit(steps, { ...me, lv: { kroky: 3 } });
+  assert.ok(top.have); near(top.hr.logHR, 0, 1e-12); near(top.had, -0.12, 1e-12);
+});
+test('úrovně: kdo je níž, získá víc, a cesta po krocích dá totéž co naráz', () => {
+  const g = lv => { const p = { ...me, lv: { kroky: lv } }, i = m.fit(steps, p); return m.gain(mu, 40, m.habitBase([i]), i, [i]).years; };
+  assert.ok(g(0) > g(1) && g(1) > g(2) && g(2) > 0); near(g(3), 0, 1e-12);
+  const left = lv => { const i = m.fit(steps, { ...me, lv: { kroky: lv } }); return m.remainingYears(mu, 40, { base: m.habitBase([i]) }); };
+  near(g(0) + left(0), g(2) + left(2), 1e-9, 'cíl je pro všechny stejný');
+});
+test('podmíněný návyk stojí stranou, dokud ho člověk nepotvrdí nebo nevyplní', () => {
+  const i = { id: 'hudba', when: ['', ''], group: 'a', ramp: 0, perWeek: 7, hr: hr(-.2) };
+  assert.ok(m.fit(i, me).ask); assert.ok(!m.fit(i, { ...me, on: ['hudba'] }).ask);
+  const t = { id: 'tlak', when: ['', ''], prof: 'sbp', for: { sbp: 135 }, group: 'l', hr: hr(-.1) };
+  assert.ok(m.fit(t, me).ask); assert.equal(m.fit(t, { ...me, sbp: 125 }), null);
+  const f = m.fit(t, { ...me, sbp: 155 }); assert.ok(!f.ask); near(f.hr.logHR, -0.3, 1e-12);
+  const s = { id: 'koureni', when: ['', ''], prof: 'smoke', for: { smoke: ['current'] }, group: 'k', hr: hr(-.7) };
+  assert.ok(m.fit(s, me).ask); assert.equal(m.fit(s, { ...me, smoke: 'never' }), null); assert.ok(!m.fit(s, { ...me, smoke: 'current' }).ask);
+  const w = { id: 'hmotnost', when: ['', ''], prof: 'bmi', for: { bmi: 30 }, group: 'v', hr: hr(-.3) };
+  assert.equal(m.fit(w, { ...me, height: 180, weight: 75 }), null); assert.ok(m.fit(w, me).ask); assert.ok(!m.fit(w, { ...me, height: 180, weight: 120 }).ask);
+  assert.equal(m.fit({ for: { sex: 'z' } }, me), null);
+});
+test('muži a ženy dostanou vlastní číslo, když ho studie mají', () => {
+  const i = { id: 'a', group: 'a', hr: hr(-.2), by: { m: hr(-.3), z: hr(-.1) } };
+  assert.equal(m.fit(i, me).hr.logHR, -.3); assert.equal(m.fit(i, { ...me, sex: 'z' }).hr.logHR, -.1);
+});
+test('ovzduší: zisk roste s prachem v zemi a pod 5 µg/m³ je nula', () => {
+  const i = { id: 'vzduch', air: true, group: 'a', hr: hr(-.2) }, f = pm => m.fit(i, { ...me, pm }).hr.logHR;
+  near(f(15), -.1, 1e-12); near(f(25), -.2, 1e-12); near(f(4), 0, 1e-12);
+});
+test('překryv: nejsilnější celý, další z poloviny, škoda zvlášť', () => {
+  near(m.rank([-.1, -.2, -.4]), -.4 - .1 - .025, 1e-12); near(m.rank([-.2, .1]), -.1, 1e-12); assert.equal(m.rank([]), 0);
+});
+test('kombinace: v jedné skupině se účinky nesčítají naplno', () => {
+  const i = (id, group, l, had = 0) => ({ id, group, ramp: 0, had, hr: { logHR: l } });
+  const sum = (a, all) => m.combine(a, all).reduce((s, e) => s + e.logHR, 0);
+  near(sum([i('a', 'x', -.2), i('b', 'x', -.1)]), -.25, 1e-12); near(sum([i('a', 'x', -.2), i('b', 'y', -.1)]), -.3, 1e-12);
+  // Co už člověk má, přidávaný návyk oslabí. Pořadí přidávání na součtu nic nemění.
+  const have = i('b', 'x', 0, -.2), add = i('a', 'x', -.1);
+  near(sum([add], [have, add]), -.05, 1e-12); near(sum([i('a', 'x', -.4)], [have]), -.3, 1e-12);
+});
+test('duplicity: přehled přehledů a jednotlivá studie ustoupí metaanalýzám, staré ustoupí novým', () => {
+  const s = (pmid, year, kind) => ({ pmid, year, kind }), ids = a => m.current(a, 2026).map(x => x.pmid).join('');
+  assert.equal(ids([s('a', 2020), s('b', 2021), s('c', 2022, 'one'), s('d', 2022, 'umbrella')]), 'ab');
+  assert.equal(ids([s('a', 2020), s('c', 2022, 'one')]), 'ac');
+  assert.equal(ids([s('a', 2010), s('b', 2020), s('c', 2021), s('d', 2022)]), 'bcd');
+  assert.equal(ids([s('a', 2010), s('b', 2020), s('c', 2021)]), 'abc');
+  assert.equal(ids([s('a', 2010), s('b', 2020), s('b', 2020), s('b', 2020)]), 'abbb', 'tři čísla z jedné práce nejsou tři práce');
+});
+test('rozpor jen ve velikosti není „neprokázáno“, rozpor ve směru ano', () => {
+  const a = { est: .55, lo: .5, hi: .605 }, b = { est: .95, lo: .92, hi: .981 }, c = { est: 1.02, lo: .95, hi: 1.095 };
+  assert.ok(m.correct(m.pool([a, b]), 'cohort', 1.09).proven); assert.ok(!m.correct(m.pool([a, c]), 'cohort', 1.09).proven);
 });

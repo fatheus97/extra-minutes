@@ -7,6 +7,8 @@ import { build } from '../scripts/build.mjs';
 import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
+import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
+import { current } from '../site/model.js';
 
 const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
 const ev = J('data/evidence.json'), base = J('data/baseline.json'), site = J('site/data.json');
@@ -20,8 +22,7 @@ test('každé číslo je doslova v citované větě', () => {
       assert.ok(s.lo <= s.est && s.est <= s.hi && s.title && s.author && s.year, s.pmid);
       assert.ok(!/^RETRACT/i.test(s.title), 'stažená práce ' + s.pmid);
     }
-    if (e.days) assert.ok(e.days.quote.includes(`${e.days.est} days`));
-    assert.ok(e.studies.length || e.days, `${e.i}/${e.out} nemá studii`);
+    assert.ok(e.studies.length, `${e.i}/${e.out} nemá studii`);
   }
 });
 test('odkazy mezi soubory sedí a oba jazyky jsou vyplněné', () => {
@@ -31,6 +32,27 @@ test('odkazy mezi soubory sedí a oba jazyky jsou vyplněné', () => {
   for (const k of Object.keys(TEXT)) assert.ok(I.has(k), 'text navíc ' + k);
   for (const e of ev.effects) { assert.ok(I.has(e.i), e.i); assert.ok(e.out === 'umrti' || D.has(e.out) && base.diseases[e.out], e.out); two(e.contrast, `${e.i}/${e.out}`); }
   for (const [k, d] of Object.entries(base.diseases)) for (const r of [d.risk, ...(d.inc ?? []), ...Object.values(d.places ?? {})]) assert.ok(r.m >= 0 && r.m < 1 && r.z >= 0 && r.z < 1 && r.m + r.z > 0, k);
+});
+test('žádná práce se v jednom srovnání nepočítá dvakrát', () => {
+  for (const e of ev.effects) {
+    const seen = new Set();
+    for (const s of e.studies) { const k = `${s.pmid} ${s.sex ?? ''} ${s.est} ${s.lo} ${s.hi}`; assert.ok(!seen.has(k), `${e.i}/${e.out} ${k}`); seen.add(k); }
+    const use = current(e.studies, +J('data/search-log.json').checked.slice(0, 4)), metas = new Set(use.filter(s => !s.kind).map(s => s.pmid));
+    assert.ok(use.length, `${e.i}/${e.out}`); if (metas.size >= 2) assert.ok(use.every(s => !s.kind), `${e.i}/${e.out}`);
+  }
+});
+test('úrovně, podmínky a výchozí stav: platná id, dva jazyky, rostoucí cíl', () => {
+  const I = new Map(INTERVENTIONS.map(i => [i.id, i])), two = (v, w) => assert.ok(Array.isArray(v) && v.length === 2 && v.every(x => x?.trim()), w);
+  for (const [id, L] of Object.entries(LEVELS)) {
+    assert.ok(I.has(id), id); assert.ok(L.at[L.now] && L.goals.length && L.goals.every(g => L.at[g]), id);
+    L.at.forEach((l, k) => { two(l.l, `${id} ${k}`); assert.ok(l.x >= -1 && l.x <= 1.2, id); });
+    for (const k of ['n', 't', 'k']) { const c = L.at.filter(l => l[k] !== undefined).length; assert.ok(c === 0 || c === L.at.length, `${id}.${k} jen u některých úrovní`); }
+    assert.ok(L.at.some(l => l.x === 0) && L.at.some(l => l.x === 1), id + ': stupnice musí obsahovat obě strany srovnání');
+  }
+  for (const [id, v] of Object.entries(WHEN)) { assert.ok(I.has(id), id); two(v, id); }
+  for (const id of Object.keys(PROF)) assert.ok(I.has(id), id);
+  // U každého návyku je vidět, odkud se zisk počítá: stupnice, věta „teď“, podmínka, nebo hodnota země.
+  for (const i of site.items.filter(i => i.hr && !i.hr.why)) if (i.hr.logHR < 0) assert.ok(i.levels || i.from || i.when || i.air, 'chybí výchozí stav: ' + i.id);
 });
 test('minuty „za den“ jen u toho, co se dělá denně', () => {
   for (const i of INTERVENTIONS) {
@@ -49,6 +71,7 @@ test('země: všechny mají úmrtnost, rizika i příjmovou skupinu', () => {
     assert.ok([0, 1, 2, 3].includes(c.inc), f);
     for (const s of ['m', 'z']) for (const [id, v] of c.dead?.[s] ?? []) assert.ok(base.causes.names[id] && v > 0 && v < 1, `${f} příčina ${id}`);
     for (const s of ['m', 'z']) { assert.equal(c[s].length, c.y.length); for (const k of ['smoke', 'over', 'obese', 'diabetes', 'lazy', 'sbp']) assert.ok(c.risk[k][s] >= 0, f + k); }
+    assert.ok(c.risk.pm.v > 1 && c.risk.pm.v < 150, f + ' prach');
   }
 });
 

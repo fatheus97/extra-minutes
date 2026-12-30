@@ -43,11 +43,14 @@ export function remainingYears(mu, age, { base = 0, effects = [] } = {}) {
   return years;
 }
 
-// Průměrná populace je směs lidí s rizikovým faktorem a bez něj.
-// Vrací log-násobek rizika proti průměru pro člověka, který faktor má / nemá.
-export function mixBase(share, logRR, exposed) {
-  const mean = share * Math.exp(logRR) + (1 - share);
-  return (exposed ? logRR : 0) - Math.log(mean);
+// Které práce se počítají. Novější metaanalýza většinou obsahuje i studie té starší, takže bez výběru bychom stejné lidi počítali víckrát.
+//  1) Jsou-li aspoň dvě běžné metaanalýzy, nepočítá se přehled přehledů ani jednotlivá studie: ta do nich buď už patří, nebo se dostane do příští.
+//  2) Jsou-li aspoň tři práce mladší deseti let, starší vypadnou.
+const count = a => new Set(a.map(s => s.pmid)).size;
+export function current(list, year) {
+  const meta = list.filter(s => !s.kind);                 // kind: 'one' = jedna skupina lidí, 'umbrella' = přehled přehledů
+  const a = count(meta) >= 2 ? meta : list, fresh = a.filter(s => s.year >= year - 10);
+  return count(fresh) >= 3 ? fresh : a;
 }
 
 // Spojení více metaanalýz téhož srovnání.
@@ -70,7 +73,9 @@ export function pool(list) {
   const mu = x.reduce((s, i, j) => s + v[j] * i.y, 0) / V;
   const within = x.reduce((s, i, j) => s + v[j] / V * i.se, 0);
   const se = Math.sqrt(within ** 2 + tau2);
-  return { logHR: mu, se, tau2, k: x.length };
+  // Prokázala stejný směr každá práce zvlášť? Pak rozpor jen ve velikosti neznamená „neprokázáno“.
+  const agree = x.every(i => Math.abs(i.y) > 1.959964 * i.se && i.y * mu > 0);
+  return { logHR: mu, se, tau2, k: x.length, agree };
 }
 
 // Pozorovací studie účinek nadsazují (zdravější lidé dělají víc zdravých věcí najednou).
@@ -85,7 +90,7 @@ export function correct(p, design, bias) {
     logHR: p.logHR < 0 ? Math.min(0, m) : Math.max(0, m),
     lo: toNull(lo), hi: toNull(hi),
     rawLo: lo, rawHi: hi, raw: p.logHR,
-    proven: lo * hi > 0,           // syrový interval neobsahuje nulu
+    proven: lo * hi > 0 || !!p.agree,   // syrový interval neobsahuje nulu, nebo ji neobsahuje žádná z prací
     gone: p.logHR < 0 ? m >= 0 : m <= 0
   };
 }
@@ -118,66 +123,75 @@ export const bmi = p => p.weight / (p.height / 100) ** 2;
 export const bmiRisk = (b, table) => table.find(r => b < r.to).rr;
 const sum = o => Object.values(o).reduce((a, b) => a + b, 0);
 
-// Co z databáze platí pro konkrétního člověka. Vrací návyk s poměrem rizik na míru, nebo null.
+// Návyk na míru: jestli se člověka týká, na jaké úrovni je teď, kam míří a kolik z účinku mu ještě chybí.
+// Studie srovnávají určité rozpětí (třeba 2 000 a 7 000 kroků). Úroveň x říká, jakou část toho účinku člověk už má.
+// p.lv = úrovně, které člověk zadal, p.done = návyky, které už má, p.on = podmínky, které se ho týkají.
 export function fit(item, p) {
-  const b = p.height && p.weight ? bmi(p) : null, f = item.for ?? {};
+  const b = p.height && p.weight ? bmi(p) : null, f = item.for ?? {}, full = item.by?.[p.sex] ?? item.hr, L = item.levels;
   if (f.sex && f.sex !== p.sex) return null;
   if (p.age < (f.min ?? 0) || p.age > (f.max ?? 200)) return null;
-  if (f.smoke && !f.smoke.includes(p.smoke ?? 'never')) return null;   // kdo kouření nevyplnil, toho bereme jako nekuřáka
-  if (f.bmi && b && b < f.bmi) return null;
-  if (f.sbp) {                                    // léky srazí tlak na 125, víc vysoký tlak = větší zisk
-    if (!p.sbp) return item;
-    if (p.sbp < f.sbp) return null;
-    const k = Math.min(4, (p.sbp - 125) / 10), h = item.hr;
-    return { ...item, hr: { ...h, logHR: h.logHR * k, lo: h.lo * k, hi: h.hi * k } };
+  // ask = návyk s podmínkou, o které člověk nic neřekl. Patří zvlášť, ne mezi čísla pro něj.
+  let ask = !!item.when && !p.on?.includes(item.id), now = null, goal = null, part = 1, had = 0, hr = full, have = !!p.done?.includes(item.id);
+  if (f.smoke) {
+    if (p.smoke ? !f.smoke.includes(p.smoke) : item.prof !== 'smoke' && !f.smoke.includes('never')) return null;
+    if (p.smoke && item.prof === 'smoke') ask = false;
   }
-  if (item.levels) {
-    if (p.drink === 'none' || p.drink === 'light') return null;
-    const v = item.levels[p.drink ?? 'heavy'];
-    return { ...item, ...v };
-  }
-  return item;
-}
-
-// Kolik toho člověk už nacvičil. Bereme to jako hotový zvyk ze skupiny pohyb, aby se nic nepočítalo dvakrát.
-export function moving(p, f, c) {
-  const L = Math.log, lazy = c.lazy[p.sex];
-  const l = p.active ? L(f.active[p.active]) : (1 - lazy) * L(f.active.enough);
-  return l < 0 ? [{ group: 'pohyb', ramp: 0, hr: { logHR: l } }] : [];
-}
-
-// Více zvyků najednou. Účinky se překrývají, proto se nesčítají naplno:
-// v každé skupině platí nejsilnější zvyk celý, každý další v pořadí jen z poloviny předchozí váhy.
-// `done` jsou zvyky, které člověk už má. Počítá se jen to, co přibude navíc.
-export function combine(items, done = []) {
-  const groups = {}, sum = g => [...g].sort((a, b) => a.hr.logHR - b.hr.logHR).reduce((s, i, k) => s + i.hr.logHR * 0.5 ** k, 0);
-  for (const i of items) (groups[i.group] ??= []).push(i);
-  return Object.entries(groups).map(([k, g]) => {
-    const had = done.filter(d => d.group === k), w = g.reduce((s, i) => s + Math.abs(i.hr.logHR), 0);
-    return { logHR: sum([...had, ...g]) - sum(had), ramp: w ? g.reduce((s, i) => s + i.ramp * Math.abs(i.hr.logHR), 0) / w : 0 };
-  });
-}
-
-const total = b => (typeof b === 'number' ? b : sum(b));
-// Kolik let a minut zvyk přidá konkrétnímu člověku.
-export function gain(mu, age, base, item, done = []) {
-  const b = total(base), before = remainingYears(mu, age, { base: b });
-  const years = item.days
-    ? [item.days.est, item.days.lo, item.days.hi].map(d => d / 365.25)
-    : [item.hr.logHR, item.hr.lo, item.hr.hi].map(l => remainingYears(mu, age, { base: b, effects: combine([{ ...item, hr: { logHR: l } }], done) }) - before);
-  const mid = years[0], ends = years.slice(1).sort((x, y) => x - y);
-  const perDay = y => y * MIN_PER_YEAR / (before * 365.25), perUnit = y => (item.days ? y * MIN_PER_YEAR : perDay(y) * 7 / item.perWeek);
+  if (f.bmi && b) { if (b < f.bmi) return null; ask = false; }
+  if (f.sbp && p.sbp) { if (p.sbp < f.sbp) return null; ask = false; part = Math.min(4, (p.sbp - 125) / 10); }   // léky srazí tlak na 125
+  if (item.air) part = Math.max(0, (p.pm - 5) / 20);
+  if (L) {
+    const x = i => L.at[i].x, given = item.prof ? L.at.findIndex(l => l.k === p[item.prof]) : p.lv?.[item.id] ?? -1, own = given >= 0 && given < L.at.length;
+    now = own ? given : ask ? L.ask : L.now;
+    if (own) ask = false;
+    goal = L.goals.find(g => x(g) > x(now) + 1e-9) ?? null;
+    if (item.per) { hr = item.per[L.at[now].k]; part = 1; } else { part = goal === null ? 0 : x(goal) - x(now); had = own && full ? (x(now) - x(L.now)) * full.logHR : 0; }
+    have = own && goal === null;
+  } else if (have) had = (full?.logHR ?? 0) * part;
+  if (have) ask = false;
+  const k = have || L && goal === null ? 0 : part;
+  const per = L && goal !== null && L.at[goal].n !== undefined ? L.at[goal].n - L.at[now].n : 0, t = L && goal !== null ? L.at[goal].t - L.at[now].t : NaN;
   return {
-    before, years: mid, yearsLo: ends[0], yearsHi: ends[1], perDay: perDay(mid), perDayLo: perDay(ends[0]), perDayHi: perDay(ends[1]),
-    perUnit: perUnit(mid), perUnitLo: perUnit(ends[0]), perUnitHi: perUnit(ends[1])
+    ...item, full: hr, hr: hr && { ...hr, logHR: hr.logHR * k, lo: hr.lo * k, hi: hr.hi * k }, now, goal, part: k, had: had < 0 || L ? had : 0, have, ask,
+    perWeek: per > 0 ? per : item.perWeek, daily: L?.at[0].n !== undefined && !(per > 0), time: t >= 0 ? t : item.time
   };
 }
 
-export function planGain(mu, age, base, items, done = []) {
+// Účinky v jedné skupině se překrývají, proto se nesčítají naplno: nejsilnější platí celý, další v pořadí vždy z poloviny předchozí váhy.
+// Prospěch a škoda se řadí zvlášť.
+export function rank(list) {
+  const one = a => a.sort((x, y) => Math.abs(y) - Math.abs(x)).reduce((s, v, k) => s + v * 0.5 ** k, 0);
+  return one(list.filter(v => v < 0)) + one(list.filter(v => v > 0));
+}
+// Co přibude, když člověk k tomu, co už má (`had` u všech návyků), přidá návyky `add`.
+export function combine(add, all = add) {
+  const extra = new Map(add.map(i => [i.id, i])), pool = [...all, ...add.filter(i => !all.some(a => a.id === i.id))];
+  return [...new Set(add.map(i => i.group))].map(g => {
+    const mine = pool.filter(i => i.group === g), mineAdd = add.filter(i => i.group === g), w = mineAdd.reduce((s, i) => s + Math.abs(i.hr.logHR), 0);
+    return {
+      logHR: rank(mine.map(i => (i.had ?? 0) + (extra.get(i.id)?.hr.logHR ?? 0))) - rank(mine.map(i => i.had ?? 0)),
+      ramp: w ? mineAdd.reduce((s, i) => s + i.ramp * Math.abs(i.hr.logHR), 0) / w : 0
+    };
+  });
+}
+// O kolik se člověk liší od typického obyvatele tím, na jakých úrovních je. Pohyb a alkohol už počítá personBase.
+export function habitBase(all) {
+  const mine = all.filter(i => i.levels && !i.prof);
+  return [...new Set(mine.map(i => i.group))].reduce((s, g) => s + rank(mine.filter(i => i.group === g).map(i => i.had)), 0);
+}
+
+const total = b => (typeof b === 'number' ? b : sum(b));
+const perDay = (years, left) => years * MIN_PER_YEAR / (left * 365.25);
+// Kolik let a minut zvyk přidá konkrétnímu člověku.
+export function gain(mu, age, base, item, all = []) {
   const b = total(base), before = remainingYears(mu, age, { base: b });
-  const fixed = items.filter(i => i.days).reduce((s, i) => s + i.days.est / 365.25, 0);
-  const years = remainingYears(mu, age, { base: b, effects: combine(items.filter(i => !i.days), done) }) - before + fixed;
-  return { before, after: before + years, years, perDay: years * MIN_PER_YEAR / (before * 365.25) };
+  const [years, ...ends] = [item.hr.logHR, item.hr.lo, item.hr.hi].map(l => remainingYears(mu, age, { base: b, effects: combine([{ ...item, hr: { logHR: l } }], all) }) - before);
+  const [lo, hi] = ends.sort((x, y) => x - y), day = v => perDay(v, before), unit = v => day(v) * 7 / item.perWeek;
+  return { before, years, yearsLo: lo, yearsHi: hi, perDay: day(years), perDayLo: day(lo), perDayHi: day(hi), perUnit: unit(years), perUnitLo: unit(lo), perUnitHi: unit(hi) };
+}
+
+export function planGain(mu, age, base, items, all = []) {
+  const b = total(base), before = remainingYears(mu, age, { base: b }), after = remainingYears(mu, age, { base: b, effects: combine(items, all) });
+  return { before, after, years: after - before, perDay: perDay(after - before, before) };
 }
 
 // Posun rizika nemoci podle toho, co o sobě člověk vyplnil (kouření, váha, pohyb), proti průměru země.

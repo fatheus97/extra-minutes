@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { effects, isAllCause, quoted } from '../scripts/lib/extract.mjs';
+import { aligned, effects, isAllCause, quoted } from '../scripts/lib/extract.mjs';
 import { parseArticles } from '../scripts/lib/pubmed.mjs';
 const first = s => { const [e] = effects(s); return e && [e.est, e.lo, e.hi]; };
 
@@ -28,4 +28,11 @@ test('ověření citace', () => {
 test('PubMed XML', () => {
   const [a] = parseArticles('<PubmedArticle><PMID Version="1">123</PMID><Article><Journal><JournalIssue><PubDate><Year>2020</Year></PubDate></JournalIssue><ISOAbbreviation>BMJ</ISOAbbreviation></Journal><ArticleTitle>Nuts &amp; <i>death</i></ArticleTitle><Abstract><AbstractText Label="A">One.</AbstractText><AbstractText>P &lt; 1.</AbstractText></Abstract><AuthorList><Author><LastName>Aune</LastName></Author></AuthorList><PublicationTypeList><PublicationType UI="x">Meta-Analysis</PublicationType></PublicationTypeList></Article></PubmedArticle>');
   assert.deepEqual([a.pmid, a.title, a.year, a.journal, a.author, a.abstract, a.types[0]], ['123', 'Nuts & death', 2020, 'BMJ', 'Aune', 'One. P < 1.', 'Meta-Analysis']);
+});
+test('výčet s „respectively“: n-té číslo patří n-tému výsledku', () => {
+  const s = 'Comparing highest versus lowest intake of nuts resulted in RRs (95% CIs) for CHD, stroke, CVD mortality and all-cause mortality of 0.81 (0.75-0.87), 0.91 (0.84-0.99), 0.74 (0.70-0.78) and 0.77 (0.73-0.81), respectively.';
+  const e = effects(s);
+  assert.deepEqual(e.map(x => [x.est, aligned(s, x)]), [[0.81, 'other'], [0.91, 'other'], [0.74, 'other'], [0.77, 'all']]);
+  // Když počet výsledků a čísel nesedí, radši nic.
+  const bad = s.replace('CHD, ', ''); assert.equal(aligned(bad, effects(bad)[0]), null);
 });

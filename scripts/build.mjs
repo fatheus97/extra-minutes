@@ -1,59 +1,68 @@
 // Z ověřených odhadů spočítá výsledné poměry rizik a zapíše site/data.json pro appku.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { INTERVENTIONS, DISEASES, GROUPS } from '../data/catalog.mjs';
+import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
 import { TEXT } from '../data/text.mjs';
 import * as M from '../site/model.js';
-const { pool, correct } = M;
+const { pool, correct, current } = M;
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const r = v => Math.round(v * 1e5) / 1e5;
+
 // Zkouška: pustíme model na otázky, které už někdo spočítal na lidech a publikoval.
 function checks(F, items, start) {
   const us = J('site/c/U.json').USA, gb = J('site/c/G.json').GBR, L = Math.log, sum = o => Object.values(o).reduce((a, b) => a + b, 0);
   const mu = (s, a, c = us) => M.cohort(c, s, a, start), left = (s, a, b, c) => M.remainingYears(mu(s, a, c), a, { base: b });
   const who = x => sum(M.personBase({ sex: 'm', ...x }, F, us.risk)), one = v => Math.round(v * 10) / 10;
-  const quit = items.find(i => i.id === 'koureni'), eat = items.filter(i => i.group === 'jidlo' && i.hr?.logHR < 0);
-  const q = a => M.gain(mu('m', a), a, who({ smoke: 'current' }), quit).years, food = s => M.planGain(mu(s, 20), 20, 0, eat).years;
+  const quit = age => { const p = { sex: 'm', age, smoke: 'current' }; return M.gain(mu('m', age), age, who(p), M.fit(items.find(i => i.id === 'koureni'), p)).years; };
+  // Jídelníček: z nejhorší úrovně všeho rovnou na cíl.
+  const food = sex => {
+    const p = { sex, age: 40, lv: Object.fromEntries(items.filter(i => i.levels).map(i => [i.id, 0])) }, all = items.map(i => M.fit(i, p)).filter(Boolean);
+    return M.planGain(mu(sex, 40, gb), 40, M.habitBase(all), all.filter(i => i.group === 'jidlo' && i.hr?.logHR < 0 && !i.ask), all).years;
+  };
   const five = s => left(s, 50, L(1.9 * 0.26)) - left(s, 50, L(1.9));
   return [
     { id: 'smoke', pub: [10], ours: [one(left('m', 30, who({ smoke: 'never' })) - left('m', 30, who({ smoke: 'current' })))], pmid: '15213107', src: 'Doll 2004, BMJ' },
-    { id: 'quit', pub: [9, 6], ours: [one(q(40)), one(q(50))], pmid: '15213107', src: 'Doll 2004, BMJ' },
+    { id: 'quit', pub: [9, 6], ours: [one(quit(40)), one(quit(50))], pmid: '15213107', src: 'Doll 2004, BMJ' },
     { id: 'move', pub: [4.5], ours: [one(left('m', 40, who({ active: 'lots' })) - left('m', 40, who({ active: 'none' })))], pmid: '23139642', src: 'Moore 2012, PLoS Med' },
     { id: 'five', pub: [12.2, 14], ours: [one(five('m')), one(five('z'))], pmid: '29712712', src: 'Li 2018, Circulation' },
     { id: 'ill', pub: [12], ours: [one(left('m', 60, 0, gb) - left('m', 60, L(F.two), gb))], pmid: '26151266', src: 'Di Angelantonio 2015, JAMA' },
-    { id: 'food', pub: [13, 10.7], ours: [one(food('m')), one(food('z'))], pmid: '35134067', src: 'Fadnes 2022, PLoS Med' }
+    { id: 'food', pub: [10.8, 10.4], ours: [one(food('m')), one(food('z'))], pmid: '37985698', src: 'Fadnes 2023, Nat Food' }
   ];
 }
 
+export function result(studies, design, bias) {
+  const c = correct(pool(studies), design, bias), k = new Set(studies.map(s => s.pmid)).size;
+  // Neprůkazné a korekcí smazané výsledky se počítají jako nula. Žádné „možná trochu“.
+  const why = !c.proven ? 'unproven' : c.gone ? 'gone' : null;
+  // Síla důkazu: 3 = randomizované pokusy, 2 = sledování lidí a i po korekci je celé rozmezí na jedné straně, 1 = rozmezí sahá k nule.
+  const firm = c.logHR < 0 ? c.hi < 0 : c.lo > 0;
+  return { logHR: why ? 0 : r(c.logHR), lo: r(c.lo), hi: r(c.hi), raw: r(c.raw), rawLo: r(c.rawLo), rawHi: r(c.rawHi), why, grade: design === 'rct' ? 3 : firm ? 2 : 1, k };
+}
+
 export function build() {
-  const ev = J('data/evidence.json'), base = J('data/baseline.json'), log = J('data/search-log.json');
-  const result = e => {
-    const c = correct(pool(e.studies), e.design, ev.bias.ratio), k = new Set(e.studies.map(s => s.pmid)).size;
-    // Neprůkazné a korekcí smazané výsledky se počítají jako nula. Žádné „možná trochu“.
-    const why = !c.proven ? 'unproven' : c.gone ? 'gone' : null;
-    // Síla důkazu: 3 = randomizované pokusy, 2 = sledování lidí a i po korekci je celé rozmezí na jedné straně, 1 = rozmezí sahá k nule.
-    const firm = c.logHR < 0 ? c.hi < 0 : c.lo > 0;
-    return { logHR: why ? 0 : r(c.logHR), lo: r(c.lo), hi: r(c.hi), raw: r(c.raw), rawLo: r(c.rawLo), rawHi: r(c.rawHi), why, grade: e.design === 'rct' ? 3 : firm ? 2 : 1, k };
+  const ev = J('data/evidence.json'), base = J('data/baseline.json'), log = J('data/search-log.json'), year = +log.checked.slice(0, 4);
+  const cite = (s, on) => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, est: s.est, lo: s.lo, hi: s.hi, q: s.quote, ...(s.power && { p: s.power }), ...(s.sex && { sex: s.sex }), ...(s.full && { full: 1 }), ...(s.auto && { auto: 1 }), ...(!on && { off: 1 }) });
+  const pack = e => {
+    const use = new Set(current(e.studies, year)), list = e.studies.filter(s => use.has(s)), hr = a => result(a, e.design, ev.bias.ratio);
+    // Když studie rozlišují pohlaví, má každé svoje číslo. Společné práce se počítají do obou.
+    const by = list.some(s => s.sex) ? { m: hr(list.filter(s => s.sex !== 'z')), z: hr(list.filter(s => s.sex !== 'm')) } : null;
+    return { hr: hr(list), ...(by && { by }), design: e.design, contrast: e.contrast, ...(e.own && { own: 1 }), studies: e.studies.map(s => cite(s, use.has(s))).sort((a, b) => (a.off ?? 0) - (b.off ?? 0)) };
   };
-  const cite = s => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, est: s.est, lo: s.lo, hi: s.hi, q: s.quote, ...(s.power && { p: s.power }), ...(s.auto && { auto: 1 }) });
-  const pack = e => ({ hr: result(e), design: e.design, contrast: e.contrast, studies: e.studies.map(cite) });
   const items = [];
   for (const { q, term, ...it } of INTERVENTIONS) {
-    const mine = ev.effects.filter(e => e.i === it.id);
-    if (!TEXT[it.id]) continue;
-    const death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level), lev = death.filter(e => e.level), d = one?.days;
+    const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level), per = death.filter(e => e.level);
+    const { src, ...lev } = LEVELS[it.id] ?? {};
     items.push({
-      ...it, ...TEXT[it.id], ...(one && !d ? pack(one) : { hr: null, studies: [] }),
-      ...(lev.length && { levels: Object.fromEntries(lev.map(e => [e.level, pack(e)])) }),
-      ...(d && { days: { est: d.est, lo: d.lo, hi: d.hi }, design: 'rct', contrast: one.contrast, studies: [{ pmid: d.pmid, a: d.author, y: d.year, j: d.journal, q: d.quote, days: [d.est, d.lo, d.hi] }] }),
-      found: log.items[it.id],
+      ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: per[0] ? per.flatMap(e => e.studies.map(s => cite(s, true))) : [] }),
+      ...(LEVELS[it.id] && { levels: lev }), ...(per.length && { per: Object.fromEntries(per.map(e => [e.level, pack(e).hr])), design: per[0].design }),
+      ...(WHEN[it.id] && { when: WHEN[it.id] }), ...(PROF[it.id] && { prof: PROF[it.id] }), found: log.items[it.id],
       dis: Object.fromEntries(mine.filter(e => e.out !== 'umrti').map(e => [e.out, pack(e)]))
     });
   }
-  const used = new Set(ev.effects.flatMap(e => [...e.studies.map(s => s.pmid), ...(e.days ? [e.days.pmid] : [])]));
   return {
-    updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: used.size,
-    bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, +log.checked.slice(0, 4)),
+    updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: new Set(ev.effects.flatMap(e => current(e.studies, year).map(s => s.pmid))).size,
+    bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, year),
     causes: base.causes,
     diseases: DISEASES.filter(d => base.diseases[d.id]).map(({ q, term, ...d }) => ({ ...d, ...base.diseases[d.id] }))
   };

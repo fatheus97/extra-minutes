@@ -1,4 +1,4 @@
-import { cohort, personBase, fit, moving, gain, planGain, diseaseRisk, diseaseShift } from './model.js';
+import { cohort, personBase, habitBase, fit, gain, planGain, diseaseRisk, diseaseShift } from './model.js';
 import { T } from './i18n.js';
 
 const $ = id => document.getElementById(id);
@@ -8,7 +8,7 @@ const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.j
 /* ---------- stav ---------- */
 const KEY = 'minuty-navic', LISTS = { smoke: 'smokes', active: 'actives', drink: 'drinks' }, NUM = { height: [120, 230], weight: [30, 300], sbp: [80, 240] };
 const nav = navigator.language || 'cs';
-let S = { lang: /^(cs|sk)/.test(nav) ? 'cs' : 'en', cc: /^cs|^en$/.test(nav) ? 'CZ' : (nav.split('-')[1] || 'CZ').toUpperCase(), sex: 'm', age: 35, plan: ['aerobni', 'orechy'], done: [], group: '', disease: 'cukrovka', best: '', more: false };
+let S = { lang: /^(cs|sk)/.test(nav) ? 'cs' : 'en', cc: /^cs|^en$/.test(nav) ? 'CZ' : (nav.split('-')[1] || 'CZ').toUpperCase(), sex: 'm', age: 35, plan: ['kroky', 'orechy'], done: [], on: [], lv: {}, group: '', disease: 'cukrovka', best: '', more: false };
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { /* bez úložiště to jede taky */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* nevadí */ } };
 
@@ -53,24 +53,26 @@ function compute() {
   for (const k of Object.keys(LISTS)) if (S[k]) p[k] = S[k];
   for (const k of Object.keys(NUM)) if (S[k]) p[k] = S[k];
   for (const k of ['diabetes', 'mi', 'stroke']) if (S[k]) p[k] = true; else if (S.healthy || S.diabetes || S.mi || S.stroke) p[k] = false;
-  const mu = cohort(C, p.sex, p.age, now), base = personBase(p, D.factors, C.risk), move = moving(p, D.factors, C.risk);
-  const items = D.items.map(i => fit(i, p)).filter(Boolean), real = i => i.days || i.hr?.logHR < 0;
-  const done = items.filter(i => S.done.includes(i.id)), had = [...move, ...done.filter(i => i.hr?.logHR < 0)];
-  const rows = items.filter(i => real(i) && !S.done.includes(i.id)).map(i => ({ i, g: gain(mu, p.age, base, i, had) }));
+  Object.assign(p, { lv: S.lv, on: S.on, done: S.done, pm: C.risk.pm.v });
+  const mu = cohort(C, p.sex, p.age, now), items = D.items.map(i => fit(i, p)).filter(Boolean), base = { ...personBase(p, D.factors, C.risk), habits: habitBase(items) };
+  // Kdo o kouření nic neřekl, tomu ukážeme zisk kuřáka z kuřákova výchozího stavu.
+  const from = i => (i.ask && i.id === 'koureni' ? { ...base, ...personBase({ ...p, smoke: 'current' }, D.factors, C.risk) } : base);
+  const rows = items.filter(i => i.hr?.logHR < 0).map(i => ({ i, g: gain(mu, p.age, from(i), i, items) }));
   // Míň než minuta denně je v mezích šumu, to do žebříčku nepatří.
-  const good = rows.filter(r => r.g.perDay >= 1).sort((a, b) => b.g.perDay - a.g.perDay);
-  const sure = r => r.i.days || r.i.hr.grade > 1;
+  const good = rows.filter(r => r.g.perDay >= 1).sort((a, b) => b.g.perDay - a.g.perDay), mine = good.filter(r => !r.i.ask), sure = r => r.i.hr.grade > 1;
+  // Co drží návyk, který už člověk má: kolik by ztratil, kdyby přestal.
+  const keeps = i => { const l = i.had; return !i.levels && l < 0 ? gain(mu, p.age, base, { ...i, hr: { logHR: l, lo: l, hi: l } }, items.map(x => (x.id === i.id ? { ...x, had: 0 } : x))).perDay : 0; };
   P = {
-    p, mu, base, had, items, sure: good.filter(sure), weak: good.filter(r => !sure(r)),
-    have: done.map(i => ({ i, g: real(i) && gain(mu, p.age, base, i, [...move, ...done.filter(x => x !== i && x.hr?.logHR < 0)]) })),
-    zero: items.filter(i => !S.done.includes(i.id) && !good.some(r => r.i.id === i.id)).map(i => ({ i, tiny: rows.some(r => r.i.id === i.id) })),
-    plan: good.filter(r => S.plan.includes(r.i.id)).map(r => r.i)
+    p, mu, base, items, sure: mine.filter(sure), weak: mine.filter(r => !sure(r)), ask: good.filter(r => r.i.ask),
+    have: items.filter(i => i.have).map(i => ({ i, keeps: keeps(i) })),
+    zero: items.filter(i => !i.have && !good.some(r => r.i.id === i.id)).map(i => ({ i, tiny: i.hr?.logHR < 0 })),
+    plan: mine.filter(r => S.plan.includes(r.i.id)).map(r => r.i)
   };
 }
 
 /* ---------- vykreslení ---------- */
 function hero() {
-  const g = planGain(P.mu, P.p.age, P.base, P.plan, P.had);
+  const g = planGain(P.mu, P.p.age, P.base, P.plan, P.items);
   $('left').textContent = year(g.before);
   $('plan').innerHTML = P.plan.length
     ? `<p>${fill(t.plan, { y: esc(span(g.years)), d: esc(time(g.perDay)) })}</p><p class="mine">${fill(t.planList, { l: esc(P.plan.map(i => low(i.name[L])).join(', ')) })}</p>`
@@ -85,62 +87,74 @@ function hero() {
 const link = s => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/">${esc(s.a)} ${esc(s.y)}, ${esc(s.j)}</a>`;
 function studies(a) {
   return '<ul>' + a.map(s => {
-    const say = s.days ? fill(t.trial, { e: s.days[0], lo: s.days[1], hi: s.days[2] }) : fill(t.rr, { e: nf(s.est, 2), lo: nf(s.lo, 2), hi: nf(s.hi, 2) });
-    const tags = [s.p && (s.p === -1 ? t.flip : t.power), s.full && t.full, s.auto && t.auto].filter(Boolean);
-    return `<li>${link(s)}: ${say}${tags.length ? `, ${tags.join(', ')}` : ''}<q lang="en">${esc(s.q)}</q></li>`;
+    const tags = [s.off && t.off, s.sex && t.only[s.sex], s.p && (s.p === -1 ? t.flip : t.power), s.full && t.full, s.auto && t.auto].filter(Boolean);
+    return `<li${s.off ? ' class="off"' : ''}>${link(s)}: ${fill(t.rr, { e: nf(s.est, 2), lo: nf(s.lo, 2), hi: nf(s.hi, 2) })}${tags.length ? `, ${tags.join(', ')}` : ''}<q lang="en">${esc(s.q)}</q></li>`;
   }).join('') + '</ul>';
 }
 function detail(i, g, tiny) {
-  const out = [], hr = i.hr;
+  const out = [], hr = i.full;
   if (g) {
-    out.push(fill(g.yearsLo > 0 || i.days ? t.total : t.totalWeak, { y: span(g.years), lo: span(Math.max(0, g.yearsLo)), hi: span(g.yearsHi) }) +
+    out.push(fill(g.yearsLo > 0 ? t.total : t.totalWeak, { y: span(g.years), lo: span(Math.max(0, g.yearsLo)), hi: span(g.yearsHi) }) +
       (i.time ? ' ' + fill(g.perUnit > i.time ? t.net : t.loss, { t: i.time, n: time(g.perUnit - i.time) }) : ''));
-    if (hr) out.push(fill(i.design === 'rct' ? t.rct : t.cohort, { p: pct(hr.raw), q: pct(hr.logHR) }));
-    out.push(t['g' + (i.days ? 3 : hr.grade)]);
+    out.push(fill(i.design === 'rct' ? t.rct : t.cohort, { p: pct(hr.raw), q: pct(hr.logHR) }) + (i.levels && !i.per ? (i.part < 0.995 ? ' ' + fill(t.part, { k: share(i.part) }) : i.part > 1.005 ? ' ' + t.partMore : '') : ''));
+    out.push(t['g' + hr.grade]);
   } else if (hr) {
     const v = { r: nf(Math.exp(hr.raw), 2), lo: nf(Math.exp(hr.rawLo), 2), hi: nf(Math.exp(hr.rawHi), 2) };
-    out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(tiny ? t.tiny : t[hr.why], v));
+    out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(tiny ? t.tiny : t[hr.why] ?? t.tiny, v));
   }
   const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
   return `<details><summary>${i.studies.length ? t.why : t.whyNot}</summary><div class="in">${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}</div></details>`;
 }
-const doBtn = (i, on) => `<button type="button" class="have" data-h="${i.id}" aria-pressed="${on}">${t.doing}</button>`;
+const btn = (i, kind, on, text) => `<button type="button" class="have" data-${kind}="${i.id}" aria-pressed="${on}">${text}</button>`;
+const pick = i => `<select data-lv="${i.id}" aria-label="${esc(i.name[L])}: ${t.now}">${i.levels.at.map((l, k) => `<option value="${k}"${k === i.now ? ' selected' : ''}>${esc(l.l[L])}</option>`).join('')}</select>`;
+// Odkud a kam. U návyků s úrovněmi si „teď“ člověk nastaví sám.
+function way(i) {
+  const air = i.air && [fill(t.air, { v: nf(P.p.pm, 0) }), t.airGoal], from = i.levels ? pick(i) : air ? esc(air[0]) : i.from && esc(i.from[L]);
+  const to = i.levels ? i.goal === null ? '' : i.levels.at[i.goal].l[L] : air ? air[1] : i.dose[L];
+  return `<div class="way">${from ? `<span>${t.now} ${from}</span>` : ''}${to ? `<span>${t.goal} <b>${esc(to)}</b></span>` : ''}${i.levels ? `<small>${esc(i.dose[L])}</small>` : ''}</div>`;
+}
 function row({ i, g }, max) {
-  const w = v => Math.max(0, Math.min(100, v / max * 72)), hi = w(g.perDayHi), lo = w(g.perDayLo);
-  return `<div class="row"><input type="checkbox" id="p-${i.id}" data-p="${i.id}"${S.plan.includes(i.id) ? ' checked' : ''}>
-    <label for="p-${i.id}"><b>${esc(i.name[L])}</b><span>${esc(i.dose[L])}</span></label>
-    <div class="num"><b>${signed(g.perUnit)}</b><span>${esc(i.unit[L])}</span></div>
+  const w = v => Math.max(0, Math.min(100, v / max * 72)), hi = w(g.perDayHi), lo = w(g.perDayLo), name = `<b>${esc(i.name[L])}</b>`;
+  return `<div class="row" data-id="${i.id}">${i.ask ? '' : `<input type="checkbox" id="p-${i.id}" data-p="${i.id}"${S.plan.includes(i.id) ? ' checked' : ''}>`}
+    <div class="what">${i.ask ? `<div class="nm">${name}</div>` : `<label class="nm" for="p-${i.id}">${name}</label>`}${way(i)}</div>
+    <div class="num"><b>${signed(g.perUnit)}</b><span>${esc(i.daily ? t.aDay : i.unit[L])}</span></div>
     <div class="bar" title="${fill(t.perDay, { t: time(g.perDay) })}"><i style="width:${w(g.perDay)}%"></i><u style="left:${lo}%;width:${hi - lo}%"></u></div>
     <p class="say">${esc(i.say[L])}</p>
-    ${detail(i, g)}<div class="acts"><span>${t.proof[i.days ? 3 : i.hr.grade]}</span>${doBtn(i, false)}</div></div>`;
+    ${detail(i, g)}<div class="acts"><span>${t.proof[i.hr.grade]}</span>${i.ask ? btn(i, 'on', false, t.mine) : i.levels ? '' : S.on.includes(i.id) ? btn(i, 'on', true, t.notMine) : btn(i, 'h', false, t.doing)}</div></div>`;
 }
 function rows() {
-  const max = Math.max(1, ...[...P.sure, ...P.weak].map(r => r.g.perDay)), groups = new Set([...P.sure, ...P.weak].map(r => r.i.group));
+  const every = [...P.sure, ...P.weak, ...P.ask], most = a => Math.max(1, ...a.map(r => r.g.perDay)), max = most([...P.sure, ...P.weak]), groups = new Set(every.map(r => r.i.group));
   if (S.group && !groups.has(S.group)) S.group = '';
   $('chips').innerHTML = [['', t.all], ...Object.entries(D.groups).filter(([k]) => groups.has(k)).map(([k, n]) => [k, n[L]])]
     .map(([k, n]) => `<button type="button" data-g="${k}" aria-pressed="${S.group === k}">${esc(n)}</button>`).join('');
-  const show = a => a.filter(r => !S.group || r.i.group === S.group).map(r => row(r, max)).join('');
-  $('list').innerHTML = show(P.sure); $('weak').innerHTML = show(P.weak); $('weak-box').hidden = !$('weak').innerHTML;
+  const show = (id, a, max) => { const h = a.filter(r => !S.group || r.i.group === S.group).map(r => row(r, max)).join(''); $(id).innerHTML = h; if ($(id + '-box')) $(id + '-box').hidden = !h; };
+  show('list', P.sure, max); show('ask', P.ask, most(P.ask)); show('weak', P.weak, max);
   $('have-box').hidden = !P.have.length;
-  $('have').innerHTML = P.have.map(({ i, g }) => `<div class="got"><b>${esc(i.name[L])}</b><span>${g && g.perDay >= 1 ? fill(t.keeps, { t: signed(g.perDay) }) : ''}</span>${doBtn(i, true)}</div>`).join('');
+  $('have').innerHTML = P.have.map(({ i, keeps }) => `<div class="got"><b>${esc(i.name[L])}</b><span>${keeps >= 1 ? fill(t.keeps, { t: signed(keeps) }) : ''}</span>${i.levels ? pick(i) : btn(i, 'h', true, t.doing)}</div>`).join('');
 }
 function zeros() {
-  const rank = x => (x.i.hr?.logHR > 0 ? 0 : x.i.hr ? 1 : 2);
-  $('zeros').innerHTML = P.zero.map((x, n) => ({ ...x, n })).sort((a, b) => rank(a) - rank(b) || a.n - b.n).map(({ i, tiny }) => {
-    const harm = i.hr?.logHR > 0, g = harm && gain(P.mu, P.p.age, P.base, i, P.had);
-    return `<div class="zero"><div class="n"><b>${harm ? signed(g.perUnit) : i.hr ? t.zero : '?'}</b>${harm ? `<span>${esc(i.unit[L])}</span>` : ''}</div><div><h3>${esc(i.name[L])}</h3><p>${esc(i.say[L])}</p></div>${detail(i, null, tiny)}</div>`;
+  const kind = x => (x.i.hr?.logHR > 0 ? 0 : x.i.hr ? 1 : 2);
+  $('zeros').innerHTML = P.zero.map((x, n) => ({ ...x, n })).sort((a, b) => kind(a) - kind(b) || a.n - b.n).map(({ i, tiny }) => {
+    const harm = i.hr?.logHR > 0, g = harm && gain(P.mu, P.p.age, P.base, i, P.items);
+    return `<div class="zero"><div class="n"><b>${harm ? signed(g.perUnit) : i.hr ? t.zero : '?'}</b>${harm ? `<span>${esc(i.unit[L])}</span>` : ''}</div><div><h3>${esc(i.name[L])}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p></div>${detail(i, null, tiny)}</div>`;
   }).join('');
 }
 
 const iso3 = () => places.find(p => p[0] === S.cc)[1];
 // Celoživotní riziko nemoci v zemi, posunuté podle toho, co člověk o sobě vyplnil.
 function lifeRisk(d, p = P.p) {
-  const raw = (d.places?.[iso3()] ?? d.inc?.[C.inc] ?? d.risk)[S.sex], get = id => D.items.find(i => i.id === id)?.dis[d.id]?.hr;
+  const raw = (d.places?.[iso3()] ?? d.inc?.[C.inc] ?? d.risk)[S.sex], get = id => { const e = D.items.find(i => i.id === id)?.dis[d.id]; return e?.by?.[S.sex] ?? e?.hr; };
   const shift = diseaseShift(p, Object.fromEntries(['koureni', 'hmotnost', 'aerobni'].map(k => [k, get(k)?.logHR])), C.risk);
   return { life: shift ? diseaseRisk(raw, shift).with / 100 : raw, own: shift !== 0 };
 }
 const man = c => `<svg class="${c}" viewBox="0 0 20 34" aria-hidden="true"><circle cx="10" cy="6" r="5"/><path d="M3 13h14v12h-3v8H6v-8H3z"/></svg>`;
 const count = v => nf(v, v < 9.95 ? 1 : 0);
+// Účinek návyku na nemoc. U návyků s úrovněmi jen ta část, která člověku ještě chybí.
+function onIll(i, id) {
+  const e = i.dis[id], hr = e.by?.[S.sex] ?? e.hr, scaled = !e.own && (i.levels || i.air || i.for?.sbp);
+  const text = i.ask ? i.when[L] : i.levels && !e.own && i.goal !== null ? `${i.levels.at[i.now].l[L]} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : e.contrast[L];
+  return { e, hr, l: hr.logHR * (scaled ? i.part : 1), text };
+}
 function disease() {
   const all = D.diseases.filter(d => !d.sex || d.sex === S.sex).sort((a, b) => a.name[L].localeCompare(b.name[L], t.loc));
   if (!all.some(d => d.id === S.disease)) S.disease = all[0].id;
@@ -148,31 +162,31 @@ function disease() {
   const d = all.find(d => d.id === S.disease), { life, own } = lifeRisk(d), w = S.sex === 'm' ? t.men : t.women;
   // Kouření a váha se týkají jen části lidí. Kdo je nevyplnil, tomu ukážeme čísla pro kuřáka a pro obézního, ne pro průměr.
   const as = { koureni: !S.smoke && [{ smoke: 'current' }, S.sex === 'z' ? t.whoSmokez : t.whoSmoke], hmotnost: !(S.height && S.weight) && [{ height: 180, weight: 105 }, t.whoBig] };
-  const pool = [...P.items, ...D.items.filter(i => i.id === 'koureni' && as.koureni)];
-  const r = pool.filter(i => i.dis[d.id] && !S.done.includes(i.id)).map(i => {
-    const x = as[i.id], l = x ? lifeRisk(d, { ...P.p, ...x[0] }).life : life;
-    return { i, e: i.dis[d.id], l, who: x && x[1], name: (i.disName ?? i.name)[L], r: diseaseRisk(l, i.dis[d.id].hr.logHR) };
+  const pool = P.items;
+  const r = pool.filter(i => i.dis[d.id] && !i.have).map(i => {
+    const o = onIll(i, d.id), x = as[i.id], l = x ? lifeRisk(d, { ...P.p, ...x[0] }).life : life;
+    return { i, ...o, l, cut: o.l, who: x && x[1], name: (i.disName ?? i.name)[L], r: diseaseRisk(l, o.l), zero: !o.l };
   }).sort((a, b) => b.r.fewer - a.r.fewer);
-  if (!r.some(x => x.i.id === S.best && x.r.fewer > 0)) S.best = r[0]?.i.id;
+  if (!r.some(x => x.i.id === S.best && x.cut < 0)) S.best = r[0]?.i.id;
   const b = r.find(x => x.i.id === S.best), base = b?.l ?? life, total = Math.round(base * 100), saved = b ? Math.max(0, Math.min(total, Math.round(b.r.fewer))) : 0;
-  $('d-head').textContent = fill(own ? t.illHead : t.illHeadAvg, { w: b?.who ? w + b.who : w, n: count(base * 100) }) + (b?.r.fewer > 0 ? ' ' + fill(t.illLess, { h: b.name, n: count(b.r.fewer) }) : '');
+  $('d-head').textContent = fill(own ? t.illHead : t.illHeadAvg, { w: b?.who ? w + b.who : w, n: count(base * 100) }) + (b?.cut < 0 ? ' ' + fill(t.illLess, { h: b.name, n: count(b.r.fewer) }) : '');
   $('hundred').innerHTML = Array.from({ length: 100 }, (_, k) => man(k < total - saved ? 's' : k < total ? 'f' : '')).join('');
   $('hundred').setAttribute('aria-label', fill(t.illAria, { n: total, s: saved }));
   $('d-src').innerHTML = `${esc(d.note[L])} <a href="${esc(d.url)}">${esc(d.source)}</a>${own ? ' ' + (S.sex === 'z' ? t.shiftedz : t.shifted) : ''}`;
-  $('d-list').innerHTML = r.length ? r.map(({ i, e, r, name, who }) => `<button type="button" class="dr" data-d="${i.id}" aria-pressed="${i.id === S.best}"${r.fewer > 0 ? '' : ' disabled'}>
-      <b>${esc(name)}</b><strong>${r.fewer > 0 ? '−' : r.fewer < 0 ? '+' : ''}${fill(t.of100, { n: r.fewer ? count(Math.abs(r.fewer)) : 0 })}</strong>
-      <span>${esc(e.contrast[L])}</span><span>${e.hr.logHR < 0 ? fill(t.lower, { p: pct(e.hr.logHR) }) : e.hr.logHR > 0 ? fill(t.higher, { p: pct(e.hr.logHR) }) : e.hr.why === 'gone' ? t.goneS : t.unprovenS}</span></button>`).join('') +
+  $('d-list').innerHTML = r.length ? r.map(({ i, hr, cut, text, r, name, zero }) => `<button type="button" class="dr" data-d="${i.id}" aria-pressed="${i.id === S.best}"${cut < 0 ? '' : ' disabled'}>
+      <b>${esc(name)}</b><strong>${cut < 0 ? '−' : cut > 0 ? '+' : ''}${fill(t.of100, { n: zero ? 0 : count(Math.abs(r.fewer)) })}</strong>
+      <span>${esc(text)}</span><span>${cut < 0 ? fill(t.lower, { p: pct(cut) }) : cut > 0 ? fill(t.higher, { p: pct(cut) }) : hr.why === 'gone' ? t.goneS : t.unprovenS}</span></button>`).join('') +
     `<details><summary>${t.illStudies}</summary><div class="in">${r.map(({ e, name }) => `<div><b>${esc(name)}</b>${studies(e.studies)}</div>`).join('')}</div></details>`
     : `<p>${t.illNone2}</p>`;
 }
 
 function causes() {
   const c = C.dead; $('priciny').hidden = !c; if (!c) return;
-  const top = c[S.sex], max = top[0][1], pool = [...P.items, ...D.items.filter(i => i.id === 'koureni' && !S.smoke)];
+  const top = c[S.sex], max = top[0][1], pool = P.items.filter(i => !i.have);
   $('c-sub').innerHTML = `${fill(t.sDie, { w: S.sex === 'm' ? t.men : t.women, c: esc(placeName(S.cc)), y: c.y })} <a href="${esc(D.causes.url)}">${esc(D.causes.source)}</a>`;
   $('causes').innerHTML = top.map(([id, v]) => {
     const k = D.causes.names[id];
-    const best = k.dis ? pool.filter(i => i.dis[k.dis]?.hr.logHR < 0).sort((a, b) => a.dis[k.dis].hr.logHR - b.dis[k.dis].hr.logHR).slice(0, 3) : [];
+    const best = k.dis ? pool.filter(i => i.dis[k.dis]).map(i => ({ i, l: onIll(i, k.dis).l })).filter(x => x.l < 0).sort((a, b) => a.l - b.l).slice(0, 3).map(x => x.i) : [];
     const say = k.tip ? k.tip[L] : best.length ? fill(t.dieDo, { l: best.map(i => low((i.disName ?? i.name)[L])).join(', ') }) : '';
     return `<div class="cause"><b>${esc(k.name[L])}</b><strong>${share(v)}</strong><div><i style="width:${v / max * 100}%"></i></div>${say ? `<span>${esc(say)}</span>` : ''}</div>`;
   }).join('');
@@ -222,9 +236,9 @@ function ads() {
 }
 // Překreslení nesmí zavřít otevřené podrobnosti ani ztratit fokus.
 function render() {
-  const open = [...document.querySelectorAll('#list details[open],#weak details[open]')].map(d => d.parentElement.querySelector('[data-p]').dataset.p);
+  const open = [...document.querySelectorAll('.row details[open]')].map(d => d.parentElement.dataset.id);
   compute(); form(); hero(); rows(); zeros(); disease(); causes(); save();
-  for (const id of open) { const d = $('p-' + id)?.parentElement.querySelector('details'); if (d) d.open = true; }
+  for (const id of open) { const d = document.querySelector(`.row[data-id="${id}"] details`); if (d) d.open = true; }
 }
 
 /* ---------- ovládání ---------- */
@@ -243,14 +257,25 @@ $('me').addEventListener('input', async e => {
 $('more').addEventListener('toggle', () => { S.more = $('more').open; save(); });
 $('lang').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) { S.lang = b.dataset.l; words(); render(); } });
 $('chips').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) { S.group = b.dataset.g; rows(); save(); $('chips').querySelector(`[data-g="${S.group}"]`).focus(); } });
-$('navyky').addEventListener('change', e => {
-  const id = e.target.dataset.p; if (!id) return;
-  S.plan = e.target.checked ? [...S.plan, id] : S.plan.filter(x => x !== id); compute(); hero(); save();
+const again = (sel) => { render(); document.querySelector(sel)?.focus({ preventScroll: true }); };
+// Úroveň pohybu a alkoholu je totéž pole jako nahoře ve formuláři.
+function setLevel(id, k) {
+  const i = D.items.find(i => i.id === id);
+  if (i.prof) S[i.prof] = i.levels.at[k].k; else S.lv = { ...S.lv, [id]: k };
+}
+document.querySelector('main').addEventListener('change', e => {
+  const { p, lv } = e.target.dataset;
+  if (lv) { setLevel(lv, +e.target.value); again(`[data-lv="${lv}"]`); }
+  if (p) { S.plan = e.target.checked ? [...S.plan, p] : S.plan.filter(x => x !== p); compute(); hero(); save(); }
 });
 $('navyky').addEventListener('click', e => {
-  const id = e.target.dataset.h; if (!id) return;
-  if (S.done.includes(id)) S.done = S.done.filter(x => x !== id); else { S.done = [...S.done, id]; S.plan = S.plan.filter(x => x !== id); }
-  render(); document.querySelector(`[data-h="${id}"]`)?.focus({ preventScroll: true });
+  const { h, on } = e.target.dataset, flip = (a, id) => (a.includes(id) ? a.filter(x => x !== id) : [...a, id]);
+  if (h) { S.done = flip(S.done, h); if (S.done.includes(h)) S.plan = S.plan.filter(x => x !== h); again(`[data-h="${h}"]`); }
+  if (on) {
+    const i = D.items.find(i => i.id === on);
+    if (i.id === 'koureni') S.smoke = 'current'; else if (i.levels) setLevel(on, i.levels.ask); else S.on = flip(S.on, on);
+    again(`.row[data-id="${on}"] :is(input,button,select)`);
+  }
 });
 $('disease').addEventListener('change', e => { S.disease = e.target.value; S.best = ''; disease(); save(); });
 $('d-list').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (b) { S.best = b.dataset.d; disease(); save(); $('d-list').querySelector(`[data-d="${S.best}"]`)?.focus(); } });
