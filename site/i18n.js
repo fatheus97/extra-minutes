@@ -1,7 +1,8 @@
 // Texty appky česky a anglicky. V textu {x} se doplní hodnota.
 export const T = {
   cs: {
-    title: 'Minuty navíc', loc: 'cs-CZ',
+    name: 'Minuty navíc', title: 'Minuty navíc: kolik minut života ti co přidá', loc: 'cs-CZ',
+    find: 'Hledat', findHint: 'Třeba teflon, káva nebo demence', noHit: 'Tohle tu nemáme. Zkus jiné slovo.', notYou: 'neplatí pro tvůj věk nebo pohlaví', isIll: 'nemoc', hits: 'Nalezeno: {n}',
     h1: 'Kolik minut života ti co přidá', lead: 'Čísla z metaanalýz, ne z reklam na doplňky. Nastav se a uvidíš, na co se zaměřit a co pustit z hlavy.',
     lang: 'Jazyk', country: 'Žiju v', sex: 'Jsem', m: 'muž', z: 'žena', age: 'Věk', more: 'Zpřesnit čísla', moreN: 'vyplněno {n} z {of}', avg: 'Co nevyplníš, bereme jako průměr země.',
     height: 'Výška', weight: 'Váha', sbp: 'Horní tlak', smoke: 'Kouření', active: 'Pohyb', drink: 'Alkohol', ill: 'Měl jsi nebo máš', illz: 'Měla jsi nebo máš', unknown: 'nevyplněno',
@@ -45,7 +46,7 @@ export const T = {
     min: 'min', s: 's', h: 'h', zero: '0 min',
     hIll: 'Jak se vyhnout nemocem', pick: 'Nemoc', illHead: 'Ze 100 {w} jako ty ji během života dostane {n}.', illHeadAvg: 'Ze 100 {w} ji během života dostane {n}.', men: 'mužů', women: 'žen', illLess: '{h}: o {n} méně.', whoSmoke: ', kteří kouří,', whoSmokez: ', které kouří,', whoBig: ' s obezitou',
     of100: '{n} ze 100', lower: 'riziko o {p} nižší', higher: 'riziko o {p} vyšší', goneS: 'po očištění nic', unprovenS: 'neprokázáno', illStudies: 'Studie k této nemoci', illNone2: 'Pro tuhle nemoc jsme u tvého nastavení nenašli návyk s dost spolehlivým číslem.', illAria: '{n} ze 100 onemocní, {s} z nich návyk ušetří.', shifted: 'Upraveno podle toho, co jsi o sobě vyplnil.', shiftedz: 'Upraveno podle toho, co jsi o sobě vyplnila.',
-    hDie: 'Na co se umírá', sDie: 'Podíl na úmrtích {w} od 30 let, {c}, {y}.', dieDo: 'Riziko nejvíc sráží: {l}.',
+    hDie: 'Na co se umírá', sDie: 'Podíl na úmrtích {w} od 30 let, {c}, {y}.', dieDo: 'Riziko nejvíc sráží: {l}.', dieAsk: 'A když se tě to týká: {l}.', dieFirst: 'Nejvíc pomůže, když se tě to týká: {l}.', dieAll: 'Každému pomáhá: {l}.',
     hHow: 'Jak ta čísla vznikla', facts: ['studií v PubMedu odpovídá hledání', 'metaanalýz jsme stáhli a strojově prošli', 'prací vstupuje do výpočtu, každá s odkazem'],
     method: [
       ['Od studie k minutám', 'Metaanalýza řekne, o kolik procent míň umírají lidé, kteří něco dělají. My to pustíme na úmrtnostní tabulku tvé země, pohlaví a ročníku rok po roku až do 110 let. Rozdíl v délce života pak rozpočítáme na jednotlivé dny a dávky.'],
@@ -69,7 +70,8 @@ export const T = {
     foot: 'Minuty jsou průměr za velkou skupinu lidí, ne předpověď pro tebe. Appka nenahrazuje lékaře. Léky nenasazuj ani nevysazuj podle webu. Čísla z uvedených studií sestavila umělá inteligence a žádný lékař je nerecenzoval.', foot2: 'Bez registrace. Nastavení zůstává jen v tvém prohlížeči.', updated: 'Studie naposledy zkontrolovány {d}.', fail: 'Data se nepodařilo načíst. Zkus stránku obnovit.'
   },
   en: {
-    title: 'Extra minutes', loc: 'en-GB',
+    name: 'Extra Minutes', title: 'Extra Minutes: how many minutes of life each habit adds', loc: 'en-GB',
+    find: 'Search', findHint: 'Try Teflon, coffee or dementia', noHit: 'We do not have that. Try another word.', notYou: 'does not apply to your age or sex', isIll: 'disease', hits: 'Found: {n}',
     h1: 'How many minutes of life each habit adds', lead: 'Numbers from meta-analyses, not from supplement ads. Set yourself up and see what to focus on and what to stop worrying about.',
     lang: 'Language', country: 'I live in', sex: 'I am', m: 'male', z: 'female', age: 'Age', more: 'Sharpen the numbers', moreN: '{n} of {of} filled in', avg: 'Anything left blank is taken as your country’s average.',
     height: 'Height', weight: 'Weight', sbp: 'Systolic pressure', smoke: 'Smoking', active: 'Exercise', drink: 'Alcohol', ill: 'You have or had', illz: 'You have or had', unknown: 'not set',
@@ -113,7 +115,7 @@ export const T = {
     min: 'min', s: 's', h: 'h', zero: '0 min',
     hIll: 'How to dodge diseases', pick: 'Disease', illHead: 'Of 100 {w} like you, {n} will get it in their lifetime.', illHeadAvg: 'Of 100 {w}, {n} will get it in their lifetime.', men: 'men', women: 'women', illLess: '{h}: {n} fewer.', whoSmoke: ' who smoke', whoSmokez: ' who smoke', whoBig: ' with obesity',
     of100: '{n} in 100', lower: '{p} lower risk', higher: '{p} higher risk', goneS: 'nothing after correction', unprovenS: 'not proven', illStudies: 'Studies on this disease', illNone2: 'For your settings we found no habit with a reliable enough number for this disease.', illAria: '{n} in 100 get ill, the habit spares {s} of them.', shifted: 'Adjusted to what you told us about yourself.', shiftedz: 'Adjusted to what you told us about yourself.',
-    hDie: 'What people die of', sDie: 'Share of deaths of {w} aged 30 and over, {c}, {y}.', dieDo: 'What cuts the risk most: {l}.',
+    hDie: 'What people die of', sDie: 'Share of deaths of {w} aged 30 and over, {c}, {y}.', dieDo: 'What cuts the risk most: {l}.', dieAsk: 'And if it applies to you: {l}.', dieFirst: 'What helps most, if it applies to you: {l}.', dieAll: 'For everyone: {l}.',
     hHow: 'How the numbers were made', facts: ['PubMed studies match the search', 'meta-analyses downloaded and machine-screened', 'papers feed the calculation, each with a link'],
     method: [
       ['From study to minutes', 'A meta-analysis says by what percentage fewer people die if they do something. We run that through the life table of your country, sex and birth year, year by year up to age 110. The difference in lifespan is then split into days and doses.'],

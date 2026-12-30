@@ -3,6 +3,8 @@
 Kolik minut života ti přidá běh, hrst ořechů nebo vitamin D. Na co se zaměřit a co pustit z hlavy. Česky a anglicky, pro 235 zemí, bez registrace.
 Statická stránka bez závislostí: `site/`. Data počítají skripty v `scripts/`.
 
+**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 150 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
+
 ## Jak to funguje
 
 1. `scripts/search.mjs` projde PubMed: každý návyk × úmrtí a nemoci. Stáhne abstrakty metaanalýz a vytáhne poměry rizik.
@@ -22,9 +24,24 @@ Výpočet (`throughCauses` a `chain` v `site/model.js`, bublina „Výpočet:“
 
 Hranice (`LEAST` a `shelf` v `site/model.js`): co přidá míň než 5 minut denně, u slabého důkazu míň než 10, je nula. Zbytek se dělí na čtyři police: „levná jistota“ (škoda má důkaz, jen ne v minutách, a v `data/text.mjs` je výměna zadarmo, `swap`), „pusť z hlavy“ (změřeno a nic, drobné, nebo `calm` = to, čeho se lidé bojí, se ve studiích na lidech celkově neukázalo), „smysl to má“ (sráží riziko nemoci aspoň o 5 %, nebo `good`) a „neví se“. `top` = mluví se o tom nejvíc, v přehledu nahoře má přednost.
 
+Výpočet a texty k němu (`site/view.js`) nesahají na stránku, takže je používá appka i generátor stránek níž. Podmínka, kterou člověk nepotvrdil, se vždy píše s „když“ („když žiješ bez partnera“), nikdy jako tvrzení o něm. V části o nemocech stojí takové návyky pod vlastním nadpisem a samy se nevyberou. Hlídá to test.
+
+Hledání bere název, text karty a slova z `data/words.mjs` (cigarety, ibuprofen, 5G). Háčky ani koncovky nevadí. Odkaz `#n-teflon` skočí na návyk, `#d-demence` na nemoc.
+
 Přehled nahoře (`brief` v `site/app.js`) ukazuje jen to, co se týká každého, nebo co člověk sám potvrdil. Podmíněné návyky (samota, kouření, vysoký tlak…) čekají v části „Jen když se tě to týká“.
 
 Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `data/text.mjs`, texty appky v `site/i18n.js`.
+
+## Vyhledávače a jazykové modely
+
+Roboti jazykových modelů nespouštějí JavaScript, z appky samotné by viděli prázdnou stránku. `npm run pages` (`scripts/pages.mjs`) proto složí `_site/`, který se nasazuje:
+
+- `/cs/` a `/en/` s textem přímo v HTML, `/` podle jazyka prohlížeče,
+- stránku pro každý návyk a nemoc v obou řečech (čísla pro vzorové lidi, česky Česko, anglicky USA) a přehled od A do Z,
+- popisky, náhledy pro sdílení, strukturovaná data schema.org, `sitemap.xml`, `llms.txt` a `llms-full.txt`.
+
+Adresy drží `data/slugs.json`: jednou zapsaná se nemění, ani když se návyk přejmenuje. Datum změny v mapě webu se hne, jen když se změnil obsah (`pages.json`, otisk z minulého nasazení). Po nasazení `scripts/ping.mjs` pošle změněné adresy přes IndexNow (Bing, Seznam a další). Google čte `sitemap.xml` z Search Console, soubor nebo značku pro ověření stačí dát do `web/`.
+`robots.txt` patří do kořene domény, kam tenhle projekt nedosáhne. Žádný tam není, takže roboti smějí všude.
 
 ## Aktualizace
 

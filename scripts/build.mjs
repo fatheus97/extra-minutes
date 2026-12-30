@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { INTERVENTIONS, DISEASES, GROUPS } from '../data/catalog.mjs';
 import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
 import { TEXT } from '../data/text.mjs';
+import { WORDS } from '../data/words.mjs';
 import * as M from '../site/model.js';
 const { pool, correct, current } = M;
 
@@ -65,7 +66,7 @@ export function build() {
     // Vedlejší výsledky jen pro dopočet: srdce a cévy, rakovina celkem.
     const big = Object.fromEntries(mine.filter(e => BIG[e.out]).map(e => { const { studies, ...x } = pack(e); return [e.out, { ...x, studies: studies.map(({ q, ...s }) => ({ ...s, q })) }]; }));
     items.push({
-      ...it, ...TEXT[it.id], ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
+      ...it, ...TEXT[it.id], ...(WORDS[it.id] && { find: WORDS[it.id] }), ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
       ...(lab.length && { lab }), ...(calc && { calc }), ...(Object.keys(big).length && { big }),
       // Kde délku života nikdo neměřil a návyk má ve výčtu `calc`, je hlavním číslem dopočet, vždy jako slabý důkaz.
       ...(it.calc && { hr: { ...calc, raw: calc.logHR, rawLo: calc.lo, rawHi: calc.hi, why: calc.hi < 0 ? null : 'unproven', grade: 1, k: 1 }, design: 'calc' }),

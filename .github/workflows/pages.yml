@@ -18,8 +18,14 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm test
+      # Minulý seznam stránek s otisky: podle něj se pozná, co se opravdu změnilo.
+      - run: mkdir -p .cache && curl -sf https://fatheus97.github.io/extra-minutes/pages.json -o .cache/pages.json || true
+      - run: node scripts/pages.mjs .cache/pages.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
-        with: { path: site }
+        with: { path: _site }
       - id: d
         uses: actions/deploy-pages@v4
+      # Bing, Seznam a další se o změněných stránkách dozvědí hned. Google tohle neumí, ten čte sitemap.xml.
+      - run: node scripts/ping.mjs
+        continue-on-error: true

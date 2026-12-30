@@ -1,0 +1,25 @@
+/* Stránky pro jednotlivé návyky a nemoci. Základ je style.css z appky. */
+.top{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;margin-bottom:22px}
+.top a{display:inline-grid;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.top a:hover{text-decoration:underline}
+.answer{margin-top:16px;font-size:1.25rem;line-height:1.4;max-width:46ch;font-weight:600;text-wrap:pretty}
+.go{display:inline-grid;place-items:center;min-height:48px;margin-top:22px;padding:6px 20px;background:var(--gain);color:#1b0a0c;font-weight:700;text-decoration:none}
+.go:focus-visible{outline-offset:3px}
+.text>*+*{margin-top:18px}
+.text h2{font-size:1.6rem;margin-top:48px}
+.text>p{max-width:72ch}
+.text .in{max-width:none}
+.text .in>*{max-width:74ch}
+.text details{margin-top:18px}
+td b,td strong{font-variant-numeric:tabular-nums}
+td:first-child{font-weight:600}
+.nums td:not(:first-child),.nums th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.nums th:last-child,.nums td:last-child{padding-right:0}
+.nums strong{font-weight:800;font-stretch:84%;font-size:1.25rem;white-space:nowrap}
+.nums small{display:block}
+.links{columns:3 240px;column-gap:32px;list-style:none;margin:12px 0 0;padding:0}
+.links li{break-inside:avoid}
+.links a{display:inline-grid;align-items:center;min-height:44px}
+.az h3{margin:24px 0 0}
+html[lang=cs] .az[lang=en],html[lang=en] .az[lang=cs]{display:none}
+@media(max-width:560px){.nums .wide-only{display:none}.nums td,.nums th{padding-right:10px}}
