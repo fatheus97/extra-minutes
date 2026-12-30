@@ -45,7 +45,7 @@ export const T = {
     hCheck: 'Zkouška proti jiným výpočtům', sCheck: 'Stejný model jsme pustili na otázky, které už někdo spočítal. Vychází opatrněji než publikovaná čísla.', cols: ['Otázka', 'Publikováno', 'Náš model'],
     checks: { smoke: 'O kolik let připraví kouření celý život', quit: 'Přestat kouřit ve 40 a v 50', move: 'Hodně pohybu proti žádnému, od 40', five: 'Pět zdravých návyků proti žádnému, od 50, muži a ženy', ill: 'Dvě z nemocí cukrovka, infarkt, mrtvice v 60', food: 'Z nejhoršího jídelníčku na nejlepší od 40, muži a ženy' },
     foodNote: 'U jídla se lišíme schválně. Autoři sečetli všechny potraviny naplno. Lidé, kteří středomořskou stravu drží nejpoctivěji, ale umírají jen asi o pětinu méně často než ti, kteří ji nedrží. Z toho 10 let nevychází.', yrs: 'roku', yrsN: n => (n === 1 ? 'rok' : n < 5 ? 'roky' : 'let'), and: 'a',
-    donate: 'Přispět na provoz',
+    donate: 'Přispět na Ko-fi', gift: 'Extra Minutes je zdarma. Pokud chceš, můžeš dobrovolně přispět na provoz webu a mou práci. Za příspěvek nezískáš žádné výhody ani služby navíc.',
     foot: 'Minuty jsou průměr za velkou skupinu lidí, ne předpověď pro tebe. Appka nenahrazuje lékaře. Léky nenasazuj ani nevysazuj podle webu. Čísla z uvedených studií sestavila umělá inteligence a žádný lékař je nerecenzoval.', foot2: 'Bez registrace. Nastavení zůstává jen v tvém prohlížeči.', updated: 'Studie naposledy zkontrolovány {d}.', fail: 'Data se nepodařilo načíst. Zkus stránku obnovit.'
   },
   en: {
@@ -93,7 +93,7 @@ export const T = {
     hCheck: 'Tested against other calculations', sCheck: 'We ran the same model on questions somebody has already answered. It comes out more cautious than the published numbers.', cols: ['Question', 'Published', 'Our model'],
     checks: { smoke: 'Years lost to lifelong smoking', quit: 'Quitting smoking at 40 and at 50', move: 'Lots of exercise vs none, from 40', five: 'Five healthy habits vs none, from 50, men and women', ill: 'Two of diabetes, heart attack, stroke at 60', food: 'From the worst diet to the best from 40, men and women' },
     foodNote: 'On food we differ on purpose. The authors added up every food in full. But people who follow a Mediterranean diet most closely die only about a fifth less often than those who do not. That does not add up to 10 years.', yrs: 'years', yrsN: n => (n === 1 ? 'year' : 'years'), and: 'and',
-    donate: 'Chip in for running costs',
+    donate: 'Contribute on Ko-fi', gift: 'Extra Minutes is free. If you like, you can make a voluntary contribution towards running the site and my work. You will not receive any extra features or services in return.',
     foot: 'Minutes are an average over a large group of people, not a prediction for you. This app does not replace a doctor. Do not start or stop medication because of a website. The numbers were compiled from the cited studies by an AI and have not been reviewed by a doctor.', foot2: 'No sign-up. Your settings stay in your browser only.', updated: 'Studies last checked on {d}.', fail: 'The data could not be loaded. Try refreshing the page.'
   }
 };
