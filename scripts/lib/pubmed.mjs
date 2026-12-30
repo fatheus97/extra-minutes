@@ -11,7 +11,7 @@ async function call(path, body) {
     try {
       const r = await fetch(BASE + path, {
         method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
-        body: body + '&tool=minuty-navic' + KEY, signal: AbortSignal.timeout(60000)
+        body: body + '&tool=extra-minutes' + KEY, signal: AbortSignal.timeout(60000)
       });
       const text = await r.text();
       if (r.ok && !/^\s*\{"error"/.test(text)) return text;
