@@ -12994,6 +12994,17 @@
      "quote": "The pooled analysis of four RCTs showed no significant reduction in all-cause mortality (RR = 1.030; 95% CI: 0.945, 1.122)."
     },
     {
+     "pmid": "26899376",
+     "est": 1.04,
+     "lo": 0.87,
+     "hi": 1.24,
+     "author": "Diao",
+     "year": 2016,
+     "journal": "Vaccine",
+     "title": "Efficacy of 23-valent pneumococcal polysaccharide vaccine in preventing community-acquired pneumonia among immunocompetent adults: A systematic review and meta-analysis of randomized trials.",
+     "quote": "PPV-23 did not prevent all-cause mortality ([RR] 1.04, [95%CI] 0.87-1.24, p=0.95, I(2)=0%)."
+    },
+    {
      "pmid": "23440780",
      "est": 0.9,
      "lo": 0.74,
