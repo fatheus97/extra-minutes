@@ -50,7 +50,7 @@ if (process.argv[1]?.endsWith('update.mjs')) {
       const ok = !e.studies.some(s => s.pmid === c.pmid) && kinds.get(`${c.i}/${out}/${c.pmid}`)?.size === 1 && fits(c, e);
       if (ok) {
         const { pmid, est, lo, hi, year, author, journal, title } = c;
-        e.studies.push({ pmid, est, lo, hi, ...(ok.power !== 1 && { power: ok.power }), ...(/umbrella review(?! and meta)/i.test(title) && { kind: 'umbrella' }), author, year, journal, title, quote: c.sentence, auto: true });
+        e.studies.push({ pmid, est, lo, hi, ...(ok.power !== 1 && { power: ok.power }), ...(/umbrella review(?! and (updated )?(systematic review and )?meta)/i.test(title) && { kind: 'umbrella' }), author, year, journal, title, quote: c.sentence, auto: true });
         added.push(`${c.i}: ${author} ${year}, ${est} (${lo}–${hi})`);
       } else queue.push(c);
     }

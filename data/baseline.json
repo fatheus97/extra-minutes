@@ -408,14 +408,14 @@
   },
   "zlomenina": {
    "risk": {
-    "m": 0.046,
-    "z": 0.121
+    "m": 0.067,
+    "z": 0.089
    },
    "url": "https://pubmed.ncbi.nlm.nih.gov/21557096/",
    "source": "Hopkins 2012, Osteoporos Int",
    "note": [
-    "Celoživotní riziko od 50 let, Kanada.",
-    "Lifetime risk from age 50, Canada."
+    "Celoživotní riziko od 50 let s výhledem do budoucna, Kanada.",
+    "Projected lifetime risk from age 50, Canada."
    ]
   },
   "artroza": {

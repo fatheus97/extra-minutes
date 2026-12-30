@@ -37,8 +37,9 @@ test('žádná práce se v jednom srovnání nepočítá dvakrát', () => {
   for (const e of ev.effects) {
     const seen = new Set();
     for (const s of e.studies) { const k = `${s.pmid} ${s.sex ?? ''} ${s.est} ${s.lo} ${s.hi}`; assert.ok(!seen.has(k), `${e.i}/${e.out} ${k}`); seen.add(k); }
-    const use = current(e.studies, +J('data/search-log.json').checked.slice(0, 4)), metas = new Set(use.filter(s => !s.kind).map(s => s.pmid));
-    assert.ok(use.length, `${e.i}/${e.out}`); if (metas.size >= 2) assert.ok(use.every(s => !s.kind), `${e.i}/${e.out}`);
+    const use = current(e.studies, +J('data/search-log.json').checked.slice(0, 4)), metas = use.filter(s => !s.kind), last = Math.max(0, ...e.studies.filter(s => !s.kind).map(s => s.year));
+    assert.ok(use.length, `${e.i}/${e.out}`); assert.ok(use.every(s => s.kind !== 'one' || s.year > last || s.solo >= last), `${e.i}/${e.out}: jednotlivá studie, kterou už může zahrnovat metaanalýza`);
+    if (new Set(metas.map(s => s.pmid)).size >= 2) assert.ok(use.every(s => s.kind !== 'umbrella'), `${e.i}/${e.out}`);
   }
 });
 test('úrovně, podmínky a výchozí stav: platná id, dva jazyky, rostoucí cíl', () => {
@@ -46,7 +47,8 @@ test('úrovně, podmínky a výchozí stav: platná id, dva jazyky, rostoucí c�
   for (const [id, L] of Object.entries(LEVELS)) {
     assert.ok(I.has(id), id); assert.ok(L.at[L.now] && L.goals.length && L.goals.every(g => L.at[g]), id);
     L.at.forEach((l, k) => { two(l.l, `${id} ${k}`); assert.ok(l.x >= -1 && l.x <= 1.2, id); });
-    for (const k of ['n', 't', 'k']) { const c = L.at.filter(l => l[k] !== undefined).length; assert.ok(c === 0 || c === L.at.length, `${id}.${k} jen u některých úrovní`); }
+    assert.ok(!L.num || L.at.every((l, k) => l.v > (L.at[k - 1]?.v ?? 0)), id + ': přesné číslo potřebuje rostoucí stupnici');
+    for (const k of ['n', 't', 'k', 'v']) { const c = L.at.filter(l => l[k] !== undefined).length; assert.ok(c === 0 || c === L.at.length, `${id}.${k} jen u některých úrovní`); }
     assert.ok(L.at.some(l => l.x === 0) && L.at.some(l => l.x === 1), id + ': stupnice musí obsahovat obě strany srovnání');
   }
   for (const [id, v] of Object.entries(WHEN)) { assert.ok(I.has(id), id); two(v, id); }

@@ -10,10 +10,10 @@ Statická stránka bez závislostí: `site/`. Data počítají skripty v `script
 3. `scripts/build.mjs` vyřadí duplicity, studie spojí, u pozorovacích strhne 9 % za zkreslení a zapíše `site/data.json`.
 4. `site/model.js` v prohlížeči pustí poměr rizik na úmrtnostní tabulku země, pohlaví a ročníku a převede ho na minuty.
 
-Odkud a kam: studie srovnává dva stavy (2 000 a 7 000 kroků). `data/levels.mjs` má mezi nimi stupnici: kolik účinku už člověk na které úrovni má, kde je běžný člověk a kam mířit. Appka počítá jen zbytek.
+Odkud a kam: studie srovnává dva stavy (2 000 a 7 000 kroků). `data/levels.mjs` má mezi nimi stupnici: kolik účinku už člověk na které úrovni má, kde je běžný člověk a kam mířit. Appka počítá jen zbytek. Kroky (`num`) člověk zadává přesným číslem, mezi úrovněmi se dopočítá přímkou.
 Tamtéž jsou návyky s podmínkou (`WHEN`), které stojí stranou, dokud je člověk nepotvrdí.
 
-Duplicity (`current` v `site/model.js`): metaanalýzy sdílejí původní studie. Jsou-li aspoň dvě běžné metaanalýzy, vypadne přehled přehledů a jednotlivá studie. Jsou-li aspoň tři práce mladší deseti let, vypadnou starší. V appce zůstanou vidět s poznámkou, že se nepočítají.
+Duplicity (`current` v `site/model.js`): metaanalýzy sdílejí původní studie. Práce s `same` má tytéž lidi jako jiná v seznamu a nepočítá se. Jednotlivá studie se počítá, jen když je novější než všechny metaanalýzy, nebo má `solo` (rok, do kterého je ověřeno, že v žádné není). Malá studie s širokým rozmezím ustoupí přesnější. Přehled přehledů vypadne, jsou-li aspoň dvě běžné metaanalýzy. Jsou-li aspoň tři práce mladší deseti let, vypadnou starší. V appce zůstanou vidět s poznámkou, že se nepočítají.
 
 Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `data/text.mjs`, texty appky v `site/i18n.js`.
 
@@ -23,6 +23,7 @@ Riziko nemocí a jejich zdroje jsou v `data/baseline.json`, texty návyků v `da
 Zbytek vypíše do `data/novinky.md`. Když se výsledek hodně pohne nebo časopis použitou práci stáhl, otevře pull request a čeká na člověka.
 
 Úmrtnost a rizikové faktory zemí se mění pomalu, `scripts/countries.py` stačí pustit jednou za dva roky (Python, soubor `mx1dt.rda` z balíčku wpp2024) a po něm `scripts/causes.py` na příčiny úmrtí.
+Stav na konci roku 2026: OSN má nejnovější revizi 2024 (s výhledem do roku 2100), WHO příčiny úmrtí a prach do roku 2023, tlak do roku 2015. Studie žádnou horní hranici roku nemají.
 
 ## Spuštění
 

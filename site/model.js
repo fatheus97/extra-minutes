@@ -44,12 +44,17 @@ export function remainingYears(mu, age, { base = 0, effects = [] } = {}) {
 }
 
 // Které práce se počítají. Novější metaanalýza většinou obsahuje i studie té starší, takže bez výběru bychom stejné lidi počítali víckrát.
-//  1) Jsou-li aspoň dvě běžné metaanalýzy, nepočítá se přehled přehledů ani jednotlivá studie: ta do nich buď už patří, nebo se dostane do příští.
-//  2) Jsou-li aspoň tři práce mladší deseti let, starší vypadnou.
+//  0) `same` = člověk ověřil, že jde o tytéž lidi jako v jiné práci ze seznamu.
+//  1) Jednotlivá studie se nepočítá, když existuje stejně stará nebo novější metaanalýza: ta ji už nejspíš zahrnuje. Výjimka `solo` = rok, do kterého je ověřeno, že v žádné není.
+//  2) Přehled přehledů se nepočítá, jsou-li aspoň dvě běžné metaanalýzy.
+//  3) Malá jednotlivá studie s širokým rozmezím (horní mez přes 1,6násobek dolní) se nepočítá, když je po ruce přesnější práce.
+//  4) Jsou-li aspoň tři práce mladší deseti let, starší vypadnou.
 const count = a => new Set(a.map(s => s.pmid)).size;
 export function current(list, year) {
-  const meta = list.filter(s => !s.kind);                 // kind: 'one' = jedna skupina lidí, 'umbrella' = přehled přehledů
-  const a = count(meta) >= 2 ? meta : list, fresh = a.filter(s => s.year >= year - 10);
+  list = list.filter(s => !s.same);
+  const meta = list.filter(s => !s.kind), last = Math.max(0, ...meta.map(s => s.year)), many = count(meta) >= 2;   // kind: 'one' = jedna skupina lidí, 'umbrella' = přehled přehledů
+  const vague = s => s.kind === 'one' && s.hi / s.lo > 1.6, firm = list.some(s => !vague(s));
+  const a = list.filter(s => !s.kind || (s.kind === 'one' ? (s.year > last || s.solo >= last) && !(firm && vague(s)) : !many)), fresh = a.filter(s => s.year >= year - 10);
   return count(fresh) >= 3 ? fresh : a;
 }
 
@@ -75,7 +80,9 @@ export function pool(list) {
   const se = Math.sqrt(within ** 2 + tau2);
   // Prokázala stejný směr každá práce zvlášť? Pak rozpor jen ve velikosti neznamená „neprokázáno“.
   const agree = x.every(i => Math.abs(i.y) > 1.959964 * i.se && i.y * mu > 0);
-  return { logHR: mu, se, tau2, k: x.length, agree };
+  // Jediná práce, jejíž zveřejněné rozmezí sahá na 1,00, neprokázala nic. Přepočet ze zaokrouhlených čísel by ji mohl o vlásek pustit.
+  const edge = list.length === 1 && (list[0].lo - 1) * (list[0].hi - 1) <= 0;
+  return { logHR: mu, se, tau2, k: x.length, agree, edge };
 }
 
 // Pozorovací studie účinek nadsazují (zdravější lidé dělají víc zdravých věcí najednou).
@@ -90,7 +97,7 @@ export function correct(p, design, bias) {
     logHR: p.logHR < 0 ? Math.min(0, m) : Math.max(0, m),
     lo: toNull(lo), hi: toNull(hi),
     rawLo: lo, rawHi: hi, raw: p.logHR,
-    proven: lo * hi > 0 || !!p.agree,   // syrový interval neobsahuje nulu, nebo ji neobsahuje žádná z prací
+    proven: !p.edge && (lo * hi > 0 || !!p.agree),   // syrový interval neobsahuje nulu, nebo ji neobsahuje žádná z prací
     gone: p.logHR < 0 ? m >= 0 : m <= 0
   };
 }
@@ -123,15 +130,21 @@ export const bmi = p => p.weight / (p.height / 100) ** 2;
 export const bmiRisk = (b, table) => table.find(r => b < r.to).rr;
 const sum = o => Object.values(o).reduce((a, b) => a + b, 0);
 
+// Přesná hodnota mezi úrovněmi: účinek i čas dopočítá přímkou. Mimo stupnici platí krajní úroveň, tam už studie nic neříkají.
+export function between(at, v) {
+  const c = Math.min(at.at(-1).v, Math.max(at[0].v, v)), k = Math.max(1, at.findIndex(l => l.v >= c)), a = at[k - 1], b = at[k], f = (c - a.v) / (b.v - a.v), mid = (p, q) => p + (q - p) * f;
+  return { x: mid(a.x, b.x), t: mid(a.t, b.t), v, near: f < 0.5 ? k - 1 : k };
+}
+
 // Návyk na míru: jestli se člověka týká, na jaké úrovni je teď, kam míří a kolik z účinku mu ještě chybí.
 // Studie srovnávají určité rozpětí (třeba 2 000 a 7 000 kroků). Úroveň x říká, jakou část toho účinku člověk už má.
-// p.lv = úrovně, které člověk zadal, p.done = návyky, které už má, p.on = podmínky, které se ho týkají.
+// p.lv = úrovně, které člověk zadal, p.ex = přesná čísla místo úrovní (kroky), p.done = návyky, které už má, p.on = podmínky, které se ho týkají.
 export function fit(item, p) {
   const b = p.height && p.weight ? bmi(p) : null, f = item.for ?? {}, full = item.by?.[p.sex] ?? item.hr, L = item.levels;
   if (f.sex && f.sex !== p.sex) return null;
   if (p.age < (f.min ?? 0) || p.age > (f.max ?? 200)) return null;
   // ask = návyk s podmínkou, o které člověk nic neřekl. Patří zvlášť, ne mezi čísla pro něj.
-  let ask = !!item.when && !p.on?.includes(item.id), now = null, goal = null, part = 1, had = 0, hr = full, have = !!p.done?.includes(item.id);
+  let ask = !!item.when && !p.on?.includes(item.id), now = null, cur = null, goal = null, part = 1, had = 0, hr = full, have = !!p.done?.includes(item.id);
   if (f.smoke) {
     if (p.smoke ? !f.smoke.includes(p.smoke) : item.prof !== 'smoke' && !f.smoke.includes('never')) return null;
     if (p.smoke && item.prof === 'smoke') ask = false;
@@ -140,19 +153,20 @@ export function fit(item, p) {
   if (f.sbp && p.sbp) { if (p.sbp < f.sbp) return null; ask = false; part = Math.min(4, (p.sbp - 125) / 10); }   // léky srazí tlak na 125
   if (item.air) part = Math.max(0, (p.pm - 5) / 20);
   if (L) {
-    const x = i => L.at[i].x, given = item.prof ? L.at.findIndex(l => l.k === p[item.prof]) : p.lv?.[item.id] ?? -1, own = given >= 0 && given < L.at.length;
+    const x = i => L.at[i].x, exact = L.num && p.ex?.[item.id] >= 0 ? between(L.at, p.ex[item.id]) : null, given = exact ? exact.near : item.prof ? L.at.findIndex(l => l.k === p[item.prof]) : p.lv?.[item.id] ?? -1, own = given >= 0 && given < L.at.length;
     now = own ? given : ask ? L.ask : L.now;
     if (own) ask = false;
-    goal = L.goals.find(g => x(g) > x(now) + 1e-9) ?? null;
-    if (item.per) { hr = item.per[L.at[now].k]; part = 1; } else { part = goal === null ? 0 : x(goal) - x(now); had = own && full ? (x(now) - x(L.now)) * full.logHR : 0; }
+    cur = exact ?? L.at[now];
+    goal = L.goals.find(g => x(g) > cur.x + (exact ? 0.05 : 1e-9)) ?? null;   // komu do cíle chybí sotva pár procent, tomu ukážeme až další
+    if (item.per) { hr = item.per[L.at[now].k]; part = 1; } else { part = goal === null ? 0 : x(goal) - cur.x; had = own && full ? (cur.x - x(L.now)) * full.logHR : 0; }
     have = own && goal === null;
   } else if (have) had = (full?.logHR ?? 0) * part;
   if (have) ask = false;
   const k = have || L && goal === null ? 0 : part;
-  const per = L && goal !== null && L.at[goal].n !== undefined ? L.at[goal].n - L.at[now].n : 0, t = L && goal !== null ? L.at[goal].t - L.at[now].t : NaN;
+  const per = L && goal !== null && L.at[goal].n !== undefined ? L.at[goal].n - L.at[now].n : 0, t = L && goal !== null ? L.at[goal].t - cur.t : NaN;
   return {
-    ...item, full: hr, hr: hr && { ...hr, logHR: hr.logHR * k, lo: hr.lo * k, hi: hr.hi * k }, now, goal, part: k, had: had < 0 || L ? had : 0, have, ask,
-    perWeek: per > 0 ? per : item.perWeek, daily: L?.at[0].n !== undefined && !(per > 0), time: t >= 0 ? t : item.time
+    ...item, full: hr, hr: hr && { ...hr, logHR: hr.logHR * k, lo: hr.lo * k, hi: hr.hi * k }, now, cur, goal, part: k, had: had < 0 || L ? had : 0, have, ask,
+    perWeek: per > 0 ? per : item.perWeek, daily: L?.at[0].n !== undefined && !(per > 0), time: t >= 0 ? Math.round(t) : item.time
   };
 }
 

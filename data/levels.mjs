@@ -1,12 +1,13 @@
 // Úrovně návyků: odkud a kam. Studie měří rozdíl mezi dvěma stavy, tady je celá stupnice mezi nimi.
 // x = jaká část účinku ze srovnání ve studiích na téhle úrovni platí (0 = výchozí stav studie, 1 = její cíl),
 // l = popis [česky, anglicky], n = kolik dávek týdně to je, t = kolik minut denně to zabere,
+// v = přesná hodnota; s `num` (jednotka) ji člověk zadá číslem a mezi úrovněmi se dopočítá přímkou,
 // now = typický člověk, goals = kam mířit, ask = na jaké úrovni počítáme toho, koho se podmínka týká.
 // src = odkud je tvar křivky a typická úroveň. U srovnání „nejvíc proti nejmíň“ je typický člověk uprostřed.
 const at = (...a) => a.map(([x, cs, en, more]) => ({ x, l: [cs, en], ...more }));
 export const LEVELS = {
   // Ding 2025 (2 000 → 7 000), Liu 2022 (4 000 = polovina účinku), Stens 2023, Paluch 2022. Typicky 5 000: Althoff 2017, 111 zemí, průměr 4 961.
-  kroky: { now: 2, goals: [3, 4], src: ['28693034', '35819337', '35247352', '37676198'], at: at([0, '2 000 kroků denně', '2,000 steps a day', { t: 20 }], [0.42, '3 500 kroků denně', '3,500 steps a day', { t: 35 }], [0.7, '5 000 kroků denně', '5,000 steps a day', { t: 50 }], [1, '7 000 kroků denně', '7,000 steps a day', { t: 70 }], [1.15, '10 000 kroků denně', '10,000 steps a day', { t: 100 }]) },
+  kroky: { now: 2, goals: [3, 4], num: ['kroků denně', 'steps a day'], src: ['28693034', '35819337', '35247352', '37676198'], at: at([0, '2 000 kroků denně', '2,000 steps a day', { v: 2000, t: 20 }], [0.42, '3 500 kroků denně', '3,500 steps a day', { v: 3500, t: 35 }], [0.7, '5 000 kroků denně', '5,000 steps a day', { v: 5000, t: 50 }], [1, '7 000 kroků denně', '7,000 steps a day', { v: 7000, t: 70 }], [1.15, '10 000 kroků denně', '10,000 steps a day', { v: 10000, t: 100 }]) },
   // Garcia 2023, tabulka 1: 0,77 / 0,69 / 0,66 při poloviční, celé a dvojnásobné doporučené dávce.
   aerobni: { now: 1, goals: [2, 3], src: ['36854652'], at: at([0, 'skoro žádný', 'almost none', { k: 'none', n: 0 }], [0.7, '75 minut týdně', '75 minutes a week', { k: 'some', n: 2.5 }], [1, '150 minut týdně', '150 minutes a week', { k: 'enough', n: 5 }], [1.12, '300 minut týdně', '300 minutes a week', { k: 'lots', n: 10 }]) },
   // Patterson 2018: riziko roste hlavně nad 8 hodin.
@@ -41,7 +42,7 @@ export const LEVELS = {
 export const WHEN = {
   koureni: ['Kouříš', 'You smoke'], alkohol: ['Piješ víc než jedno pivo denně', 'You have more than one beer a day'], hmotnost: ['Máš BMI nad 30', 'Your BMI is over 30'],
   spanek: ['Spíš pod 7 hodin', 'You sleep under 7 hours'], pasivni: ['Žiješ nebo pracuješ s kuřákem', 'You live or work with a smoker'], sluch: ['Špatně slyšíš a naslouchátko nenosíš', 'You hear poorly and wear no aid'],
-  nocni: ['Děláš na směny', 'You work shifts'], prace: ['Pracuješ 55 a víc hodin týdně', 'You work 55 or more hours a week'], vztahy: ['Lidi skoro nevídáš', 'You hardly see anyone'], manzelstvi: ['Žiješ bez partnera', 'You live without a partner'],
+  nocni: ['Děláš na směny', 'You work shifts'], prace: ['Pracuješ 55 a víc hodin týdně', 'You work 55 or more hours a week'], vztahy: ['Býváš často v samotě', 'You are often alone or lonely'], manzelstvi: ['Žiješ bez partnera', 'You live without a partner'],
   hudba: ['Nemáš žádného koníčka', 'You have no hobby'], snidane: ['Snídani vynecháváš', 'You skip breakfast'], sladidla: ['Piješ každý den nápoje se sladidly', 'You drink diet drinks daily'],
   tlak: ['Máš horní tlak přes 135', 'Your systolic pressure is over 135'], statiny: ['Máš zvýšený cholesterol a lékař statin doporučuje', 'Your cholesterol is raised and a doctor recommends a statin']
 };

@@ -104,6 +104,13 @@ test('úrovně: kdo je níž, získá víc, a cesta po krocích dá totéž co n
   const left = lv => { const i = m.fit(steps, { ...me, lv: { kroky: lv } }); return m.remainingYears(mu, 40, { base: m.habitBase([i]) }); };
   near(g(0) + left(0), g(2) + left(2), 1e-9, 'cíl je pro všechny stejný');
 });
+test('přesný počet kroků: mezi úrovněmi přímka, mimo stupnici krajní hodnota', () => {
+  const v = [2000, 3500, 5000, 7000], at = [...steps.levels.at.map((l, k) => ({ ...l, v: v[k] })), { x: 1.15, t: 100, v: 10000 }], it = { ...steps, levels: { ...steps.levels, goals: [3, 4], num: ['', ''], at } };
+  const f = n => m.fit(it, { ...me, ex: { kroky: n } });
+  near(f(5000).hr.logHR, m.fit(it, me).hr.logHR, 1e-12, 'přesných 5 000 = úroveň 5 000'); near(f(6192).part / f(5000).part, 808 / 2000, 1e-9); assert.equal(f(6192).time, 8);
+  assert.equal(f(6900).goal, 4, 'sto kroků před cílem ukážeme až další cíl'); assert.ok(f(12000).have && f(12000).hr.logHR === 0 && f(12000).cur.v === 12000);
+  near(f(500).part, f(2000).part, 1e-12); near(f(0).part, 1, 1e-12); assert.ok(f(500).hr.logHR < f(3000).hr.logHR && f(3000).hr.logHR < f(6000).hr.logHR);
+});
 test('podmíněný návyk stojí stranou, dokud ho člověk nepotvrdí nebo nevyplní', () => {
   const i = { id: 'hudba', when: ['', ''], group: 'a', ramp: 0, perWeek: 7, hr: hr(-.2) };
   assert.ok(m.fit(i, me).ask); assert.ok(!m.fit(i, { ...me, on: ['hudba'] }).ask);
@@ -136,9 +143,12 @@ test('kombinace: v jedné skupině se účinky nesčítají naplno', () => {
   near(sum([add], [have, add]), -.05, 1e-12); near(sum([i('a', 'x', -.4)], [have]), -.3, 1e-12);
 });
 test('duplicity: přehled přehledů a jednotlivá studie ustoupí metaanalýzám, staré ustoupí novým', () => {
-  const s = (pmid, year, kind) => ({ pmid, year, kind }), ids = a => m.current(a, 2026).map(x => x.pmid).join('');
-  assert.equal(ids([s('a', 2020), s('b', 2021), s('c', 2022, 'one'), s('d', 2022, 'umbrella')]), 'ab');
-  assert.equal(ids([s('a', 2020), s('c', 2022, 'one')]), 'ac');
+  const s = (pmid, year, kind, x) => ({ pmid, year, kind, lo: .8, hi: .9, ...x }), ids = a => m.current(a, 2026).map(x => x.pmid).join('');
+  assert.equal(ids([s('a', 2020), s('b', 2021), s('c', 2021, 'one'), s('d', 2022, 'umbrella')]), 'ab');
+  assert.equal(ids([s('a', 2020), s('b', 2021), s('c', 2022, 'one')]), 'abc', 'novější jednotlivá studie v metaanalýzách ještě být nemůže');
+  assert.equal(ids([s('a', 2020), s('c', 2019, 'one', { solo: 2020 })]), 'ac', 'ověřeno, že ji metaanalýza nezahrnuje');
+  assert.equal(ids([s('a', 2020), s('b', 2025), s('c', 2019, 'one', { solo: 2020 })]), 'ab', 'pro novější metaanalýzu už ověření neplatí');
+  assert.equal(ids([s('a', 2020, 'one'), s('c', 2022, 'one', { lo: .4, hi: .7 })]), 'a', 'malá nejistá studie nepřebije přesnou'); assert.equal(ids([s('c', 2022, 'one', { lo: .4, hi: .7 })]), 'c');
   assert.equal(ids([s('a', 2010), s('b', 2020), s('c', 2021), s('d', 2022)]), 'bcd');
   assert.equal(ids([s('a', 2010), s('b', 2020), s('c', 2021)]), 'abc');
   assert.equal(ids([s('a', 2010), s('b', 2020), s('b', 2020), s('b', 2020)]), 'abbb', 'tři čísla z jedné práce nejsou tři práce');

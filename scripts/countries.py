@@ -18,6 +18,13 @@ def who(item):
         if k not in best or r['TimeDim'] > best[k][0]: best[k] = (r['TimeDim'], r['NumericValue'] / div)
     return key, best
 with cf.ThreadPoolExecutor(3) as ex: W = dict(ex.map(who, WHO.items()))
+def fresher(sbp):
+    """Skutečný průměr tlaku má WHO jen do roku 2009, věkově standardizovaný do 2015. Přičteme změnu, která mezi těmi roky nastala."""
+    with urllib.request.urlopen('https://ghoapi.azureedge.net/api/BP_06', timeout=120) as r: rows = json.load(r)['value']
+    std = {(r['SpatialDim'], 'm' if r['Dim1'] == 'SEX_MLE' else 'z', r['TimeDim']): r['NumericValue'] for r in rows if r['Dim1'] in ('SEX_MLE', 'SEX_FMLE') and r['NumericValue'] is not None}
+    last = max(k[2] for k in std)
+    return {(c, s): (last, v + std[c, s, last] - std[c, s, y]) if (c, s, y) in std and (c, s, last) in std else (y, v) for (c, s), (y, v) in sbp.items()}
+W['sbp'] = fresher(W['sbp'])
 mx = pyreadr.read_r(sys.argv[1])['mx1dt']; mx = mx[mx.year.isin(YEARS)]
 out = pathlib.Path('site/c'); out.mkdir(exist_ok=True, parents=True); index, missing, all_ = [], {}, {}
 for num, g in mx.groupby('country_code'):

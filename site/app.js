@@ -8,7 +8,7 @@ const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.j
 /* ---------- stav ---------- */
 const KEY = 'minuty-navic', LISTS = { smoke: 'smokes', active: 'actives', drink: 'drinks' }, NUM = { height: [120, 230], weight: [30, 300], sbp: [80, 240] };
 const nav = navigator.language || 'cs';
-let S = { lang: /^(cs|sk)/.test(nav) ? 'cs' : 'en', cc: /^cs|^en$/.test(nav) ? 'CZ' : (nav.split('-')[1] || 'CZ').toUpperCase(), sex: 'm', age: 35, plan: ['kroky', 'orechy'], done: [], on: [], lv: {}, group: '', disease: 'cukrovka', best: '', more: false };
+let S = { lang: /^(cs|sk)/.test(nav) ? 'cs' : 'en', cc: /^cs|^en$/.test(nav) ? 'CZ' : (nav.split('-')[1] || 'CZ').toUpperCase(), sex: 'm', age: 35, plan: ['kroky', 'orechy'], done: [], on: [], lv: {}, ex: {}, group: '', disease: 'cukrovka', best: '', more: false };
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { /* bez úložiště to jede taky */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* nevadí */ } };
 
@@ -53,7 +53,7 @@ function compute() {
   for (const k of Object.keys(LISTS)) if (S[k]) p[k] = S[k];
   for (const k of Object.keys(NUM)) if (S[k]) p[k] = S[k];
   for (const k of ['diabetes', 'mi', 'stroke']) if (S[k]) p[k] = true; else if (S.healthy || S.diabetes || S.mi || S.stroke) p[k] = false;
-  Object.assign(p, { lv: S.lv, on: S.on, done: S.done, pm: C.risk.pm.v });
+  Object.assign(p, { lv: S.lv, ex: S.ex, on: S.on, done: S.done, pm: C.risk.pm.v });
   const mu = cohort(C, p.sex, p.age, now), items = D.items.map(i => fit(i, p)).filter(Boolean), base = { ...personBase(p, D.factors, C.risk), habits: habitBase(items) };
   // Kdo o kouření nic neřekl, tomu ukážeme zisk kuřáka z kuřákova výchozího stavu.
   const from = i => (i.ask && i.id === 'koureni' ? { ...base, ...personBase({ ...p, smoke: 'current' }, D.factors, C.risk) } : base);
@@ -106,7 +106,8 @@ function detail(i, g, tiny) {
   return `<details><summary>${i.studies.length ? t.why : t.whyNot}</summary><div class="in">${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}</div></details>`;
 }
 const btn = (i, kind, on, text) => `<button type="button" class="have" data-${kind}="${i.id}" aria-pressed="${on}">${text}</button>`;
-const pick = i => `<select data-lv="${i.id}" aria-label="${esc(i.name[L])}: ${t.now}">${i.levels.at.map((l, k) => `<option value="${k}"${k === i.now ? ' selected' : ''}>${esc(l.l[L])}</option>`).join('')}</select>`;
+const at = i => (i.levels.num ? `${nf(i.cur.v)} ${i.levels.num[L]}` : i.cur.l[L]);
+const pick = i => i.levels.num ? `<span class="ex"><input type="number" inputmode="numeric" min="0" max="60000" step="any" data-ex="${i.id}" value="${i.cur.v}" aria-label="${esc(i.name[L])}: ${t.now}, ${esc(i.levels.num[L])}">${esc(i.levels.num[L])}</span>` : `<select data-lv="${i.id}" aria-label="${esc(i.name[L])}: ${t.now}">${i.levels.at.map((l, k) => `<option value="${k}"${k === i.now ? ' selected' : ''}>${esc(l.l[L])}</option>`).join('')}</select>`;
 // Odkud a kam. U návyků s úrovněmi si „teď“ člověk nastaví sám.
 function way(i) {
   const air = i.air && [fill(t.air, { v: nf(P.p.pm, 0) }), t.airGoal], from = i.levels ? pick(i) : air ? esc(air[0]) : i.from && esc(i.from[L]);
@@ -152,7 +153,7 @@ const count = v => nf(v, v < 9.95 ? 1 : 0);
 // Účinek návyku na nemoc. U návyků s úrovněmi jen ta část, která člověku ještě chybí.
 function onIll(i, id) {
   const e = i.dis[id], hr = e.by?.[S.sex] ?? e.hr, scaled = !e.own && (i.levels || i.air || i.for?.sbp);
-  const text = i.ask ? i.when[L] : i.levels && !e.own && i.goal !== null ? `${i.levels.at[i.now].l[L]} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : e.contrast[L];
+  const text = i.ask ? i.when[L] : i.levels && !e.own && i.goal !== null ? `${at(i)} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : e.contrast[L];
   return { e, hr, l: hr.logHR * (scaled ? i.part : 1), text };
 }
 function disease() {
@@ -264,7 +265,9 @@ function setLevel(id, k) {
   if (i.prof) S[i.prof] = i.levels.at[k].k; else S.lv = { ...S.lv, [id]: k };
 }
 document.querySelector('main').addEventListener('change', e => {
-  const { p, lv } = e.target.dataset;
+  const { p, lv, ex } = e.target.dataset;
+  // Prázdné nebo nesmyslné číslo = zpátky na běžného člověka.
+  if (ex) { const v = Math.round(+e.target.value); S.ex = { ...S.ex, [ex]: e.target.value && v >= 0 && v <= 60000 ? v : undefined }; again(`[data-ex="${ex}"]`); }
   if (lv) { setLevel(lv, +e.target.value); again(`[data-lv="${lv}"]`); }
   if (p) { S.plan = e.target.checked ? [...S.plan, p] : S.plan.filter(x => x !== p); compute(); hero(); save(); }
 });

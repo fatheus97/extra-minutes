@@ -85,7 +85,7 @@ label.nm{cursor:pointer}
 .way>span{min-height:32px;display:inline-flex;align-items:center;gap:6px}
 .way b{color:var(--ink);font-weight:600}
 .way small{flex-basis:100%;font-size:.875rem}
-.way select,.got select{font:600 .9375rem Archivo,Arial,sans-serif;min-height:32px;width:auto;max-width:100%;padding:0 6px;border:0;border-bottom:2px solid var(--mark);background:none;color:var(--ink);cursor:pointer}
+.way select,.got select,.way input,.got input{font:600 .9375rem Archivo,Arial,sans-serif;min-height:32px;width:auto;max-width:100%;padding:0 6px;border:0;border-bottom:2px solid var(--mark);background:none;color:var(--ink);cursor:pointer}
 option{background:var(--bg);color:var(--ink)}
 .off{opacity:.62}
 .num{text-align:right;line-height:1.1}
@@ -115,11 +115,14 @@ summary{cursor:pointer;font-size:.9375rem;color:var(--soft);padding:10px 0;width
 .zero{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:0 20px;border-top:1px solid var(--line);padding:14px 0}
 .zero .n span{display:block;font-size:.8125rem;color:var(--soft)}
 .zero .n b{white-space:nowrap;font-weight:800;font-stretch:84%;font-size:1.75rem;line-height:1.1}
+.ex{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.way input,.got input{width:4.4em;cursor:text;text-align:right;-moz-appearance:textfield;appearance:textfield}
+.way input::-webkit-inner-spin-button,.got input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .zero .way{margin-bottom:4px}
 .zero h3{margin:0;font-size:1.13rem}
 @media(max-width:699px){
   .row{grid-template-columns:40px minmax(0,1fr) auto;column-gap:10px;align-items:start}
-  .way select,.got select{min-height:44px;font-size:1rem}
+  .way select,.got select,.way input,.got input{min-height:44px;font-size:1rem}
   .way>span{min-height:36px}
   .bar{grid-column:2/-1;margin-top:6px}
   .row>details{grid-row:4}
