@@ -177,7 +177,7 @@ export function helps(a) {
 export function verdict({ i, ill, clash, shelf }) {
   if (i.hr?.logHR > 0) { const g = gain(P.mu, P.p.age, P.base, i, P.items); return { n: signed(g.perUnit), u: i.unit[L] }; }
   if (shelf === 'good' && ill) return { n: `−${pct(ill.l)}`, u: low(ill.d.name[L]) };
-  if (shelf === 'care') return { n: t.danger[danger(i)], u: t.unsized };
+  if (shelf === 'care') { const v = calc(i).sick?.v; return { n: t.danger[danger(i)], u: v > 0 ? fill(t.sized, { m: v < 1 ? t.under1 : time(v) }) : t.unsized }; }
   if (shelf === 'open') return { n: clash ? t.clash : i.people || Object.keys(i.dis).length || trials(i).length ? t.scarce : t.blank, u: '' };
   return { n: i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u: '' };
 }
