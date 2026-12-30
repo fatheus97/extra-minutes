@@ -2,6 +2,8 @@ name: Web
 on:
   push: { branches: [main] }
   workflow_dispatch:
+    inputs:
+      all: { description: 'Oznámit vyhledávačům všechny stránky, ne jen změněné', type: boolean, default: false }
 permissions:
   contents: read
   pages: write
@@ -27,5 +29,5 @@ jobs:
       - id: d
         uses: actions/deploy-pages@v4
       # Bing, Seznam a další se o změněných stránkách dozvědí hned. Google tohle neumí, ten čte sitemap.xml.
-      - run: node scripts/ping.mjs
+      - run: node scripts/ping.mjs ${{ inputs.all && 'all' || '' }}
         continue-on-error: true
