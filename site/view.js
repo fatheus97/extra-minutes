@@ -73,7 +73,7 @@ export function calc(i) {
   // Souhrnná skupina bere jen to, co nemá vlastní číslo: srdce a cévy bez infarktu a mrtvice, rakovina bez jednotlivých nádorů.
   for (const [c, from, to] of [[1100, 1100, 1170], [610, 610, 800]]) { const x = wide.find(x => x.c === c); if (x) x.but = list.map(x => x.c).filter(x => x > from && x < to); }
   if (cod && list.some(x => x.hr.logHR)) {
-    const at = k => throughCauses(P.mu, P.p.age, P.base, cod, list.map(x => ({ c: x.c, but: x.but, l: x.hr.why || !x.hr.logHR ? 0 : x.l * x.hr[k] / x.hr.logHR })), i.ramp).perDay;
+    const at = k => throughCauses(P.mu, P.p.age, P.base, cod, list.map(x => ({ c: x.c, but: x.but, l: x.hr.why || !x.hr.logHR ? 0 : x.l * x.hr[k] / x.hr.logHR })), i.ramp, i.fade).perDay;
     const [lo, hi] = [at('lo'), at('hi')].sort((a, b) => a - b), has = (...k) => k.every(x => i.dis[x] || i.big?.[x]);
     out.sick = { v: at('logHR'), lo, hi, names: list.filter(x => x.hr.logHR && !x.hr.why).map(x => low(x.name)), full: (has('kv') || has('ichs', 'mrtvice')) && (i.design === 'rct' || has('nador') || has('plice', 'strevo')), src: wide };
     // Srážka za zkreslení ubírá malým účinkům na jednotlivé nemoci víc než celku, proto se pro srovnání berou neočištěná čísla na obou stranách.
@@ -100,7 +100,7 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : trials(i).length ? t.way.nolife : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
   if (ill) add(ill.e.design, t.way.ill, 'yes');
   else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);
@@ -108,9 +108,10 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   }
   return out.length ? `<span class="tags">${out.join('')}</span>` : '';
 }
-// Pokusy na lidech a lidé, kteří návyk změnili, mají vlastní nadpis. Geny, chemie a zvířata jsou až za nimi.
-export const trials = (i, yes = true) => (i.lab ?? []).filter(l => (l.kind === 'trial') === yes).sort((a, b) => (b.kind === 'chg') - (a.kind === 'chg'));
-const labs = i => [['trialHead', trials(i)], ['chgHead', trials(i, false).filter(l => l.kind === 'chg')], ['labHead', trials(i, false).filter(l => l.kind !== 'chg')]].map(([head, a]) =>
+// Pokusy na lidech, lidé, kteří návyk změnili, rychlost účinku a stáří mají vlastní nadpis. Geny, chemie a zvířata jsou až za nimi.
+const OWN = ['chg', 'when', 'age'], order = l => (OWN.includes(l.kind) ? OWN.indexOf(l.kind) : OWN.length);
+export const trials = (i, yes = true) => (i.lab ?? []).filter(l => (l.kind === 'trial') === yes).sort((a, b) => order(a) - order(b));
+const labs = i => [['trialHead', trials(i)], ...OWN.map(k => [`${k}Head`, trials(i, false).filter(l => l.kind === k)]), ['labHead', trials(i, false).filter(l => !OWN.includes(l.kind))]].map(([head, a]) =>
   a.length ? `<p><b>${t[head]}</b></p>` + a.map(l => `<div><p>${head === 'labHead' ? `${t.kind[l.kind]} ` : ''}${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : ''
 ).join('');
 function sums(i, g) {
@@ -194,7 +195,7 @@ export function way(i) {
 export function how() {
   const facts = [D.uniqueStudies, D.uniqueMetas, D.used].map((n, k) => `<div><b>${nf(n)}</b>${t.facts[k]}</div>`).join('');
   const src = (u, n) => (u ? ` <a href="${/^\d+$/.test(u) ? `https://pubmed.ncbi.nlm.nih.gov/${u}/` : u}">${esc(n)}</a>` : '');
-  const method = t.method.map(([h, x, u, n]) => `<p><b>${h}</b>${fill(x, { b: nf((D.bias.ratio - 1) * 100), f: LEAST.firm, w: LEAST.weak, n: D.late.length, s: nf(late(D.late) * 100) })}${u === 'late' ? D.late.map(s => src(s.pmid, `${s.a} ${s.y}`)).join(',') : src(u, n)}</p>`).join('');
+  const method = t.method.map(([h, x, u, n]) => `<p><b>${h}</b>${fill(x, { b: nf((D.bias.ratio - 1) * 100), f: LEAST.firm, w: LEAST.weak, n: D.late.length, s: nf(late(D.late) * 100) })}${D[u] ? D[u].map(s => src(s.pmid, `${s.a} ${s.y}`)).join(',') : src(u, n)}</p>`).join('');
   const cols = t.cols.map(c => `<th>${c}</th>`).join('');
   const yrs = (a, whole = a.every(Number.isInteger)) => a.map(v => nf(v, whole ? 0 : 1)).join(` ${t.and} `) + ' ' + (whole ? t.yrsN(a.at(-1)) : t.yrs);
   const checks = D.checks.map(c => `<tr><td>${t.checks[c.id]}</td><td data-l="${t.cols[1]}">${yrs(c.pub)}${src(c.pmid, c.src)}</td><td data-l="${t.cols[2]}">${yrs(c.ours, false)}</td></tr>`).join('');

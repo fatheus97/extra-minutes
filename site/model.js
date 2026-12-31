@@ -4,11 +4,21 @@
 export const MAX_AGE = 110;
 export const MIN_PER_YEAR = 365.25 * 24 * 60;
 
-// S věkem poměry rizik slábnou. U tlaku je účinek v 80 letech poloviční proti čtyřicátníkům (Lewington 2002),
-// u kouření neslábne ani do 90 (Doll 2004). Bereme střed: do 60 let plný účinek, pak o 1,5 % ročně míň.
-export function ageWeight(age) {
-  return Math.min(1, Math.max(0, 1 - 0.015 * (age - 60)));
+// S věkem poměry rizik většinou slábnou: do 60 let plný účinek, pak každý rok o `fade` míň. Kde slábnutí změřily studie (`fade` v data/evidence.json),
+// platí jejich číslo. Jinde bereme 1,5 % ročně, odhad mezi pohybem (neslábne) a váhou (1,9 %).
+export const FADE = 0.015;
+export const FACTOR = { active: 0, bmi: 0.019 };   // co o sobě člověk vyplnil
+export function ageWeight(age, fade = FADE) {
+  return Math.min(1, Math.max(0, 1 - fade * (age - 60)));
 }
+// Roční slábnutí po šedesátce ze dvou věkových skupin, každá [poměr rizik, věk]. Mezi nimi vede přímka, kdo zesílil, má nulu.
+export function fading(young, old) {
+  const [y, o] = [young, old].map(([rr]) => Math.abs(Math.log(rr))), at60 = y + (o - y) * Math.max(0, 60 - young[1]) / (old[1] - young[1]);
+  return Math.max(0, Math.round((1 - o / at60) / (old[1] - 60) * 1000) / 1000);
+}
+// Výchozí riziko: číslo, nebo části s vlastním slábnutím ({ smoke: 0.9, bmi: 0.1, habits: [{ l, fade }] }).
+const parts = b => (typeof b === 'number' ? [{ l: b }] : Object.entries(b).flatMap(([k, v]) => (typeof v === 'number' ? { l: v, fade: FACTOR[k] } : v)));
+const load = (list, age) => list.reduce((s, x) => s + x.l * ageWeight(age, x.fade), 0);
 
 // Zvyk nezabere hned. Účinek lineárně nabíhá `ramp` let.
 export function rampWeight(yearsIn, ramp) {
@@ -31,11 +41,12 @@ export function cohort(life, sex, age, start) {
 // Zbývající roky života ve věku `age`. mu[a] = míra úmrtnosti ve věku a.
 // `base` násobí riziko trvale (kuřák, vysoký tlak), `effects` jsou zvyky, které začínají dnes.
 export function remainingYears(mu, age, { base = 0, effects = [] } = {}) {
+  const own = parts(base);
   let alive = 1, years = 0;
   for (let a = age; a < MAX_AGE; a++) {
-    const w = ageWeight(a + 0.5), t = a - age + 0.5;
-    let log = base * w;
-    for (const e of effects) log += e.logHR * w * rampWeight(t, e.ramp);
+    const t = a - age + 0.5;
+    let log = load(own, a + 0.5);
+    for (const e of effects) log += e.logHR * ageWeight(a + 0.5, e.fade) * rampWeight(t, e.ramp);
     const hazard = mu[a] * Math.exp(log), dies = 1 - Math.exp(-hazard);
     years += alive * (hazard > 1e-12 ? dies / hazard : 1);
     alive *= 1 - dies;
@@ -128,7 +139,6 @@ export function personBase(p, f, c) {
 }
 export const bmi = p => p.weight / (p.height / 100) ** 2;
 export const bmiRisk = (b, table) => table.find(r => b < r.to).rr;
-const sum = o => Object.values(o).reduce((a, b) => a + b, 0);
 
 // Přesná hodnota mezi úrovněmi: účinek i čas dopočítá přímkou. Mimo stupnici platí krajní úroveň, tam už studie nic neříkají.
 export function between(at, v) {
@@ -176,21 +186,24 @@ export function rank(list) {
   const one = a => a.sort((x, y) => Math.abs(y) - Math.abs(x)).reduce((s, v, k) => s + v * 0.5 ** k, 0);
   return one(list.filter(v => v < 0)) + one(list.filter(v => v > 0));
 }
+// Průměr vlastnosti (náběh, slábnutí) vážený velikostí účinku.
+const mix = (list, get, w = list.reduce((s, [l]) => s + Math.abs(l), 0)) => (w ? list.reduce((s, [l, i]) => s + get(i) * Math.abs(l), 0) / w : 0);
+const fadeOf = i => i.fade ?? FADE;
 // Co přibude, když člověk k tomu, co už má (`had` u všech návyků), přidá návyky `add`.
 export function combine(add, all = add) {
   const extra = new Map(add.map(i => [i.id, i])), pool = [...all, ...add.filter(i => !all.some(a => a.id === i.id))];
   return [...new Set(add.map(i => i.group))].map(g => {
-    const mine = pool.filter(i => i.group === g), mineAdd = add.filter(i => i.group === g), w = mineAdd.reduce((s, i) => s + Math.abs(i.hr.logHR), 0);
+    const mine = pool.filter(i => i.group === g), mineAdd = add.filter(i => i.group === g).map(i => [i.hr.logHR, i]);
     return {
       logHR: rank(mine.map(i => (i.had ?? 0) + (extra.get(i.id)?.hr.logHR ?? 0))) - rank(mine.map(i => i.had ?? 0)),
-      ramp: w ? mineAdd.reduce((s, i) => s + i.ramp * Math.abs(i.hr.logHR), 0) / w : 0
+      ramp: mix(mineAdd, i => i.ramp), fade: mix(mineAdd, fadeOf)
     };
   });
 }
 // O kolik se člověk liší od typického obyvatele tím, na jakých úrovních je. Pohyb a alkohol už počítá personBase.
 export function habitBase(all) {
   const mine = all.filter(i => i.levels && !i.prof);
-  return [...new Set(mine.map(i => i.group))].reduce((s, g) => s + rank(mine.filter(i => i.group === g).map(i => i.had)), 0);
+  return [...new Set(mine.map(i => i.group))].map(g => { const a = mine.filter(i => i.group === g); return { l: rank(a.map(i => i.had)), fade: mix(a.map(i => [i.had, i]), fadeOf) }; });
 }
 
 // Kolik minut denně musí návyk přidat, aby stálo za to se jím zabývat. Míň zaokrouhlujeme na nulu, u slabého důkazu chceme dvojnásobek.
@@ -224,12 +237,11 @@ export function shelf(i, cut = 0) {
   return i.full.why === 'unproven' && i.full.rawLo < Math.log(0.8) ? 'open' : 'drop';
 }
 
-const total = b => (typeof b === 'number' ? b : sum(b));
 const perDay = (years, left) => years * MIN_PER_YEAR / (left * 365.25);
 // Kolik let a minut zvyk přidá konkrétnímu člověku.
 export function gain(mu, age, base, item, all = []) {
-  const b = total(base), before = remainingYears(mu, age, { base: b });
-  const [years, ...ends] = [item.hr.logHR, item.hr.lo, item.hr.hi].map(l => remainingYears(mu, age, { base: b, effects: combine([{ ...item, hr: { logHR: l } }], all) }) - before);
+  const before = remainingYears(mu, age, { base });
+  const [years, ...ends] = [item.hr.logHR, item.hr.lo, item.hr.hi].map(l => remainingYears(mu, age, { base, effects: combine([{ ...item, hr: { logHR: l } }], all) }) - before);
   const [lo, hi] = ends.sort((x, y) => x - y), day = v => perDay(v, before), unit = v => day(v) * 7 / item.perWeek;
   return { before, years, yearsLo: lo, yearsHi: hi, perDay: day(years), perDayLo: day(lo), perDayHi: day(hi), perUnit: unit(years), perUnitLo: unit(lo), perUnitHi: unit(hi) };
 }
@@ -238,14 +250,14 @@ export function gain(mu, age, base, item, all = []) {
 // V každém věku proto ubereme tolik úmrtí, kolik jich nemoc má krát o kolik ji návyk snižuje, a délku života spočítáme znovu.
 // cod[kód] = podíl příčiny na všech úmrtích po pětiletkách od 15 let (v desetitisícinách).
 // cuts = [{ c: kód, l: log poměru rizik, but: kódy, které už mají vlastní číslo }]
-export function throughCauses(mu, age, base, cod, cuts, ramp = 10) {
-  const b = total(base), part = (c, a) => { const x = cod?.[c]; return x ? x[Math.min(x.length - 1, Math.max(0, Math.floor((a - 15) / 5)))] / 1e4 : 0; };
+export function throughCauses(mu, age, base, cod, cuts, ramp = 10, fade = FADE) {
+  const own = parts(base), part = (c, a) => { const x = cod?.[c]; return x ? x[Math.min(x.length - 1, Math.max(0, Math.floor((a - 15) / 5)))] / 1e4 : 0; };
   const live = list => {
     let alive = 1, years = 0;
     for (let a = age; a < MAX_AGE; a++) {
-      const w = ageWeight(a + 0.5), r = w * rampWeight(a - age + 0.5, ramp);
+      const r = ageWeight(a + 0.5, fade) * rampWeight(a - age + 0.5, ramp);
       const k = list.reduce((s, { c, l, but = [] }) => s - Math.max(0, part(c, a) - but.reduce((x, d) => x + part(d, a), 0)) * (1 - Math.exp(l * r)), 1);
-      const hazard = mu[a] * Math.exp(b * w) * k, dies = 1 - Math.exp(-hazard);
+      const hazard = mu[a] * Math.exp(load(own, a + 0.5)) * k, dies = 1 - Math.exp(-hazard);
       years += alive * (hazard > 1e-12 ? dies / hazard : 1); alive *= 1 - dies;
     }
     return years;
@@ -261,7 +273,7 @@ export function chain(x, per) {
 }
 
 export function planGain(mu, age, base, items, all = []) {
-  const b = total(base), before = remainingYears(mu, age, { base: b }), after = remainingYears(mu, age, { base: b, effects: combine(items, all) });
+  const before = remainingYears(mu, age, { base }), after = remainingYears(mu, age, { base, effects: combine(items, all) });
   return { before, after, years: after - before, perDay: perDay(after - before, before) };
 }
 

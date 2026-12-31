@@ -75,6 +75,14 @@ test('základ: prázdný profil je průměr, rizikové faktory mají správné z
   assert.ok(b({ active: 'none' }) > 0 && b({ active: 'lots' }) < 0);
   assert.ok(b({ diabetes: true, mi: true, stroke: true }) > b({ diabetes: true, mi: true }));
 });
+test('stárnutí: co neslábne, přidá víc, a výchozí riziko může mít části s vlastním tempem', () => {
+  const mu = Array.from({ length: m.MAX_AGE }, (_, a) => 0.00005 * Math.exp(0.095 * a)), g = fade => m.gain(mu, 40, 0, { group: 'x', hr: { logHR: -.2, lo: -.3, hi: -.1 }, ramp: 0, perWeek: 7, fade }).years;
+  assert.ok(g(0) > g(undefined) && g(undefined) > g(.03)); near(g(undefined), g(m.FADE), 1e-12);
+  near(m.ageWeight(80), .7, 1e-12); near(m.ageWeight(80, 0), 1, 1e-12); assert.equal(m.ageWeight(50, .1), 1);
+  assert.equal(m.fading([.84, 25], [.78, 85]), 0); assert.equal(m.fading([1.5, 60], [1.5, 80]), 0); near(m.fading([1.5, 60], [Math.sqrt(1.5), 80]), .025, 1e-9);
+  near(m.remainingYears(mu, 40, { base: .3 }), m.remainingYears(mu, 40, { base: { smoke: .1, ill: .1, habits: [{ l: .1 }] } }), 1e-9);
+  assert.ok(m.remainingYears(mu, 40, { base: { active: .3 } }) < m.remainingYears(mu, 40, { base: { smoke: .3 } }));
+});
 test('průměr populace přes kouření zůstane jedna', () => {
   const r = k => Math.exp(m.personBase({ sex: 'm', smoke: k }, F, C).smoke);
   near(0.3 * r('current') + 0.2 * r('former') + 0.5 * r('never'), 1, 1e-12);

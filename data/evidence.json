@@ -23343,6 +23343,708 @@
      "quote": "Longer time since quitting shift work was associated with decreased CHD risk among ever shift workers in the NHS2 (P<.001 for trend)."
     }
    ]
+  },
+  {
+   "i": "koureni",
+   "kind": "when",
+   "way": "t36",
+   "say": [
+    "Rozdíl přijde brzy. Silným kuřákům, kteří přestali, klesly infarkty a mrtvice do 5 let asi o dvě pětiny. Lidem mezi 40 a 49 zmizela většina rizika navíc už necelé 3 roky po konci. Zbytek ubývá 10 i více let.",
+    "It comes soon. In heavy smokers who quit, heart attacks and strokes fell by about two fifths within 5 years. In people aged 40 to 49, most of the extra risk was gone less than 3 years after quitting. The rest fades over 10 years or more."
+   ],
+   "studies": [
+    {
+     "pmid": "31429895",
+     "author": "Duncan",
+     "year": 2019,
+     "journal": "JAMA",
+     "title": "Association of Smoking Cessation With Subsequent Risk of Cardiovascular Disease.",
+     "quote": "In the pooled cohort, compared with current smoking, quitting within 5 years was associated with significantly lower rates of incident CVD (incidence rates per 1000 person-years: current smoking, 11.56 [95% CI, 10.30-12.98]; quitting within 5 years, 6.94 [95% CI, 5.61-8.59]; difference, -4.51 [95% CI, -5.90 to -2.77]) and lower risk of incident CVD (hazard ratio, 0.61; 95% CI, 0.49-0.76)."
+    },
+    {
+     "pmid": "38329816",
+     "author": "Cho",
+     "year": 2024,
+     "journal": "NEJM Evid",
+     "title": "Smoking Cessation and Short- and Longer-Term Mortality.",
+     "quote": "Short-term cessation for fewer than 3 years was associated with a lower excess risk of 95% in women and 90% in men younger than 40 years of age, with notable beneficial associations also in women and men 40 to 49 years of age (81% and 61%, respectively) and 50 to 59 years of age (63% and 54%, respectively)."
+    },
+    {
+     "pmid": "38329816",
+     "author": "Cho",
+     "year": 2024,
+     "journal": "NEJM Evid",
+     "title": "Smoking Cessation and Short- and Longer-Term Mortality.",
+     "quote": "Among all ages and compared with continued smoking, cessation of fewer than 3 years potentially averted 5 years of life lost and cessation for 10 or more years averted about 10 years of life lost, yielding survival similar to that of never smokers."
+    },
+    {
+     "pmid": "22170337",
+     "author": "Lim",
+     "year": 2013,
+     "journal": "Tob Control",
+     "title": "Smoking cessation and mortality among middle-aged and elderly Chinese in Singapore: the Singapore Chinese Health Study.",
+     "quote": "Compared with current smokers, the adjusted HR (95% CI) for total mortality was 0.84 (0.76 to 0.94) for new quitters, 0.61 (0.56 to 0.67) for long-term quitters and 0.49 (0.46 to 0.53) for never-smokers."
+    }
+   ]
+  },
+  {
+   "i": "pasivni",
+   "kind": "when",
+   "way": "t24",
+   "say": [
+    "Rychle. Po zákazu kouření v hospodách a v práci ubylo úmrtí na infarkt o 8 % už během prvních 2 let.",
+    "Fast. After smoking was banned in pubs and workplaces, deaths from heart attacks fell by 8% within the first 2 years."
+   ],
+   "studies": [
+    {
+     "pmid": "31533693",
+     "author": "Gao",
+     "year": 2019,
+     "journal": "BMC Public Health",
+     "title": "The effect of smoke-free legislation on the mortality rate of acute myocardial infarction: a meta-analysis.",
+     "quote": "Smoke-free legislation could significantly reduce the AMI mortality rate by 8%."
+    },
+    {
+     "pmid": "31533693",
+     "author": "Gao",
+     "year": 2019,
+     "journal": "BMC Public Health",
+     "title": "The effect of smoke-free legislation on the mortality rate of acute myocardial infarction: a meta-analysis.",
+     "quote": "In the post-ban follow-up duration (≤2 years) subgroup, the RR was 0.92 (95% CI: 0.89–0.94).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "statiny",
+   "kind": "when",
+   "way": "t36",
+   "say": [
+    "U lidí bez infarktu trvalo 2,5 roku, než u 100 léčených ubyla jedna srdeční příhoda. Kdo už má nemocné srdce, tomu silnější léčba pomohla asi za 20 měsíců.",
+    "In people without a prior heart attack it took 2.5 years for 100 treated people to have one event fewer. In people who already have heart disease, stronger treatment took about 20 months."
+   ],
+   "studies": [
+    {
+     "pmid": "33196766",
+     "author": "Yourman",
+     "year": 2021,
+     "journal": "JAMA Intern Med",
+     "title": "Evaluation of Time to Benefit of Statins for the Primary Prevention of Cardiovascular Events in Adults Aged 50 to 75 Years: A Meta-analysis.",
+     "quote": "The meta-analysis results suggested that 2.5 (95% CI, 1.7-3.4) years were needed to avoid 1 MACE for 100 patients treated with a statin."
+    },
+    {
+     "pmid": "39537509",
+     "author": "Li",
+     "year": 2025,
+     "journal": "J Clin Lipidol",
+     "title": "Time to benefit of intensive lipid lowering therapy in individuals with cardiovascular disease.",
+     "quote": "A TTB of 19.6 months (95% CI: 12.3-31.4) of intensive lipid-lowering was needed to prevent 1 MACE per 100 patients."
+    }
+   ]
+  },
+  {
+   "i": "tlak",
+   "kind": "when",
+   "way": "t24",
+   "say": [
+    "U starších lidí stačilo 1,7 roku, aby u 200 léčených ubyla jedna mrtvice. Čím nižší byl tlak na začátku, tím to trvalo déle.",
+    "In older people 1.7 years were enough for 200 treated people to have one stroke fewer. The lower the pressure at the start, the longer it took."
+   ],
+   "studies": [
+    {
+     "pmid": "35137952",
+     "author": "Ho",
+     "year": 2022,
+     "journal": "J Am Geriatr Soc",
+     "title": "Time to benefit for stroke reduction after blood pressure treatment in older adults: A meta-analysis.",
+     "quote": "We determined that 1.7 (95%CI: 1.0-2.9) years were required to prevent 1 stroke for 200 persons (ARR = 0.005) receiving more intensive hypertensive treatment."
+    },
+    {
+     "pmid": "35137952",
+     "author": "Ho",
+     "year": 2022,
+     "journal": "J Am Geriatr Soc",
+     "title": "Time to benefit for stroke reduction after blood pressure treatment in older adults: A meta-analysis.",
+     "quote": "For example, in the SPRINT study (baseline SBP = 140 mmHg, achieved SBP = 121 mmHg), the TTB to avoid 1 stroke for 200 patients treated was 5.9 years (95%CI: 2.2-13.0)."
+    }
+   ]
+  },
+  {
+   "i": "osteo",
+   "kind": "when",
+   "way": "t12",
+   "say": [
+    "Asi po 12 měsících léčby ubyla na 100 žen jedna zlomenina. Jedna zlomenina krčku ubyla na 200 žen za 20 měsíců.",
+    "After about 12 months of treatment there was one fracture fewer per 100 women. For hip fractures it took 20 months and 200 women."
+   ],
+   "studies": [
+    {
+     "pmid": "34807231",
+     "author": "Deardorff",
+     "year": 2022,
+     "journal": "JAMA Intern Med",
+     "title": "Time to Benefit of Bisphosphonate Therapy for the Prevention of Fractures Among Postmenopausal Women With Osteoporosis: A Meta-analysis of Randomized Clinical Trials.",
+     "quote": "The pooled meta-analysis found that 12.4 months (95% CI, 6.3-18.4 months) were needed to avoid 1 nonvertebral fracture per 100 postmenopausal women receiving bisphosphonate therapy at an ARR of 0.010. To prevent 1 hip fracture, 200 postmenopausal women with osteoporosis would need to receive bisphosphonate therapy for 20.3 months (95% CI, 11.0-29.7 months) at an ARR of 0.005."
+    }
+   ]
+  },
+  {
+   "i": "selhlek",
+   "kind": "when",
+   "way": "t1",
+   "say": [
+    "Dva ze čtyř druhů léků zabraly zhruba do měsíce: u gliflozinů byl rozdíl vidět po 26 dnech, u sakubitrilu s valsartanem asi po 1 měsíci.",
+    "Two of the four kinds of drugs worked within about a month: with gliflozins the gap showed after 26 days, with sacubitril-valsartan after about 1 month."
+   ],
+   "studies": [
+    {
+     "pmid": "37615988",
+     "author": "Chen",
+     "year": 2023,
+     "journal": "JAMA Netw Open",
+     "title": "Time to Benefit of Sodium-Glucose Cotransporter-2 Inhibitors Among Patients With Heart Failure.",
+     "quote": "Time to first nominal statistical significance (P < .05) was 26 days (0.86 months), and statistical significance was sustained from day 118 (3.93 months) onwards."
+    },
+    {
+     "pmid": "36404386",
+     "author": "Van der Linden",
+     "year": 2022,
+     "journal": "Drugs Aging",
+     "title": "Estimating the Time to Benefit for Therapies in Heart Failure with Reduced Ejection Fraction: A Case Study of Sacubitril-Valsartan Using Reconstructed Data from a Randomized Controlled Trial.",
+     "quote": "Using multiple approaches, the earliest benefit of sacubitril-valsartan compared to enalapril in stable HFrEF was found at about 1 month after initiation."
+    }
+   ]
+  },
+  {
+   "i": "kolchi",
+   "kind": "when",
+   "way": "t12",
+   "say": [
+    "Trvalo zhruba 11 měsíců, než u 100 léčených ubyla jedna srdeční příhoda. Přesnost je malá, mohlo to být i pár týdnů nebo skoro dva roky.",
+    "It took about 11 months for 100 treated people to have one heart event fewer. The estimate is rough: it could be a few weeks or almost two years."
+   ],
+   "studies": [
+    {
+     "pmid": "38726146",
+     "author": "Sun",
+     "year": 2024,
+     "journal": "Heliyon",
+     "title": "Time to benefit of colchicine in patients with cardiovascular disease: A pooled analysis of randomized controlled trials.",
+     "quote": "A TTB of 11.0 months (95 % CI: 0.59 to 21.3) was estimated to be needed to prevent 1 MACE in 100-colchicine-treated patients."
+    }
+   ]
+  },
+  {
+   "i": "kolono",
+   "kind": "when",
+   "way": "t120",
+   "say": [
+    "Vyplatí se až za dlouho: jedno úmrtí na rakovinu střeva ubylo na 1000 vyšetřených po 9,4 roku. Změřili to u kratšího vyšetření, které prohlédne jen konec střeva.",
+    "It pays off late: one death from bowel cancer fewer per 1,000 people screened after 9.4 years. This was measured for the shorter test that checks only the last part of the bowel."
+   ],
+   "studies": [
+    {
+     "pmid": "25881903",
+     "author": "Tang",
+     "year": 2015,
+     "journal": "BMJ",
+     "title": "Time to benefit for colorectal cancer screening: survival meta-analysis of flexible sigmoidoscopy trials.",
+     "quote": "It took 9.4 years (7.6 to 11.3) to observe an absolute risk reduction of 0.001 (one colorectal cancer related death prevented for every 1000 flexible sigmoidoscopy screenings). Our findings suggest that screening flexible sigmoidoscopy is most appropriate for older adults with a life expectancy greater than approximately 10 years."
+    }
+   ]
+  },
+  {
+   "i": "stolice",
+   "kind": "when",
+   "way": "t120",
+   "say": [
+    "Vyplatí se až za dlouho: jedno úmrtí na rakovinu střeva ubylo na 1000 lidí po 10,3 roku.",
+    "It pays off late: one death from bowel cancer fewer per 1,000 people after 10.3 years."
+   ],
+   "studies": [
+    {
+     "pmid": "23299842",
+     "author": "Lee",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Time lag to benefit after screening for breast and colorectal cancer: meta-analysis of survival data from the United States, Sweden, United Kingdom, and Denmark.",
+     "quote": "For colorectal cancer screening, 4.8 years (2.0 to 9.7) passed before one death from colorectal cancer was prevented for 5000 patients screened. On average across included studies, it took 10.3 years (6.0 to 16.4) before one death from colorectal cancer was prevented for 1000 patients screened."
+    }
+   ]
+  },
+  {
+   "i": "mamograf",
+   "kind": "when",
+   "way": "t120",
+   "say": [
+    "Vyplatí se až za dlouho: jedno úmrtí na rakovinu prsu ubylo na 1000 žen po 10,7 roku.",
+    "It pays off late: one death from breast cancer fewer per 1,000 women after 10.7 years."
+   ],
+   "studies": [
+    {
+     "pmid": "23299842",
+     "author": "Lee",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Time lag to benefit after screening for breast and colorectal cancer: meta-analysis of survival data from the United States, Sweden, United Kingdom, and Denmark.",
+     "quote": "For breast cancer screening, 3.0 years (95% confidence interval 1.1 to 6.3) passed before one death from breast cancer was prevented for every 5000 women screened. On average across included studies, it took 10.7 years (4.4 to 21.6) before one death from breast cancer was prevented for 1000 women screened."
+    }
+   ]
+  },
+  {
+   "i": "ct",
+   "kind": "when",
+   "way": "t36",
+   "say": [
+    "U silných kuřáků ubylo jedno úmrtí na rakovinu plic na 1000 vyšetřených už po 3,4 roku. Prsa a střevo potřebují asi třikrát tolik.",
+    "In heavy smokers there was one lung cancer death fewer per 1,000 people screened after just 3.4 years. Breast and bowel screening need about three times as long."
+   ],
+   "studies": [
+    {
+     "pmid": "40447235",
+     "author": "Kim",
+     "year": 2025,
+     "journal": "Am J Prev Med",
+     "title": "Time to Benefit for Lung Cancer Screening: A Systematic Review and Survival Meta-Analysis.",
+     "quote": "For every 1,000 persons screened, 3.4 years (95%=CI 2.2, 5.1) passed before 1 death from lung cancer was prevented (ARR=0.001)."
+    },
+    {
+     "pmid": "23299842",
+     "author": "Lee",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Time lag to benefit after screening for breast and colorectal cancer: meta-analysis of survival data from the United States, Sweden, United Kingdom, and Denmark.",
+     "quote": "On average across included studies, it took 10.7 years (4.4 to 21.6) before one death from breast cancer was prevented for 1000 women screened."
+    }
+   ]
+  },
+  {
+   "i": "solit",
+   "kind": "when",
+   "way": "t1",
+   "say": [
+    "Tlak začal klesat hned v prvních týdnech a po 4 týdnech ještě nebyl na dně.",
+    "Blood pressure started falling in the first weeks and had not bottomed out after 4 weeks."
+   ],
+   "studies": [
+    {
+     "pmid": "28993451",
+     "author": "Juraschek",
+     "year": 2017,
+     "journal": "Hypertension",
+     "title": "Time Course of Change in Blood Pressure From Sodium Reduction and the DASH Diet.",
+     "quote": "In the context of a typical American diet, a low-sodium diet reduced BP without plateau, suggesting that the full effects of sodium reduction are not completely achieved by 4 weeks. In contrast, compared with control, DASH lowers BP within a week without further effect thereafter."
+    },
+    {
+     "pmid": "32094151",
+     "author": "Huang",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Effect of dose and duration of reduction in dietary sodium on blood pressure levels: systematic review and meta-analysis of randomised trials.",
+     "quote": "In trials of less than 15 days' duration, each 50 mmol reduction in 24 hour urinary sodium excretion was associated with a 1.05 mm Hg (0.40 to 1.70; P=0.002) SBP fall, less than half the effect observed in studies of longer duration (2.13 mm Hg; 0.85 to 3.40; P=0.002)."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "when",
+   "way": "t36",
+   "say": [
+    "V pokusu s lidmi po infarktu zemřelo za 27 měsíců 8 lidí na středomořské stravě a 20 na běžné dietě. Byl ale malý. Podobná dieta DASH srazila tlak už za týden.",
+    "In a trial after a heart attack, 8 people on a Mediterranean diet and 20 on the usual diet died within 27 months. It was small, though. The similar DASH diet lowered blood pressure within a week."
+   ],
+   "studies": [
+    {
+     "pmid": "7911176",
+     "author": "de Lorgeril",
+     "year": 1994,
+     "journal": "Lancet",
+     "title": "Mediterranean alpha-linolenic acid-rich diet in secondary prevention of coronary heart disease.",
+     "quote": "After a mean follow up of 27 months, there were 16 cardiac deaths in the control and 3 in the experimental group; 17 non-fatal myocardial infarction in the control and 5 in the experimental groups: a risk ratio for these two main endpoints combined of 0.27 (95% CI 0.12-0.59, p = 0.001) after adjustment for prognostic variables. Overall mortality was 20 in the control, 8 in the experimental group, an adjusted risk ratio of 0.30 (95% CI 0.11-0.82, p = 0.02)."
+    },
+    {
+     "pmid": "28993451",
+     "author": "Juraschek",
+     "year": 2017,
+     "journal": "Hypertension",
+     "title": "Time Course of Change in Blood Pressure From Sodium Reduction and the DASH Diet.",
+     "quote": "When comparing DASH to control, DASH changed SBP/DBP by -4.36/-1.07 mm Hg after 1 week, which accounted for most of the effect observed"
+    }
+   ]
+  },
+  {
+   "i": "injekce",
+   "kind": "when",
+   "way": "t12",
+   "say": [
+    "U lidí s nadváhou a srdečním selháním byl rozdíl spolehlivě vidět asi po 6 měsících.",
+    "In people with overweight and heart failure, the gap was reliably visible after about 6 months."
+   ],
+   "studies": [
+    {
+     "pmid": "42401228",
+     "author": "Spiazzi",
+     "year": 2026,
+     "journal": "J Card Fail",
+     "title": "Time to Benefit of Incretin-Based Therapies in Adiposity-Related Heart Failure With Mildly Reduced or Preserved Ejection Fraction: a Systematic Review and Meta-Analysis.",
+     "quote": "Incretin-based therapies are associated with reduced HF events in patients with overweight/obesity and HFmrEF/HFpEF, with sustained statistically significant outcome benefits observed from approximately 6 months onward."
+    }
+   ]
+  },
+  {
+   "i": "chripka",
+   "kind": "when",
+   "way": "t12",
+   "say": [
+    "Kdo se dal očkovat hned po infarktu, umíral během 12 měsíců asi o dvě pětiny méně často.",
+    "People vaccinated right after a heart attack died about two fifths less often over the next 12 months."
+   ],
+   "studies": [
+    {
+     "pmid": "34459211",
+     "author": "Fröbert",
+     "year": 2021,
+     "journal": "Circulation",
+     "title": "Influenza Vaccination After Myocardial Infarction: A Randomized, Double-Blind, Placebo-Controlled, Multicenter Trial.",
+     "quote": "Over the 12-month follow-up, the primary outcome occurred in 67 participants (5.3%) assigned influenza vaccine and 91 participants (7.2%) assigned placebo (hazard ratio, 0.72 [95% CI, 0.52-0.99]; P=0.040). Rates of all-cause death were 2.9% and 4.9% (hazard ratio, 0.59 [95% CI, 0.39-0.89]; P=0.010)"
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "when",
+   "way": "slow",
+   "say": [
+    "Riziko rakoviny jícnu se po konci s pitím vrací k normálu asi 16 let. Polovina zmizí už za první třetinu té doby.",
+    "After quitting drinking, the risk of oesophageal cancer takes about 16 years to return to normal. Half of it goes in the first third of that time."
+   ],
+   "studies": [
+    {
+     "pmid": "22175692",
+     "author": "Jarl",
+     "year": 2012,
+     "journal": "Addiction",
+     "title": "Time pattern of reduction in risk of oesophageal cancer following alcohol cessation--a meta-analysis.",
+     "quote": "This means that about half the reduction in alcohol-related risk occurred after just a third of the time-period required to eliminate the additional risk. The alcohol-related increased risk of oesophageal cancer is reversible following drinking cessation. It is most likely that about 16 years are required until all elevated risk has disappeared."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "Pohyb pomáhá v každém věku. Lidem nad 80 let ubral úmrtí dokonce o kousek víc než dvacátníkům. U váhy, kouření i cukrovky je to naopak. Totéž platí o kondici: čím lepší, tím méně úmrtí, i po osmdesátce.",
+    "Exercise helps at every age. In people over 80 it cut deaths even slightly more than in people in their twenties. With weight, smoking and diabetes it is the other way round. The same goes for fitness: the fitter, the fewer deaths, even past 80."
+   ],
+   "studies": [
+    {
+     "pmid": "39570587",
+     "author": "Martinez-Gomez",
+     "year": 2024,
+     "journal": "JAMA Netw Open",
+     "title": "Physical Activity and All-Cause Mortality by Age in 4 Multinational Megacohorts.",
+     "quote": "Specifically, the HR was 0.84 (95% CI, 0.76-0.93) for the 20 to 29 years group, and improved to 0.78 (95% CI, 0.75-0.81) for those in the 80 years or older group.",
+     "full": 1
+    },
+    {
+     "pmid": "39570587",
+     "author": "Martinez-Gomez",
+     "year": 2024,
+     "journal": "JAMA Netw Open",
+     "title": "Physical Activity and All-Cause Mortality by Age in 4 Multinational Megacohorts.",
+     "quote": "In this pooled analysis of cohort studies, the association between PA and mortality risk remained consistent across the adult lifespan, which contrasts with other modifiable health factors, for which associations with mortality risk diminished with age."
+    },
+    {
+     "pmid": "35926933",
+     "author": "Kokkinos",
+     "year": 2022,
+     "journal": "J Am Coll Cardiol",
+     "title": "Cardiorespiratory Fitness and Mortality Risk Across the Spectra of Age, Race, and Sex.",
+     "quote": "The association of CRF and mortality risk across the age spectrum (including septuagenarians and octogenarians), men, women, and all races was inverse, independent, and graded."
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "Pomáhají dál, jen jich stačí méně. Po šedesátce úmrtí ubývala do 6000 až 8000 kroků denně, u mladších až do 8000 až 10 000.",
+    "They still help, you just need fewer. After 60, deaths kept falling up to 6,000 to 8,000 steps a day; in younger people up to 8,000 to 10,000."
+   ],
+   "studies": [
+    {
+     "pmid": "35247352",
+     "author": "Paluch",
+     "year": 2022,
+     "journal": "Lancet Public Health",
+     "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts.",
+     "quote": "Restricted cubic splines showed progressively decreasing risk of mortality among adults aged 60 years and older with increasing number of steps per day until 6000-8000 steps per day and among adults younger than 60 years until 8000-10 000 steps per day."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "Pomáhá stejně jako dřív: ve vyšším věku ubral každý bod středomořské stravy 5 % úmrtí. Lidem od 60 let přidala strava podle WHO asi 2 roky života na každých 10 bodů.",
+    "It helps as much as before: in later life each point of a Mediterranean diet cut deaths by 5%. In people from 60, eating by WHO advice came with about 2 more years of life per 10 points."
+   ],
+   "studies": [
+    {
+     "pmid": "30157978",
+     "author": "Bonaccio",
+     "year": 2018,
+     "journal": "Br J Nutr",
+     "title": "Mediterranean diet and mortality in the elderly: a prospective cohort study and a meta-analysis.",
+     "quote": "In a meta-analysis of seven prospective studies, including our results, for a total of 11 738 participants and 3874 deaths, one-point increment in MDS was associated with 5 % (4-7 %) lower risk of all-cause death."
+    },
+    {
+     "pmid": "25318818",
+     "author": "Jankovic",
+     "year": 2014,
+     "journal": "Am J Epidemiol",
+     "title": "Adherence to a healthy diet according to the World Health Organization guidelines and all-cause mortality in elderly adults from Europe and the United States.",
+     "quote": "For a 10-point increase in HDI score (representing adherence to an additional WHO guideline), the pooled adjusted hazard ratios were 0.90 (95% confidence interval (CI): 0.87, 0.93) for men and women combined, 0.89 (95% CI: 0.85, 0.92) for men, and 0.90 (95% CI: 0.85, 0.95) for women. These estimates translate to an increased life expectancy of 2 years at the age of 60 years."
+    }
+   ]
+  },
+  {
+   "i": "tlak",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "Léky na tlak srážejí infarkty a mrtvice stejně až do 84 let. Od 85 let už to z pokusů poznat nejde. V pokusu s lidmi od 80 let ale ubylo úmrtí asi o pětinu.",
+    "Blood pressure drugs prevent heart attacks and strokes equally well up to age 84. From 85 the trials can no longer tell. In a trial of people aged 80 and over, though, deaths fell by about a fifth."
+   ],
+   "studies": [
+    {
+     "pmid": "34461040",
+     "author": "Rahimi",
+     "year": 2021,
+     "journal": "Lancet",
+     "title": "Age-stratified and blood-pressure-stratified effects of blood-pressure-lowering pharmacotherapy for the prevention of cardiovascular disease and death: an individual participant-level data meta-analysis.",
+     "quote": "The hazard ratios for the risk of major cardiovascular events per 5 mm Hg reduction in systolic blood pressure for each age group were 0.82 (95% CI 0.76-0.88) in individuals younger than 55 years, 0.91 (0.88-0.95) in those aged 55-64 years, 0.91 (0.88-0.95) in those aged 65-74 years, 0.91 (0.87-0.96) in those aged 75-84 years, and 0.99 (0.87-1.12) in those aged 85 years and older (adjusted pinteraction=0.050)."
+    },
+    {
+     "pmid": "18378519",
+     "author": "Beckett",
+     "year": 2008,
+     "journal": "N Engl J Med",
+     "title": "Treatment of hypertension in patients 80 years of age or older.",
+     "quote": "a 21% reduction in the rate of death from any cause (95% CI, 4 to 35; P=0.02)"
+    },
+    {
+     "pmid": "18378519",
+     "author": "Beckett",
+     "year": 2008,
+     "journal": "N Engl J Med",
+     "title": "Treatment of hypertension in patients 80 years of age or older.",
+     "quote": "The results provide evidence that antihypertensive treatment with indapamide (sustained release), with or without perindopril, in persons 80 years of age or older is beneficial."
+    }
+   ]
+  },
+  {
+   "i": "statiny",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "Lidem od 75 let ubírá nižší cholesterol infarkty a mrtvice nejméně stejně jako mladším. Kdo má ale srdce zdravé, u toho se v tomhle věku delší život zatím neprokázal.",
+    "From age 75, lower cholesterol cuts heart attacks and strokes at least as much as in younger people. For people with a healthy heart, though, a longer life has not been shown at that age."
+   ],
+   "studies": [
+    {
+     "pmid": "33186535",
+     "author": "Gencer",
+     "year": 2020,
+     "journal": "Lancet",
+     "title": "Efficacy and safety of lowering LDL cholesterol in older patients: a systematic review and meta-analysis of randomised controlled trials.",
+     "quote": "In patients aged 75 years and older, lipid lowering was as effective in reducing cardiovascular events as it was in patients younger than 75 years."
+    },
+    {
+     "pmid": "43246689",
+     "author": "Hong",
+     "year": 2026,
+     "journal": "Front Endocrinol (Lausanne)",
+     "title": "Statins for primary prevention in adults aged 70 years and older: a systematic review and meta-analysis of randomized trials and age-subgroup evidence.",
+     "quote": "All-cause mortality remained uncertain (HR = 0.946, 95% CI: 0.695-1.288; I 2 = 55.9%)."
+    },
+    {
+     "pmid": "43246689",
+     "author": "Hong",
+     "year": 2026,
+     "journal": "Front Endocrinol (Lausanne)",
+     "title": "Statins for primary prevention in adults aged 70 years and older: a systematic review and meta-analysis of randomized trials and age-subgroup evidence.",
+     "quote": "The limited trial base and uncertain effects on survival, cognition, function, and safety warrant individualized treatment decisions."
+    }
+   ]
+  },
+  {
+   "i": "solit",
+   "kind": "age",
+   "way": "more",
+   "say": [
+    "Starším lidem klesne tlak po ubrání soli víc než mladším.",
+    "Cutting salt lowers blood pressure more in older people than in younger ones."
+   ],
+   "studies": [
+    {
+     "pmid": "32094151",
+     "author": "Huang",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Effect of dose and duration of reduction in dietary sodium on blood pressure levels: systematic review and meta-analysis of randomised trials.",
+     "quote": "For the same reduction in 24 hour urinary sodium there was greater SBP reduction in older people, non-white populations, and those with higher baseline SBP levels."
+    }
+   ]
+  },
+  {
+   "i": "hmotnost",
+   "kind": "age",
+   "way": "fade",
+   "say": [
+    "S věkem váha rozhoduje míň. Každých 5 bodů BMI navíc zvedalo riziko úmrtí lidem do padesátky asi o polovinu, po sedmdesátce asi o pětinu.",
+    "Weight matters less with age. Every 5 extra BMI points raised the risk of death by about a half in people under fifty and by about a fifth past seventy."
+   ],
+   "studies": [
+    {
+     "pmid": "27423262",
+     "author": "Global BMI Mortality Collaboration",
+     "year": 2016,
+     "journal": "Lancet",
+     "title": "Body-mass index and all-cause mortality: individual-participant-data meta-analysis of 239 prospective studies in four continents.",
+     "quote": "This HR per 5 kg/m(2) units higher BMI (for BMI over 25 kg/m(2)) was greater in younger than older people (1.52, 95% CI 1.47-1.56, for BMI measured at 35-49 years vs 1.21, 1.17-1.25, for BMI measured at 70-89 years; pheterogeneity<0.0001)"
+    },
+    {
+     "pmid": "25660170",
+     "author": "Wang",
+     "year": 2015,
+     "journal": "Obes Res Clin Pract",
+     "title": "Age-dependent decline of association between obesity and mortality: a systematic review and meta-analysis.",
+     "quote": "On average, the effect estimate was decreased by about 10% with every 10 years increase in age."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "Přestat se vyplatí i po osmdesátce. Kdo přestal mezi 60 a 69, umíral po sedmdesátce asi o čtvrtinu méně často než ten, kdo kouřil dál.",
+    "Quitting pays off even past 80. People who quit between 60 and 69 died about a quarter less often after seventy than those who kept smoking."
+   ],
+   "studies": [
+    {
+     "pmid": "22688992",
+     "author": "Gellert",
+     "year": 2012,
+     "journal": "Arch Intern Med",
+     "title": "Smoking and all-cause mortality in older people: systematic review and meta-analysis.",
+     "quote": "Benefits of smoking cessation were evident in all age groups, including subjects 80 years and older."
+    },
+    {
+     "pmid": "27914770",
+     "author": "Nash",
+     "year": 2017,
+     "journal": "Am J Prev Med",
+     "title": "Cigarette Smoking and Mortality in Adults Aged 70 Years and Older: Results From the NIH-AARP Cohort.",
+     "quote": "Furthermore, former smokers had lower risks than current smokers (hazard ratios for quitting between ages 30-39, 40-49, 50-59, and 60-69 years were 0.41 [95% CI=0.39, 0.43], 0.51 [95% CI=0.49, 0.54], 0.64 [95% CI=0.61, 0.67], and 0.77 [95% CI=0.73, 0.81], respectively)."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "age",
+   "way": "still",
+   "say": [
+    "I ve vyšším věku umírali lidé v izolaci asi o třetinu častěji. Souhrn má 86 studií.",
+    "In later life, too, isolated people died about a third more often. The review covers 86 studies."
+   ],
+   "studies": [
+    {
+     "pmid": "39836319",
+     "author": "Nakou",
+     "year": 2025,
+     "journal": "Aging Clin Exp Res",
+     "title": "Loneliness, social isolation, and living alone: a comprehensive systematic review, meta-analysis, and meta-regression of mortality risks in older adults.",
+     "quote": "Of 11,964 identified studies, 86 met the inclusion criteria. Loneliness was associated with increased all-cause mortality (HR 1.14, 95% CI 1.10-1.18), with substantial heterogeneity (I² = 84.0%). Similar associations were found for social isolation (HR 1.35, 95% CI 1.27-1.43) and living alone (HR 1.21, 95% CI 1.13-1.30)."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "kind": "age",
+   "way": "fade",
+   "say": [
+    "Žít sám zvyšovalo riziko úmrtí lidem do 65 let. Po 75. roce už rozdíl nebyl.",
+    "Living alone raised the risk of death in people under 65. Past 75 there was no longer a difference."
+   ],
+   "studies": [
+    {
+     "pmid": "36204005",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "EClinicalMedicine",
+     "title": "Living alone and all-cause mortality in community-dwelling adults: A systematic review and meta-analysis.",
+     "quote": "Living alone is associated with increased mortality in individuals under 65 years (high certainty) but not with those over 75 years; the association may be causal (low certainty)."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "age",
+   "way": "mixed",
+   "say": [
+    "Studie si odporují. V jedné vadil krátký spánek jen lidem do 65 let. Druhá, na stejných Švédech, ho spojila s úmrtím jen u lidí nad 60 let.",
+    "The studies contradict each other. In one, short sleep hurt only people under 65. Another, on the same group of Swedes, linked it to deaths only in people over 60."
+   ],
+   "studies": [
+    {
+     "pmid": "28856478",
+     "author": "Åkerstedt",
+     "year": 2017,
+     "journal": "Eur J Epidemiol",
+     "title": "Sleep duration, mortality and the influence of age.",
+     "quote": "Among individuals <65 years, short (≤5 h) and long (≥8 h) sleep duration showed a significant relationship with mortality (HR 1.37, 95% CI 1.09-1.71, and HR 1.27, 95% CI 1.08-1.48). Among individuals 65 years or older, no relationships between sleep duration and mortality were observed."
+    },
+    {
+     "pmid": "34741361",
+     "author": "Åkerstedt",
+     "year": 2022,
+     "journal": "J Sleep Res",
+     "title": "Sleep duration and mortality, influence of age, retirement, and occupational group.",
+     "quote": "Stratification into five age groups showed a significant U-shape only in those aged >60.3 years at baseline."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "age",
+   "way": "harm",
+   "say": [
+    "Sklenička ve stáří srdce nejspíš nechrání, ten dojem vzniká výběrem lidí. Starší lidé s nemocemi umírali na rakovinu častěji i při mírném pití.",
+    "A daily glass in old age most likely does not protect the heart; that impression comes from who ends up in the studies. Older people with health problems died of cancer more often even with light drinking."
+   ],
+   "studies": [
+    {
+     "pmid": "28499102",
+     "author": "Zhao",
+     "year": 2017,
+     "journal": "J Stud Alcohol Drugs",
+     "title": "Alcohol Consumption and Mortality From Coronary Heart Disease: An Updated Meta-Analysis of Cohort Studies.",
+     "quote": "The appearance of cardio-protection among older people may reflect systematic selection biases that accumulate over the life course."
+    },
+    {
+     "pmid": "39133491",
+     "author": "Ortolá",
+     "year": 2024,
+     "journal": "JAMA Netw Open",
+     "title": "Alcohol Consumption Patterns and Mortality Among Older Adults With Health-Related or Socioeconomic Risk Factors.",
+     "quote": "low-risk drinking was associated with higher cancer mortality (HR, 1.11; 95% CI, 1.01-1.22). While no associations were found for low- or moderate-risk drinking patterns vs occasional drinking among individuals without socioeconomic or health-related risk factors, low-risk drinking was associated with higher cancer mortality (HR, 1.15; 95% CI, 1.01-1.30)"
+    }
+   ]
   }
  ],
  "chain": {
@@ -23569,6 +24271,249 @@
    "journal": "Am J Clin Nutr",
    "title": "Association of adherence to Mediterranean diet and changes over time with all-cause mortality in older adults: the Seniors-ENRICA cohorts.",
    "quote": "Baseline [n = 6083; follow-up of 7.9 y; per 1-point: hazard ratio (HR) = 0.92; 95% confidence interval (CI): 0.89, 0.95] and changes (n = 2070; follow-up of 11.2 y; per 1-point increase: HR = 0.91; 95% CI: 0.86, 0.97) in MEDAS were associated with a lower mortality."
+  }
+ ],
+ "fade": [
+  {
+   "id": "pohyb",
+   "factor": "active",
+   "group": "pohyb",
+   "not": [
+    "drina",
+    "sila",
+    "rovnovaha",
+    "taichi"
+   ],
+   "young": [
+    0.84,
+    25
+   ],
+   "old": [
+    0.78,
+    85
+   ],
+   "studies": [
+    {
+     "pmid": "39570587",
+     "author": "Martinez-Gomez",
+     "year": 2024,
+     "journal": "JAMA Netw Open",
+     "title": "Physical Activity and All-Cause Mortality by Age in 4 Multinational Megacohorts.",
+     "quote": "Specifically, the HR was 0.84 (95% CI, 0.76-0.93) for the 20 to 29 years group, and improved to 0.78 (95% CI, 0.75-0.81) for those in the 80 years or older group.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "id": "jidlo",
+   "ids": [
+    "stredomorska",
+    "orechy",
+    "seminka",
+    "ovozel",
+    "celozrnne",
+    "vlaknina",
+    "lusteniny",
+    "ryby",
+    "olivovy",
+    "uzeniny",
+    "cervene",
+    "vegetarian"
+   ],
+   "young": [
+    0.96,
+    55
+   ],
+   "old": [
+    0.95,
+    72
+   ],
+   "studies": [
+    {
+     "pmid": "41930792",
+     "author": "Nucci",
+     "year": 2026,
+     "journal": "Nutrition",
+     "title": "Adherence to the Mediterranean diet and all-cause mortality: A systematic review and meta-analysis within the Italian National Guidelines \"La Dieta Mediterranea\".",
+     "quote": "The pooled RR for all-cause mortality per 1-point increase in MD adherence was 0.96 (95% CI: 0.95-0.97), indicating a statistically significant protective effect."
+    },
+    {
+     "pmid": "30157978",
+     "author": "Bonaccio",
+     "year": 2018,
+     "journal": "Br J Nutr",
+     "title": "Mediterranean diet and mortality in the elderly: a prospective cohort study and a meta-analysis.",
+     "quote": "In a meta-analysis of seven prospective studies, including our results, for a total of 11 738 participants and 3874 deaths, one-point increment in MDS was associated with 5 % (4-7 %) lower risk of all-cause death."
+    }
+   ]
+  },
+  {
+   "id": "tlak",
+   "studies": [
+    {
+     "pmid": "34461040",
+     "author": "Rahimi",
+     "year": 2021,
+     "journal": "Lancet",
+     "title": "Age-stratified and blood-pressure-stratified effects of blood-pressure-lowering pharmacotherapy for the prevention of cardiovascular disease and death: an individual participant-level data meta-analysis.",
+     "quote": "The hazard ratios for the risk of major cardiovascular events per 5 mm Hg reduction in systolic blood pressure for each age group were 0.82 (95% CI 0.76-0.88) in individuals younger than 55 years, 0.91 (0.88-0.95) in those aged 55-64 years, 0.91 (0.88-0.95) in those aged 65-74 years, 0.91 (0.87-0.96) in those aged 75-84 years, and 0.99 (0.87-1.12) in those aged 85 years and older (adjusted pinteraction=0.050)."
+    }
+   ]
+  },
+  {
+   "id": "vztahy",
+   "ids": [
+    "vztahy"
+   ],
+   "young": [
+    1.33,
+    60
+   ],
+   "old": [
+    1.35,
+    75
+   ],
+   "studies": [
+    {
+     "pmid": "36634152",
+     "author": "Naito",
+     "year": 2023,
+     "journal": "PLoS One",
+     "title": "Social isolation as a risk factor for all-cause mortality: Systematic review and meta-analysis of cohort studies.",
+     "quote": "The pooled hazard ratio of social isolation for all-cause mortality was 1.33 (95% confidence interval; 1.26-1.41, heterogeneity: Chi² = 112.51, P < 0.00001, I² = 76%)"
+    },
+    {
+     "pmid": "39836319",
+     "author": "Nakou",
+     "year": 2025,
+     "journal": "Aging Clin Exp Res",
+     "title": "Loneliness, social isolation, and living alone: a comprehensive systematic review, meta-analysis, and meta-regression of mortality risks in older adults.",
+     "quote": "Similar associations were found for social isolation (HR 1.35, 95% CI 1.27-1.43) and living alone (HR 1.21, 95% CI 1.13-1.30)."
+    }
+   ]
+  },
+  {
+   "id": "vaha",
+   "factor": "bmi",
+   "ids": [
+    "hmotnost"
+   ],
+   "young": [
+    1.52,
+    42
+   ],
+   "old": [
+    1.21,
+    80
+   ],
+   "studies": [
+    {
+     "pmid": "27423262",
+     "author": "Global BMI Mortality Collaboration",
+     "year": 2016,
+     "journal": "Lancet",
+     "title": "Body-mass index and all-cause mortality: individual-participant-data meta-analysis of 239 prospective studies in four continents.",
+     "quote": "This HR per 5 kg/m(2) units higher BMI (for BMI over 25 kg/m(2)) was greater in younger than older people (1.52, 95% CI 1.47-1.56, for BMI measured at 35-49 years vs 1.21, 1.17-1.25, for BMI measured at 70-89 years; pheterogeneity<0.0001)"
+    }
+   ]
+  },
+  {
+   "id": "po75",
+   "studies": [
+    {
+     "pmid": "22936786",
+     "author": "Rizzuto",
+     "year": 2012,
+     "journal": "BMJ",
+     "title": "Lifestyle, social factors, and survival after age 75: population based study.",
+     "quote": "The median survival of people with a low risk profile (healthy lifestyle behaviours, participation in at least one leisure activity, and a rich or moderate social network) was 5.4 years longer than those with a high risk profile (unhealthy lifestyle behaviours, no participation in leisure activities, and a limited or poor social network)."
+    }
+   ]
+  }
+ ],
+ "ramp": [
+  {
+   "id": "koureni",
+   "years": 20,
+   "ids": [
+    "koureni",
+    "snus",
+    "dymka"
+   ],
+   "gain": [
+    [
+     0.84,
+     4.3
+    ],
+    [
+     0.61,
+     17
+    ]
+   ],
+   "full": 0.49,
+   "studies": [
+    {
+     "pmid": "22170337",
+     "author": "Lim",
+     "year": 2013,
+     "journal": "Tob Control",
+     "title": "Smoking cessation and mortality among middle-aged and elderly Chinese in Singapore: the Singapore Chinese Health Study.",
+     "quote": "Participants were classified as never-smokers, long-term quitters (quit before recruitment, mean 17.0 years), new quitters (quit between recruitment and second interview, mean 4.3 years) and current smokers. Mortality was ascertained by linkage with the nationwide death registry. After a mean follow-up of 8.1 years, 6003 deaths had occurred by 31 December 2009. Compared with current smokers, the adjusted HR (95% CI) for total mortality was 0.84 (0.76 to 0.94) for new quitters, 0.61 (0.56 to 0.67) for long-term quitters and 0.49 (0.46 to 0.53) for never-smokers."
+    }
+   ]
+  },
+  {
+   "id": "leky",
+   "years": 2,
+   "ids": [
+    "tlak",
+    "statiny"
+   ],
+   "studies": [
+    {
+     "pmid": "33196766",
+     "author": "Yourman",
+     "year": 2021,
+     "journal": "JAMA Intern Med",
+     "title": "Evaluation of Time to Benefit of Statins for the Primary Prevention of Cardiovascular Events in Adults Aged 50 to 75 Years: A Meta-analysis.",
+     "quote": "The meta-analysis results suggested that 2.5 (95% CI, 1.7-3.4) years were needed to avoid 1 MACE for 100 patients treated with a statin."
+    },
+    {
+     "pmid": "35137952",
+     "author": "Ho",
+     "year": 2022,
+     "journal": "J Am Geriatr Soc",
+     "title": "Time to benefit for stroke reduction after blood pressure treatment in older adults: A meta-analysis.",
+     "quote": "We determined that 1.7 (95%CI: 1.0-2.9) years were required to prevent 1 stroke for 200 persons (ARR = 0.005) receiving more intensive hypertensive treatment."
+    }
+   ]
+  },
+  {
+   "id": "prohlidky",
+   "years": 10,
+   "ids": [
+    "kolono",
+    "stolice",
+    "mamograf"
+   ],
+   "studies": [
+    {
+     "pmid": "23299842",
+     "author": "Lee",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Time lag to benefit after screening for breast and colorectal cancer: meta-analysis of survival data from the United States, Sweden, United Kingdom, and Denmark.",
+     "quote": "On average across included studies, it took 10.7 years (4.4 to 21.6) before one death from breast cancer was prevented for 1000 women screened. For colorectal cancer screening, 4.8 years (2.0 to 9.7) passed before one death from colorectal cancer was prevented for 5000 patients screened. On average across included studies, it took 10.3 years (6.0 to 16.4) before one death from colorectal cancer was prevented for 1000 patients screened. Our results suggest that screening for breast and colorectal cancer is most appropriate for patients with a life expectancy greater than 10 years."
+    },
+    {
+     "pmid": "25881903",
+     "author": "Tang",
+     "year": 2015,
+     "journal": "BMJ",
+     "title": "Time to benefit for colorectal cancer screening: survival meta-analysis of flexible sigmoidoscopy trials.",
+     "quote": "It took 9.4 years (7.6 to 11.3) to observe an absolute risk reduction of 0.001 (one colorectal cancer related death prevented for every 1000 flexible sigmoidoscopy screenings). Our findings suggest that screening flexible sigmoidoscopy is most appropriate for older adults with a life expectancy greater than approximately 10 years."
+    }
+   ]
   }
  ]
 }

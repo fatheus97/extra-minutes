@@ -14,14 +14,14 @@ export const BIG = { kv: 1100, nador: 610, pneumonie: 390, jicen: 630, zaludek: 
 
 // Zkouška: pustíme model na otázky, které už někdo spočítal na lidech a publikoval.
 function checks(F, items, start) {
-  const us = J('site/c/U.json').USA, gb = J('site/c/G.json').GBR, L = Math.log, sum = o => Object.values(o).reduce((a, b) => a + b, 0);
+  const us = J('site/c/U.json').USA, gb = J('site/c/G.json').GBR, L = Math.log;
   const mu = (s, a, c = us) => M.cohort(c, s, a, start), left = (s, a, b, c) => M.remainingYears(mu(s, a, c), a, { base: b });
-  const who = x => sum(M.personBase({ sex: 'm', ...x }, F, us.risk)), one = v => Math.round(v * 10) / 10;
+  const who = x => M.personBase({ sex: 'm', ...x }, F, us.risk), one = v => Math.round(v * 10) / 10;
   const quit = age => { const p = { sex: 'm', age, smoke: 'current' }; return M.gain(mu('m', age), age, who(p), M.fit(items.find(i => i.id === 'koureni'), p)).years; };
   // Jídelníček: z nejhorší úrovně všeho rovnou na cíl.
   const food = sex => {
     const p = { sex, age: 40, lv: Object.fromEntries(items.filter(i => i.levels).map(i => [i.id, 0])) }, all = items.map(i => M.fit(i, p)).filter(Boolean);
-    return M.planGain(mu(sex, 40, gb), 40, M.habitBase(all), all.filter(i => i.group === 'jidlo' && i.hr?.logHR < 0 && !i.ask), all).years;
+    return M.planGain(mu(sex, 40, gb), 40, { habits: M.habitBase(all) }, all.filter(i => i.group === 'jidlo' && i.hr?.logHR < 0 && !i.ask), all).years;
   };
   // Čtyři léky na srdeční selhání v 70 letech, průměr muže a ženy: přímo poměr rizik ze studie, léky zabírají do roka.
   const heart = ['m', 'z'].reduce((a, s) => { const p = { sex: s, age: 70 }; return a + M.gain(mu(s, 70), 70, 0, M.fit({ ...items.find(i => i.id === 'selhlek'), when: undefined }, p)).years / 2; }, 0);
@@ -69,7 +69,9 @@ export function build() {
     const by = list.some(s => s.sex) ? { m: hr(list.filter(s => s.sex !== 'z')), z: hr(list.filter(s => s.sex !== 'm')) } : null;
     return { hr: hr(list), ...(by && { by }), design: e.design, contrast: e.contrast, ...(e.own && { own: 1 }), studies: e.studies.map(s => cite(s, use.has(s))).sort((a, b) => (a.off ?? 0) - (b.off ?? 0)) };
   };
-  const items = [];
+  const items = [], src = a => a.flatMap(x => x.studies).filter((s, k, all) => all.findIndex(x => x.pmid === s.pmid) === k).map(s => ({ pmid: s.pmid, a: s.author, y: s.year }));
+  // O kolik účinek po šedesátce ročně slábne, kde to studie změřily.
+  const fade = it => { const f = ev.fade.find(f => f.young && (f.ids?.includes(it.id) || f.group === it.group && !f.not?.includes(it.id))); return f && { fade: M.fading(f.young, f.old) }; };
   // Účinek jedné jednotky dolů na úmrtnost: horní tlak o 1 mmHg (léky na tlak), LDL o 1 mmol/l (statiny).
   const bp = result(current(ev.effects.find(e => e.i === 'tlak' && e.out === 'umrti').studies, year), 'rct', 1), ten = k => bp[k] / 10, ln = Math.log, { ldl } = ev.chain;
   const per1 = { sbp: { logHR: ten('logHR'), lo: ten('lo'), hi: ten('hi') }, ldl: { logHR: ln(ldl.est), lo: ln(ldl.lo), hi: ln(ldl.hi) } };
@@ -86,7 +88,7 @@ export function build() {
     const main = one && pack(one);
     if (main) { main.hr = judge(main.hr, main.design, raw); if (main.by) for (const k in main.by) main.by[k] = judge(main.by[k], main.design, raw); }
     items.push({
-      ...it, ...TEXT[it.id], ...(WORDS[it.id] && { find: WORDS[it.id] }), ...(main || { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
+      ...it, ...fade(it), ...TEXT[it.id], ...(WORDS[it.id] && { find: WORDS[it.id] }), ...(main || { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
       ...(lab.length && { lab }), ...(calc && { calc }), ...(Object.keys(big).length && { big }),
       // Kde délku života nikdo neměřil a návyk má ve výčtu `calc`, je hlavním číslem dopočet, vždy jako slabý důkaz.
       ...(it.calc && { hr: { ...calc, raw: calc.logHR, rawLo: calc.lo, rawHi: calc.hi, why: calc.hi < 0 ? null : 'unproven', grade: 1, k: 1 }, design: 'calc' }),
@@ -98,7 +100,7 @@ export function build() {
   return {
     updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: new Set(ev.effects.flatMap(e => current(e.studies, year).map(s => s.pmid))).size,
     bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, year),
-    causes: { ...base.causes, big: BIG }, chain: ev.chain, late: ev.late.map(({ pmid, i, now, always, author, year, quote }) => ({ pmid, i, now, always, a: author, y: year, q: quote })),
+    causes: { ...base.causes, big: BIG }, chain: ev.chain, late: ev.late.map(({ pmid, i, now, always, author, year, quote }) => ({ pmid, i, now, always, a: author, y: year, q: quote })), ramp: src(ev.ramp), fade: src(ev.fade),
     diseases: DISEASES.filter(d => base.diseases[d.id]).map(({ q, term, ...d }) => ({ ...d, ...base.diseases[d.id] }))
   };
 }

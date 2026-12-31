@@ -8,7 +8,7 @@ import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
 import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
-import { current, danger, late } from '../site/model.js';
+import { current, danger, late, fading, FACTOR } from '../site/model.js';
 import { T } from '../site/i18n.js';
 
 const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
@@ -129,7 +129,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed'], when: ['t1', 't12', 't24', 't36', 't120', 'slow'], age: ['still', 'more', 'fade', 'mixed', 'harm'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
     twin: ['back', 'none', 'mixed', 'few', 'ldl', 'help'], long: ['back', 'hint', 'same', 'mixed'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
@@ -166,6 +166,25 @@ test('kdo začal až později: čísla stojí v citaci a sedí na to, co o nich 
   }
   const of = (...k) => late(ev.late.filter(l => k.includes(l.i)));
   assert.ok(of('aerobni', 'hiit', 'kolo') > 0.85 && Math.abs(of('sezeni', 'televize') - 0.5) < 0.1);
+});
+test('stárnutí a náběh účinku: čísla stojí v citaci a model se jimi řídí', () => {
+  const nums = s => (s.replace(/(?<!\d)\.(?=\d)/g, '0.').match(/\d+(\.\d+)?/g) ?? []).map(Number), said = f => f.studies.flatMap(s => nums(s.quote)), ids = new Set(INTERVENTIONS.map(i => i.id)), at = Object.fromEntries(site.items.map(i => [i.id, i]));
+  for (const f of [...ev.fade, ...ev.ramp]) {
+    assert.ok(f.studies.length && f.studies.every(s => s.quote && s.author && s.year && !/^RETRACT/i.test(s.title)), f.id);
+    for (const id of [...f.ids ?? [], ...f.not ?? []]) assert.ok(ids.has(id), id);
+  }
+  for (const f of ev.fade.filter(f => f.young)) {
+    for (const [v] of [f.young, f.old]) assert.ok(said(f).some(n => n === v || n === Math.round(100 * (1 - v))), `${f.id}: ${v} není v citaci`);
+    const v = fading(f.young, f.old); if (f.factor) assert.equal(FACTOR[f.factor], v, f.id);
+    for (const id of f.ids ?? []) assert.equal(at[id].fade, v, id);
+  }
+  assert.deepEqual(Object.keys(FACTOR).sort(), ev.fade.map(f => f.factor).filter(Boolean).sort());
+  assert.equal(at.aerobni.fade, 0); assert.equal(at.drina.fade, undefined); assert.equal(at.koureni.fade, undefined);
+  // Náběh v katalogu je ten, který uvádíme. U kouření ho dávají čtyři a sedmnáct let po konci: podíl zisku × roky.
+  for (const f of ev.ramp) for (const id of f.ids) assert.equal(at[id].ramp, f.years, id);
+  const s = ev.ramp.find(f => f.gain), full = s.gain.map(([rr, y]) => y / (Math.log(rr) / Math.log(s.full)));
+  for (const n of [...s.gain.flat(), s.full]) assert.ok(said(s).includes(n), `${n} není v citaci`);
+  assert.ok(Math.abs((full[0] + full[1]) / 2 - s.years) < 2);
 });
 test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
   for (const i of site.items) if (i.swap) {
