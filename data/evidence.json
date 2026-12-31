@@ -2260,7 +2260,8 @@
      "title": "Association between skipping breakfast and risk of cardiovascular disease and all cause mortality: A meta-analysis.",
      "quote": "Skipping breakfast was associated with elevated risk of cardiovascular disease (relative risk 1.22 95% confidence interval 1.10-1.35) and all cause mortality (relative risk 1.25 95% confidence interval 1.11-1.40) compared with eating breakfast regularly."
     }
-   ]
+   ],
+   "wild": "38738978"
   },
   {
    "i": "vitd",
@@ -17048,6 +17049,970 @@
      "quote": "The pooled relative risk (RR) of AMI after daylight saving time onset (spring) was 1.04 (95% confidence interval [1.02; 1.07], I2: 57.3%), and 1.02 ([0.99; 1.05], I2: 51.6%) after daylight saving time offset (autumn)."
     }
    ]
+  },
+  {
+   "i": "bariatr",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "operace proti běžné péči, průměrně přes 20 let",
+    "surgery vs usual care, over 20 years on average"
+   ],
+   "studies": [
+    {
+     "pmid": "33053284",
+     "est": 0.77,
+     "lo": 0.68,
+     "hi": 0.87,
+     "kind": "one",
+     "author": "Carlsson",
+     "year": 2020,
+     "journal": "N Engl J Med",
+     "title": "Life Expectancy after Bariatric Surgery in the Swedish Obese Subjects Study.",
+     "quote": "In total, 457 patients (22.8%) in the surgery group and 539 patients (26.4%) in the control group died (hazard ratio, 0.77; 95% confidence interval [CI], 0.68 to 0.87; P<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "bariatr",
+   "out": "ichs",
+   "design": "cohort",
+   "contrast": [
+    "operace proti žádné operaci",
+    "surgery vs no surgery"
+   ],
+   "studies": [
+    {
+     "pmid": "36928139",
+     "est": 0.55,
+     "lo": 0.41,
+     "hi": 0.74,
+     "author": "Cui",
+     "year": 2023,
+     "journal": "Int J Surg",
+     "title": "Disease-specific mortality and major adverse cardiovascular events after bariatric surgery: a meta-analysis of age, sex, and BMI-matched cohort studies.",
+     "quote": "Bariatric surgery was associated with a lower incidence of MACEs [0.58 (0.51-0.66)] and its components including all-cause mortality [0.52 (0.47-0.58)], atrial fibrillation [0.79 (0.68-0.92)], heart failure [0.52 (0.42-0.65)], myocardial infarction [0.55 (0.41-0.74)], and stroke [0.75 (0.63-0.89)]."
+    },
+    {
+     "pmid": "36909063",
+     "est": 0.53,
+     "lo": 0.44,
+     "hi": 0.64,
+     "author": "Chandrakumar",
+     "year": 2023,
+     "journal": "Cureus",
+     "title": "The Effects of Bariatric Surgery on Cardiovascular Outcomes and Cardiovascular Mortality: A Systematic Review and Meta-Analysis.",
+     "quote": "Bariatric surgery showed a beneficial effect on coronary artery disease (CAD) (hazard ratio (HR) of 0.68 {95% confidence interval (CI): 0.52-0.91}, p = 0.008), myocardial infarction (MI) (HR of 0.53 {95% CI: 0.44-0.64}, p < 0.01) heart failure (HF) (HR of 0.45 {95% CI: 0.37-0.55}, p < 0.01), cerebrovascular accident (CVA) (HR of 0.68 {95% CI: 0.59-0.78}, p < 0.01), and cardiovascular mortality (HR of 0.48 {95% CI: 0.40-0.57}, p < 0.01)."
+    }
+   ]
+  },
+  {
+   "i": "bariatr",
+   "out": "mrtvice",
+   "design": "cohort",
+   "contrast": [
+    "operace proti žádné operaci",
+    "surgery vs no surgery"
+   ],
+   "studies": [
+    {
+     "pmid": "36928139",
+     "est": 0.75,
+     "lo": 0.63,
+     "hi": 0.89,
+     "author": "Cui",
+     "year": 2023,
+     "journal": "Int J Surg",
+     "title": "Disease-specific mortality and major adverse cardiovascular events after bariatric surgery: a meta-analysis of age, sex, and BMI-matched cohort studies.",
+     "quote": "Bariatric surgery was associated with a lower incidence of MACEs [0.58 (0.51-0.66)] and its components including all-cause mortality [0.52 (0.47-0.58)], atrial fibrillation [0.79 (0.68-0.92)], heart failure [0.52 (0.42-0.65)], myocardial infarction [0.55 (0.41-0.74)], and stroke [0.75 (0.63-0.89)]."
+    },
+    {
+     "pmid": "36909063",
+     "est": 0.68,
+     "lo": 0.59,
+     "hi": 0.78,
+     "author": "Chandrakumar",
+     "year": 2023,
+     "journal": "Cureus",
+     "title": "The Effects of Bariatric Surgery on Cardiovascular Outcomes and Cardiovascular Mortality: A Systematic Review and Meta-Analysis.",
+     "quote": "Bariatric surgery showed a beneficial effect on coronary artery disease (CAD) (hazard ratio (HR) of 0.68 {95% confidence interval (CI): 0.52-0.91}, p = 0.008), myocardial infarction (MI) (HR of 0.53 {95% CI: 0.44-0.64}, p < 0.01) heart failure (HF) (HR of 0.45 {95% CI: 0.37-0.55}, p < 0.01), cerebrovascular accident (CVA) (HR of 0.68 {95% CI: 0.59-0.78}, p < 0.01), and cardiovascular mortality (HR of 0.48 {95% CI: 0.40-0.57}, p < 0.01)."
+    }
+   ]
+  },
+  {
+   "i": "bariatr",
+   "out": "selhani",
+   "design": "cohort",
+   "contrast": [
+    "operace proti žádné operaci",
+    "surgery vs no surgery"
+   ],
+   "studies": [
+    {
+     "pmid": "36928139",
+     "est": 0.52,
+     "lo": 0.42,
+     "hi": 0.65,
+     "author": "Cui",
+     "year": 2023,
+     "journal": "Int J Surg",
+     "title": "Disease-specific mortality and major adverse cardiovascular events after bariatric surgery: a meta-analysis of age, sex, and BMI-matched cohort studies.",
+     "quote": "Bariatric surgery was associated with a lower incidence of MACEs [0.58 (0.51-0.66)] and its components including all-cause mortality [0.52 (0.47-0.58)], atrial fibrillation [0.79 (0.68-0.92)], heart failure [0.52 (0.42-0.65)], myocardial infarction [0.55 (0.41-0.74)], and stroke [0.75 (0.63-0.89)]."
+    },
+    {
+     "pmid": "36909063",
+     "est": 0.45,
+     "lo": 0.37,
+     "hi": 0.55,
+     "author": "Chandrakumar",
+     "year": 2023,
+     "journal": "Cureus",
+     "title": "The Effects of Bariatric Surgery on Cardiovascular Outcomes and Cardiovascular Mortality: A Systematic Review and Meta-Analysis.",
+     "quote": "Bariatric surgery showed a beneficial effect on coronary artery disease (CAD) (hazard ratio (HR) of 0.68 {95% confidence interval (CI): 0.52-0.91}, p = 0.008), myocardial infarction (MI) (HR of 0.53 {95% CI: 0.44-0.64}, p < 0.01) heart failure (HF) (HR of 0.45 {95% CI: 0.37-0.55}, p < 0.01), cerebrovascular accident (CVA) (HR of 0.68 {95% CI: 0.59-0.78}, p < 0.01), and cardiovascular mortality (HR of 0.48 {95% CI: 0.40-0.57}, p < 0.01)."
+    }
+   ]
+  },
+  {
+   "i": "polypil",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "spojená tableta proti běžné péči nebo placebu, většinou lidé bez infarktu",
+    "combined pill vs usual care or placebo, mostly people with no heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "38532223",
+     "est": 0.89,
+     "lo": 0.78,
+     "hi": 1,
+     "author": "Agarwal",
+     "year": 2024,
+     "journal": "Nat Med",
+     "title": "Fixed-dose combination therapy for the prevention of atherosclerotic cardiovascular disease.",
+     "quote": "For studies with a mostly primary prevention population, FDC therapy was associated with lower risk of all-cause mortality by 11% (5.6% versus 6.3%; relative risk (risk ratio) of 0.89; 95% confidence interval 0.78 to 1.00; I2 = 0%; four trials and 16,278 participants) and risk of fatal and nonfatal ASCVD events by 29% (6.1% versus 8.4%; relative risk (risk ratio) of 0.71; 95% confidence interval 0.63 to 0.79; I2 = 0%; five trials and 15,503 participants)."
+    },
+    {
+     "pmid": "35613977",
+     "est": 0.9,
+     "lo": 0.79,
+     "hi": 1.01,
+     "author": "Abushouk",
+     "year": 2022,
+     "journal": "Am J Prev Med",
+     "title": "Fixed-Dose Combination (Polypill) for Cardiovascular Disease Prevention: A Meta-Analysis.",
+     "quote": "The risk reduction for all-cause mortality (risk ratio = 0.90; 95% CI = 0.79, 1.01; I2 = 0%; moderate certainty) and major adverse cardiac events (risk ratio=0.84; 95% CI=0.68, 1.04; I2=51%; very low certainty) did not reach statistical significance in comparison with those of the control group."
+    },
+    {
+     "pmid": "40494325",
+     "est": 0.99,
+     "lo": 0.95,
+     "hi": 1.03,
+     "author": "Zhang",
+     "year": 2026,
+     "journal": "Cardiology",
+     "title": "Fixed-Dose Combination (Polypill) for Myocardial Infarction Prevention: A Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "The risk reduction for CVD mortality (OR = 0.85; 95% CI: 0.65 to 1.11; p = 0.20) and all-cause mortality (OR = 0.99; 95% CI: 0.95 to 1.03; p = 0.59) did not reach statistical significance contrast with the usual care group."
+    }
+   ]
+  },
+  {
+   "i": "polypil",
+   "out": "kv",
+   "design": "rct",
+   "contrast": [
+    "spojená tableta proti běžné péči nebo placebu",
+    "combined pill vs usual care or placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "38532223",
+     "est": 0.71,
+     "lo": 0.63,
+     "hi": 0.79,
+     "author": "Agarwal",
+     "year": 2024,
+     "journal": "Nat Med",
+     "title": "Fixed-dose combination therapy for the prevention of atherosclerotic cardiovascular disease.",
+     "quote": "For studies with a mostly primary prevention population, FDC therapy was associated with lower risk of all-cause mortality by 11% (5.6% versus 6.3%; relative risk (risk ratio) of 0.89; 95% confidence interval 0.78 to 1.00; I2 = 0%; four trials and 16,278 participants) and risk of fatal and nonfatal ASCVD events by 29% (6.1% versus 8.4%; relative risk (risk ratio) of 0.71; 95% confidence interval 0.63 to 0.79; I2 = 0%; five trials and 15,503 participants)."
+    },
+    {
+     "pmid": "35613977",
+     "est": 0.84,
+     "lo": 0.68,
+     "hi": 1.04,
+     "author": "Abushouk",
+     "year": 2022,
+     "journal": "Am J Prev Med",
+     "title": "Fixed-Dose Combination (Polypill) for Cardiovascular Disease Prevention: A Meta-Analysis.",
+     "quote": "The risk reduction for all-cause mortality (risk ratio = 0.90; 95% CI = 0.79, 1.01; I2 = 0%; moderate certainty) and major adverse cardiac events (risk ratio=0.84; 95% CI=0.68, 1.04; I2=51%; very low certainty) did not reach statistical significance in comparison with those of the control group."
+    },
+    {
+     "pmid": "40494325",
+     "est": 0.79,
+     "lo": 0.65,
+     "hi": 0.97,
+     "author": "Zhang",
+     "year": 2026,
+     "journal": "Cardiology",
+     "title": "Fixed-Dose Combination (Polypill) for Myocardial Infarction Prevention: A Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "The results showed that compared to the usual care group, polypill group was associated with a significant reduction of the incidence of MI (OR = 0.76; 95% CI: 0.59 to 0.99; p = 0.04) and MACE (OR = 0.79; 95% CI: 0.65 to 0.97; p = 0.03)."
+    }
+   ]
+  },
+  {
+   "i": "kolchi",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "malá dávka kolchicinu proti placebu nebo běžné péči",
+    "low-dose colchicine vs placebo or usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "41224205",
+     "est": 1.01,
+     "lo": 0.84,
+     "hi": 1.21,
+     "author": "Ebrahimi",
+     "year": 2025,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Colchicine for the secondary prevention of cardiovascular events.",
+     "quote": "Colchicine probably results in little to no difference in all-cause mortality (RR 1.01, 95% CI 0.84 to 1.21; 22,747 participants, 10 studies; I2 = 1%; moderate-certainty evidence), in cardiovascular mortality (RR 0.94, 95% CI 0.73 to 1.22; 22,271 participants; 8 studies; I2 = 13%; moderate-certainty evidence), and coronary revascularisation (RR 0.83, 95% CI 0.64 to 1.08; 13,705 participants, 5 studies; I2 = 40%; moderate-certainty evidence)."
+    },
+    {
+     "pmid": "41019029",
+     "est": 0.97,
+     "lo": 0.78,
+     "hi": 1.22,
+     "author": "Ahmed",
+     "year": 2025,
+     "journal": "Am Heart J Plus",
+     "title": "Efficacy and safety of colchicine in patients with coronary artery disease: An updated meta-analysis of randomized controlled trials.",
+     "quote": "The pooled analysis demonstrated a non-significant difference between colchicine and control groups for reducing all-cause death (RR: 0.97; 95 % CI, 0.78-1.22), cardiovascular death (RR: 0.98; 95 % CI, 0.79-1.21), and stroke (RR: 0.67; 95 % CI, 0.39-1.15)."
+    },
+    {
+     "pmid": "40379469",
+     "est": 0.95,
+     "lo": 0.79,
+     "hi": 1.14,
+     "author": "Huntermann",
+     "year": 2026,
+     "journal": "Heart",
+     "title": "Colchicine in acute coronary syndromes: a systematic review and meta-analysis of randomised controlled trials.",
+     "quote": "No meaningful differences were observed in all-cause mortality (RR 0.95, 95% CI 0.79 to 1.14; I²=12%), cardiovascular death (RR 1.03, 95% CI 0.82 to 1.30; I²=0%) or ACE (RR 0.77, 95% CI 0.59 to 1.01; p=0.05; I²=58%)."
+    },
+    {
+     "pmid": "41334610",
+     "est": 1.01,
+     "lo": 0.67,
+     "hi": 1.53,
+     "author": "Pinheiro",
+     "year": 2026,
+     "journal": "Monaldi Arch Chest Dis",
+     "title": "Long-term colchicine therapy in acute coronary syndromes: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Colchicine did not significantly reduce all-cause mortality [hazard ratio (HR) 1.01, 95% confidence interval (CI): 0.67-1.53; I2=54%], cardiovascular death (HR 1.01, 95% CI: 0.80-1.29; I2=0%), or MI (HR 0.86, 95% CI: 0.71-1.05; I2=0%)."
+    }
+   ]
+  },
+  {
+   "i": "kolchi",
+   "out": "ichs",
+   "design": "rct",
+   "own": 1,
+   "contrast": [
+    "malá dávka kolchicinu, další infarkt",
+    "low-dose colchicine, another heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "41224205",
+     "est": 0.74,
+     "lo": 0.57,
+     "hi": 0.96,
+     "author": "Ebrahimi",
+     "year": 2025,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Colchicine for the secondary prevention of cardiovascular events.",
+     "quote": "There is high-certainty evidence that low-dose colchicine treatment reduces the risk of myocardial infarction, with a risk ratio (RR) of 0.74 (95% confidence interval (CI) 0.57 to 0.96; 22,153 participants, 8 studies; I2 = 51%), yielding an absolute risk reduction of 9 fewer events (95% CI 16 fewer to 2 fewer) per 1000 patients, when the myocardial infarction rate is about 4% (36 events per 1000 patients) in the control group."
+    },
+    {
+     "pmid": "41019029",
+     "est": 0.74,
+     "lo": 0.59,
+     "hi": 0.93,
+     "author": "Ahmed",
+     "year": 2025,
+     "journal": "Am Heart J Plus",
+     "title": "Efficacy and safety of colchicine in patients with coronary artery disease: An updated meta-analysis of randomized controlled trials.",
+     "quote": "However, colchicine significantly reduced the risk of myocardial infarction (RR: 0.74; 95 % CI, 0.59-0.93), and ischemia-driven revascularization (RR = 0.72; 95 % CI, 0.53-0.99) at the expense of an increased risk of gastrointestinal adverse events (RR = 1.83; 95 % CI, 1.38-2.43) as compared to control."
+    },
+    {
+     "pmid": "41334610",
+     "est": 0.86,
+     "lo": 0.71,
+     "hi": 1.05,
+     "author": "Pinheiro",
+     "year": 2026,
+     "journal": "Monaldi Arch Chest Dis",
+     "title": "Long-term colchicine therapy in acute coronary syndromes: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Colchicine did not significantly reduce all-cause mortality [hazard ratio (HR) 1.01, 95% confidence interval (CI): 0.67-1.53; I2=54%], cardiovascular death (HR 1.01, 95% CI: 0.80-1.29; I2=0%), or MI (HR 0.86, 95% CI: 0.71-1.05; I2=0%)."
+    }
+   ]
+  },
+  {
+   "i": "kolchi",
+   "out": "mrtvice",
+   "design": "rct",
+   "own": 1,
+   "contrast": [
+    "malá dávka kolchicinu, lidé s nemocným srdcem",
+    "low-dose colchicine, people with heart disease"
+   ],
+   "studies": [
+    {
+     "pmid": "41224205",
+     "est": 0.67,
+     "lo": 0.47,
+     "hi": 0.95,
+     "author": "Ebrahimi",
+     "year": 2025,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Colchicine for the secondary prevention of cardiovascular events.",
+     "quote": "There is also high-certainty evidence that low-dose colchicine reduces the risk of stroke with a RR of 0.67 (95% CI 0.47 to 0.95; 22,483 participants, 10 studies; I2 = 40%), yielding an absolute risk reduction of 8 fewer events (95% CI 12 fewer to 1 fewer) per 1000 patients, when the stroke rate is about 2% (22 events per 1000 patients) in the control group."
+    },
+    {
+     "pmid": "41019029",
+     "est": 0.67,
+     "lo": 0.39,
+     "hi": 1.15,
+     "author": "Ahmed",
+     "year": 2025,
+     "journal": "Am Heart J Plus",
+     "title": "Efficacy and safety of colchicine in patients with coronary artery disease: An updated meta-analysis of randomized controlled trials.",
+     "quote": "The pooled analysis demonstrated a non-significant difference between colchicine and control groups for reducing all-cause death (RR: 0.97; 95 % CI, 0.78-1.22), cardiovascular death (RR: 0.98; 95 % CI, 0.79-1.21), and stroke (RR: 0.67; 95 % CI, 0.39-1.15)."
+    },
+    {
+     "pmid": "41334610",
+     "est": 0.55,
+     "lo": 0.18,
+     "hi": 1.64,
+     "author": "Pinheiro",
+     "year": 2026,
+     "journal": "Monaldi Arch Chest Dis",
+     "title": "Long-term colchicine therapy in acute coronary syndromes: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Ischemia-driven revascularization (HR 0.61, 95% CI: 0.30-1.21; I2=81%) and stroke (HR 0.55, 95% CI: 0.18-1.64; I2=75%) showed non-significant reductions with high heterogeneity."
+    }
+   ]
+  },
+  {
+   "i": "ctsrdce",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "muži pozvaní na CT proti nepozvaným",
+    "men invited to the scan vs not invited"
+   ],
+   "studies": [
+    {
+     "pmid": "36027560",
+     "est": 0.95,
+     "lo": 0.9,
+     "hi": 1,
+     "kind": "one",
+     "author": "Lindholt",
+     "year": 2022,
+     "journal": "N Engl J Med",
+     "title": "Five-Year Outcomes of the Danish Cardiovascular Screening (DANCAVAS) Trial.",
+     "quote": "In intention-to-treat analyses, after a median follow-up of 5.6 years, 2106 men (12.6%) in the invited group and 3915 men (13.1%) in the control group had died (hazard ratio, 0.95; 95% confidence interval [CI], 0.90 to 1.00; P = 0.06)."
+    },
+    {
+     "pmid": "40884758",
+     "est": 0.94,
+     "lo": 0.86,
+     "hi": 1.03,
+     "kind": "one",
+     "author": "Lindholt",
+     "year": 2025,
+     "journal": "Eur Heart J",
+     "title": "Outcomes of cardiovascular screening in men aged 60-64 years: the DANCAVAS II trial.",
+     "quote": "In intention-to-treat analyses, after a median follow-up of 7.0 years, 555 (9.3%) men in the intervention group and 2,509 (9.9%) men in the control group had died; hazard ratio (HR) = 0.94 (95% CI: 0.86;1.03), p=0.169.Major adverse cardiovascular events (MACE) were registered in 606 (10.2%) versus 2,682 (10.6%) (HR=0.96 [95% CI 0.88;1.04]; p=0.319).Severe bleedings were significantly more common in the invited-to-screening group (6.0% versus 5.1%; HR=1.18 [95% CI 1.05;1.32]; p=0.007)."
+    }
+   ]
+  },
+  {
+   "i": "ctsrdce",
+   "out": "mrtvice",
+   "design": "rct",
+   "contrast": [
+    "muži pozvaní na CT proti nepozvaným",
+    "men invited to the scan vs not invited"
+   ],
+   "studies": [
+    {
+     "pmid": "36027560",
+     "est": 0.93,
+     "lo": 0.86,
+     "hi": 0.99,
+     "kind": "one",
+     "author": "Lindholt",
+     "year": 2022,
+     "journal": "N Engl J Med",
+     "title": "Five-Year Outcomes of the Danish Cardiovascular Screening (DANCAVAS) Trial.",
+     "quote": "The hazard ratio for stroke in the invited group, as compared with the control group, was 0.93 (95% CI, 0.86 to 0.99); for myocardial infarction, 0.91 (95% CI, 0.81 to 1.03); for aortic dissection, 0.95 (95% CI, 0.61 to 1.49); and for aortic rupture, 0.81 (95% CI, 0.49 to 1.35)."
+    }
+   ]
+  },
+  {
+   "i": "praktik",
+   "out": "umrti",
+   "design": "cohort",
+   "doubt": "34857569",
+   "contrast": [
+    "stejný praktik přes 15 let proti prvnímu roku",
+    "the same GP for over 15 years vs the first year"
+   ],
+   "studies": [
+    {
+     "pmid": "34607797",
+     "est": 0.75,
+     "lo": 0.7,
+     "hi": 0.8,
+     "kind": "one",
+     "author": "Sandvik",
+     "year": 2022,
+     "journal": "Br J Gen Pract",
+     "title": "Continuity in general practice as predictor of mortality, acute hospitalisation, and use of out-of-hours care: a registry-based observational study in Norway.",
+     "quote": "OR for dying decreased gradually from 0.92 (95% CI = 0.86 to 0.98) after 2-3 years' duration, to 0.75 (95% CI = 0.70 to 0.80) after an RGP-patient relationship of >15 years."
+    }
+   ]
+  },
+  {
+   "i": "paracet",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "paracetamol často proti méně častému",
+    "paracetamol often vs less often"
+   ],
+   "studies": [
+    {
+     "pmid": "25732175",
+     "est": 1.63,
+     "lo": 1.58,
+     "hi": 1.68,
+     "what": [
+      "nejvyšší dávky, jedna ze dvou studií",
+      "the highest doses, one of two studies"
+     ],
+     "author": "Roberts",
+     "year": 2016,
+     "journal": "Ann Rheum Dis",
+     "title": "Paracetamol: not as safe as we thought? A systematic literature review of observational studies.",
+     "quote": "Comparing paracetamol use versus no use, of two studies reporting mortality one showed a dose-response and reported an increased relative rate of mortality from 0.95 (0.92 to 0.98) to 1.63 (1.58 to 1.68)."
+    },
+    {
+     "pmid": "34174454",
+     "est": 0.59,
+     "lo": 0.52,
+     "hi": 0.68,
+     "what": [
+      "gel proti bolesti místo paracetamolu, bolavé koleno",
+      "pain-relief gel instead of paracetamol, painful knee"
+     ],
+     "author": "Zeng",
+     "year": 2021,
+     "journal": "Osteoarthritis Cartilage",
+     "title": "Comparative efficacy and safety of acetaminophen, topical and oral non-steroidal anti-inflammatory drugs for knee osteoarthritis: evidence from a network meta-analysis of randomized controlled trials and real-world data.",
+     "quote": "In real-world data, topical NSAIDs showed lower risks of all-cause mortality (hazard ratio [HR] = 0.59, 95% confidence interval [CI]: 0.52 to 0.68), cardiovascular diseases (HR = 0.73, 95%CI: 0.63 to 0.85) and gastrointestinal bleeding (HR = 0.53, 95%CI: 0.41 to 0.69) than acetaminophen during the one-year follow-up (n = 22,158 participants/group)."
+    }
+   ]
+  },
+  {
+   "i": "alterna",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "alternativy místo léčby proti léčbě, lidé s léčitelnou rakovinou",
+    "alternatives instead of treatment vs treatment, people with curable cancer"
+   ],
+   "studies": [
+    {
+     "pmid": "28922780",
+     "est": 2.5,
+     "lo": 1.88,
+     "hi": 3.27,
+     "kind": "one",
+     "what": [
+      "jen alternativní medicína",
+      "alternative medicine only"
+     ],
+     "author": "Johnson",
+     "year": 2018,
+     "journal": "J Natl Cancer Inst",
+     "title": "Use of Alternative Medicine for Cancer and Its Impact on Survival.",
+     "quote": "Following 2:1 matching (CCT = 560 patients and AM = 280 patients) on Cox proportional hazards regression, AM use was independently associated with greater risk of death compared with CCT overall (hazard ratio [HR] = 2.50, 95% confidence interval [CI] = 1.88 to 3.27) and in subgroups with breast (HR = 5.68, 95% CI = 3.22 to 10.04), lung (HR = 2.17, 95% CI = 1.42 to 3.32), and colorectal cancer (HR = 4.57, 95% CI = 1.66 to 12.61)."
+    },
+    {
+     "pmid": "28922780",
+     "est": 5.68,
+     "lo": 3.22,
+     "hi": 10.04,
+     "kind": "one",
+     "what": [
+      "jen alternativní medicína, rakovina prsu",
+      "alternative medicine only, breast cancer"
+     ],
+     "author": "Johnson",
+     "year": 2018,
+     "journal": "J Natl Cancer Inst",
+     "title": "Use of Alternative Medicine for Cancer and Its Impact on Survival.",
+     "quote": "Following 2:1 matching (CCT = 560 patients and AM = 280 patients) on Cox proportional hazards regression, AM use was independently associated with greater risk of death compared with CCT overall (hazard ratio [HR] = 2.50, 95% confidence interval [CI] = 1.88 to 3.27) and in subgroups with breast (HR = 5.68, 95% CI = 3.22 to 10.04), lung (HR = 2.17, 95% CI = 1.42 to 3.32), and colorectal cancer (HR = 4.57, 95% CI = 1.66 to 12.61)."
+    },
+    {
+     "pmid": "30027204",
+     "est": 2.08,
+     "lo": 1.5,
+     "hi": 2.9,
+     "kind": "one",
+     "what": [
+      "doplňková medicína, lidé kvůli ní část léčby často odmítli",
+      "complementary medicine, people often refused part of their treatment"
+     ],
+     "author": "Johnson",
+     "year": 2018,
+     "journal": "JAMA Oncol",
+     "title": "Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers.",
+     "quote": "Use of CM was associated with poorer 5-year overall survival compared with no CM (82.2% [95% CI, 76.0%-87.0%] vs 86.6% [95% CI, 84.0%-88.9%]; P = .001) and was independently associated with greater risk of death (hazard ratio, 2.08; 95% CI, 1.50-2.90) in a multivariate model that did not include treatment delay or refusal."
+    },
+    {
+     "pmid": "30027204",
+     "est": 1.39,
+     "lo": 0.83,
+     "hi": 2.33,
+     "kind": "one",
+     "what": [
+      "doplňková medicína se započtením odmítnuté léčby",
+      "complementary medicine, with refused treatment counted in"
+     ],
+     "author": "Johnson",
+     "year": 2018,
+     "journal": "JAMA Oncol",
+     "title": "Complementary Medicine, Refusal of Conventional Cancer Therapy, and Survival Among Patients With Curable Cancers.",
+     "quote": "However, there was no significant association between CM and survival once treatment delay or refusal was included in the model (hazard ratio, 1.39; 95% CI, 0.83-2.33)."
+    }
+   ]
+  },
+  {
+   "i": "motorka",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "s helmou proti jízdě bez helmy, lidé po nehodě",
+    "helmet vs no helmet, people in a crash"
+   ],
+   "studies": [
+    {
+     "pmid": "18254047",
+     "est": 0.58,
+     "lo": 0.5,
+     "hi": 0.68,
+     "what": [
+      "úmrtí při nehodě",
+      "deaths in a crash"
+     ],
+     "author": "Liu",
+     "year": 2008,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Helmets for preventing injury in motorcycle riders.",
+     "quote": "From four higher quality studies helmets were estimated to reduce the risk of death by 42% (OR 0.58, 95% CI 0.50 to 0.68) and from six higher quality studies helmets were estimated to reduce the risk of head injury by 69% (OR 0.31, 95% CI 0.25 to 0.38)."
+    },
+    {
+     "pmid": "18254047",
+     "est": 0.31,
+     "lo": 0.25,
+     "hi": 0.38,
+     "what": [
+      "zranění hlavy",
+      "head injury"
+     ],
+     "author": "Liu",
+     "year": 2008,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Helmets for preventing injury in motorcycle riders.",
+     "quote": "From four higher quality studies helmets were estimated to reduce the risk of death by 42% (OR 0.58, 95% CI 0.50 to 0.68) and from six higher quality studies helmets were estimated to reduce the risk of head injury by 69% (OR 0.31, 95% CI 0.25 to 0.38)."
+    },
+    {
+     "pmid": "40462278",
+     "est": 0.48,
+     "lo": 0.41,
+     "hi": 0.56,
+     "what": [
+      "úmrtí při nehodě, novější souhrn",
+      "deaths in a crash, newer review"
+     ],
+     "author": "Ratnasekera",
+     "year": 2025,
+     "journal": "J Trauma Acute Care Surg",
+     "title": "Systematic review and meta-analysis of efficacy of helmet use and helmet laws to reduce mortality and cervical spine injury in adult motorcycle riders: A practice management guideline from the Eastern Association for the Surgery of Trauma.",
+     "quote": "Helmet use was associated with a lower incidence of mortality (odds ratio, 0.48; 95% confidence interval, 0.41-0.56; p < 0.001) and lower incidence of cervical spine injury (odds ratio, 0.66; 95% confidence interval, 0.58-0.76; p < 0.001)."
+    }
+   ]
+  },
+  {
+   "i": "lod",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "alkohol v krvi proti střízlivým, lidé na lodi",
+    "alcohol in the blood vs sober, people on a boat"
+   ],
+   "studies": [
+    {
+     "pmid": "11743838",
+     "est": 1.3,
+     "lo": 1.2,
+     "hi": 1.4,
+     "kind": "one",
+     "what": [
+      "0,1 promile",
+      "blood alcohol 0.01%"
+     ],
+     "author": "Smith",
+     "year": 2001,
+     "journal": "JAMA",
+     "title": "Drinking and recreational boating fatalities: a population-based case-control study.",
+     "quote": "Compared with the referent of a BAC of 0, the estimated RR of death increased even with a BAC of 10 mg/dL (odds ratio [OR], 1.3; 95% confidence interval [CI], 1.2-1.4)."
+    },
+    {
+     "pmid": "11743838",
+     "est": 52.4,
+     "lo": 25.9,
+     "hi": 106.1,
+     "kind": "one",
+     "what": [
+      "2,5 promile",
+      "blood alcohol 0.25%"
+     ],
+     "author": "Smith",
+     "year": 2001,
+     "journal": "JAMA",
+     "title": "Drinking and recreational boating fatalities: a population-based case-control study.",
+     "quote": "The OR was 52.4 (95% CI, 25.9-106.1) at a BAC of 250 mg/dL."
+    }
+   ]
+  },
+  {
+   "i": "hlasic",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "funkční hlásič proti žádnému, lidé v hořícím domě",
+    "working alarm vs none, people in a house on fire"
+   ],
+   "studies": [
+    {
+     "pmid": "9613913",
+     "est": 0.39,
+     "lo": 0.18,
+     "hi": 0.83,
+     "kind": "one",
+     "what": [
+      "úmrtí při požáru",
+      "deaths in a fire"
+     ],
+     "author": "Marshall",
+     "year": 1998,
+     "journal": "JAMA",
+     "title": "Fatal residential fires: who dies and who survives?",
+     "quote": "Overall, a functioning smoke detector lowered the risk of death (OR, 0.39; 95% CI, 0.18-0.83)."
+    }
+   ]
+  },
+  {
+   "i": "zbran",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "zbraň doma proti domácnosti bez ní",
+    "a gun at home vs a home without one"
+   ],
+   "studies": [
+    {
+     "pmid": "24592495",
+     "est": 3.24,
+     "lo": 2.41,
+     "hi": 4.4,
+     "what": [
+      "sebevražda, souhrn studií",
+      "suicide, review of studies"
+     ],
+     "author": "Anglemyer",
+     "year": 2014,
+     "journal": "Ann Intern Med",
+     "title": "The accessibility of firearms and risk for suicide and homicide victimization among household members: a systematic review and meta-analysis.",
+     "quote": "Potential methodological reasons for differences in effects through subgroup analyses were explored.Data were pooled from 16 [not 15] observational studies that assessed he odds of suicide or homicide, yielding pooled ORs of 3.24(95% CI, 2.41 to 4.40) and 2.00 (CI, 1.56 to 3.02) [not 1.94 (CI, .44 to 2.93)], respectively [corrected], respectively."
+    }
+   ]
+  },
+  {
+   "i": "byt",
+   "out": "pady",
+   "design": "rct",
+   "contrast": [
+    "upravený byt proti neupravenému, počet pádů",
+    "adapted home vs unchanged, number of falls"
+   ],
+   "studies": [
+    {
+     "pmid": "36893804",
+     "est": 0.74,
+     "lo": 0.61,
+     "hi": 0.91,
+     "author": "Clemson",
+     "year": 2023,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Environmental interventions for preventing falls in older people living in the community.",
+     "quote": "Home fall-hazard interventions probably reduce the overall rate of falls by 26% (rate ratio (RaR) 0.74, 95% confidence interval (CI) 0.61 to 0.91; 12 studies, 5293 participants; moderate-certainty evidence); based on a control group risk of 1319 falls per 1000 people a year, this is 343 (95% CI 118 to 514) fewer falls."
+    }
+   ]
+  },
+  {
+   "i": "vyziva",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "upravené jídlo a nutriční nápoje proti běžné péči, podvyživení lidé",
+    "adjusted food and nutrition drinks vs usual care, malnourished people"
+   ],
+   "studies": [
+    {
+     "pmid": "31747030",
+     "est": 0.73,
+     "lo": 0.56,
+     "hi": 0.97,
+     "what": [
+      "v nemocnici",
+      "in hospital"
+     ],
+     "author": "Gomes",
+     "year": 2019,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Nutritional Support With Clinical Outcomes Among Medical Inpatients Who Are Malnourished or at Nutritional Risk: An Updated Systematic Review and Meta-analysis.",
+     "quote": "Patients receiving nutritional support compared with patients in the control group had significantly lower rates of mortality (230 of 2758 [8.3%] vs 307 of 2787 [11.0%]; odds ratio [OR], 0.73; 95% CI, 0.56-0.97)."
+    },
+    {
+     "pmid": "36209627",
+     "est": 0.63,
+     "lo": 0.48,
+     "hi": 0.84,
+     "what": [
+      "po propuštění domů",
+      "after going home"
+     ],
+     "author": "Kaegi-Braun",
+     "year": 2022,
+     "journal": "Clin Nutr",
+     "title": "Nutritional support after hospital discharge improves long-term mortality in malnourished adult medical patients: Systematic review and meta-analysis.",
+     "quote": "Compared to the control group, patients receiving outpatient nutritional support had lower mortality (13 trials, odds ratio [OR] 0.63, 95% confidence interval [CI] 0.48 to 0.84, p = 0.001, I2 = 1%)."
+    },
+    {
+     "pmid": "27996085",
+     "est": 0.78,
+     "lo": 0.66,
+     "hi": 0.92,
+     "what": [
+      "přehled Cochrane, hlavně pokusy v nemocnicích",
+      "Cochrane review, mostly hospital trials"
+     ],
+     "author": "Baldwin",
+     "year": 2016,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Supportive interventions for enhancing dietary intake in malnourished or nutritionally at-risk adults.",
+     "quote": "The risk ratio (RR) for all-cause mortality was 0.78 (95% confidence interval (CI) 0.66 to 0.92); P = 0.004; 12 trials; 6683 participants; moderate-quality evidence."
+    }
+   ]
+  },
+  {
+   "i": "spermid",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "víc spermidinu v jídle proti méně",
+    "more spermidine in food vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "29955838",
+     "est": 0.76,
+     "lo": 0.67,
+     "hi": 0.86,
+     "kind": "one",
+     "what": [
+      "spermidin z jídla, ne z kapslí",
+      "spermidine from food, not capsules"
+     ],
+     "author": "Kiechl",
+     "year": 2018,
+     "journal": "Am J Clin Nutr",
+     "title": "Higher spermidine intake is linked to lower mortality: a prospective population-based study.",
+     "quote": "Further adjustment for lifestyle factors, established predictors of mortality, and other dietary features yielded an HR of 0.76 (95% CI: 0.67, 0.86; P < 0.001)."
+    }
+   ]
+  },
+  {
+   "i": "krk",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "protržení krční tepny, po chiropraktikovi proti jiné péči",
+    "torn neck artery, after a chiropractor vs other care"
+   ],
+   "studies": [
+    {
+     "pmid": "27014532",
+     "est": 1.74,
+     "lo": 1.26,
+     "hi": 2.41,
+     "what": [
+      "starší studie, podle autorů velmi slabé",
+      "older studies, very weak according to the authors"
+     ],
+     "author": "Church",
+     "year": 2016,
+     "journal": "Cureus",
+     "title": "Systematic Review and Meta-analysis of Chiropractic Care and Cervical Artery Dissection: No Evidence for Causation.",
+     "quote": "The meta-analysis revealed a small association between chiropractic care and dissection (OR 1.74, 95% CI 1.26-2.41)."
+    },
+    {
+     "pmid": "42736556",
+     "est": 0.53,
+     "lo": 0.35,
+     "hi": 0.83,
+     "kind": "one",
+     "what": [
+      "po chiropraktikovi proti ibuprofenu",
+      "after a chiropractor vs ibuprofen"
+     ],
+     "author": "Trager",
+     "year": 2026,
+     "journal": "Chiropr Man Therap",
+     "title": "Association between spinal manipulative therapy and cervical artery dissection in patients with neck pain or headache: a retrospective cohort study.",
+     "quote": "In the SMT cohort, compared with the ibuprofen cohort, CeAD risk was lower while RD was minimal [95% CI] (RR = 0.53 [0.35, 0.83]; RD=-6.3 [-10.8, -2.0] events per 100,000 patients; P = 0.004)."
+    }
+   ]
+  },
+  {
+   "i": "vztek",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "častý silný vztek proti vzácnému",
+    "frequent strong anger vs rare"
+   ],
+   "studies": [
+    {
+     "pmid": "36117950",
+     "est": 1.23,
+     "lo": 1.09,
+     "hi": 1.4,
+     "kind": "one",
+     "what": [
+      "úmrtí na srdce a cévy, Švédsko",
+      "deaths from heart and vessel disease, Sweden"
+     ],
+     "author": "Titova",
+     "year": 2022,
+     "journal": "Eur Heart J Open",
+     "title": "Anger frequency and risk of cardiovascular morbidity and mortality.",
+     "quote": "Hazard ratios and confidence intervals adjusted for potential confounders were assessed.In multivariable analyses, frequent episodes of strong anger were associated with an increased risk of heart failure, atrial fibrillation, and CVD mortality [hazard ratios (95% confidence intervals) = 1.19 (1.04-1.37), 1.16 (1.06-1.28), and 1.23 (1.09-1.40), respectively]."
+    },
+    {
+     "pmid": "33728985",
+     "est": 1.81,
+     "lo": 0.91,
+     "hi": 3.63,
+     "kind": "one",
+     "sex": "z",
+     "what": [
+      "úmrtí na srdce a cévy, ženy v Japonsku, u mužů nic",
+      "deaths from heart and vessel disease, women in Japan, nothing in men"
+     ],
+     "author": "Kaway",
+     "year": 2021,
+     "journal": "J Womens Health (Larchmt)",
+     "title": "Association Between Anger and Mortality in Women and Men: A Prospective Cohort Study in a Japanese Community.",
+     "quote": "After adjusting for potential confounders, we found a significant positive association between the trait anger score and the risk of cardiovascular mortality for women, with a hazard ratio for high versus low score of trait anger of 1.81 (95% confidence interval 0.91-3.63, p for trend = 0.04), but not for men."
+    }
+   ]
+  },
+  {
+   "i": "vztek",
+   "out": "selhani",
+   "design": "cohort",
+   "contrast": [
+    "vzácný silný vztek proti častému",
+    "rare strong anger vs frequent"
+   ],
+   "studies": [
+    {
+     "pmid": "36117950",
+     "est": 1.19,
+     "lo": 1.04,
+     "hi": 1.37,
+     "kind": "one",
+     "power": -1,
+     "author": "Titova",
+     "year": 2022,
+     "journal": "Eur Heart J Open",
+     "title": "Anger frequency and risk of cardiovascular morbidity and mortality.",
+     "quote": "Hazard ratios and confidence intervals adjusted for potential confounders were assessed.In multivariable analyses, frequent episodes of strong anger were associated with an increased risk of heart failure, atrial fibrillation, and CVD mortality [hazard ratios (95% confidence intervals) = 1.19 (1.04-1.37), 1.16 (1.06-1.28), and 1.23 (1.09-1.40), respectively]."
+    }
+   ]
+  },
+  {
+   "i": "vztek",
+   "out": "fibrilace",
+   "design": "cohort",
+   "contrast": [
+    "vzácný silný vztek proti častému",
+    "rare strong anger vs frequent"
+   ],
+   "studies": [
+    {
+     "pmid": "36117950",
+     "est": 1.16,
+     "lo": 1.06,
+     "hi": 1.28,
+     "kind": "one",
+     "power": -1,
+     "author": "Titova",
+     "year": 2022,
+     "journal": "Eur Heart J Open",
+     "title": "Anger frequency and risk of cardiovascular morbidity and mortality.",
+     "quote": "Hazard ratios and confidence intervals adjusted for potential confounders were assessed.In multivariable analyses, frequent episodes of strong anger were associated with an increased risk of heart failure, atrial fibrillation, and CVD mortality [hazard ratios (95% confidence intervals) = 1.19 (1.04-1.37), 1.16 (1.06-1.28), and 1.23 (1.09-1.40), respectively]."
+    }
+   ]
   }
  ],
  "lab": [
@@ -21395,6 +22360,989 @@
      "quote": "Death from any cause, dementia, or persistent physical disability occurred in 637 participants (21.6 events per 1000 person-years) in the atorvastatin group and in 676 participants (23.0 events per 1000 person-years) in the placebo group (hazard ratio, 0.94; 95% CI, 0.84 to 1.05; P = 0.25)."
     }
    ]
+  },
+  {
+   "i": "mereni",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Kdo si tlak měřil doma, měl ho po roce v průměru o 3,2 mm nižší. S pravidelnou podporou lékaře nebo lékárníka to bylo 6,1 mm, bez ní skoro nic.",
+    "People who measured at home had a pressure 3.2 mm lower on average after a year. With steady support from a doctor or pharmacist it was 6.1 mm, without it almost nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "28926573",
+     "author": "Tucker",
+     "year": 2017,
+     "journal": "PLoS Med",
+     "title": "Self-monitoring of blood pressure in hypertension: A systematic review and individual patient data meta-analysis.",
+     "quote": "clinic systolic blood pressure (sBP) compared to usual care at 12 months (-3.2 mmHg, [95% CI -4.9, -1.6 mmHg]). However, this effect was strongly influenced by the intensity of co-intervention ranging from no effect with self-monitoring alone (-1.0 mmHg [-3.3, 1.2]), to a 6.1 mmHg (-9.0, -3.2) reduction when monitoring was combined with intensive support."
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -3.2,
+    "lo": -4.9,
+    "hi": -1.6,
+    "pmid": "28926573"
+   }
+  },
+  {
+   "i": "paracet",
+   "kind": "trial",
+   "way": "bpup",
+   "say": [
+    "Lidem s vysokým tlakem zvedly 4 gramy denně horní tlak o 4,7 mm.",
+    "In people with high blood pressure 4 grams a day raised systolic pressure by 4.7 mm."
+   ],
+   "studies": [
+    {
+     "pmid": "35130054",
+     "author": "MacIntyre",
+     "year": 2022,
+     "journal": "Circulation",
+     "title": "Regular Acetaminophen Use and Blood Pressure in People With Hypertension: The PATH-BP Trial.",
+     "quote": "resulted in a significant increase in mean daytime systolic BP (132.8±10.5 to 136.5±10.1 mm Hg [acetaminophen] vs 133.9±10.3 to 132.5±9.9 mm Hg [placebo]; P<0.0001) with a placebo-corrected increase of 4.7 mm Hg (95% CI, 2.9-6.6)"
+    },
+    {
+     "pmid": "35130054",
+     "author": "MacIntyre",
+     "year": 2022,
+     "journal": "Circulation",
+     "title": "Regular Acetaminophen Use and Blood Pressure in People With Hypertension: The PATH-BP Trial.",
+     "quote": "Regular daily intake of 4 g acetaminophen increases systolic BP in individuals with hypertension by ≈5 mm Hg when compared with placebo;"
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": 4.7,
+    "lo": 2.9,
+    "hi": 6.6,
+    "pmid": "35130054"
+   }
+  },
+  {
+   "i": "motorka",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Kde zákon helmy nařídil, ubylo smrtelných nehod na motorkách skoro o třetinu.",
+    "Where the law required helmets, fatal motorcycle crashes fell by almost a third."
+   ],
+   "studies": [
+    {
+     "pmid": "34534215",
+     "author": "Lepard",
+     "year": 2021,
+     "journal": "PLoS Med",
+     "title": "Differences in outcomes of mandatory motorcycle helmet legislation by country income level: A systematic review and meta-analysis.",
+     "quote": "There were significantly lower odds of motorcycle fatalities after enactment of helmet legislation (OR: 0.71; 95% CI: 0.61; 0.83)"
+    }
+   ]
+  },
+  {
+   "i": "zbran",
+   "kind": "nat",
+   "way": "back",
+   "say": [
+    "Švýcarská armáda v roce 2003 omezila, kolik mladých mužů má doma zbraň. Sebevražd mezi nimi pak ubylo, u žen a starších mužů ne.",
+    "In 2003 the Swiss army cut the number of young men with a gun at home. Suicides among them then fell, but not among women or older men."
+   ],
+   "studies": [
+    {
+     "pmid": "23897090",
+     "author": "Reisch",
+     "year": 2013,
+     "journal": "Am J Psychiatry",
+     "title": "Change in suicide rates in Switzerland before and after firearm restriction resulting from the 2003 “Army XXI” reform.",
+     "quote": "The authors found a reduction in both the overall suicide rate and the firearm suicide rate after the Army XXI reform."
+    },
+    {
+     "pmid": "23897090",
+     "author": "Reisch",
+     "year": 2013,
+     "journal": "Am J Psychiatry",
+     "title": "Change in suicide rates in Switzerland before and after firearm restriction resulting from the 2003 “Army XXI” reform.",
+     "quote": "the authors compared suicide rates before (1995–2003) and after the intervention (2004–2008) in the affected population (men ages 18–43) and in two comparison groups (women ages 18–44 and men ages 44–53)."
+    },
+    {
+     "pmid": "23897090",
+     "author": "Reisch",
+     "year": 2013,
+     "journal": "Am J Psychiatry",
+     "title": "Change in suicide rates in Switzerland before and after firearm restriction resulting from the 2003 “Army XXI” reform.",
+     "quote": "Neither of the comparison groups showed statistically significant changes in firearm suicide rate and overall suicide rate."
+    }
+   ]
+  },
+  {
+   "i": "hodinky",
+   "kind": "trial",
+   "way": "steps",
+   "say": [
+    "Kdo dostal krokoměr nebo chytré hodinky, ušel denně asi o 1800 kroků víc a zhubl asi 1 kilo.",
+    "People given a step counter or smartwatch walked about 1,800 more steps a day and lost about 1 kilo."
+   ],
+   "studies": [
+    {
+     "pmid": "35868813",
+     "author": "Ferguson",
+     "year": 2022,
+     "journal": "Lancet Digit Health",
+     "title": "Effectiveness of wearable activity trackers to increase physical activity and improve health: a systematic review of systematic reviews and meta-analyses.",
+     "quote": "Taken together, the meta-analyses suggested activity trackers improved physical activity (standardised mean difference [SMD] 0.3-0.6), body composition (SMD 0.7-2.0), and fitness (SMD 0.3), equating to approximately 1800 extra steps per day, 40 min per day more walking, and reductions of approximately 1 kg in bodyweight."
+    }
+   ]
+  },
+  {
+   "i": "hodinky",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "Šest pokusů hledalo u 74 145 lidí fibrilaci síní, kterou umí poznat i hodinky. Mrtvic bylo o něco míň, úmrtí stejně.",
+    "Six trials looked for atrial fibrillation, which watches can spot too, in 74,145 people. There were slightly fewer strokes and just as many deaths."
+   ],
+   "studies": [
+    {
+     "pmid": "39762136",
+     "author": "Nyaga",
+     "year": 2025,
+     "journal": "Eur Heart J Qual Care Clin Outcomes",
+     "title": "Atrial fibrillation screening and clinical outcomes: a meta-analysis of randomized controlled trials.",
+     "quote": "We included six RCTs reporting data from 74 145 individuals."
+    },
+    {
+     "pmid": "39762136",
+     "author": "Nyaga",
+     "year": 2025,
+     "journal": "Eur Heart J Qual Care Clin Outcomes",
+     "title": "Atrial fibrillation screening and clinical outcomes: a meta-analysis of randomized controlled trials.",
+     "quote": "Incident ischaemic stroke (RR 0.93, 0.87-1.00, P = 0.048)"
+    },
+    {
+     "pmid": "39762136",
+     "author": "Nyaga",
+     "year": 2025,
+     "journal": "Eur Heart J Qual Care Clin Outcomes",
+     "title": "Atrial fibrillation screening and clinical outcomes: a meta-analysis of randomized controlled trials.",
+     "quote": "all-cause mortality (RR 0.99, 95% CI: 0.95-1.02, P = 0.411)."
+    }
+   ]
+  },
+  {
+   "i": "taurin",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "V malých pokusech snížil horní tlak o 4,38 mm.",
+    "In small trials it lowered systolic pressure by 4.38 mm."
+   ],
+   "studies": [
+    {
+     "pmid": "41275513",
+     "author": "Nie",
+     "year": 2026,
+     "journal": "Nutr Rev",
+     "title": "Effects of Oral Taurine Supplementation on Cardiometabolic Risk Factors: A Meta-analysis and Systematic Review of Randomized Clinical Trials.",
+     "quote": "c blood pressure (MD, -4.38 mmHg; 95% CI, -7.26 to -1.50)"
+    }
+   ],
+   "n": {
+    "by": "sbp",
+    "est": -4.38,
+    "lo": -7.26,
+    "hi": -1.5,
+    "pmid": "41275513"
+   }
+  },
+  {
+   "i": "taurin",
+   "kind": "bio",
+   "way": "help",
+   "say": [
+    "Myši, které ho dostávaly, žily déle.",
+    "Mice given taurine lived longer."
+   ],
+   "studies": [
+    {
+     "pmid": "37289866",
+     "author": "Singh",
+     "year": 2023,
+     "journal": "Science",
+     "title": "Taurine deficiency as a driver of aging.",
+     "quote": "A reversal of this decline through taurine supplementation increased the health span (the period of healthy living) and life span in mice and health span in monkeys."
+    }
+   ]
+  },
+  {
+   "i": "spermid",
+   "kind": "trial",
+   "way": "nomem",
+   "say": [
+    "Kapsle brali starší lidé 12 měsíců. Paměť měli stejnou jako s placebem.",
+    "Older people took the capsules for 12 months. Their memory was the same as on placebo."
+   ],
+   "studies": [
+    {
+     "pmid": "35616942",
+     "author": "Schwarz",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Effects of Spermidine Supplementation on Cognition and Biomarkers in Older Adults With Subjective Cognitive Decline: A Randomized Clinical Trial.",
+     "quote": "Over 12 months, no significant changes were observed in mnemonic discrimination performance (between-group difference, -0.03; 95% CI, -0.11 to 0.05; P = .47) and secondary outcomes."
+    }
+   ]
+  },
+  {
+   "i": "spermid",
+   "kind": "bio",
+   "way": "help",
+   "say": [
+    "Myši, které ho dostávaly, žily déle.",
+    "Mice given spermidine lived longer."
+   ],
+   "studies": [
+    {
+     "pmid": "27841876",
+     "author": "Eisenberg",
+     "year": 2016,
+     "journal": "Nat Med",
+     "title": "Cardioprotection and lifespan extension by the natural polyamine spermidine.",
+     "quote": "oral supplementation of the natural polyamine spermidine extends the lifespan of mice"
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Kdo se během pěti let dostal z nečinnosti na 150 minut pohybu týdně, umíral skoro o čtvrtinu méně často. Souhrn 85 studií došel k podobnému výsledku.",
+    "People who went from inactive to 150 minutes of exercise a week over five years died almost a quarter less often. A review of 85 studies found much the same."
+   ],
+   "studies": [
+    {
+     "pmid": "31243014",
+     "author": "Mok",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "Physical activity trajectories and mortality: population based cohort study.",
+     "quote": "For each 1 kJ/kg/day per year increase in PAEE (equivalent to a trajectory of being inactive at baseline and gradually, over five years, meeting the World Health Organization minimum physical activity guidelines of 150 minutes/week of moderate-intensity physical activity), hazard ratios were: 0.76 (95% confidence interval 0.71 to 0.82) for all cause mortality"
+    },
+    {
+     "pmid": "40639966",
+     "author": "Yu",
+     "year": 2025,
+     "journal": "Br J Sports Med",
+     "title": "Physical activity trajectories and accumulation over adulthood and their associations with all-cause and cause-specific mortality: a systematic review and meta-analysis.",
+     "quote": "85 studies with three main types of PA exposure (ie, trajectory, time-varying, and cumulative/average) were included."
+    },
+    {
+     "pmid": "40639966",
+     "author": "Yu",
+     "year": 2025,
+     "journal": "Br J Sports Med",
+     "title": "Physical activity trajectories and accumulation over adulthood and their associations with all-cause and cause-specific mortality: a systematic review and meta-analysis.",
+     "quote": "Consistently and increasingly active individuals had around 20-40% lower risk of all-cause mortality and 30-40% lower risk of CVD mortality;"
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "kind": "chg",
+   "way": "sick",
+   "say": [
+    "Kdo za rok přidal 2000 kroků denně, měl v dalších letech méně infarktů a mrtvic. Šlo o lidi se zvýšeným cukrem.",
+    "People who added 2,000 steps a day within a year had fewer heart attacks and strokes in the following years. They all had raised blood sugar."
+   ],
+   "studies": [
+    {
+     "pmid": "24361242",
+     "author": "Yates",
+     "year": 2014,
+     "journal": "Lancet",
+     "title": "Association between change in daily ambulatory activity and cardiovascular events in people with impaired glucose tolerance (NAVIGATOR trial): a cohort analysis.",
+     "quote": "Baseline ambulatory activity (hazard ratio [HR] per 2000 steps per day 0.90, 95% CI 0.84-0.96) and change in ambulatory activity (0.92, 0.86-0.99) were inversely associated with the risk of a cardiovascular event."
+    },
+    {
+     "pmid": "24361242",
+     "author": "Yates",
+     "year": 2014,
+     "journal": "Lancet",
+     "title": "Association between change in daily ambulatory activity and cardiovascular events in people with impaired glucose tolerance (NAVIGATOR trial): a cohort analysis.",
+     "quote": "in individuals at high cardiovascular risk is uncertain. We investigated whether baseline and change in objectively-assessed ambulatory activity is associated with the risk of a cardiovascular event in individuals at high cardiovascular risk with impaired glucose tolerance. We assessed prospective data from the NAVIGATOR trial involving 9306 individuals with impaired glucose tolerance who were recruited in 40 countries between January, 2002, and January, 2004. Participants also either had existing cardiovascular disease (if age ≥50 years) or at least one additional cardiovascular risk factor (if age ≥55 years). Participants were followed-up for cardiovascular events (defined as cardiovascular mortality, non-fatal stroke, or myocardial infarction) for 6 years on average and had ambulatory activity assessed by pedometer at baseline and 12 months. Adjusted Cox proportional hazard models quantified the association of baseline and change in ambulatory activity (from baseline to 12 months) with the risk of a subsequent cardiovascular event, after adjustment for each other and potential confounding variables. This study is registered with ClinicalTrials.govNCT00097786. During 45,211 person-years follow-up, 531 cardiovascular events occurred. Baseline ambulatory activity (hazard ratio [HR] per 2000 steps per day 0.90, 95% CI 0.84-0.96) and change in ambulatory activity (0.92, 0.86-0.99) were inversely associated with the risk of a cardiovascular event."
+    }
+   ]
+  },
+  {
+   "i": "kolo",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Kdo v Dánsku začal jezdit na kole až ve středním věku, umíral skoro stejně málo jako ten, kdo jezdil pořád. Kdo jezdit přestal, o výhodu přišel.",
+    "Danes who took up cycling only in midlife died almost as rarely as those who had always cycled. Those who stopped lost the advantage."
+   ],
+   "studies": [
+    {
+     "pmid": "30342627",
+     "author": "Østergaard",
+     "year": 2018,
+     "journal": "Am J Prev Med",
+     "title": "Associations Between Changes in Cycling and All-Cause Mortality Risk.",
+     "quote": "Compared with those who never cycled, the hazard ratio for those who initiated cycling was 0.78 (95% CI=0.67, 0.90) and the hazard ratio for those who consistently cycled was 0.77 (95% CI=0.71, 0.84), whereas the hazard ratio for those who stopped cycling was 0.98 (95% CI=0.87, 1.11)."
+    },
+    {
+     "pmid": "30342627",
+     "author": "Østergaard",
+     "year": 2018,
+     "journal": "Am J Prev Med",
+     "title": "Associations Between Changes in Cycling and All-Cause Mortality Risk.",
+     "quote": "Initiation of, or continued engagement in, cycling late in mid-life is associated with a lower risk of all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "hiit",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Finům změřili kondici dvakrát po 11 letech. Komu se zlepšila nebo aspoň méně klesla, umíral pak méně často: na každý bod o 9 %.",
+    "Finnish men had their fitness measured twice, 11 years apart. Those whose fitness rose, or at least fell less, then died less often: 9% per point."
+   ],
+   "studies": [
+    {
+     "pmid": "27444976",
+     "author": "Laukkanen",
+     "year": 2016,
+     "journal": "Mayo Clin Proc",
+     "title": "Long-term Change in Cardiorespiratory Fitness and All-Cause Mortality: A Population-Based Follow-up Study.",
+     "quote": "A population-based sample of 579 men aged 42 to 60 years with no missing data at baseline examination (V1) and at reexamination at 11 years (V2) were included."
+    },
+    {
+     "pmid": "27444976",
+     "author": "Laukkanen",
+     "year": 2016,
+     "journal": "Mayo Clin Proc",
+     "title": "Long-term Change in Cardiorespiratory Fitness and All-Cause Mortality: A Population-Based Follow-up Study.",
+     "quote": "a 1 mL/min*kg higher ΔVO2max was associated with a 9% relative risk reduction of all-cause mortality (hazard ratio, 0.91; 95% CI, 0.87-0.95)."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "kind": "chg",
+   "way": "maybe",
+   "say": [
+    "Starší Američanky, které sezení zkrátily, umíraly o 29 % méně. U starších Španělů byl rozdíl poloviční a nejistý.",
+    "Older American women who cut their sitting died 29% less often. In older Spaniards the gap was half that and uncertain."
+   ],
+   "studies": [
+    {
+     "pmid": "25935896",
+     "author": "Lee",
+     "year": 2016,
+     "journal": "J Public Health (Oxf)",
+     "title": "The relationship between changes in sitting time and mortality in post-menopausal US women.",
+     "quote": "Compared with high ST maintainers, low ST maintainers had a 51 and 48% lower risk of all-cause and cancer mortality, respectively. Reducing sitting also resulted in a protective rate of 29% for all-cause and 27% for cancer mortality."
+    },
+    {
+     "pmid": "23439420",
+     "author": "León-Muñoz",
+     "year": 2013,
+     "journal": "Med Sci Sports Exerc",
+     "title": "Continued sedentariness, change in sitting time, and mortality in older adults.",
+     "quote": "Compared with persons who were consistently sedentary, the hazard ratios (95% confidence interval) for mortality were 0.91 (0.76-1.10) in those who were newly sedentary, 0.86 (0.70-1.05) in formerly sedentary individuals, and 0.75 (0.62-0.90) in those who remained consistently nonsedentary."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Kdo snížil televizi z 5 a víc hodin denně na 3 až 4, umíral o 15 % méně často než ten, kdo koukal dál.",
+    "People who cut TV from 5 or more hours a day to 3 or 4 died 15% less often than those who kept watching."
+   ],
+   "studies": [
+    {
+     "pmid": "26678502",
+     "author": "Keadle",
+     "year": 2015,
+     "journal": "Int J Behav Nutr Phys Act",
+     "title": "Impact of changes in television viewing time and physical activity on longevity: a prospective cohort study.",
+     "quote": "Decreasing television viewing from 5 + h/day to 3-4 h/d was associated with a 15% reduction in mortality risk (CI:0.80, 0.91) and decreasing to <3 h/day resulted in an 12% lower risk (CI:0.79, 0.97)."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Kdo se za 12 let ve středomořském jídle nejvíc zlepšil, umíral o šestinu méně často než ten, kdo jedl pořád stejně.",
+    "People who improved most towards Mediterranean eating over 12 years died a sixth less often than those who kept eating the same."
+   ],
+   "studies": [
+    {
+     "pmid": "28700845",
+     "author": "Sotos-Prieto",
+     "year": 2017,
+     "journal": "N Engl J Med",
+     "title": "Association of Changes in Diet Quality with Total and Cause-Specific Mortality.",
+     "quote": "The pooled hazard ratios for all-cause mortality among participants who had the greatest improvement in diet quality (13 to 33% improvement), as compared with those who had a relatively stable diet quality (0 to 3% improvement), in the 12-year period were the following: 0.91 (95% confidence interval [CI], 0.85 to 0.97) according to changes in the Alternate Healthy Eating Index score, 0.84 (95 CI%, 0.78 to 0.91) according to changes in the Alternate Mediterranean Diet score"
+    },
+    {
+     "pmid": "40294749",
+     "author": "Duarte Junior",
+     "year": 2025,
+     "journal": "Am J Clin Nutr",
+     "title": "Association of adherence to Mediterranean diet and changes over time with all-cause mortality in older adults: the Seniors-ENRICA cohorts.",
+     "quote": "Baseline [n = 6083; follow-up of 7.9 y; per 1-point: hazard ratio (HR) = 0.92; 95% confidence interval (CI): 0.89, 0.95] and changes (n = 2070; follow-up of 11.2 y; per 1-point increase: HR = 0.91; 95% CI: 0.86, 0.97) in MEDAS were associated with a lower mortality."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "kind": "chg",
+   "way": "sick",
+   "say": [
+    "Kdo ořechy nejedl a začal jíst aspoň půl porce denně, měl v dalších 4 letech o čtvrtinu míň infarktů a mrtvic.",
+    "People who ate no nuts and started eating at least half a serving a day had a quarter fewer heart attacks and strokes over the next 4 years."
+   ],
+   "studies": [
+    {
+     "pmid": "32233756",
+     "author": "Liu",
+     "year": 2020,
+     "journal": "J Am Heart Assoc",
+     "title": "Changes in Nut Consumption and Subsequent Cardiovascular Disease Risk Among US Men and Women: 3 Large Prospective Cohort Studies.",
+     "quote": "Compared with individuals who remained nonconsumers in a 4-year interval, those who had higher consumption of total nuts (≥0.5 servings/day) had a lower risk of CVD (RR, 0.75; 95% CI, 0.67-0.84), coronary heart disease (RR, 0.80; 95% CI, 0.69-0.93), and stroke (RR, 0.68; 95% CI, 0.57-0.82) in next 4 years."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "kind": "chg",
+   "way": "sick",
+   "say": [
+    "Kdo přidal víc než 1 šálek denně, dostal v dalších 4 letech cukrovku o 11 % méně často. Kdo ubral, o 17 % častěji.",
+    "People who added more than 1 cup a day got diabetes 11% less often over the next 4 years. Those who cut down got it 17% more often."
+   ],
+   "studies": [
+    {
+     "pmid": "24771089",
+     "author": "Bhupathiraju",
+     "year": 2014,
+     "journal": "Diabetologia",
+     "title": "Changes in coffee intake and subsequent risk of type 2 diabetes: three large cohorts of US men and women.",
+     "quote": "Participants who increased their coffee consumption by more than 1 cup/day (median change = 1.69 cups/day) over a 4 year period had an 11% (95% CI 3%, 18%) lower risk of type 2 diabetes in the subsequent 4 years compared with those who made no changes in consumption."
+    },
+    {
+     "pmid": "24771089",
+     "author": "Bhupathiraju",
+     "year": 2014,
+     "journal": "Diabetologia",
+     "title": "Changes in coffee intake and subsequent risk of type 2 diabetes: three large cohorts of US men and women.",
+     "quote": "Participants who decreased their coffee intake by more than 1 cup/day (median change = -2 cups/day) had a 17% (95% CI 8%, 26%) higher risk for type 2 diabetes."
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "kind": "chg",
+   "way": "added",
+   "say": [
+    "Kdo přidal aspoň půl porce uzenin denně, umíral o 13 % častěji. U těch, kdo ubrali, se ale rozdíl neukázal.",
+    "People who added at least half a serving of processed meat a day died 13% more often. But those who cut down showed no difference."
+   ],
+   "studies": [
+    {
+     "pmid": "31189526",
+     "author": "Zheng",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "Association of changes in red meat consumption with total and cause specific mortality among US women and men: two prospective cohort studies.",
+     "quote": "For processed and unprocessed red meat consumption, an increase of at least half a serving per day was associated with a 13% higher mortality risk (1.13, 1.04 to 1.23) and a 9% higher mortality risk (1.09, 1.02 to 1.17), respectively. A decrease in consumption of processed or unprocessed red meat of at least half a serving per day was not associated with mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "cervene",
+   "kind": "chg",
+   "way": "added",
+   "say": [
+    "Kdo přidal aspoň půl porce masa denně, umíral o 9 % častěji. U těch, kdo ubrali, se ale rozdíl neukázal.",
+    "People who added at least half a serving of meat a day died 9% more often. But those who cut down showed no difference."
+   ],
+   "studies": [
+    {
+     "pmid": "31189526",
+     "author": "Zheng",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "Association of changes in red meat consumption with total and cause specific mortality among US women and men: two prospective cohort studies.",
+     "quote": "For processed and unprocessed red meat consumption, an increase of at least half a serving per day was associated with a 13% higher mortality risk (1.13, 1.04 to 1.23) and a 9% higher mortality risk (1.09, 1.02 to 1.17), respectively. A decrease in consumption of processed or unprocessed red meat of at least half a serving per day was not associated with mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "dzus",
+   "kind": "chg",
+   "way": "added",
+   "say": [
+    "Norky, které přidaly 210 ml džusu denně, umíraly častěji.",
+    "Norwegian women who added 210 ml of juice a day died more often."
+   ],
+   "studies": [
+    {
+     "pmid": "43155889",
+     "author": "Hauan",
+     "year": 2026,
+     "journal": "Br J Nutr",
+     "title": "Changes in sweet beverage consumption, beverage substitutions and mortality: a prospective cohort study from the Norwegian Women and Health Study.",
+     "quote": "Conversely, each 210 mL/day increase in juice consumption was suggestively associated with higher all-cause (HR = 1.16, 95 % CI: 1.06-1.27)"
+    }
+   ]
+  },
+  {
+   "i": "limonady",
+   "kind": "chg",
+   "way": "noch",
+   "say": [
+    "Norky, které slazených nebo dietních nápojů pily časem víc nebo míň, umíraly stejně často.",
+    "Norwegian women who came to drink more or fewer sugary or diet drinks died just as often."
+   ],
+   "studies": [
+    {
+     "pmid": "43155889",
+     "author": "Hauan",
+     "year": 2026,
+     "journal": "Br J Nutr",
+     "title": "Changes in sweet beverage consumption, beverage substitutions and mortality: a prospective cohort study from the Norwegian Women and Health Study.",
+     "quote": "Changes in SSB or ASB consumption were not associated with all-cause or cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "sladidla",
+   "kind": "chg",
+   "way": "noch",
+   "say": [
+    "Norky, které slazených nebo dietních nápojů pily časem víc nebo míň, umíraly stejně často.",
+    "Norwegian women who came to drink more or fewer sugary or diet drinks died just as often."
+   ],
+   "studies": [
+    {
+     "pmid": "43155889",
+     "author": "Hauan",
+     "year": 2026,
+     "journal": "Br J Nutr",
+     "title": "Changes in sweet beverage consumption, beverage substitutions and mortality: a prospective cohort study from the Norwegian Women and Health Study.",
+     "quote": "Changes in SSB or ASB consumption were not associated with all-cause or cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "chg",
+   "way": "mixed",
+   "say": [
+    "Norové, kteří nepili a začali pít mírně, umírali spíš častěji. Kdo mírné pití nechal, na tom jinak nebyl. V Koreji se u začínajících mírných pijáků úmrtí nezměnila.",
+    "Norwegians who did not drink and took up moderate drinking tended to die more often. Those who gave moderate drinking up were no different. In Korea deaths did not change among new moderate drinkers."
+   ],
+   "studies": [
+    {
+     "pmid": "41366185",
+     "author": "Nauman",
+     "year": 2026,
+     "journal": "Sports Med",
+     "title": "Running from Death: Can Fitness Outpace Alcohol's Harm? Changes in Alcohol Intake, Fitness and All-Cause Mortality in the HUNT Study, Norway.",
+     "quote": "Alcohol abstainers who reported to drink within the recommendations 10 years later (aHR, 1.20; 95% CI 1.00-1.44), and drinkers who increased their intake from within the recommendations at HUNT2 to above at HUNT3 (aHR, 1.25; 95% CI 0.99-1.57) had an increased risk of mortality, compared with the persistent abstainers."
+    },
+    {
+     "pmid": "41366185",
+     "author": "Nauman",
+     "year": 2026,
+     "journal": "Sports Med",
+     "title": "Running from Death: Can Fitness Outpace Alcohol's Harm? Changes in Alcohol Intake, Fitness and All-Cause Mortality in the HUNT Study, Norway.",
+     "quote": "Participants drinking within the recommendations at HUNT2 but abstained from drinking at HUNT3 were not at a higher risk of mortality (aHR, 1.14; 95% CI 0.80-1.62)"
+    },
+    {
+     "pmid": "32770048",
+     "author": "Chang",
+     "year": 2020,
+     "journal": "Sci Rep",
+     "title": "Association of change in alcohol consumption with cardiovascular disease and mortality among initial nondrinkers.",
+     "quote": "However, a light increase in alcohol consumption did not reduce the risk of stroke or all-cause mortality (stroke, HR 0.83, 95% CI 0.68-1.02; all-cause mortality, HR 0.89, 95% CI 0.73-1.09)."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Američané nad 50 let, kterým časem přibylo přátel nebo je vídali častěji, umírali méně. V jiné studii byl na tom přechodně osamělý člověk líp než ten, kdo byl sám pořád.",
+    "Americans over 50 who gained friends or saw them more often died less. In another study people isolated only for a time fared better than those always alone."
+   ],
+   "studies": [
+    {
+     "pmid": "37964589",
+     "author": "Kim",
+     "year": 2023,
+     "journal": "Epidemiol Psychiatr Sci",
+     "title": "United we thrive: friendship and subsequent physical, behavioural and psychosocial health in older adults (an outcome-wide longitudinal approach).",
+     "quote": "evaluated if increases in friendship strength (between t0; 2006/2008 and t1; 2010/2012) were associated with better health/well-being across 35 outcomes"
+    },
+    {
+     "pmid": "37964589",
+     "author": "Kim",
+     "year": 2023,
+     "journal": "Epidemiol Psychiatr Sci",
+     "title": "United we thrive: friendship and subsequent physical, behavioural and psychosocial health in older adults (an outcome-wide longitudinal approach).",
+     "quote": "Stronger friendships were associated with better outcomes on some indicators of physical health (e.g. reduced risk of mortality)"
+    },
+    {
+     "pmid": "37964589",
+     "author": "Kim",
+     "year": 2023,
+     "journal": "Epidemiol Psychiatr Sci",
+     "title": "United we thrive: friendship and subsequent physical, behavioural and psychosocial health in older adults (an outcome-wide longitudinal approach).",
+     "quote": "We analysed data from 12,998 participants in the Health and Retirement Study (HRS) - a prospective and nationally representative cohort of U.S. adults aged >50"
+    },
+    {
+     "pmid": "41160315",
+     "author": "Huang",
+     "year": 2026,
+     "journal": "Geroscience",
+     "title": "Associations of changes in social isolation and loneliness with all-cause mortality among older adults: a prospective cohort study.",
+     "quote": "participants who experienced transient (HR: 1.28; 95% CI: 1.18-1.38) and persistent (HR: 1.39; 95% CI: 1.30-1.49) social isolation were associated with a higher all-cause mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "smysl",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Američané nad 50 let, kteří časem smysl života našli, umírali o 46 % méně často než ti, kdo ho měli nejmíň.",
+    "Americans over 50 who came to find purpose in life died 46% less often than those with the least of it."
+   ],
+   "studies": [
+    {
+     "pmid": "34405718",
+     "author": "Kim",
+     "year": 2022,
+     "journal": "Am J Health Promot",
+     "title": "Sense of Purpose in Life and Subsequent Physical, Behavioral, and Psychosocial Health: An Outcome-Wide Approach.",
+     "quote": "We evaluated if positive change in purpose (between t0; 2006/2008 and t1;2010/2012) was associated with better outcomes on 35 indicators of physical health, health behaviors, and psychosocial well-being (at t2;2014/2016)."
+    },
+    {
+     "pmid": "34405718",
+     "author": "Kim",
+     "year": 2022,
+     "journal": "Am J Health Promot",
+     "title": "Sense of Purpose in Life and Subsequent Physical, Behavioral, and Psychosocial Health: An Outcome-Wide Approach.",
+     "quote": "a prospective and nationally representative cohort of U.S. adults aged >50."
+    },
+    {
+     "pmid": "34405718",
+     "author": "Kim",
+     "year": 2022,
+     "journal": "Am J Health Promot",
+     "title": "Sense of Purpose in Life and Subsequent Physical, Behavioral, and Psychosocial Health: An Outcome-Wide Approach.",
+     "quote": "people with the highest (versus lowest) purpose had better subsequent physical health outcomes (e.g., 46% reduced risk of mortality (95% CI [0.44, 0.66]))"
+    }
+   ]
+  },
+  {
+   "i": "optimismus",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Starší lidé, kterým optimismu časem přibylo, umírali asi o čtvrtinu méně často.",
+    "Older people who grew more optimistic over time died about a quarter less often."
+   ],
+   "studies": [
+    {
+     "pmid": "39742439",
+     "author": "Chen",
+     "year": 2025,
+     "journal": "Aging Ment Health",
+     "title": "Changes in optimism and subsequent health and wellbeing outcomes in older adults: an outcome-wide analysis.",
+     "quote": "associated with several physical health outcomes such as a reduced risk of mortality (relative risk [RR] = 0.76; 95% confidence interval [CI]: 0.62, 0.94) and better self-rated health"
+    }
+   ]
+  },
+  {
+   "i": "dobrovolnik",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Američané nad 50 let, kteří se dostali aspoň na 100 hodin pomáhání ročně, umírali méně. Vědci odečetli, kolik pomáhali předtím.",
+    "Americans over 50 who reached at least 100 hours of volunteering a year died less often. The researchers accounted for how much they had helped before."
+   ],
+   "studies": [
+    {
+     "pmid": "32536452",
+     "author": "Kim",
+     "year": 2020,
+     "journal": "Am J Prev Med",
+     "title": "Volunteering and Subsequent Health and Well-Being in Older Adults: An Outcome-Wide Longitudinal Approach.",
+     "quote": "this study evaluated if changes in volunteering (between t0, 2006/2008 and t1, 2010/2012) were associated with 34 indicators of physical health, health behaviors, and psychosocial well-being"
+    },
+    {
+     "pmid": "32536452",
+     "author": "Kim",
+     "year": 2020,
+     "journal": "Am J Prev Med",
+     "title": "Volunteering and Subsequent Health and Well-Being in Older Adults: An Outcome-Wide Longitudinal Approach.",
+     "quote": "Models adjusted for sociodemographics, physical health, health behaviors, psychosocial factors, and personality, as well as volunteering and all outcomes in the prebaseline wave (t0, 2006/2008)."
+    },
+    {
+     "pmid": "32536452",
+     "author": "Kim",
+     "year": 2020,
+     "journal": "Am J Prev Med",
+     "title": "Volunteering and Subsequent Health and Well-Being in Older Adults: An Outcome-Wide Longitudinal Approach.",
+     "quote": "a large, diverse, prospective, and nationally representative cohort of U.S. adults aged >50 years."
+    },
+    {
+     "pmid": "32536452",
+     "author": "Kim",
+     "year": 2020,
+     "journal": "Am J Prev Med",
+     "title": "Volunteering and Subsequent Health and Well-Being in Older Adults: An Outcome-Wide Longitudinal Approach.",
+     "quote": "participants who volunteered ≥100 hours/year (versus 0 hours/year) had a reduced risk of mortality and physical functioning limitations, higher physical activity"
+    }
+   ]
+  },
+  {
+   "i": "hudba",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Kdo si ve stáří našel koníček nebo jich přidal, umíral v Japonsku i v Číně asi o šestinu méně často.",
+    "People who took up a hobby or added more in old age died about a sixth less often in both Japan and China."
+   ],
+   "studies": [
+    {
+     "pmid": "39578386",
+     "author": "Masuko",
+     "year": 2025,
+     "journal": "J Am Geriatr Soc",
+     "title": "Changes in leisure activity, all-cause mortality, and functional disability in older Japanese adults: The JAGES cohort study.",
+     "quote": "Among those without leisure activities between 2010 and 2013 and those who started leisure activities in 2013, mortality rates by 2020 were 28.6% and 21.1%, and functional disability rates were 24.6% and 18.1%, respectively; and in analyses with the inverse probability of censoring and treatment-weighted methods, the hazard ratio for mortality was 0.82 (95% confidence interval (CI), 0.75-0.90) and 0.89 (95% CI, 0.79-1.01) for functional disability, respectively."
+    },
+    {
+     "pmid": "39578386",
+     "author": "Masuko",
+     "year": 2025,
+     "journal": "J Am Geriatr Soc",
+     "title": "Changes in leisure activity, all-cause mortality, and functional disability in older Japanese adults: The JAGES cohort study.",
+     "quote": "Initiation of leisure activities among the older adults was associated with a lower risk of mortality and functional disability over the subsequent 6 years"
+    },
+    {
+     "pmid": "40377034",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "J Glob Health",
+     "title": "Association of changes in overall and specific leisure activities with long-term all-cause mortality in older adults: a nationwide cohort study.",
+     "quote": "An increase in LAs was associated with a lower risk of mortality (aHR = 0.83; 95% CI = 0.78-0.88)"
+    }
+   ]
+  },
+  {
+   "i": "hmotnost",
+   "kind": "chg",
+   "way": "mixed",
+   "say": [
+    "Kdo se z nadváhy dostal ve středním věku, umíral méně. Ve vyšším věku umírali ti, kdo výrazně zhubli, naopak víc. Ve stáří totiž často hubne nemoc.",
+    "People who shed excess weight in midlife died less often. In later life those who lost a lot died more often instead. In old age it is often illness that makes people lose weight."
+   ],
+   "studies": [
+    {
+     "pmid": "40423973",
+     "author": "Strandberg",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Weight Loss in Midlife, Chronic Disease Incidence, and All-Cause Mortality During Extended Follow-Up.",
+     "quote": "In HBS, weight loss was associated with decreased mortality (HR, 0.81; 95% CI, 0.68-0.96)"
+    },
+    {
+     "pmid": "31619383",
+     "author": "Chen",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "Weight change across adulthood in relation to all cause and cause specific mortality: prospective cohort study.",
+     "quote": "An obese to non-obese weight change pattern from middle to late adulthood was associated with increased risk of all cause mortality (1.30, 1.16 to 1.45)"
+    }
+   ]
+  },
+  {
+   "i": "jojo",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Američané, kteří se od mládí schválně pokusili zhubnout vícekrát, umírali o něco méně než ti, kdo to nezkusili nikdy. Platilo to i po 11 pokusech.",
+    "Americans who had deliberately tried to lose weight several times died slightly less often than those who never tried. That held even after 11 attempts."
+   ],
+   "studies": [
+    {
+     "pmid": "32938465",
+     "author": "Willis",
+     "year": 2020,
+     "journal": "BMC Med",
+     "title": "Increased frequency of intentional weight loss associated with reduced mortality: a prospective cohort analysis.",
+     "quote": "Multivariate hazard ratios (95% confidence intervals) for all-cause death among individuals who successfully attempted weight loss compared with those who did not make any attempts were 0.94 (0.90-0.98) for 1-2 attempts, 0.96 (0.91-1.01) for 3-4 attempts, 0.91 (0.85-0.96) for 5-6 attempts, 0.91 (0.85-0.98) for 7-8 attempts, 0.87 (0.80-0.95) for 9-10 attempts, and 0.88 (0.82-0.94) for 11+ attempts."
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "kind": "chg",
+   "way": "noch",
+   "say": [
+    "Kdo dlouhý šlofík zkrátil, umíral 1,86krát častěji než ten, kdo přes den nespí. Dlouhý šlofík je tedy nejspíš hlavně známka nemoci.",
+    "People who cut a long nap short died 1.86 times as often as those who do not nap. So a long nap is probably mostly a sign of illness."
+   ],
+   "studies": [
+    {
+     "pmid": "29722881",
+     "author": "Cheng",
+     "year": 2018,
+     "journal": "Sleep",
+     "title": "Changes in nocturnal sleep and daytime nap durations predict all-cause mortality among older adults: the Panel on Health and Ageing of Singaporean Elderly.",
+     "quote": "compared to those who did not nap at both time points, significantly higher mortality risks were found in individuals who showed any increase in nap duration (HR = 1.86-2.16), or reduced their nap from long to short duration (HR = 1.86)."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "chg",
+   "way": "mixed",
+   "say": [
+    "Starší Číňané, kteří začali spát mnohem víc nebo mnohem míň, umírali častěji. Změna spánku v tomhle věku nejspíš ukazuje na nemoc.",
+    "Older Chinese who began to sleep much more or much less died more often. At that age a change in sleep probably points to illness."
+   ],
+   "studies": [
+    {
+     "pmid": "36940517",
+     "author": "Liu",
+     "year": 2023,
+     "journal": "Sleep Med",
+     "title": "Association of 3-year change in sleep duration with risk of all-cause mortality in Chinese older population: A national cohort study.",
+     "quote": "the risk of all-cause mortality with 3-year change from short to long sleep duration, or long to short sleep duration versus stable normal sleep duration status was increased about 28% and 52%, respectively (HR = 1.28, 95% CI: 1.00-1.64 and HR = 1.52, 95% CI: 1.21-1.92)."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "V šesti městech USA se vzduch časem zlepšil. Kde ubylo prachu o 10 mikrogramů, umíralo asi o čtvrtinu méně lidí.",
+    "The air improved over time in six US cities. Where dust fell by 10 micrograms, about a quarter fewer people died."
+   ],
+   "studies": [
+    {
+     "pmid": "16424447",
+     "author": "Laden",
+     "year": 2006,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Reduction in fine particulate air pollution and mortality: Extended follow-up of the Harvard Six Cities study.",
+     "quote": "Improved overall mortality was associated with decreased mean PM2.5 (10 microg/m3) between periods (RR, 0.73; 95% CI, 0.57-0.95)."
+    },
+    {
+     "pmid": "16424447",
+     "author": "Laden",
+     "year": 2006,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Reduction in fine particulate air pollution and mortality: Extended follow-up of the Harvard Six Cities study.",
+     "quote": "Earlier analysis of the Harvard Six Cities adult cohort study showed an association between long-term ambient PM2.5 and mortality between enrollment in the mid-1970s and follow-up until 1990."
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "kind": "chg",
+   "way": "mixed",
+   "say": [
+    "Kdo za 12 let přidal zdravé rostlinné jídlo, umíral o desetinu méně často. Starší Číňané, kteří maso vynechali úplně, ale umírali častěji.",
+    "People who added healthy plant foods over 12 years died a tenth less often. But older Chinese who gave up meat altogether died more often."
+   ],
+   "studies": [
+    {
+     "pmid": "31401846",
+     "author": "Baden",
+     "year": 2019,
+     "journal": "Circulation",
+     "title": "Changes in Plant-Based Diet Quality and Total and Cause-Specific Mortality.",
+     "quote": "Compared with participants whose indices remained stable, among those with the greatest increases in diet scores (highest quintile), the pooled multivariable-adjusted HRs for total mortality were 0.95 (95% CI, 0.90-1.00) for PDI, 0.90 (95% CI, 0.85-0.95) for healthful PDI"
+    },
+    {
+     "pmid": "31401846",
+     "author": "Baden",
+     "year": 2019,
+     "journal": "Circulation",
+     "title": "Changes in Plant-Based Diet Quality and Total and Cause-Specific Mortality.",
+     "quote": "Improving plant-based diet quality over a 12-year period was associated with a lower risk of total and CVD mortality"
+    },
+    {
+     "pmid": "42722563",
+     "author": "Liu",
+     "year": 2026,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Vegetarian diets, dietary trajectories, and mortality risk among older adults: evidence from two nationally representative cohorts.",
+     "quote": "In CLHLS, consistent vegetarianism and transitions from omnivory to vegetarianism were associated with elevated mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "leceni",
+   "kind": "chg",
+   "way": "maybe",
+   "say": [
+    "Číňané, kterým deprese ustoupila, měli riziko úmrtí jen o 13 % vyšší než zdraví. U těch, kdo v ní zůstali, bylo 1,63krát vyšší.",
+    "Chinese people whose depression lifted had a risk of death only 13% above healthy people. For those who stayed in it, it was 1.63 times as high."
+   ],
+   "studies": [
+    {
+     "pmid": "31588954",
+     "author": "Li",
+     "year": 2020,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Longitudinal Changes in Depressive Symptoms and Risks of Cardiovascular Disease and All-Cause Mortality: A Nationwide Population-Based Cohort Study.",
+     "quote": "Multivariable analyses revealed that persistent depressive symptoms were associated with an elevated risk of CVD (risk ratio = 1.77, 95% confidence interval = 1.38-2.26) and mortality (risk ratio = 1.63, 95% confidence interval = 1.01-2.64) compared with participants without any depressive symptoms."
+    },
+    {
+     "pmid": "31588954",
+     "author": "Li",
+     "year": 2020,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Longitudinal Changes in Depressive Symptoms and Risks of Cardiovascular Disease and All-Cause Mortality: A Nationwide Population-Based Cohort Study.",
+     "quote": "Remitted depressive symptoms were associated with a 35% and 13% excess risk of CVD and mortality, respectively."
+    }
+   ]
+  },
+  {
+   "i": "nocni",
+   "kind": "chg",
+   "way": "sick",
+   "say": [
+    "Americké sestry, které ze směn odešly, měly infarktů čím dál míň, čím to bylo déle.",
+    "American nurses who left shift work had fewer heart attacks the longer ago they had left."
+   ],
+   "studies": [
+    {
+     "pmid": "27115377",
+     "author": "Vetter",
+     "year": 2016,
+     "journal": "JAMA",
+     "title": "Association Between Rotating Night Shift Work and Risk of Coronary Heart Disease Among Women.",
+     "quote": "Longer time since quitting shift work was associated with decreased CHD risk among ever shift workers in the NHS2 (P<.001 for trend)."
+    }
+   ]
   }
  ],
  "chain": {
@@ -21409,5 +23357,218 @@
    "title": "Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials.",
    "quote": "Across all 26 trials, all-cause mortality was reduced by 10% per 1.0 mmol/L LDL reduction (RR 0.90, 95% CI 0.87-0.93; p<0.0001), largely reflecting significant reductions in deaths due to coronary heart disease (RR 0.80, 99% CI 0.74-0.87; p<0.0001) and other cardiac causes (RR 0.89, 99% CI 0.81-0.98; p=0.002), with no significant effect on deaths due to stroke (RR 0.96, 95% CI 0.84-1.09; p=0.5) or other vascular causes (RR 0.98, 99% CI 0.81-1.18; p=0.8)."
   }
- }
+ },
+ "late": [
+  {
+   "pmid": "14507599",
+   "i": "aerobni",
+   "now": [
+    0.64,
+    0.5,
+    0.81
+   ],
+   "always": [
+    0.61,
+    0.48,
+    0.76
+   ],
+   "author": "Schnohr",
+   "year": 2003,
+   "journal": "Am J Epidemiol",
+   "title": "Changes in leisure-time physical activity and risk of death: an observational study of 7,000 men and women.",
+   "quote": "Adjusted relative risks were 0.71 (95% confidence interval (CI): 0.57, 0.88; p = 0.002) and 0.61 (95% CI: 0.48, 0.76; p < 0.001), respectively. […] Men who increased their leisure-time physical activity from low to moderate or high had a significantly lower risk of death than men reporting low physical activity at both examinations (relative risk = 0.64, 95% CI: 0.50, 0.81; p < 0.001)"
+  },
+  {
+   "pmid": "35410749",
+   "i": "aerobni",
+   "now": [
+    0.64,
+    0.49,
+    0.85
+   ],
+   "always": [
+    0.74,
+    0.6,
+    0.92
+   ],
+   "author": "Ahmadi",
+   "year": 2022,
+   "journal": "Mayo Clin Proc",
+   "title": "Association of Changes in Physical Activity and Adiposity With Mortality and Incidence of Cardiovascular Disease: Longitudinal Findings From the UK Biobank.",
+   "quote": "Compared with stable-insufficient physical activity, increasing physical activity to meet guidelines at follow-up was associated with lower all-cause mortality (hazard ratio, 0.64 [0.49 to 0.85]) and CVD (0.83 [0.72 to 0.96]) risk. This risk was similar to that of those who achieved physical activity guidelines at both time points (all-cause mortality, 0.74 [0.60 to 0.92]; CVD, 0.88 [0.79 to 0.99])."
+  },
+  {
+   "pmid": "35348603",
+   "i": "aerobni",
+   "now": [
+    0.31,
+    0.13,
+    0.74
+   ],
+   "always": [
+    0.25,
+    0.14,
+    0.45
+   ],
+   "author": "Li",
+   "year": 2022,
+   "journal": "Age Ageing",
+   "title": "Long-term physical activity participation trajectories were associated with subsequent cognitive decline, risk of dementia and all-cause mortality among adults aged ≥50 years: a population-based cohort study.",
+   "quote": "Compared with persistently low, participants of initially low then improving and persistently high PA participation experienced decelerated global cognitive decline of 0.012 standard deviation (SD)/year (95% confidence interval [CI]: 0.004-0.021, P = 0.004) and 0.021 SD/year (95% CI: 0.013-0.029, P < 0.001). […] A similar pattern was observed for all-cause mortality, with HRs of 0.31 (95% CI: 0.13-0.74) and 0.25 (95% CI: 0.14-0.45)"
+  },
+  {
+   "pmid": "41569826",
+   "i": "aerobni",
+   "now": [
+    0.47,
+    0.32,
+    0.7
+   ],
+   "always": [
+    0.59,
+    0.37,
+    0.92
+   ],
+   "author": "Dumith",
+   "year": 2026,
+   "journal": "J Phys Act Health",
+   "title": "Changes in Leisure-Time Physical Activity and All-Cause Mortality in the Brazilian Longitudinal Study of Adult Health (ELSA-Brasil).",
+   "quote": "The risk of death was lower for individuals who had: (1) high levels of moderate to vigorous physical activity at wave 1 and maintained or increased at wave 2 (HR = 0.59; 95% CI, 0.37-0.92), (2) incident vigorous physical activity at wave 2 (HR = 0.47; 95% CI, 0.32-0.70), and (3) maintained or increased their walking level (HR = 0.75; 95% CI, 0.57-0.99) as compared with those inactive at both waves."
+  },
+  {
+   "pmid": "36726527",
+   "i": "aerobni",
+   "now": [
+    0.57,
+    0.33,
+    0.97
+   ],
+   "always": [
+    0.84,
+    0.72,
+    0.98
+   ],
+   "author": "Lee",
+   "year": 2023,
+   "journal": "Int J Public Health",
+   "title": "Associations of Long-Term Physical Activity Trajectories With All-Cause Mortality in a General Population.",
+   "quote": "In contrast, participants with a medium/stable (HR 0.84, 95% CI 0.72-0.98, p = 0.031) or an increasing (HR 0.57, 95% CI 0.33-0.97, p = 0.037) trajectory had a significantly lower risk of all-cause mortality."
+  },
+  {
+   "pmid": "30580727",
+   "i": "hiit",
+   "now": [
+    0.65,
+    0.46,
+    0.9
+   ],
+   "always": [
+    0.57,
+    0.45,
+    0.74
+   ],
+   "author": "Prestgaard",
+   "year": 2019,
+   "journal": "Stroke",
+   "title": "Change in Cardiorespiratory Fitness and Risk of Stroke and Death: Long-Term Follow-Up of Healthy Middle-Aged Men.",
+   "quote": "Compared with the became unfit group, risk of stroke was 0.85 (0.54-1.36) for the remained unfit, 0.43 (0.28-0.67) for the remained fit, and 0.34 (0.17-0.67) for the became fit group. […] For all-cause death, risks were 0.99 (0.76-1.29), 0.57 (0.45-0.74), and 0.65 (0.46-0.90), respectively."
+  },
+  {
+   "pmid": "30342627",
+   "i": "kolo",
+   "now": [
+    0.78,
+    0.67,
+    0.9
+   ],
+   "always": [
+    0.77,
+    0.71,
+    0.84
+   ],
+   "author": "Østergaard",
+   "year": 2018,
+   "journal": "Am J Prev Med",
+   "title": "Associations Between Changes in Cycling and All-Cause Mortality Risk.",
+   "quote": "Compared with those who never cycled, the hazard ratio for those who initiated cycling was 0.78 (95% CI=0.67, 0.90) and the hazard ratio for those who consistently cycled was 0.77 (95% CI=0.71, 0.84), whereas the hazard ratio for those who stopped cycling was 0.98 (95% CI=0.87, 1.11)."
+  },
+  {
+   "pmid": "23439420",
+   "i": "sezeni",
+   "now": [
+    0.86,
+    0.7,
+    1.05
+   ],
+   "always": [
+    0.75,
+    0.62,
+    0.9
+   ],
+   "author": "León-Muñoz",
+   "year": 2013,
+   "journal": "Med Sci Sports Exerc",
+   "title": "Continued sedentariness, change in sitting time, and mortality in older adults.",
+   "quote": "Compared with persons who were consistently sedentary, the hazard ratios (95% confidence interval) for mortality were 0.91 (0.76-1.10) in those who were newly sedentary, 0.86 (0.70-1.05) in formerly sedentary individuals, and 0.75 (0.62-0.90) in those who remained consistently nonsedentary."
+  },
+  {
+   "pmid": "25935896",
+   "i": "sezeni",
+   "now": [
+    0.71
+   ],
+   "always": [
+    0.49
+   ],
+   "said": [
+    29,
+    51
+   ],
+   "author": "Lee",
+   "year": 2016,
+   "journal": "J Public Health (Oxf)",
+   "title": "The relationship between changes in sitting time and mortality in post-menopausal US women.",
+   "quote": "Compared with high ST maintainers, low ST maintainers had a 51 and 48% lower risk of all-cause and cancer mortality, respectively. […] Reducing sitting also resulted in a protective rate of 29% for all-cause and 27% for cancer mortality."
+  },
+  {
+   "pmid": "26678502",
+   "i": "televize",
+   "now": [
+    0.88,
+    0.79,
+    0.97
+   ],
+   "always": [
+    0.78
+   ],
+   "said": [
+    12,
+    28
+   ],
+   "author": "Keadle",
+   "year": 2015,
+   "journal": "Int J Behav Nutr Phys Act",
+   "title": "Impact of changes in television viewing time and physical activity on longevity: a prospective cohort study.",
+   "quote": "Compared to adults who watched < 3 h/day of television at both time points, mortality risk was 28% greater (CI:1.21,1.34) those who watched 5+ h/day at both time-points. […] Decreasing television viewing from 5 + h/day to 3-4 h/d was associated with a 15% reduction in mortality risk (CI:0.80, 0.91) and decreasing to <3 h/day resulted in an 12% lower risk (CI:0.79, 0.97)."
+  },
+  {
+   "pmid": "40294749",
+   "i": "stredomorska",
+   "now": [
+    0.91,
+    0.86,
+    0.97
+   ],
+   "always": [
+    0.92,
+    0.89,
+    0.95
+   ],
+   "author": "Duarte Junior",
+   "year": 2025,
+   "journal": "Am J Clin Nutr",
+   "title": "Association of adherence to Mediterranean diet and changes over time with all-cause mortality in older adults: the Seniors-ENRICA cohorts.",
+   "quote": "Baseline [n = 6083; follow-up of 7.9 y; per 1-point: hazard ratio (HR) = 0.92; 95% confidence interval (CI): 0.89, 0.95] and changes (n = 2070; follow-up of 11.2 y; per 1-point increase: HR = 0.91; 95% CI: 0.86, 0.97) in MEDAS were associated with a lower mortality."
+  }
+ ]
 }

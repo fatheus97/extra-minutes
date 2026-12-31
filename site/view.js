@@ -1,5 +1,5 @@
 // Výpočet pro člověka a texty k němu. Nesahá na stránku, proto ho používá appka i generátor stránek pro vyhledávače.
-import { cohort, personBase, habitBase, fit, gain, diseaseRisk, diseaseShift, throughCauses, worth, shelf, danger, LEAST } from './model.js';
+import { cohort, personBase, habitBase, fit, gain, diseaseRisk, diseaseShift, throughCauses, worth, shelf, danger, late, LEAST } from './model.js';
 
 // Společný stav: data, země (C, iso), nastavení člověka (S), texty (t) a jazyk (L = 0 česky, 1 anglicky). P = všechno spočítané.
 export let D, C, iso, S, t, L, P;
@@ -100,7 +100,7 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : trials(i).length ? t.way.nolife : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
   if (ill) add(ill.e.design, t.way.ill, 'yes');
   else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', same: 'nil' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);
@@ -108,12 +108,11 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   }
   return out.length ? `<span class="tags">${out.join('')}</span>` : '';
 }
-// Pokusy na lidech mají vlastní nadpis, chemie a zvířata jsou až za nimi.
-export const trials = (i, yes = true) => (i.lab ?? []).filter(l => (l.kind === 'trial') === yes);
-const labs = i => [true, false].map(trial => {
-  const a = trials(i, trial);
-  return a.length ? `<p><b>${trial ? t.trialHead : t.labHead}</b></p>` + a.map(l => `<div><p>${trial ? '' : `${t.kind[l.kind]} `}${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : '';
-}).join('');
+// Pokusy na lidech a lidé, kteří návyk změnili, mají vlastní nadpis. Geny, chemie a zvířata jsou až za nimi.
+export const trials = (i, yes = true) => (i.lab ?? []).filter(l => (l.kind === 'trial') === yes).sort((a, b) => (b.kind === 'chg') - (a.kind === 'chg'));
+const labs = i => [['trialHead', trials(i)], ['chgHead', trials(i, false).filter(l => l.kind === 'chg')], ['labHead', trials(i, false).filter(l => l.kind !== 'chg')]].map(([head, a]) =>
+  a.length ? `<p><b>${t[head]}</b></p>` + a.map(l => `<div><p>${head === 'labHead' ? `${t.kind[l.kind]} ` : ''}${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : ''
+).join('');
 function sums(i, g) {
   const c = calc(i), f = fits(c, g), out = [], v = x => ({ m: about(x), lo: signed(x.lo), hi: signed(x.hi) }), pm = (p, n) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${p}/">${n}</a>`;
   if (c.sick) out.push(`<p>${fill(t.cSick, { ...v(c.sick), l: esc(list(c.sick.names)) })}${f ? ' ' + t['c_' + f] : ''}</p>`, ...c.sick.src.map(x => `<p>${esc(x.name)}:</p>${studies(x.e.studies)}`));
@@ -195,7 +194,7 @@ export function way(i) {
 export function how() {
   const facts = [D.uniqueStudies, D.uniqueMetas, D.used].map((n, k) => `<div><b>${nf(n)}</b>${t.facts[k]}</div>`).join('');
   const src = (u, n) => (u ? ` <a href="${/^\d+$/.test(u) ? `https://pubmed.ncbi.nlm.nih.gov/${u}/` : u}">${esc(n)}</a>` : '');
-  const method = t.method.map(([h, x, u, n]) => `<p><b>${h}</b>${fill(x, { b: nf((D.bias.ratio - 1) * 100), f: LEAST.firm, w: LEAST.weak })}${src(u, n)}</p>`).join('');
+  const method = t.method.map(([h, x, u, n]) => `<p><b>${h}</b>${fill(x, { b: nf((D.bias.ratio - 1) * 100), f: LEAST.firm, w: LEAST.weak, n: D.late.length, s: nf(late(D.late) * 100) })}${u === 'late' ? D.late.map(s => src(s.pmid, `${s.a} ${s.y}`)).join(',') : src(u, n)}</p>`).join('');
   const cols = t.cols.map(c => `<th>${c}</th>`).join('');
   const yrs = (a, whole = a.every(Number.isInteger)) => a.map(v => nf(v, whole ? 0 : 1)).join(` ${t.and} `) + ' ' + (whole ? t.yrsN(a.at(-1)) : t.yrs);
   const checks = D.checks.map(c => `<tr><td>${t.checks[c.id]}</td><td data-l="${t.cols[1]}">${yrs(c.pub)}${src(c.pmid, c.src)}</td><td data-l="${t.cols[2]}">${yrs(c.ours, false)}</td></tr>`).join('');

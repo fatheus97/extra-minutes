@@ -8,7 +8,7 @@ import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
 import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
-import { current, danger } from '../site/model.js';
+import { current, danger, late } from '../site/model.js';
 import { T } from '../site/i18n.js';
 
 const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
@@ -129,7 +129,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
     twin: ['back', 'none', 'mixed', 'few', 'ldl', 'help'], long: ['back', 'hint', 'same', 'mixed'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
@@ -154,6 +154,18 @@ test('dopočet: změna tlaku a cholesterolu stojí v citaci, obě poloviny výpo
     if (mg) assert.ok(Math.abs(mg[0] / k - est) < 1e-3, l.i);
   }
   for (const i of site.items.filter(i => INTERVENTIONS.find(x => x.id === i.id).calc)) assert.ok(i.calc && i.hr.grade === 1 && !i.studies.length, i.id);
+});
+test('kdo začal až později: čísla stojí v citaci a sedí na to, co o nich píšeme', () => {
+  const nums = s => (s.replace(/(?<!\d)\.(?=\d)/g, '0.').match(/\d+(\.\d+)?/g) ?? []).map(Number), ids = new Set(INTERVENTIONS.map(i => i.id));
+  assert.equal(new Set(ev.late.map(l => l.pmid)).size, ev.late.length);
+  for (const l of ev.late) {
+    assert.ok(ids.has(l.i) && l.author && l.year && !/^RETRACT/i.test(l.title), l.pmid);
+    for (const n of l.said ?? [...l.now, ...l.always]) assert.ok(nums(l.quote).includes(n), `${l.pmid}: ${n} není v citaci`);
+    // Procenta místo poměru: „o 29 % méně“ = 0,71, „o 28 % více“ v opačném směru = 1 / 1,28.
+    if (l.said) for (const [v] of [l.now, l.always]) assert.ok(l.said.some(p => Math.abs(1 - p / 100 - v) < 0.006 || Math.abs(1 / (1 + p / 100) - v) < 0.006), l.pmid);
+  }
+  const of = (...k) => late(ev.late.filter(l => k.includes(l.i)));
+  assert.ok(of('aerobni', 'hiit', 'kolo') > 0.85 && Math.abs(of('sezeni', 'televize') - 0.5) < 0.1);
 });
 test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
   for (const i of site.items) if (i.swap) {

@@ -197,6 +197,12 @@ export function habitBase(all) {
 export const LEAST = { firm: 5, weak: 10 };
 export const worth = (grade, minutes) => Math.round(minutes) >= (grade > 1 ? LEAST.firm : LEAST.weak);
 
+// Kdo začal později × kdo tak žil pořád, obojí proti lidem, kteří zůstali u špatného. Podíl zisku je poměr logaritmů: 0,78 a 0,77 → 95 %. Vrací prostřední studii.
+export function late(list) {
+  const a = list.map(s => Math.log(s.now[0]) / Math.log(s.always[0])).sort((x, y) => x - y), n = a.length;
+  return (a[(n - 1) >> 1] + a[n >> 1]) / 2;
+}
+
 // Jak jistá je škoda podle WHO, chemie, pokusů na zvířatech a studií na lidech. Neříká, jak je velká. 3 = škodí, 2 = nejspíš, 1 = možná, 0 = nic takového.
 export function danger(i) {
   const lab = i.lab ?? [], who = lab.find(l => l.kind === 'who')?.way;

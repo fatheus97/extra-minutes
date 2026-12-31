@@ -86,6 +86,16 @@ export const WHEN = {
   vecer: ['Bereš léky na tlak', 'You take blood pressure medication'],
   stent: ['Máš zúžené tepny srdce a bolí tě na hrudi při námaze', 'Your heart arteries are narrowed and your chest hurts on exertion'],
   teplo: ['Je ti přes 65, máš nemocné srdce a v zimě doma mrzneš', 'You are over 65, have heart disease and freeze at home in winter'],
+  bariatr: ['Máš BMI nad 35 a jinak zhubnout nejde', 'Your BMI is over 35 and nothing else has worked'],
+  polypil: ['Lékař ti doporučuje léky na tlak i na cholesterol', 'A doctor recommends you drugs for both blood pressure and cholesterol'],
+  mereni: ['Máš horní tlak přes 135', 'Your systolic pressure is over 135'],
+  kolchi: ['Máš za sebou infarkt', 'You have had a heart attack'],
+  paracet: ['Bereš paracetamol skoro každý den', 'You take paracetamol almost every day'],
+  alterna: ['Máš rakovinu', 'You have cancer'],
+  motorka: ['Jezdíš na motorce nebo na skútru', 'You ride a motorcycle or scooter'],
+  lod: ['Jezdíš na loď, raft nebo paddleboard', 'You go boating, rafting or paddleboarding'],
+  zbran: ['Máš doma střelnou zbraň', 'You have a firearm at home'],
+  vyziva: ['Hubneš, i když nechceš', 'You are losing weight without trying'],
 };
 // Které pole nahoře o návyku rozhoduje.
 export const PROF = { aerobni: 'active', alkohol: 'drink', koureni: 'smoke', hmotnost: 'bmi', tlak: 'sbp' };

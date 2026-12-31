@@ -1149,9 +1149,104 @@
    "studies": 130,
    "metas": 1,
    "usable": 0
+  },
+  "hodinky": {
+   "studies": 1531,
+   "metas": 48,
+   "usable": 1
+  },
+  "vyziva": {
+   "studies": 1321,
+   "metas": 74,
+   "usable": 9
+  },
+  "taurin": {
+   "studies": 426,
+   "metas": 7,
+   "usable": 0
+  },
+  "spermid": {
+   "studies": 304,
+   "metas": 0,
+   "usable": 0
+  },
+  "hlasic": {
+   "studies": 48,
+   "metas": 3,
+   "usable": 0
+  },
+  "motorka": {
+   "studies": 247,
+   "metas": 7,
+   "usable": 1
+  },
+  "lod": {
+   "studies": 192,
+   "metas": 0,
+   "usable": 0
+  },
+  "zbran": {
+   "studies": 275,
+   "metas": 0,
+   "usable": 0
+  },
+  "vztek": {
+   "studies": 665,
+   "metas": 13,
+   "usable": 1
+  },
+  "alterna": {
+   "studies": 242,
+   "metas": 15,
+   "usable": 1
+  },
+  "mereni": {
+   "studies": 2485,
+   "metas": 72,
+   "usable": 2
+  },
+  "polypil": {
+   "studies": 759,
+   "metas": 46,
+   "usable": 8
+  },
+  "bariatr": {
+   "studies": 4825,
+   "metas": 239,
+   "usable": 45
+  },
+  "kolchi": {
+   "studies": 859,
+   "metas": 112,
+   "usable": 69
+  },
+  "paracet": {
+   "studies": 406,
+   "metas": 10,
+   "usable": 1
+  },
+  "ctsrdce": {
+   "studies": 305,
+   "metas": 7,
+   "usable": 0
+  },
+  "krk": {
+   "studies": 202,
+   "metas": 5,
+   "usable": 0
+  },
+  "praktik": {
+   "studies": 317,
+   "metas": 4,
+   "usable": 0
+  },
+  "byt": {
+   "studies": 349,
+   "metas": 16,
+   "usable": 6
   }
  },
- "uniqueMetas": 25326,
+ "uniqueMetas": 25757,
  "checked": "2026-12-31",
- "uniqueStudies": 673117
+ "uniqueStudies": 683058
 }

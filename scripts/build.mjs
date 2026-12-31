@@ -98,7 +98,7 @@ export function build() {
   return {
     updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: new Set(ev.effects.flatMap(e => current(e.studies, year).map(s => s.pmid))).size,
     bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, year),
-    causes: { ...base.causes, big: BIG }, chain: ev.chain,
+    causes: { ...base.causes, big: BIG }, chain: ev.chain, late: ev.late.map(({ pmid, i, now, always, author, year, quote }) => ({ pmid, i, now, always, a: author, y: year, q: quote })),
     diseases: DISEASES.filter(d => base.diseases[d.id]).map(({ q, term, ...d }) => ({ ...d, ...base.diseases[d.id] }))
   };
 }
