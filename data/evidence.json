@@ -1643,7 +1643,7 @@
      "year": 2023,
      "journal": "JAMA Netw Open",
      "title": "Association Between Daily Alcohol Intake and Risk of All-Cause Mortality: A Systematic Review and Meta-analyses.",
-     "quote": "In the fully adjusted model, mortality RR estimates increased for all drinking categories, becoming nonsignificant for low-volume drinkers (RR, 0.93; 95% CI, 0.85-1.01; P = .07), occasional drinkers (&gt;0 to <1.3 g of ethanol per day; RR, 0.96; 95% CI, 0.86-1.06; P = .41), and drinkers who drank 25 to 44 g per day (RR, 1.05; 95% CI, 0.96-1.14; P = .28).",
+     "quote": "In the fully adjusted model, mortality RR estimates increased for all drinking categories, becoming nonsignificant for low-volume drinkers (RR, 0.93; 95% CI, 0.85-1.01; P = .07), occasional drinkers (>0 to <1.3 g of ethanol per day; RR, 0.96; 95% CI, 0.86-1.06; P = .41), and drinkers who drank 25 to 44 g per day (RR, 1.05; 95% CI, 0.96-1.14; P = .28).",
      "full": "PMC10066463"
     }
    ]
@@ -8206,33 +8206,46 @@
      "est": 0.8,
      "lo": 0.77,
      "hi": 0.83,
+     "quote": "Pooled analyses indicated a 20% reduction in colorectal cancer incidence (RR: 0.80, 95% CI: 0.77-0.83) and a 26% decrease in colorectal cancer mortality (RR: 0.74, 95% CI: 0.69-0.80) in the intervention group compared to standard care.",
      "author": "Han",
      "year": 2024,
      "journal": "Front Oncol",
-     "title": "Effectiveness of sigmoidoscopy or colonoscopy screening on colorectal cancer incidence and mortality: a systematic review and meta-analysis of randomized controlled trial.",
-     "quote": "Pooled analyses indicated a 20% reduction in colorectal cancer incidence (RR: 0.80, 95% CI: 0.77-0.83) and a 26% decrease in colorectal cancer mortality (RR: 0.74, 95% CI: 0.69-0.80) in the intervention group compared to standard care."
+     "title": "Effectiveness of sigmoidoscopy or colonoscopy screening on colorectal cancer incidence and mortality: a systematic review and meta-analysis of randomized controlled trial."
     },
     {
      "pmid": "37542427",
      "est": 0.8,
      "lo": 0.75,
      "hi": 0.86,
+     "quote": "This meta-analysis revealed that FS-based screening was associated with a 20% relative risk reduction in CRC incidence [RR = 0.80; 95% CI (0.75, 0.86); P < 0.00001], and a 24% reduction in CRC mortality [RR = 0.76; 95% CI (0.70, 0.82); P < 0.00001].",
      "author": "Zhang",
      "year": 2023,
      "journal": "Expert Rev Anticancer Ther",
-     "title": "Effect of flexible sigmoidoscopy-based screening on colorectal cancer incidence and mortality: an updated systematic review and meta-analysis of randomized controlled trials.",
-     "quote": "This meta-analysis revealed that FS-based screening was associated with a 20% relative risk reduction in CRC incidence [RR = 0.80; 95% CI (0.75, 0.86); P < 0.00001], and a 24% reduction in CRC mortality [RR = 0.76; 95% CI (0.70, 0.82); P < 0.00001]."
+     "title": "Effect of flexible sigmoidoscopy-based screening on colorectal cancer incidence and mortality: an updated systematic review and meta-analysis of randomized controlled trials."
     },
     {
      "pmid": "31578199",
      "est": 0.76,
      "lo": 0.7,
      "hi": 0.83,
+     "quote": "Compared with no-screening, we found high certainty evidence for sigmoidoscopy screening slightly reducing colorectal cancer incidence (relative risk (RR) 0.76; 95% confidence interval (CI 0.70 to 0.83) and mortality (RR 0.74; 95% CI 0.69 to 0.80), while gFOBT screening had  …",
      "author": "Jodal",
      "year": 2019,
      "journal": "BMJ Open",
-     "title": "Colorectal cancer screening with faecal testing, sigmoidoscopy or colonoscopy: a systematic review and network meta-analysis.",
-     "quote": "Compared with no-screening, we found high certainty evidence for sigmoidoscopy screening slightly reducing colorectal cancer incidence (relative risk (RR) 0.76; 95% confidence interval (CI 0.70 to 0.83) and mortality (RR 0.74; 95% CI 0.69 to 0.80), while gFOBT screening had  …"
+     "title": "Colorectal cancer screening with faecal testing, sigmoidoscopy or colonoscopy: a systematic review and network meta-analysis."
+    },
+    {
+     "pmid": "42102826",
+     "est": 0.81,
+     "lo": 0.71,
+     "hi": 0.9,
+     "kind": "one",
+     "same": 1,
+     "author": "Kaminski",
+     "year": 2026,
+     "journal": "Lancet",
+     "title": "Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality: a multicountry, population-based randomised controlled trial.",
+     "quote": "The risk ratio (RR) was 0.81 (95% CI 0.71-0.90) in intention-to-screen analyses and 0.55 (0.33-0.81) in per-protocol analyses."
     }
    ]
   },
@@ -12703,11 +12716,24 @@
      "est": 0.93,
      "lo": 0.85,
      "hi": 1.03,
+     "quote": "Lifestyle interventions were not superior to usual care in reducing cardiovascular (RR 0.99; 95% CI 0.79-1.23) or all-cause (RR 0.93; 95% CI 0.85-1.03) mortality.",
      "author": "Zucatti",
      "year": 2022,
      "journal": "Diabetes Care",
-     "title": "Long-term Effect of Lifestyle Interventions on the Cardiovascular and All-Cause Mortality of Subjects With Prediabetes and Type 2 Diabetes: A Systematic Review and Meta-analysis.",
-     "quote": "Lifestyle interventions were not superior to usual care in reducing cardiovascular (RR 0.99; 95% CI 0.79-1.23) or all-cause (RR 0.93; 95% CI 0.85-1.03) mortality."
+     "title": "Long-term Effect of Lifestyle Interventions on the Cardiovascular and All-Cause Mortality of Subjects With Prediabetes and Type 2 Diabetes: A Systematic Review and Meta-analysis."
+    },
+    {
+     "pmid": "34697033",
+     "est": 1.02,
+     "lo": 0.81,
+     "hi": 1.28,
+     "kind": "one",
+     "same": 1,
+     "author": "Lee",
+     "year": 2021,
+     "journal": "Diabetes Care",
+     "title": "Effect of Metformin and Lifestyle Interventions on Mortality in the Diabetes Prevention Program and Diabetes Prevention Program Outcomes Study.",
+     "quote": "Similarly, lifestyle modification did not impact all-cause (HR 1.02 [95% CI 0.81, 1.28]), cancer (HR 1.07 [95% CI 0.74, 1.55]), or cardiovascular disease (HR 1.18 [95% CI 0.77, 1.81]) mortality."
     }
    ]
   },
@@ -13439,9 +13465,11 @@
    "i": "nadvaha",
    "out": "umrti",
    "design": "cohort",
+   "info": 1,
+   "people": "mixed",
    "contrast": [
-    "BMI do 25 proti BMI 25 až 27,5 (jedna práce 25 až 30)",
-    "BMI under 25 vs BMI 25 to 27.5 (one study 25 to 30)"
+    "pár kil navíc proti BMI do 25",
+    "a few extra kilos vs a BMI under 25"
    ],
    "studies": [
     {
@@ -13449,7 +13477,10 @@
      "est": 1.07,
      "lo": 1.07,
      "hi": 1.08,
-     "power": -1,
+     "what": [
+      "BMI 25 až 27,5",
+      "BMI 25 to 27.5"
+     ],
      "author": "Global BMI Mortality Collaboration",
      "year": 2016,
      "journal": "Lancet",
@@ -13461,7 +13492,10 @@
      "est": 0.94,
      "lo": 0.91,
      "hi": 0.96,
-     "power": -1,
+     "what": [
+      "BMI 25 až 30",
+      "BMI 25 to 30"
+     ],
      "author": "Flegal",
      "year": 2013,
      "journal": "JAMA",
@@ -16632,6 +16666,388 @@
      "quote": "SGLT2 inhibitors were associated with a reduction in cardiovascular death (OR 0.80, 95% CI 0.65 to 0.98) and all-cause mortality (OR 0.79, 95% CI 0.66 to 0.93) compared with the control groups."
     }
    ]
+  },
+  {
+   "i": "statin70",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "statin proti placebu, lidé nad 70 let bez infarktu",
+    "statin vs placebo, people over 70 with no heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "43246689",
+     "est": 0.946,
+     "lo": 0.695,
+     "hi": 1.288,
+     "author": "Hong",
+     "year": 2026,
+     "journal": "Front Endocrinol (Lausanne)",
+     "title": "Statins for primary prevention in adults aged 70 years and older: a systematic review and meta-analysis of randomized trials and age-subgroup evidence.",
+     "quote": "All-cause mortality remained uncertain (HR = 0.946, 95% CI: 0.695-1.288; I 2 = 55.9%)."
+    }
+   ]
+  },
+  {
+   "i": "vecer",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "prášky večer proti ránu",
+    "pills in the evening vs the morning"
+   ],
+   "studies": [
+    {
+     "pmid": "42260096",
+     "est": 0.99,
+     "lo": 0.91,
+     "hi": 1.08,
+     "what": [
+      "úmrtí, pět studií dohromady",
+      "deaths, five studies together"
+     ],
+     "author": "Parreira",
+     "year": 2026,
+     "journal": "J Hum Hypertens",
+     "title": "Chronotherapy in hypertension: a systematic review and meta-analysis of antihypertensive dosing timing on cardiovascular outcomes.",
+     "quote": "No significant differences were observed between morning and nighttime dosing for all-cause mortality (RR 0.99, 95% CI 0.91-1.08), myocardial infarction (RR 1.14, 95% CI 0.98-1.33), major adverse cardiovascular events (RR 1.04, 95% CI 0.92-1.19), or stroke (RR 0.95, 95% CI 0.75-1.20)."
+    },
+    {
+     "pmid": "40840632",
+     "est": 0.94,
+     "lo": 0.86,
+     "hi": 1.03,
+     "what": [
+      "infarkty, mrtvice a úmrtí na srdce, tři nejlepší pokusy",
+      "heart attacks, strokes and heart deaths, the three best trials"
+     ],
+     "author": "Turgeon",
+     "year": 2025,
+     "journal": "Can J Cardiol",
+     "title": "Evening Blood Pressure Medication Administration and Cardiovascular Events: Systematic Review and Meta-analysis.",
+     "quote": "Evening administration of antihypertensive medications, compared with morning administration, did not reduce the risk of major adverse cardiovascular events in all trials (hazard ratio 0.71, 95% confidence interval 0.43-1.16, I2 = 94%), or when restricted to 3 trials at low risk of bias (hazard ratio 0.94, 95% confidence interval 0.86-1.03; I2 = 0%)."
+    },
+    {
+     "pmid": "40354050",
+     "est": 0.88,
+     "lo": 0.71,
+     "hi": 1.11,
+     "kind": "one",
+     "what": [
+      "křehcí senioři, hlavně úmrtí",
+      "frail older people, mostly deaths"
+     ],
+     "author": "Garrison",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Bedtime vs Morning Antihypertensive Medications in Frail Older Adults: The BedMed-Frail Randomized Clinical Trial.",
+     "quote": "Of 320 primary outcome events, 293 (91.6%) were deaths; there was no difference in primary outcomes for bedtime vs usual care in a modified intention-to-treat analysis (29.4 vs 31.5 events per 100 patient-years; adjusted hazard ratio [aHR], 0.88; 95% CI, 0.71-1.11; P = .28)."
+    }
+   ]
+  },
+  {
+   "i": "stent",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "stent nebo bypass a léky proti samotným lékům",
+    "a stent or bypass plus drugs vs drugs alone"
+   ],
+   "studies": [
+    {
+     "pmid": "33826538",
+     "est": 0.94,
+     "lo": 0.84,
+     "hi": 1.05,
+     "author": "Barbarawi",
+     "year": 2021,
+     "journal": "Coron Artery Dis",
+     "title": "Initial optimal medical therapy with or without invasive strategy for stable coronary disease: a meta-analysis and systematic review.",
+     "quote": "The early invasive strategy, compared with medical therapy alone, did not reveal a significant reduction in the incidence of all-cause mortality (RR, 0.94; 95% CI, 0.84-1.05, P = 0.30) or MI (RR, 0.93; 95% CI, 0.79-1.10, P = 0.42)."
+    },
+    {
+     "pmid": "33742721",
+     "est": 0.95,
+     "lo": 0.83,
+     "hi": 1.08,
+     "author": "Vij",
+     "year": 2021,
+     "journal": "Clin Cardiol",
+     "title": "Invasive therapy versus conservative therapy for patients with stable coronary artery disease: An updated meta-analysis.",
+     "quote": "There was no statistically significant difference in primary outcome of all-cause mortality between either arm (odds ratio [OR] = 0.95; 95% CI [confidence interval], 0.83 to 1.08; p = .84)."
+    },
+    {
+     "pmid": "33068645",
+     "est": 0.95,
+     "lo": 0.86,
+     "hi": 1.06,
+     "author": "Laukkanen",
+     "year": 2021,
+     "journal": "Int J Cardiol",
+     "title": "Revascularization versus medical therapy for the treatment of stable coronary artery disease: A meta-analysis of contemporary randomized controlled trials.",
+     "quote": "There was no significant difference in all-cause mortality risk (0.95, 95% CI: 0.86-1.06); however, revascularization plus MT reduced the risk of the composite outcome of all-cause mortality, MI, revascularizations, rehospitalizations, or stroke (0.69, 95% CI: 0.55-0.87); unplanned revascularization (0.53, 95% CI: 0.40-0.71); and fatal MI (0.65, 95% CI: 0.49-0.84)."
+    },
+    {
+     "pmid": "32838929",
+     "est": 0.85,
+     "lo": 0.646,
+     "hi": 1.12,
+     "author": "Radaideh",
+     "year": 2020,
+     "journal": "Am J Cardiol",
+     "title": "Meta-Analysis of the Effect of Percutaneous Coronary Intervention on Death and Myocardial Infarction in Patients With Stable Coronary Artery Disease and Inducible Myocardial Ischemia.",
+     "quote": "Among patients with SIHD and moderate to severe ischemia by stress testing, PCI didn't show any benefit for the primary outcome of all-cause mortality compared to MT(RR = 0.85; 95% CI 0.646-1.12; p = 0.639)."
+    },
+    {
+     "pmid": "42998244",
+     "est": 0.97,
+     "lo": 0.86,
+     "hi": 1.09,
+     "kind": "one",
+     "same": 1,
+     "author": "Hochman",
+     "year": 2026,
+     "journal": "JAMA",
+     "title": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
+     "quote": "All-cause 11-year mortality was not significantly different between groups (25.8% invasive vs 26.9% conservative; estimated difference, -1.0 percentage point [95% CI, -4.2 to 2.1 percentage points]; adjusted hazard ratio [AHR], 0.97 [95% CI, 0.86-1.09])."
+    }
+   ]
+  },
+  {
+   "i": "stolice",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "pozvaní na test proti nepozvaným",
+    "invited to the test vs not invited"
+   ],
+   "studies": [
+    {
+     "pmid": "18479499",
+     "est": 1,
+     "lo": 0.99,
+     "hi": 1.02,
+     "author": "Hewitson",
+     "year": 2008,
+     "journal": "Am J Gastroenterol",
+     "title": "Cochrane systematic review of colorectal cancer screening using the fecal occult blood test (hemoccult): an update.",
+     "quote": "There was no difference in all-cause mortality (RR 1.00, 95% CI 0.99-1.02) or all-cause mortality excluding CRC (RR 1.01, 95% CI 1.00-1.03)."
+    },
+    {
+     "pmid": "16454847",
+     "est": 1.002,
+     "lo": 0.989,
+     "hi": 1.015,
+     "author": "Moayyedi",
+     "year": 2006,
+     "journal": "Am J Gastroenterol",
+     "title": "Does fecal occult blood testing really reduce mortality? A reanalysis of systematic review data.",
+     "quote": "The increase in non-CRC in the FOBT group balanced the decrease in CRC mortality with no overall impact on mortality (RR of dying in the FOBT arm = 1.002, 95% CI = 0.989-1.015)."
+    }
+   ]
+  },
+  {
+   "i": "metformin",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "metformin proti placebu, lidé se zvýšeným cukrem bez cukrovky, 21 let",
+    "metformin vs placebo, people with raised blood sugar but no diabetes, 21 years"
+   ],
+   "studies": [
+    {
+     "pmid": "34697033",
+     "est": 0.99,
+     "lo": 0.79,
+     "hi": 1.25,
+     "kind": "one",
+     "author": "Lee",
+     "year": 2021,
+     "journal": "Diabetes Care",
+     "title": "Effect of Metformin and Lifestyle Interventions on Mortality in the Diabetes Prevention Program and Diabetes Prevention Program Outcomes Study.",
+     "quote": "Compared with placebo, metformin did not influence mortality from all causes (HR 0.99 [95% CI 0.79, 1.25]), cancer (HR 1.04 [95% CI 0.72, 1.52]), or cardiovascular disease (HR 1.08 [95% CI 0.70, 1.66])."
+    }
+   ]
+  },
+  {
+   "i": "zelezo",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "harm",
+   "contrast": [
+    "hodně železa proti běžnému množství",
+    "a lot of iron vs the usual amount"
+   ],
+   "studies": [
+    {
+     "pmid": "21987192",
+     "est": 1.1,
+     "lo": 1.03,
+     "hi": 1.17,
+     "kind": "one",
+     "what": [
+      "starší ženy v USA, které braly železo",
+      "older US women who took iron"
+     ],
+     "author": "Mursu",
+     "year": 2011,
+     "journal": "Arch Intern Med",
+     "title": "Dietary supplements and mortality rate in older women: the Iowa Women's Health Study.",
+     "quote": "In multivariable adjusted proportional hazards regression models, the use of multivitamins (hazard ratio, 1.06; 95% CI, 1.02-1.10; absolute risk increase, 2.4%), vitamin B(6) (1.10; 1.01-1.21; 4.1%), folic acid (1.15; 1.00-1.32; 5.9%), iron (1.10; 1.03-1.17; 3.9%), magnesium (1.08; 1.01-1.15; 3.6%), zinc (1.08; 1.01-1.15; 3.0%), and copper (1.45; 1.20-1.75; 18.0%) were associated with increased risk of total mortality when compared with corresponding nonuse."
+    },
+    {
+     "pmid": "21228252",
+     "est": 1.4,
+     "lo": 1.2,
+     "hi": 1.6,
+     "what": [
+      "hodně železa v krvi, Dánsko",
+      "a lot of iron in the blood, Denmark"
+     ],
+     "author": "Ellervik",
+     "year": 2011,
+     "journal": "Clin Chem",
+     "title": "Total mortality by transferrin saturation levels: two general population studies and a metaanalysis.",
+     "quote": "Multifactorially adjusted hazard ratios for total mortality for TS≥50% vs <50% were 1.4 (95% CI 1.2-1.6; P<0.001) overall, 1.3 (1.1-1.6; P=0.003) in men, and 1.5 (1.1-2.0; P=0.005) in women."
+    },
+    {
+     "pmid": "34610649",
+     "est": 1.28,
+     "lo": 1.12,
+     "hi": 1.46,
+     "kind": "one",
+     "what": [
+      "naopak velký nedostatek železa",
+      "the opposite: severe iron deficiency"
+     ],
+     "author": "Schrage",
+     "year": 2021,
+     "journal": "ESC Heart Fail",
+     "title": "Association of iron deficiency with incident cardiovascular diseases and mortality in the general population.",
+     "quote": "Severe AID was associated with all-cause mortality (HR 1.28, 95% CI 1.12-1.46, P < 0.01), but not with CV mortality/CHD."
+    }
+   ]
+  },
+  {
+   "i": "teplo",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "zateplený dům proti nezateplenému",
+    "an insulated house vs an uninsulated one"
+   ],
+   "studies": [
+    {
+     "pmid": "29138207",
+     "est": 0.673,
+     "lo": 0.535,
+     "hi": 0.847,
+     "kind": "one",
+     "what": [
+      "lidé nad 65 let s nemocným srdcem",
+      "people over 65 with heart disease"
+     ],
+     "author": "Preval",
+     "year": 2017,
+     "journal": "BMJ Open",
+     "title": "Impact of improved insulation and heating on mortality risk of older cohort members with prior cardiovascular or respiratory hospitalisations.",
+     "quote": "People with pretreatment circulatory hospitalisation who occupied a household that received only insulation had an HR for all-cause mortality of 0.673 (95% CI 0.535 to 0.847) (p<0.001) relative to control group members."
+    },
+    {
+     "pmid": "29138207",
+     "est": 0.83,
+     "lo": 0.655,
+     "hi": 1.051,
+     "kind": "one",
+     "what": [
+      "lidé nad 65 let s nemocnými plícemi",
+      "people over 65 with lung disease"
+     ],
+     "author": "Preval",
+     "year": 2017,
+     "journal": "BMJ Open",
+     "title": "Impact of improved insulation and heating on mortality risk of older cohort members with prior cardiovascular or respiratory hospitalisations.",
+     "quote": "Individuals with a pretreatment respiratory hospitalisation who occupied a household that received only an insulation retrofit had an HR for all-cause mortality of 0.830 (95% CI 0.655 to 1.051) (p=0.122) relative to control group members."
+    }
+   ]
+  },
+  {
+   "i": "skripani",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "skřípání každý týden proti žádnému",
+    "grinding every week vs never"
+   ],
+   "studies": [
+    {
+     "pmid": "36840364",
+     "est": 1.04,
+     "lo": 0.86,
+     "hi": 1.25,
+     "kind": "one",
+     "what": [
+      "se započtením dalších rozdílů mezi lidmi",
+      "with other differences between people counted in"
+     ],
+     "author": "Ahlberg",
+     "year": 2024,
+     "journal": "J Oral Rehabil",
+     "title": "Self-reported sleep bruxism and mortality in 1990-2020 in a nationwide twin cohort.",
+     "quote": "However, when adjusted by all studied covariates, (n = 11 427) the risk was no longer observed (HR 1.04, 95% CI 0.86-1.25, p = .717)."
+    }
+   ]
+  },
+  {
+   "i": "letnicas",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "týdny po změně času proti jiným týdnům",
+    "weeks after the clock change vs other weeks"
+   ],
+   "studies": [
+    {
+     "pmid": "38888468",
+     "est": 1.04,
+     "lo": 1.02,
+     "hi": 1.07,
+     "what": [
+      "infarkt po jarním posunu",
+      "heart attack after the spring change"
+     ],
+     "author": "Hurst",
+     "year": 2024,
+     "journal": "Dtsch Arztebl Int",
+     "title": "Daylight Saving Time Transitions and Risk of Heart Attack.",
+     "quote": "The pooled relative risk (RR) of AMI after daylight saving time onset (spring) was 1.04 (95% confidence interval [1.02; 1.07], I2: 57.3%), and 1.02 ([0.99; 1.05], I2: 51.6%) after daylight saving time offset (autumn)."
+    },
+    {
+     "pmid": "38888468",
+     "est": 1.02,
+     "lo": 0.99,
+     "hi": 1.05,
+     "what": [
+      "infarkt po podzimním posunu",
+      "heart attack after the autumn change"
+     ],
+     "author": "Hurst",
+     "year": 2024,
+     "journal": "Dtsch Arztebl Int",
+     "title": "Daylight Saving Time Transitions and Risk of Heart Attack.",
+     "quote": "The pooled relative risk (RR) of AMI after daylight saving time onset (spring) was 1.04 (95% confidence interval [1.02; 1.07], I2: 57.3%), and 1.02 ([0.99; 1.05], I2: 51.6%) after daylight saving time offset (autumn)."
+    }
+   ]
   }
  ],
  "lab": [
@@ -18529,37 +18945,6 @@
    }
   },
   {
-   "i": "vejce",
-   "kind": "trial",
-   "way": "ldlup",
-   "say": [
-    "Vejce zvedla LDL cholesterol asi o 6 mg/dl. To je málo.",
-    "Eggs raised LDL cholesterol by about 6 mg/dl. That is little."
-   ],
-   "studies": [
-    {
-     "pmid": "29111915",
-     "author": "Rouhani",
-     "year": 2018,
-     "journal": "J Am Coll Nutr",
-     "title": "Effects of Egg Consumption on Blood Lipids: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
-     "quote": "Overall, egg consumption increased total cholesterol (TC) by 5.60 mg/dL (95% CI: 3.11, 8.09; P<0.0001), low density lipoprotein-cholesterol (LDL-C) by 5.55 mg/dL (95% CI: 3.14, 7.69; P<0.0001) and high density lipoprotein-cholesterol (HDL-C) by 2.13 mg/dL (95% CI: 1.10, 3.16; P<0.0001) compared with the control group."
-    }
-   ],
-   "n": {
-    "by": "ldl",
-    "est": 0.1435,
-    "lo": 0.0812,
-    "hi": 0.1989,
-    "mg": [
-     5.55,
-     3.14,
-     7.69
-    ],
-    "pmid": "29111915"
-   }
-  },
-  {
    "i": "cervene",
    "kind": "trial",
    "way": "ldl",
@@ -19120,41 +19505,6 @@
      "journal": "Aging Cell",
      "title": "Longer lifespan in male mice treated with a weakly estrogenic agonist, an antioxidant, an α-glucosidase inhibitor or a Nrf2-inducer.",
      "quote": "Metformin alone, at a dose of 0.1% in the diet, did not significantly extend lifespan."
-    }
-   ]
-  },
-  {
-   "i": "aerobni",
-   "kind": "long",
-   "way": "same",
-   "say": [
-    "29 losovaných pokusů s 11 441 staršími lidmi úmrtí průkazně nesnížilo. Hýbala se v nich ale často i druhá skupina.",
-    "29 randomised trials with 11,441 older people did not clearly cut deaths. The other group was often active too, though."
-   ],
-   "studies": [
-    {
-     "pmid": "30592475",
-     "author": "de Souto Barreto",
-     "year": 2019,
-     "journal": "JAMA Intern Med",
-     "title": "Association of Long-term Exercise Training With Risk of Falls, Fractures, Hospitalizations, and Mortality in Older Adults: A Systematic Review and Meta-analysis.",
-     "quote": "Comparator groups were often active controls."
-    },
-    {
-     "pmid": "30592475",
-     "author": "de Souto Barreto",
-     "year": 2019,
-     "journal": "JAMA Intern Med",
-     "title": "Association of Long-term Exercise Training With Risk of Falls, Fractures, Hospitalizations, and Mortality in Older Adults: A Systematic Review and Meta-analysis.",
-     "quote": "Exercise did not significantly diminish the risk of multiple falls (13 RTCs; 3060 participants), hospitalization (12 RTCs; 5639 participants), and mortality (29 RTCs; 11 441 participants)."
-    },
-    {
-     "pmid": "33028588",
-     "author": "Stensvold",
-     "year": 2020,
-     "journal": "BMJ",
-     "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
-     "quote": "All cause mortality did not differ between the control group and combined MICT and HIIT group."
     }
    ]
   },
@@ -20025,6 +20375,1024 @@
      "journal": "Food Addit Contam Part B Surveill",
      "title": "Mercury in canned fish from local markets in the Czech Republic.",
      "quote": "In other fish species, the highest level was detected in tuna. Mercury content in tuna differed significantly from mackerel, sardine, and sprat."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "kind": "twin",
+   "way": "mixed",
+   "say": [
+    "Ve Švédsku porovnali sourozence: kdo žil bez partnera, umíral častěji než ten, kdo ho měl. Mezi norskými dvojčaty se rozdíl ztratil, bylo jich ale málo.",
+    "Sweden compared siblings: those without a partner died more often than those with one. Among Norwegian twins the gap vanished, but there were few of them."
+   ],
+   "studies": [
+    {
+     "pmid": "39808332",
+     "author": "Lindmarker",
+     "year": 2025,
+     "journal": "Eur J Popul",
+     "title": "Cohabitation and Mortality Across the Life Course: A Longitudinal Cohort Study with Swedish Register-Based Sibling Comparisons.",
+     "quote": "After using sibling fixed effects, our main covariates were largely unchanged.",
+     "full": 1
+    },
+    {
+     "pmid": "40415882",
+     "author": "Wiborg",
+     "year": 2025,
+     "journal": "SSM Popul Health",
+     "title": "Does partnership predict mortality? Evidence from a twin fixed effects study design.",
+     "quote": "While results for the general population show that non-partnered individuals face significantly higher mortality risks, with hazard ratios of 1.59 for men and 1.47 for women, twin fixed effects models reveal no significant relationship between partnership status and mortality."
+    }
+   ]
+  },
+  {
+   "i": "dobrovolnik",
+   "kind": "nat",
+   "way": "back",
+   "say": [
+    "Kdyby šlo jen o zdravější a bohatší rodiny, žili by déle i partneři dobrovolníků, kteří sami nepomáhají. Nežili.",
+    "If it were only about healthier and richer families, partners of volunteers who do not volunteer themselves would live longer too. They did not."
+   ],
+   "studies": [
+    {
+     "pmid": "28369389",
+     "author": "O'Reilly",
+     "year": 2017,
+     "journal": "Int J Epidemiol",
+     "title": "Volunteering and mortality risk: a partner-controlled quasi-experimental design.",
+     "quote": "However, amongst cohort members who were not volunteers, having a partner who was a volunteer was not associated with a mortality advantage (HRadj = 1.01: 95% CI = 0.92, 1.11 for men and HRadj = 1.00: 95% CI = 0.88, 1.13 women)."
+    },
+    {
+     "pmid": "28369389",
+     "author": "O'Reilly",
+     "year": 2017,
+     "journal": "Int J Epidemiol",
+     "title": "Volunteering and mortality risk: a partner-controlled quasi-experimental design.",
+     "quote": "It therefore increases the plausibility of a direct causal effect."
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Lidé s geny pro dřímání přes den umírají častěji.",
+    "People with genes for daytime napping die more often."
+   ],
+   "studies": [
+    {
+     "pmid": "39883542",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "Rejuvenation Res",
+     "title": "Causal Association of Sleep Traits with All-Cause and Cause-Specific Mortality: A Prospective Cohort and Mendelian Randomization Study.",
+     "quote": "MR analysis indicated the association between daytime napping and an increased risk of all-cause mortality (odd ratio [OR]: 1.219, 95% CI: 1.071-1.387, p = 0.003), which may be largely attributable to cancer disease mortality (OR: 1.188, 95% CI: 1.009-1.399, p = 0.039)."
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "kind": "twin",
+   "way": "back",
+   "say": [
+    "Dvojčata, která přes den spala, měla víc nemocí srdce a cév než jejich sourozenci, nejvíc nad 30 minut.",
+    "Twins who napped had more heart and vessel disease than their siblings, most of all above 30 minutes."
+   ],
+   "studies": [
+    {
+     "pmid": "35881527",
+     "author": "Wang",
+     "year": 2022,
+     "journal": "J Am Heart Assoc",
+     "title": "Association of Sleep Duration, Napping, and Sleep Patterns With Risk of Cardiovascular Diseases: A Nationwide Twin Study.",
+     "quote": "Compared with no napping, napping 1 to 30 minutes (HR, 1.11 [95% CI, 1.03-1.18]) and >30 minutes (HR, 1.23 [95% CI, 1.14-1.33]) were related to CVDs."
+    },
+    {
+     "pmid": "35881527",
+     "author": "Wang",
+     "year": 2022,
+     "journal": "J Am Heart Assoc",
+     "title": "Association of Sleep Duration, Napping, and Sleep Patterns With Risk of Cardiovascular Diseases: A Nationwide Twin Study.",
+     "quote": "The co-twin matched control analyses showed similar results as the unmatched analyses, and there was no significant interaction between sleep characteristics and zygosity (P values >0.05)."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Geny pro krátký spánek jedna studie spojila s kratším životem, druhá ne.",
+    "One study linked genes for short sleep to a shorter life, another did not."
+   ],
+   "studies": [
+    {
+     "pmid": "38388528",
+     "author": "Wu",
+     "year": 2024,
+     "journal": "Transl Psychiatry",
+     "title": "Shared genetic architecture and causal relationship between sleep behaviors and lifespan.",
+     "quote": "We found that genetically predicted short sleep duration was causally and negatively associated with lifespan in univariable and multivariable MR analyses, and this effect was partially mediated by coronary artery disease (CAD), type 2 diabetes (T2D) and depression."
+    },
+    {
+     "pmid": "39883542",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "Rejuvenation Res",
+     "title": "Causal Association of Sleep Traits with All-Cause and Cause-Specific Mortality: A Prospective Cohort and Mendelian Randomization Study.",
+     "quote": "We found no causal association between sleep duration, short sleep, long sleep, chronotype, daytime sleepiness, insomnia, and mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "twin",
+   "way": "mixed",
+   "say": [
+    "Dvojčata, která spala míň než 7 hodin, měla víc nemocí srdce než jejich sourozenci. Víc úmrtí se u nich ale neukázalo.",
+    "Twins who slept under 7 hours had more heart disease than their siblings. But they did not show more deaths."
+   ],
+   "studies": [
+    {
+     "pmid": "35881527",
+     "author": "Wang",
+     "year": 2022,
+     "journal": "J Am Heart Assoc",
+     "title": "Association of Sleep Duration, Napping, and Sleep Patterns With Risk of Cardiovascular Diseases: A Nationwide Twin Study.",
+     "quote": "In the multiadjusted Cox model, compared with 7 to 9 hours/night, the hazard ratios (HRs) of CVDs were 1.14 (95% CI, 1.01-1.28) for <7 hours/night and 1.10 (95% CI, 1.00-1.21) for ≥10 hours/night, respectively."
+    },
+    {
+     "pmid": "28977668",
+     "author": "Åkerstedt",
+     "year": 2017,
+     "journal": "Sleep",
+     "title": "Sleep Duration, Mortality, and Heredity-A Prospective Twin Study.",
+     "quote": "A co-twin analysis of 1942 twins discordant on mortality showed a HR = 2.66 (CI = 1.17-6.04) for long (≥9.5 hours) sleep in monzygotic twins and an HR = 0.66 (CI = 0.20-2.14) for short (<6.5 hours) sleep."
+    }
+   ]
+  },
+  {
+   "i": "nespavost",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro nespavost nežijí kratčeji.",
+    "People with genes for insomnia do not live shorter lives."
+   ],
+   "studies": [
+    {
+     "pmid": "38388528",
+     "author": "Wu",
+     "year": 2024,
+     "journal": "Transl Psychiatry",
+     "title": "Shared genetic architecture and causal relationship between sleep behaviors and lifespan.",
+     "quote": "In contrast, we found that insomnia had no causal effects on lifespan."
+    },
+    {
+     "pmid": "39883542",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "Rejuvenation Res",
+     "title": "Causal Association of Sleep Traits with All-Cause and Cause-Specific Mortality: A Prospective Cohort and Mendelian Randomization Study.",
+     "quote": "We found no causal association between sleep duration, short sleep, long sleep, chronotype, daytime sleepiness, insomnia, and mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "optimismus",
+   "kind": "twin",
+   "way": "help",
+   "say": [
+    "Spokojenější z dvojčat žilo déle, i když mají stejné geny i dětství.",
+    "The more contented twin lived longer, despite the same genes and childhood."
+   ],
+   "studies": [
+    {
+     "pmid": "29756801",
+     "author": "Saunders",
+     "year": 2018,
+     "journal": "Psychol Aging",
+     "title": "The relationship between subjective well-being and mortality within discordant twin pairs from two independent samples.",
+     "quote": "The effect of SWB on reduced mortality remained significant within both MZ and DZ pairs, suggesting that the association is independent of genetic and nonshared environmental confounding factors."
+    },
+    {
+     "pmid": "21623655",
+     "author": "Sadler",
+     "year": 2011,
+     "journal": "Twin Res Hum Genet",
+     "title": "Subjective wellbeing and longevity: a co-twin control study.",
+     "quote": "Exposure effects were also present in unadjusted and adjusted within-pair analyses of 400 dizygotic (DZ) pairs and 274 monozygotic (MZ) pairs, indicating that SWB is associated with increased longevity independent of familial factors of genes and shared environment."
+    }
+   ]
+  },
+  {
+   "i": "duchod",
+   "kind": "nat",
+   "way": "none",
+   "say": [
+    "Nizozemsko, Norsko a Dánsko měnily věk odchodu do důchodu. Na úmrtích se to neprojevilo.",
+    "The Netherlands, Norway and Denmark changed the retirement age. It made no difference to deaths."
+   ],
+   "studies": [
+    {
+     "pmid": "42647386",
+     "author": "Kalwij",
+     "year": 2026,
+     "journal": "Health Econ",
+     "title": "Null Effects of the State Pension Age on Mortality in the Netherlands.",
+     "quote": "Our empirical findings show negative associations of mortality with the SP-age and work, and do not support a causal effect of the SP-age on mortality, nor a causal effect of work on mortality."
+    },
+    {
+     "pmid": "23542020",
+     "author": "Hernaes",
+     "year": 2013,
+     "journal": "J Health Econ",
+     "title": "Does retirement age impact mortality?",
+     "quote": "Instrumental variables estimation results show no effect on mortality of retirement age; neither do estimation results from a hazard rate model."
+    },
+    {
+     "pmid": "31003209",
+     "author": "Nielsen",
+     "year": 2019,
+     "journal": "J Health Econ",
+     "title": "Sick of retirement?",
+     "quote": "Early retirement has no effect on health measured by comorbidities or mortality."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "nat",
+   "way": "back",
+   "say": [
+    "Na sever od čínské řeky Chuaj dostávali lidé uhlí na topení zdarma, na jih od ní ne. Každých 10 mikrogramů prachu navíc tam zkrátilo život o 0,64 roku.",
+    "North of China’s Huai River people got free coal for heating, south of it they did not. Every extra 10 micrograms of dust shortened life by 0.64 years."
+   ],
+   "studies": [
+    {
+     "pmid": "28893980",
+     "author": "Ebenstein",
+     "year": 2017,
+     "journal": "Proc Natl Acad Sci U S A",
+     "title": "New evidence on the impact of sustained exposure to air pollution on life expectancy from China's Huai River Policy.",
+     "quote": "This paper finds that a 10-μg/m3 increase in airborne particulate matter [particulate matter smaller than 10 μm (PM10)] reduces life expectancy by 0.64 years (95% confidence interval = 0.21-1.07)."
+    },
+    {
+     "pmid": "28893980",
+     "author": "Ebenstein",
+     "year": 2017,
+     "journal": "Proc Natl Acad Sci U S A",
+     "title": "New evidence on the impact of sustained exposure to air pollution on life expectancy from China's Huai River Policy.",
+     "quote": "This estimate is derived from quasiexperimental variation in PM10 generated by China's Huai River Policy, which provides free or heavily subsidized coal for indoor heating during the winter to cities north of the Huai River but not to those to the south."
+    },
+    {
+     "pmid": "34625469",
+     "author": "Chen",
+     "year": 2021,
+     "journal": "BMJ",
+     "title": "Changes in exposure to ambient fine particulate matter after relocating and long term survival in Canada: quasi-experimental study.",
+     "quote": "Five years after moving, individuals who experienced a reduction in exposure to PM2.5 from high to intermediate levels showed a 6.8% (95% confidence interval 1.7% to 11.7%) reduction in mortality (2510 deaths in 56 025 v 4925 deaths in 101 960)."
+    }
+   ]
+  },
+  {
+   "i": "chripka",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "Británie a Nizozemsko zvou na očkování od 65 let. Srovnali lidi těsně pod touto hranicí a nad ní: v Nizozemsku ubylo pár úmrtí na chřipku, v Británii nic.",
+    "Britain and the Netherlands invite people for the shot from age 65. They compared people just below and just above it: in the Netherlands there were slightly fewer flu deaths, in Britain no change."
+   ],
+   "studies": [
+    {
+     "pmid": "32120383",
+     "author": "Anderson",
+     "year": 2020,
+     "journal": "Ann Intern Med",
+     "title": "The Effect of Influenza Vaccination for the Elderly on Hospitalization and Mortality: An Observational Study With a Regression Discontinuity Design.",
+     "quote": "A regression discontinuity design was applied to the sharp change in vaccination rate at age 65 years that resulted from an age-based vaccination policy in the United Kingdom."
+    },
+    {
+     "pmid": "32120383",
+     "author": "Anderson",
+     "year": 2020,
+     "journal": "Ann Intern Med",
+     "title": "The Effect of Influenza Vaccination for the Elderly on Hospitalization and Mortality: An Observational Study With a Regression Discontinuity Design.",
+     "quote": "However, no evidence indicated that vaccination reduced hospitalizations or mortality among elderly persons."
+    },
+    {
+     "pmid": "32060508",
+     "author": "Van Ourti",
+     "year": 2020,
+     "journal": "Eur J Public Health",
+     "title": "The Dutch influenza vaccination policy and medication use, outpatient visits, hospitalization and mortality at age 65.",
+     "quote": "We applied a regression discontinuity design to estimate the intention-to-treat effect of the personal invitation for a free influenza vaccination sent to every Dutch inhabitant at age 65 years on each of the outcomes, separately in influenza-epidemic and non-epidemic months."
+    },
+    {
+     "pmid": "32060508",
+     "author": "Van Ourti",
+     "year": 2020,
+     "journal": "Eur J Public Health",
+     "title": "The Dutch influenza vaccination policy and medication use, outpatient visits, hospitalization and mortality at age 65.",
+     "quote": "During influenza-epidemic months, it was associated with 1.5 fewer influenza/pneumonia deaths per 100 000 individuals (95% CI = -3.1 to -0.0; P = 0.05)"
+    }
+   ]
+  },
+  {
+   "i": "opar",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Ve Walesu rozhodlo o očkování datum narození. Kdo byl očkovaný, dostal demenci o 20 % méně často.",
+    "In Wales the date of birth decided who got the vaccine. Those vaccinated got dementia 20% less often."
+   ],
+   "studies": [
+    {
+     "pmid": "40175543",
+     "author": "Eyting",
+     "year": 2025,
+     "journal": "Nature",
+     "title": "A natural experiment on the effect of herpes zoster vaccination on dementia.",
+     "quote": "we show that receiving the zoster vaccine reduced the probability of a new dementia diagnosis over a follow-up period of 7 years by 3.5 percentage points (95% confidence interval (CI) = 0.6-7.1, P = 0.019), corresponding to a 20.0% (95% CI = 6.5-33.4) relative reduction."
+    }
+   ]
+  },
+  {
+   "i": "hpv",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Anglické dívky, které se na očkování věkem jen tak tak vešly, měly rakovinu čípku o 75 % méně často než ty o něco starší.",
+    "English girls just young enough for the vaccine had 75% less cervical cancer than those slightly too old for it."
+   ],
+   "studies": [
+    {
+     "pmid": "40990251",
+     "author": "Ward",
+     "year": 2025,
+     "journal": "Int J Epidemiol",
+     "title": "Evaluating the effectiveness of the human papillomavirus vaccination programme in England, using a regression discontinuity design.",
+     "quote": "Vaccination reduced the incidence of cervical dysplasia and cancer diagnoses by 31% and 75%, respectively, at ages 23-30 years in girls offered catch-up vaccination at ages 17-18 years compared with those who were just above the eligibility age for the catch-up vaccination, with a clear discontinuity."
+    }
+   ]
+  },
+  {
+   "i": "mamograf",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "V Nizozemsku po zavedení mamografu klesla úmrtí na rakovinu prsu o 9,6 %. V jiné zemi se na úmrtích neprojevil.",
+    "In the Netherlands deaths from breast cancer fell by 9.6% once mammograms were rolled out. In another country they made no difference to deaths."
+   ],
+   "studies": [
+    {
+     "pmid": "31330046",
+     "author": "Van Ourti",
+     "year": 2020,
+     "journal": "Int J Cancer",
+     "title": "Effect of screening mammography on breast cancer mortality: Quasi-experimental evidence from rollout of the Dutch population-based program with 17-year follow-up of a cohort.",
+     "quote": "We estimated 154 fewer breast cancer deaths (95% confidence interval: 40-267; p = 0.01) over 17 years in a population of 100,000 women aged 49-63 who received one additional biennial screening invitation, which corresponds to an 9.6% risk reduction for a woman of age 56."
+    },
+    {
+     "pmid": "35660698",
+     "author": "Moran",
+     "year": 2022,
+     "journal": "Soc Sci Med",
+     "title": "Is mammography screening an effective public health intervention? Evidence from a natural experiment.",
+     "quote": "We conclude that although the programme produced the intended intermediate effects on breast cancer presentation and incidence, these failed to translate into significant decreases in overall population-level mortality, though screening may have helped to reduce socioeconomic disparities in late stage breast cancer incidence."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "nat",
+   "way": "back",
+   "say": [
+    "Když Pobaltí a Polsko alkohol zdražily a omezily jeho prodej, ubylo u mužů úmrtí o 2,31 %.",
+    "When the Baltic states and Poland made alcohol dearer and harder to buy, deaths in men fell by 2.31%."
+   ],
+   "studies": [
+    {
+     "pmid": "37072446",
+     "author": "Vaitkevičiūtė",
+     "year": 2023,
+     "journal": "Sci Rep",
+     "title": "Alcohol control policies reduce all-cause mortality in Baltic Countries and Poland between 2001 and 2020.",
+     "quote": "Taxation increases and availability restrictions had short-term effects in all countries, on average reducing the age-standardized all-cause mortality rate among men significantly (a reduction of 2.31% (95% CI 0.71%, 3.93%; p = 0.0045))."
+    },
+    {
+     "pmid": "33751693",
+     "author": "Štelemėkas",
+     "year": 2021,
+     "journal": "Addiction",
+     "title": "Alcohol control policy measures and all-cause mortality in Lithuania: an interrupted time-series analysis.",
+     "quote": "Alcohol control policies in Lithuania appear to have reduced the overall adult all-cause mortality over and above secular trends."
+    }
+   ]
+  },
+  {
+   "i": "cukr",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Kdo prožil v Británii první roky života na přídělech cukru, umíral později o 19 % méně často. Týká se to raného dětství, ne dospělých.",
+    "People whose first years of life fell under British sugar rationing later died 19% less often. This is about early childhood, not adults."
+   ],
+   "studies": [
+    {
+     "pmid": "42702600",
+     "author": "Zheng",
+     "year": 2026,
+     "journal": "Nat Commun",
+     "title": "Early life sugar rationing and ageing related diseases, biological ageing and mortality.",
+     "quote": "Exposure to sugar rationing during the first 1,000 days of life is associated with a 9% lower incidence of hallmark-related disease, with a hazard ratio of 0.91 and a 95% confidence interval of 0.88-0.94, and a 19% lower risk of all-cause mortality, with a hazard ratio of 0.81 and a 95% confidence interval of 0.69-0.93."
+    }
+   ]
+  },
+  {
+   "i": "nadvaha",
+   "kind": "gen",
+   "way": "help",
+   "say": [
+    "Lidé s geny pro vyšší váhu umírají častěji už od BMI 25. Každý bod navíc přidá 5 %.",
+    "People with genes for higher weight die more often from a BMI of 25 up. Each extra point adds 5%."
+   ],
+   "studies": [
+    {
+     "pmid": "30957776",
+     "author": "Sun",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "Body mass index and all cause mortality in HUNT and UK Biobank studies: linear and non-linear mendelian randomisation analyses.",
+     "quote": "An increase of 1 unit in genetically predicted BMI led to a 5% (95% confidence interval 1% to 8%) higher risk of mortality in overweight participants (BMI 25.0-29.9) and a 9% (4% to 14%) higher risk of mortality in obese participants (BMI ≥30.0)"
+    },
+    {
+     "pmid": "38749693",
+     "author": "Burgess",
+     "year": 2024,
+     "journal": "BMJ Open",
+     "title": "Body mass index and all-cause mortality in HUNT and UK biobank studies: revised non-linear Mendelian randomisation analyses.",
+     "quote": "A harmful effect of increasing BMI for all-cause mortality was evident above 25 kg/m2, for cardiovascular mortality above 24 kg/m2, for cancer mortality above 30 kg/m2 and for non-cardiovascular non-cancer mortality above 26 kg/m2."
+    }
+   ]
+  },
+  {
+   "i": "testosteron",
+   "kind": "gen",
+   "way": "harm",
+   "say": [
+    "Muži, kteří mají víc testosteronu díky genům, žijí kratčeji a mají častěji nemocné tepny srdce.",
+    "Men whose genes give them more testosterone live shorter lives and get heart artery disease more often."
+   ],
+   "studies": [
+    {
+     "pmid": "42608999",
+     "author": "Jiesisibieke",
+     "year": 2026,
+     "journal": "Aging Male",
+     "title": "Mendelian randomization investigation into testosterone's trade-offs between longevity and reproductive fitness.",
+     "quote": "Testosterone in men (n = 184,205) was inversely associated with lifespan (-0.74 years per standard deviation increase, 95% confidence interval [CI] -1.32 to -0.16) and was positively associated with fertility (0.03 children, 95% CI: 0.01 to 0.05; n = 209,872) after BMI adjustment."
+    },
+    {
+     "pmid": "41131989",
+     "author": "Morbey",
+     "year": 2026,
+     "journal": "J Clin Endocrinol Metab",
+     "title": "Higher Circulating Testosterone Linked to Higher CAD Risk in Men: Mendelian Randomization and Survival Analyses.",
+     "quote": "We found that higher genetically predicted circulating testosterone conferred a higher risk of CAD in men [odds ratio (OR): 1.17, 95% confidence interval (CI) 1.07-1.27, P = 3.32 × 10-4]."
+    }
+   ]
+  },
+  {
+   "i": "anabolika",
+   "kind": "gen",
+   "way": "harm",
+   "say": [
+    "I muži, kteří mají víc testosteronu jen díky genům, žijí kratčeji.",
+    "Even men who have more testosterone only because of their genes live shorter lives."
+   ],
+   "studies": [
+    {
+     "pmid": "42608999",
+     "author": "Jiesisibieke",
+     "year": 2026,
+     "journal": "Aging Male",
+     "title": "Mendelian randomization investigation into testosterone's trade-offs between longevity and reproductive fitness.",
+     "quote": "Testosterone in men (n = 184,205) was inversely associated with lifespan (-0.74 years per standard deviation increase, 95% confidence interval [CI] -1.32 to -0.16) and was positively associated with fertility (0.03 children, 95% CI: 0.01 to 0.05; n = 209,872) after BMI adjustment."
+    }
+   ]
+  },
+  {
+   "i": "ubrat",
+   "kind": "gen",
+   "way": "help",
+   "say": [
+    "Kuřáci s genem, se kterým se kouří víc, umírají o 9 % častěji. Na počtu cigaret tedy záleží.",
+    "Smokers with a gene for heavier smoking die 9% more often. So the number of cigarettes does matter."
+   ],
+   "studies": [
+    {
+     "pmid": "31074779",
+     "author": "Vie",
+     "year": 2019,
+     "journal": "Int J Epidemiol",
+     "title": "The effect of smoking intensity on all-cause and cause-specific mortality-a Mendelian randomization analysis.",
+     "quote": "Each effect allele of the rs1051730 was associated with a 9% increased hazard of all-cause mortality [95% confidence interval (CI) 6-11] among ever smokers."
+    }
+   ]
+  },
+  {
+   "i": "oleje",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Muži s geny pro víc omega‑6 v krvi žili kratčeji, ženy ne.",
+    "Men with genes for more omega-6 in the blood lived shorter lives, women did not."
+   ],
+   "studies": [
+    {
+     "pmid": "37536998",
+     "author": "Schooling",
+     "year": 2023,
+     "journal": "Int J Epidemiol",
+     "title": "The relationship of fatty acids to ischaemic heart disease and lifespan in men and women using Mendelian randomization.",
+     "quote": "PUFAs were associated with IHD [odds ratio 1.23, 95% confidence interval (CI) 1.05 to 1.44] and lifespan in men (-0.76 years, 95% CI -1.34 to -0.17) but not women (0.20, 95% CI -0.32 to 0.70). Findings were similar for omega-6 fatty acids and linoleic acid."
+    }
+   ]
+  },
+  {
+   "i": "omega3",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro víc omega‑3 v krvi zřetelně déle nežijí.",
+    "People with genes for more omega-3 in the blood do not clearly live longer."
+   ],
+   "studies": [
+    {
+     "pmid": "37536998",
+     "author": "Schooling",
+     "year": 2023,
+     "journal": "Int J Epidemiol",
+     "title": "The relationship of fatty acids to ischaemic heart disease and lifespan in men and women using Mendelian randomization.",
+     "quote": "Independent associations of SFAs, mono-unsaturated fatty acids or omega-3 fatty acids with IHD overall or lifespan in men and women were limited."
+    }
+   ]
+  },
+  {
+   "i": "vitc",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro víc vitaminu C v krvi průkazně déle nežijí.",
+    "People with genes for more vitamin C in the blood do not demonstrably live longer."
+   ],
+   "studies": [
+    {
+     "pmid": "25948669",
+     "author": "Kobylecki",
+     "year": 2015,
+     "journal": "Am J Clin Nutr",
+     "title": "Genetically high plasma vitamin C, intake of fruit and vegetables, and risk of ischemic heart disease and all-cause mortality: a Mendelian randomization study.",
+     "quote": "In an instrumental variable analysis, the OR for genetically determined 25% higher plasma vitamin C concentrations was 0.90 (95% CI: 0.75, 1.08; P = 0.27) for ischemic heart disease and 0.88 (0.72, 1.08; P = 0.22) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "rovnovaha",
+   "kind": "twin",
+   "way": "back",
+   "say": [
+    "Z jednovaječných dvojčat umíralo to se zlomeným krčkem mnohem častěji než to druhé. Zlomenina tedy život opravdu zkracuje.",
+    "Of identical twins, the one with a broken hip died far more often than the other. So the fracture really does shorten life."
+   ],
+   "studies": [
+    {
+     "pmid": "23821464",
+     "author": "Michaëlsson",
+     "year": 2014,
+     "journal": "J Bone Miner Res",
+     "title": "Impact of hip fracture on mortality: a cohort study in hip fracture discordant identical twins.",
+     "quote": "the rate of death increased fourfold in women (HR = 3.71; 95% confidence interval [CI] 1.32-10.40) and sevenfold in men (HR = 6.67; 95% CI 1.47-30.13)."
+    },
+    {
+     "pmid": "23821464",
+     "author": "Michaëlsson",
+     "year": 2014,
+     "journal": "J Bone Miner Res",
+     "title": "Impact of hip fracture on mortality: a cohort study in hip fracture discordant identical twins.",
+     "quote": "We conclude that both women and men display a higher mortality after hip fracture independent of genes, comorbidity, and lifestyle."
+    }
+   ]
+  },
+  {
+   "i": "osteo",
+   "kind": "twin",
+   "way": "back",
+   "say": [
+    "Z jednovaječných dvojčat umíralo to se zlomeným krčkem mnohem častěji než to druhé. Zlomenina tedy život opravdu zkracuje.",
+    "Of identical twins, the one with a broken hip died far more often than the other. So the fracture really does shorten life."
+   ],
+   "studies": [
+    {
+     "pmid": "23821464",
+     "author": "Michaëlsson",
+     "year": 2014,
+     "journal": "J Bone Miner Res",
+     "title": "Impact of hip fracture on mortality: a cohort study in hip fracture discordant identical twins.",
+     "quote": "the rate of death increased fourfold in women (HR = 3.71; 95% confidence interval [CI] 1.32-10.40) and sevenfold in men (HR = 6.67; 95% CI 1.47-30.13)."
+    },
+    {
+     "pmid": "23821464",
+     "author": "Michaëlsson",
+     "year": 2014,
+     "journal": "J Bone Miner Res",
+     "title": "Impact of hip fracture on mortality: a cohort study in hip fracture discordant identical twins.",
+     "quote": "We conclude that both women and men display a higher mortality after hip fracture independent of genes, comorbidity, and lifestyle."
+    }
+   ]
+  },
+  {
+   "i": "leceni",
+   "kind": "twin",
+   "way": "back",
+   "say": [
+    "Dvojče s depresí umíralo častěji než jeho zdravý sourozenec. Není to tedy jen společnými geny nebo dětstvím.",
+    "The twin with depression died more often than the healthy one. So it is not just shared genes or childhood."
+   ],
+   "studies": [
+    {
+     "pmid": "36184891",
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Eur Psychiatry",
+     "title": "Association of depression with mortality in nationwide twins: The mediating role of dementia.",
+     "quote": "In unmatched analyses, the multivariate-adjusted odds ratios (ORs) and 95% confidence intervals (CIs) of mortality were 1.71 (1.46-2.00) for depression at any age, 1.72 (1.36-2.17) for early-life, 1.51 (1.19-1.90) for midlife, and 4.10 (2.02-8.34) for late-life depression."
+    },
+    {
+     "pmid": "36184891",
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Eur Psychiatry",
+     "title": "Association of depression with mortality in nationwide twins: The mediating role of dementia.",
+     "quote": "No significant difference in ORs between the unmatched and co-twin matched analyses was observed (p = 0.09)."
+    }
+   ]
+  },
+  {
+   "i": "zelen",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "V Portlandu ubylo úmrtí tam, kde za posledních 15 let vysadili víc stromů.",
+    "In Portland deaths fell where more trees had been planted in the past 15 years."
+   ],
+   "studies": [
+    {
+     "pmid": "36332494",
+     "author": "Donovan",
+     "year": 2022,
+     "journal": "Environ Int",
+     "title": "The association between tree planting and mortality: A natural experiment and cost-benefit analysis.",
+     "quote": "Each tree planted in the preceding 15 years was associated with significant reductions in non-accidental (-0.21, 95 % CI: -0.30, -0.12) and cardiovascular mortality (-0.066, 95 % CI: -0.11, -0.027)."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Geny pro víc pohybu ve volném čase přidávají mužům 1,41 roku života. Jiná studie ale souvislost s úmrtími nenašla.",
+    "Genes for more leisure-time exercise add 1.41 years of life in men. But another study found no link with deaths."
+   ],
+   "studies": [
+    {
+     "pmid": "41792611",
+     "author": "Jiesisibieke",
+     "year": 2026,
+     "journal": "Eur Rev Aging Phys Act",
+     "title": "Assessing the causal impact of leisure-time physical activity and screen time on lifespan: a Mendelian randomization study.",
+     "quote": "Leisure-time moderate to vigorous intensity physical activity was associated with longer lifespan for men (1.41 years per doubling the odds of being physically active in leisure time, 95% confidence interval (CI) 0.21 to 2.62) and women (1.68 years, 95% CI 0.12 to 3.25)."
+    },
+    {
+     "pmid": "41579440",
+     "author": "Han",
+     "year": 2026,
+     "journal": "Geriatr Nurs",
+     "title": "Associations of physical activity and sedentary behaviors with mortality: An observational analysis and Mendelian randomization study.",
+     "quote": "The two-sample MR analysis indicated no causal relationship between genetic predispositions to PA/SB and mortality."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "long",
+   "way": "mixed",
+   "say": [
+    "U starších lidí v pokusech úmrtí neubylo, jenže hýbala se často i druhá skupina. V největším pokusu chodily pobízené ženy jen o 3,2 % víc než ostatní. Kdo ale po rakovině střeva tři roky cvičil s vedením, přežil častěji: po 8 letech žilo 90 % cvičících a 83 % ostatních.",
+    "In trials of older people deaths did not fall, but the other group was often active too. In the largest one, nudged women walked only 3.2% more than the rest. But people who exercised with guidance for three years after bowel cancer survived more often: after 8 years 90% of them were alive, against 83% of the others."
+   ],
+   "studies": [
+    {
+     "pmid": "30592475",
+     "author": "de Souto Barreto",
+     "year": 2019,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Long-term Exercise Training With Risk of Falls, Fractures, Hospitalizations, and Mortality in Older Adults: A Systematic Review and Meta-analysis.",
+     "quote": "Comparator groups were often active controls."
+    },
+    {
+     "pmid": "33028588",
+     "author": "Stensvold",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Effect of exercise training for five years on all cause mortality in older adults-the Generation 100 study: randomised controlled trial.",
+     "quote": "All cause mortality did not differ between the control group and combined MICT and HIIT group."
+    },
+    {
+     "pmid": "43197428",
+     "author": "Stefanick",
+     "year": 2026,
+     "journal": "JAMA Cardiol",
+     "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+     "quote": "Nonetheless, the intervention group reported 3.2% more walking, 1.5% less sitting, 4.4% more strength training, and 3.4% more total exercise than the comparison group (P < .001, for all)."
+    },
+    {
+     "pmid": "43197428",
+     "author": "Stefanick",
+     "year": 2026,
+     "journal": "JAMA Cardiol",
+     "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+     "quote": "There were no significant differences, however, between the intervention vs comparison groups in annualized rates of major CVD events (2.88% vs 2.92%, respectively; hazard ratio, 0.99; 95% CI, 0.95-1.02) or in secondary outcomes of coronary revascularization, venous thrombosis, peripheral artery disease, or total mortality."
+    },
+    {
+     "pmid": "40450658",
+     "author": "Courneya",
+     "year": 2025,
+     "journal": "N Engl J Med",
+     "title": "Structured Exercise after Adjuvant Chemotherapy for Colon Cancer.",
+     "quote": "The 8-year overall survival was 90.3% in the exercise group and 83.2% in the health-education group (difference, 7.1 percentage points; 95% CI, 1.8 to 12.3)."
+    }
+   ]
+  },
+  {
+   "i": "vejce",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Vejce zvedla v pokusech LDL cholesterol asi o 6 mg/dl. V novějším pokusu ho ale zvedaly nasycené tuky, ne vejce.",
+    "In trials eggs raised LDL cholesterol by about 6 mg/dl. In a newer trial, though, saturated fat raised it, not eggs."
+   ],
+   "studies": [
+    {
+     "pmid": "29111915",
+     "author": "Rouhani",
+     "year": 2018,
+     "journal": "J Am Coll Nutr",
+     "title": "Effects of Egg Consumption on Blood Lipids: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
+     "quote": "Overall, egg consumption increased total cholesterol (TC) by 5.60 mg/dL (95% CI: 3.11, 8.09; P<0.0001), low density lipoprotein-cholesterol (LDL-C) by 5.55 mg/dL (95% CI: 3.14, 7.69"
+    },
+    {
+     "pmid": "40339906",
+     "author": "Carter",
+     "year": 2025,
+     "journal": "Am J Clin Nutr",
+     "title": "Impact of dietary cholesterol from eggs and saturated fat on LDL cholesterol levels: a randomized cross-over study.",
+     "quote": "Across all diets, saturated fat intake was positively correlated with LDL cholesterol (β = 0.35, P = 0.002), whereas dietary cholesterol was not (β = -0.006, P = 0.42)."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": 0.1435,
+    "lo": 0.0812,
+    "hi": 0.1989,
+    "mg": [
+     5.55,
+     3.14,
+     7.69
+    ],
+    "pmid": "29111915"
+   }
+  },
+  {
+   "i": "pas",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Kde zákon nařídil helmu na kolo, ubylo zranění hlavy o 20 %.",
+    "Where the law required bike helmets, head injuries fell by 20%."
+   ],
+   "studies": [
+    {
+     "pmid": "30173006",
+     "author": "Hoye",
+     "year": 2018,
+     "journal": "Accid Anal Prev",
+     "title": "Recommend or mandate? A systematic review and meta-analysis of the effects of mandatory bicycle helmet legislation.",
+     "quote": "The summary effect of mandatory bicycle helmet legislation for all cyclists on head injuries is a statistically significant reduction by 20% (95% confidence interval [-27; -13])."
+    }
+   ]
+  },
+  {
+   "i": "volant",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Když Švédsko snížilo na silnicích limit z 90 na 80 km/h, auta zpomalila jen o 2 až 3 km/h. Přesto tam umíralo o 14 lidí ročně méně.",
+    "When Sweden cut the limit on rural roads from 90 to 80 km/h, cars slowed by only 2 to 3 km/h. Yet 14 fewer people a year died there."
+   ],
+   "studies": [
+    {
+     "pmid": "28219638",
+     "author": "Vadeby",
+     "year": 2018,
+     "journal": "Accid Anal Prev",
+     "title": "Traffic safety effects of new speed limits in Sweden.",
+     "quote": "Results show a reduction in fatalities on rural roads with reduced speed limit from 90 to 80km/h where the number of fatalities decreased by 14 per year, while no significant changes were seen for the seriously injured."
+    },
+    {
+     "pmid": "28219638",
+     "author": "Vadeby",
+     "year": 2018,
+     "journal": "Accid Anal Prev",
+     "title": "Traffic safety effects of new speed limits in Sweden.",
+     "quote": "As regards the change of mean speeds, a decrease in speed limit with 10km/h led to a decrease of mean speeds of around 2-3km/h and an increase of the speed limit with 10km/h resulted in an increase of mean speed by 3km/h."
+    }
+   ]
+  },
+  {
+   "i": "stolice",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Ve španělských provinciích, které testy zavedly, klesla po 7 letech úmrtí na rakovinu střeva o 8,82 %.",
+    "In Spanish provinces that introduced the tests, bowel cancer deaths fell by 8.82% after 7 years."
+   ],
+   "studies": [
+    {
+     "pmid": "33211822",
+     "author": "Keys",
+     "year": 2021,
+     "journal": "Int J Epidemiol",
+     "title": "Population-based organized screening by faecal immunochemical testing and colorectal cancer mortality: a natural experiment.",
+     "quote": "Relative to controls, exposed provinces experienced a mean increase in age-standardized incidence of 10.08% [95% confidence interval (CI) (5.09, 15.07)] 2 years after implementation, followed by a reduction in age-standardized mortality rates due to CRC of 8.82% [95% CI (3.77, 13.86)] after 7 years."
+    }
+   ]
+  },
+  {
+   "i": "metformin",
+   "kind": "twin",
+   "way": "none",
+   "say": [
+    "Diabetici na metforminu umírali častěji než jejich dvojčata bez cukrovky. Starší zpráva, že žijí déle než zdraví, se tak nepotvrdila.",
+    "Diabetics on metformin died more often than their twins without diabetes. The older claim that they outlive healthy people did not hold."
+   ],
+   "studies": [
+    {
+     "pmid": "36287641",
+     "author": "Keys",
+     "year": 2022,
+     "journal": "Int J Epidemiol",
+     "title": "Reassessing the evidence of a survival advantage in Type 2 diabetes treated with metformin compared with controls without diabetes: a retrospective cohort study.",
+     "quote": "In case-control pairs matched on birth year and sex or co-twin (sex, birth year and familial factors), incident Type 2 diabetes with treatment by metformin monotherapy initiation compared with no diagnosis of diabetes was associated with increased mortality in both singletons (IRR = 1.52, 95% CI: 1.37, 1.68) and discordant twin pairs (IRR = 1.90, 95% CI: 1.35, 2.67)."
+    },
+    {
+     "pmid": "36287641",
+     "author": "Keys",
+     "year": 2022,
+     "journal": "Int J Epidemiol",
+     "title": "Reassessing the evidence of a survival advantage in Type 2 diabetes treated with metformin compared with controls without diabetes: a retrospective cohort study.",
+     "quote": "Treatment initiation by metformin monotherapy in Type 2 diabetes was not associated with survival equal or superior to that of the general population without diabetes."
+    }
+   ]
+  },
+  {
+   "i": "metformin",
+   "kind": "trial",
+   "way": "none",
+   "say": [
+    "Křehkým lidem kolem osmdesátky chůzi nezrychlil. V nemocnici jich skončilo 34 %, s placebem 8 %.",
+    "It did not make frail people around eighty walk faster. 34% of them ended up in hospital, against 8% on placebo."
+   ],
+   "studies": [
+    {
+     "pmid": "40147475",
+     "author": "Witham",
+     "year": 2025,
+     "journal": "Lancet Healthy Longev",
+     "title": "Metformin and physical performance in older people with probable sarcopenia and physical prefrailty or frailty in England (MET-PREVENT): a double-blind, randomised, placebo-controlled trial.",
+     "quote": "Mean 4-m walk speed at 4 months was 0.57 m/s (SD 0.19) in the metformin group and 0.58 m/s (0.24) in the placebo group (adjusted treatment effect 0.001 m/s [95% CI -0.06 to 0.06]; p=0.96)."
+    },
+    {
+     "pmid": "40147475",
+     "author": "Witham",
+     "year": 2025,
+     "journal": "Lancet Healthy Longev",
+     "title": "Metformin and physical performance in older people with probable sarcopenia and physical prefrailty or frailty in England (MET-PREVENT): a double-blind, randomised, placebo-controlled trial.",
+     "quote": "108 adverse events occurred in 35 (100%) of 35 participants who received metformin and 77 adverse events occurred in 33 (92%) of 36 participants who received placebo, and 12 (34%) of 35 participants had hospital admissions in the metformin group versus three (8%) of 36 participants in the placebo group. One"
+    }
+   ]
+  },
+  {
+   "i": "zelezo",
+   "kind": "gen",
+   "way": "harm",
+   "say": [
+    "Lidé, kteří mají víc železa v krvi kvůli genům, žijí kratčeji.",
+    "People with more iron in the blood because of their genes live shorter lives."
+   ],
+   "studies": [
+    {
+     "pmid": "32690432",
+     "author": "Daghlas",
+     "year": 2021,
+     "journal": "Clin Nutr",
+     "title": "Genetically predicted iron status and life expectancy.",
+     "quote": "A 1-SD increase in genetically predicted serum iron corresponded to 0.70 (95% confidence interval [CI] -1.17, -0.24; P = 3.00 × 10-3) fewer years of parental lifespan and had odds ratio 0.81 (95% CI 0.70, 0.93; P = 4.44 × 10-3) for survival to the 90th vs. 60th percentile age."
+    },
+    {
+     "pmid": "35710628",
+     "author": "Moksnes",
+     "year": 2022,
+     "journal": "Commun Biol",
+     "title": "Genome-wide meta-analysis of iron status biomarkers and the effect of iron on all-cause mortality in HUNT.",
+     "quote": "We find evidence of a harmful effect of increased serum iron and transferrin saturation in linear analyses that estimate population-averaged effects."
+    }
+   ]
+  },
+  {
+   "i": "teplo",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Ráno po noci ve 24 °C měli lidé horní tlak o 5,8 mm nižší než po noci ve 14 °C.",
+    "After a night at 24 °C people had a morning systolic pressure 5.8 mm lower than after a night at 14 °C."
+   ],
+   "studies": [
+    {
+     "pmid": "23447647",
+     "author": "Saeki",
+     "year": 2013,
+     "journal": "J Epidemiol Community Health",
+     "title": "Influence of room heating on ambulatory blood pressure in winter: a randomised controlled study.",
+     "quote": "Compared with the weak room heating group (mean temperature ± SD: 13.9 ± 3.3°C), systolic morning BP (mean BP 2 h after getting out of bed) of the intensive room heating group (24.2 ± 1.7°C) was significantly lower by 5.8 mm Hg (95% CI 2.4 to 9.3)."
+    }
+   ]
+  },
+  {
+   "i": "teplo",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "V Barceloně po zateplení domů ubylo v mrazech úmrtí u žen, u mužů ne.",
+    "In Barcelona, after buildings were insulated, fewer women died in cold spells, but not fewer men."
+   ],
+   "studies": [
+    {
+     "pmid": "28052930",
+     "author": "Peralta",
+     "year": 2017,
+     "journal": "Int J Epidemiol",
+     "title": "Impact of energy efficiency interventions in public housing buildings on cold-related mortality: a case-crossover analysis.",
+     "quote": "In men, interventions significantly increased the extreme cold-death association for the lag window 15-17 [interaction RR 2.23, 95% confidence interval (CI) 1.14-4.36]."
+    },
+    {
+     "pmid": "28052930",
+     "author": "Peralta",
+     "year": 2017,
+     "journal": "Int J Epidemiol",
+     "title": "Impact of energy efficiency interventions in public housing buildings on cold-related mortality: a case-crossover analysis.",
+     "quote": "In women, on lag window 0-2, the extreme cold-death association was not significantly reduced when analysing all natural causes of death (interaction RR 0.46, 95% CI 0.21-1.01), but it was reduced significantly when analysing only deaths from neoplasms, circulatory system and respiratory system causes together."
+    }
+   ]
+  },
+  {
+   "i": "statin70",
+   "kind": "trial",
+   "way": "cvd",
+   "say": [
+    "Za rok mělo srdeční příhodu 10,9 lidí z 1000, s placebem 15,5. Život bez demence a postižení se neprodloužil.",
+    "In a year 10.9 people out of 1000 had a heart event, against 15.5 on placebo. Life free of dementia and disability did not get longer."
+   ],
+   "studies": [
+    {
+     "pmid": "42670961",
+     "author": "Zoungas",
+     "year": 2026,
+     "journal": "N Engl J Med",
+     "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults.",
+     "quote": "After a median of 5.9 years, a primary cardiovascular event had occurred in 297 participants (10.9 events per 1000 person-years) in the atorvastatin group and in 412 participants (15.5 events per 1000 person-years) in the placebo group (hazard ratio, 0.70; 95% confidence interval [CI], 0.61 to 0.82; P<0.001)."
+    },
+    {
+     "pmid": "42670961",
+     "author": "Zoungas",
+     "year": 2026,
+     "journal": "N Engl J Med",
+     "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults.",
+     "quote": "Death from any cause, dementia, or persistent physical disability occurred in 637 participants (21.6 events per 1000 person-years) in the atorvastatin group and in 676 participants (23.0 events per 1000 person-years) in the placebo group (hazard ratio, 0.94; 95% CI, 0.84 to 1.05; P = 0.25)."
     }
    ]
   }

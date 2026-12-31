@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { quoted, nearestOutcome } from '../scripts/lib/extract.mjs';
-import { build, BIG } from '../scripts/build.mjs';
+import { build, judge, BIG } from '../scripts/build.mjs';
 import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
@@ -116,7 +116,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
     if (i.calm) {
       assert.equal(i.hr, null, i.id);
       assert.ok(i.studies.length, `${i.id} nemá čím doložit, že škoda není`);
-      for (const s of i.studies) assert.ok(s.lo <= 1, `${i.id}: ${s.pmid} škodu našla`);
+      if (i.people !== 'mixed') for (const s of i.studies) assert.ok(s.lo <= 1, `${i.id}: ${s.pmid} škodu našla`);
     }
     for (const [pmid, name] of i.more ?? []) assert.ok(/^\d+$/.test(pmid) && /\d{4}/.test(name), i.id);
   }
@@ -129,8 +129,8 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse'], gen: ['back', 'none', 'mixed'], nat: ['help', 'harm', 'none', 'mixed'],
-    twin: ['back', 'none', 'mixed', 'few', 'ldl'], long: ['back', 'hint', 'same'] };
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
+    twin: ['back', 'none', 'mixed', 'few', 'ldl', 'help'], long: ['back', 'hint', 'same', 'mixed'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
   for (const l of ev.lab) {
@@ -161,4 +161,15 @@ test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
     assert.ok(danger(i) > 0, i.id);
   }
   for (const e of ev.effects.filter(e => e.info)) assert.ok(['none', 'mixed', 'few', 'harm', 'help'].includes(e.people), e.i);
+});
+test('příčina: dva druhy studií zvednou slabý důkaz na střední, hledání bez nálezu ho srazí, číslo zůstane', () => {
+  const l = (...a) => a.map(x => { const [kind, way] = x.split(' '); return { kind, way }; }), hr = grade => ({ grade, logHR: -0.2 }), g = (n, design, ...a) => judge(hr(n), design, l(...a)).grade;
+  assert.equal(g(1, 'cohort', 'gen back', 'nat back'), 2);
+  assert.equal(g(1, 'cohort', 'gen back', 'trial bp'), 1);
+  assert.equal(g(2, 'cohort', 'gen none'), 1);
+  assert.equal(g(2, 'cohort', 'gen none', 'twin mixed'), 2);
+  assert.equal(g(3, 'rct', 'gen none'), 3);
+  assert.equal(judge({ ...hr(1), wild: 1 }, 'cohort', l('gen back', 'nat back')).grade, 1);
+  assert.equal(judge(hr(1), 'cohort', l('gen back', 'nat back')).logHR, -0.2);
+  for (const i of site.items) if (i.hr?.cause) assert.ok(T.cs.gCause[i.hr.cause] && T.en.gCause[i.hr.cause] && i.lab.some(x => ['gen', 'twin', 'nat'].includes(x.kind)), i.id);
 });

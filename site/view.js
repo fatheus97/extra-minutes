@@ -52,7 +52,7 @@ export function compute() {
     have: [...items.filter(i => i.have).map(i => ({ i, keeps: keeps(i) })), ...near],
     drop: out('drop'), good: out('good'), care: out('care').sort((a, b) => danger(b.i) - danger(a.i)),
     // Nejdřív to, o čem se studie hádají, pak to, k čemu žádné pořádné nejsou.
-    open: out('open').map(x => ({ ...x, clash: x.i.hr || x.i.people === 'mixed' })).sort((a, b) => !!b.clash - !!a.clash),
+    open: out('open').map(x => ({ ...x, clash: x.i.hr?.k > 1 || x.i.people === 'mixed' })).sort((a, b) => !!b.clash - !!a.clash),
     plan: mine.filter(r => S.plan.includes(r.i.id)).map(r => r.i)
   };
 }
@@ -128,7 +128,7 @@ export function detail(i, g, tiny, most, ill) {
     out.push(fill(g.yearsLo > 0 ? t.total : t.totalWeak, { y: span(g.years), lo: span(Math.max(0, g.yearsLo)), hi: span(g.yearsHi) }) +
       (i.time ? ' ' + fill(g.perUnit > i.time ? t.net : t.loss, { t: i.time, n: time(g.perUnit - i.time) }) : ''));
     if (i.design === 'calc') out.push(t.calcOnly); else out.push(fill(i.design === 'rct' ? t.rct : t.cohort, { p: pct(hr.raw), q: pct(hr.logHR) }) + (i.levels && !i.per ? (i.part < 0.995 ? ' ' + fill(t.part, { k: share(i.part) }) : i.part > 1.005 ? ' ' + t.partMore : '') : ''));
-    if (i.design !== 'calc') out.push(hr.wild ? t.gWild : t['g' + hr.grade]);
+    if (i.design !== 'calc') out.push(hr.wild ? t.gWild : hr.cause ? t.gCause[hr.cause] : t['g' + hr.grade]);
   } else if (hr) {
     const v = { r: nf(Math.exp(hr.raw), 2), lo: nf(Math.exp(hr.rawLo), 2), hi: nf(Math.exp(hr.rawHi), 2) };
     out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(i.design === 'calc' ? t.calcTiny : most ? t.most : tiny ? t.tiny : t[hr.why] ?? t.tiny, { ...v, m: hr.grade > 1 ? LEAST.firm : LEAST.weak }));
@@ -174,13 +174,15 @@ export function helps(a) {
   const text = first ? [fill(t.dieFirst, { l: say(some) }), all.length && fill(t.dieAll, { l: say(all) })] : [all.length && fill(t.dieDo, { l: say(all) }), some.length && fill(t.dieAsk, { l: say(some) })];
   return { first, text: text.filter(Boolean).join(' ') };
 }
+// Slovo u toho, co pustit z hlavy: změřená nula, drobnost, nebo neprokázáno.
+export const nil = i => i.hr ? t.zero : i.people === 'mixed' ? t.slight : t.unprovenS;
 // Co o návyku říct jedním slovem, když nemá minuty: 0 min, škodí, studie se hádají…
 export function verdict({ i, ill, clash, shelf }) {
   if (i.hr?.logHR > 0) { const g = gain(P.mu, P.p.age, P.base, i, P.items); return { n: signed(g.perUnit), u: i.unit[L] }; }
   if (shelf === 'good' && ill) return { n: `−${pct(ill.l)}`, u: low(ill.d.name[L]) };
   if (shelf === 'care') { const v = calc(i).sick?.v; return { n: t.danger[danger(i)], u: v > 0 ? fill(t.sized, { m: v < 1 ? t.under1 : time(v) }) : t.unsized }; }
-  if (shelf === 'open') return { n: clash ? t.clash : i.people || Object.keys(i.dis).length || trials(i).length ? t.scarce : t.blank, u: '' };
-  return { n: i.hr ? t.zero : i.calm ? t.unprovenS : t.noNum, u: '' };
+  if (shelf === 'open') return { n: clash ? t.clash : i.hr || i.people || Object.keys(i.dis).length || trials(i).length ? t.scarce : t.blank, u: '' };
+  return { n: i.hr || i.calm ? nil(i) : t.noNum, u: '' };
 }
 export const pick = i => i.levels.num ? `<span class="ex"><input type="number" inputmode="numeric" min="0" max="60000" step="any" data-ex="${i.id}" value="${i.cur.v}" aria-label="${esc(i.name[L])}: ${t.now}, ${esc(i.levels.num[L])}">${esc(i.levels.num[L])}</span>` : `<select data-lv="${i.id}" aria-label="${esc(i.name[L])}: ${t.now}">${i.ask ? `<option value="" selected>${t.unknown}</option>` : ''}${i.levels.at.map((l, k) => `<option value="${k}"${k === i.now && !i.ask ? ' selected' : ''}>${esc(l.l[L])}</option>`).join('')}</select>`;
 // Odkud a kam. U návyků s úrovněmi si „teď“ člověk nastaví sám.

@@ -27,6 +27,9 @@ jobs:
       - run: node scripts/search.mjs
       - id: up
         run: node scripts/update.mjs
+      # Nové pokusy a studie příčin jen vypíše k přečtení. Když PubMed vypadne, aktualizace běží dál.
+      - run: node scripts/fresh.mjs
+        continue-on-error: true
       - run: npm test
       - name: Uložit
         env:

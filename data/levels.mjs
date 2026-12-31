@@ -83,6 +83,9 @@ export const WHEN = {
   opiaty: ['Bereš dlouhodobě tramadol nebo jiné opiáty na záda či klouby', 'You have long taken tramadol or other opioids for your back or joints'],
   poctive: ['Bereš nějaké léky dlouhodobě', 'You take any medicines long-term'],
   antichol: ['Bereš léky na přecitlivělý močový měchýř, starší prášky na alergii nebo jiná anticholinergika', 'You take drugs for an overactive bladder, older allergy pills or other anticholinergics'],
+  vecer: ['Bereš léky na tlak', 'You take blood pressure medication'],
+  stent: ['Máš zúžené tepny srdce a bolí tě na hrudi při námaze', 'Your heart arteries are narrowed and your chest hurts on exertion'],
+  teplo: ['Je ti přes 65, máš nemocné srdce a v zimě doma mrzneš', 'You are over 65, have heart disease and freeze at home in winter'],
 };
 // Které pole nahoře o návyku rozhoduje.
 export const PROF = { aerobni: 'active', alkohol: 'drink', koureni: 'smoke', hmotnost: 'bmi', tlak: 'sbp' };

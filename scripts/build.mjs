@@ -47,6 +47,19 @@ export function result(studies, design, bias, wild) {
   return { logHR: why ? 0 : r(c.logHR), lo: r(c.lo), hi: r(c.hi), raw: r(c.raw), rawLo: r(c.rawLo), rawHi: r(c.rawHi), why, grade: design === 'rct' ? 3 : firm ? 2 : 1, k, ...(wild && { wild: 1 }) };
 }
 
+// Víc vět z jedné práce patří pod jeden odkaz.
+const quotes = a => [...new Set(a.map(s => s.pmid))].map(p => { const own = a.filter(s => s.pmid === p), [s] = own; return { pmid: p, a: s.author, y: s.year, j: s.journal, q: own.map(s => s.quote).join(' […] ') }; });
+// Sledování lidí samo nepozná příčinu. Potvrdí-li ji aspoň dva ze tří druhů studií, které to umějí (geny, dvojčata, přirozený pokus), je důkaz aspoň střední.
+// Když ji žádný nepotvrdil a některý hledal a nenašel nic, je nejvýš slabý. Číslo se nemění.
+const CAUSAL = ['gen', 'twin', 'nat'];
+export function judge(hr, design, lab) {
+  const said = w => lab.filter(l => CAUSAL.includes(l.kind) && l.way === w).length;
+  if (design !== 'cohort' || !hr || hr.wild) return hr;
+  if (hr.grade === 1 && said('back') > 1) return { ...hr, grade: 2, cause: 1 };
+  if (hr.grade === 2 && said('none') && !said('back') && !said('mixed')) return { ...hr, grade: 1, cause: -1 };
+  return hr;
+}
+
 export function build() {
   const ev = J('data/evidence.json'), base = J('data/baseline.json'), log = J('data/search-log.json'), year = +log.checked.slice(0, 4);
   const cite = (s, on) => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, est: s.est, lo: s.lo, hi: s.hi, q: s.quote, ...(s.power && { p: s.power }), ...(s.sex && { sex: s.sex }), ...(s.what && { w: s.what }), ...(s.full && { full: 1 }), ...(s.auto && { auto: 1 }), ...(!on && { off: 1 }) });
@@ -64,18 +77,20 @@ export function build() {
     const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level && !e.info), per = death.filter(e => e.level);
     const info = death.find(e => e.info);   // studie neměřily délku života zdravých lidí po změně návyku: ukážeme je, minuty z nich nepočítáme
     // Jiný druh důkazu než studie na lidech: zařazení podle WHO, chemie, pokusy na zvířatech a buňkách. Do minut nevstupuje.
-    const raw = ev.lab.filter(l => l.i === it.id), lab = raw.map(({ kind, way, say, studies }) => ({ kind, way, say, studies: studies.map(s => ({ pmid: s.pmid, a: s.author, y: s.year, j: s.journal, q: s.quote })) }));
+    const raw = ev.lab.filter(l => l.i === it.id), lab = raw.map(({ kind, way, say, studies }) => ({ kind, way, say, studies: quotes(studies) }));
     const { src, ...lev } = LEVELS[it.id] ?? {};
     // Dopočet z pokusů: o kolik návyk změnil tlak nebo cholesterol × co stejná změna dělá s úmrtností.
     const n = raw.find(l => l.n)?.n, via = n && M.chain(n, per1[n.by]), calc = via && { by: n.by, v: n.est, logHR: r(via.logHR), lo: r(via.lo), hi: r(via.hi) };
     // Vedlejší výsledky jen pro dopočet.
     const big = Object.fromEntries(mine.filter(e => BIG[e.out]).map(e => { const { studies, ...x } = pack(e); return [e.out, { ...x, studies: studies.map(({ q, ...s }) => ({ ...s, q })) }]; }));
+    const main = one && pack(one);
+    if (main) { main.hr = judge(main.hr, main.design, raw); if (main.by) for (const k in main.by) main.by[k] = judge(main.by[k], main.design, raw); }
     items.push({
-      ...it, ...TEXT[it.id], ...(WORDS[it.id] && { find: WORDS[it.id] }), ...(one ? pack(one) : { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
+      ...it, ...TEXT[it.id], ...(WORDS[it.id] && { find: WORDS[it.id] }), ...(main || { hr: null, studies: (per[0] ? per : info ? [info] : []).flatMap(e => e.studies.map(s => cite(s, true))), ...(info && { contrast: info.contrast, people: info.people, design: info.design }) }),
       ...(lab.length && { lab }), ...(calc && { calc }), ...(Object.keys(big).length && { big }),
       // Kde délku života nikdo neměřil a návyk má ve výčtu `calc`, je hlavním číslem dopočet, vždy jako slabý důkaz.
       ...(it.calc && { hr: { ...calc, raw: calc.logHR, rawLo: calc.lo, rawHi: calc.hi, why: calc.hi < 0 ? null : 'unproven', grade: 1, k: 1 }, design: 'calc' }),
-      ...(LEVELS[it.id] && { levels: lev }), ...(per.length && { per: Object.fromEntries(per.map(e => [e.level, pack(e).hr])), design: per[0].design }),
+      ...(LEVELS[it.id] && { levels: lev }), ...(per.length && { per: Object.fromEntries(per.map(e => [e.level, judge(pack(e).hr, e.design, raw)])), design: per[0].design }),
       ...(WHEN[it.id] && { when: WHEN[it.id] }), ...(PROF[it.id] && { prof: PROF[it.id] }), found: log.items[it.id],
       dis: Object.fromEntries(mine.filter(e => e.out !== 'umrti' && !BIG[e.out]).map(e => [e.out, pack(e)]))
     });

@@ -6,7 +6,7 @@
    "usable": 10
   },
   "aerobni": {
-   "studies": 71854,
+   "studies": 71859,
    "metas": 2650,
    "usable": 297
   },
@@ -21,7 +21,7 @@
    "usable": 11
   },
   "kolo": {
-   "studies": 8357,
+   "studies": 8358,
    "metas": 138,
    "usable": 9
   },
@@ -36,7 +36,7 @@
    "usable": 2
   },
   "sezeni": {
-   "studies": 4901,
+   "studies": 4902,
    "metas": 217,
    "usable": 43
   },
@@ -46,7 +46,7 @@
    "usable": 1
   },
   "taichi": {
-   "studies": 5319,
+   "studies": 5320,
    "metas": 793,
    "usable": 15
   },
@@ -121,7 +121,7 @@
    "usable": 3
   },
   "alkohol": {
-   "studies": 32336,
+   "studies": 32339,
    "metas": 850,
    "usable": 199
   },
@@ -201,7 +201,7 @@
    "usable": 39
   },
   "horcik": {
-   "studies": 943,
+   "studies": 944,
    "metas": 55,
    "usable": 21
   },
@@ -231,7 +231,7 @@
    "usable": 3
   },
   "ginkgo": {
-   "studies": 1468,
+   "studies": 1469,
    "metas": 84,
    "usable": 7
   },
@@ -241,7 +241,7 @@
    "usable": 0
   },
   "nmn": {
-   "studies": 6730,
+   "studies": 6731,
    "metas": 79,
    "usable": 0
   },
@@ -261,12 +261,12 @@
    "usable": 0
   },
   "koureni": {
-   "studies": 19018,
+   "studies": 19019,
    "metas": 606,
    "usable": 140
   },
   "spanek": {
-   "studies": 6770,
+   "studies": 6771,
    "metas": 244,
    "usable": 71
   },
@@ -276,7 +276,7 @@
    "usable": 0
   },
   "hmotnost": {
-   "studies": 16946,
+   "studies": 16947,
    "metas": 662,
    "usable": 49
   },
@@ -331,7 +331,7 @@
    "usable": 1
   },
   "vztahy": {
-   "studies": 17535,
+   "studies": 17538,
    "metas": 296,
    "usable": 31
   },
@@ -381,7 +381,7 @@
    "usable": 1
   },
   "tlak": {
-   "studies": 10234,
+   "studies": 10235,
    "metas": 426,
    "usable": 96
   },
@@ -391,17 +391,17 @@
    "usable": 428
   },
   "chripka": {
-   "studies": 4442,
+   "studies": 4443,
    "metas": 161,
    "usable": 47
   },
   "kolono": {
-   "studies": 10831,
+   "studies": 10832,
    "metas": 262,
    "usable": 38
   },
   "mamograf": {
-   "studies": 13092,
+   "studies": 13093,
    "metas": 200,
    "usable": 22
   },
@@ -431,7 +431,7 @@
    "usable": 26
   },
   "cervix": {
-   "studies": 15157,
+   "studies": 15158,
    "metas": 236,
    "usable": 28
   },
@@ -441,7 +441,7 @@
    "usable": 4
   },
   "aspirin": {
-   "studies": 1133,
+   "studies": 1134,
    "metas": 114,
    "usable": 38
   },
@@ -506,12 +506,12 @@
    "usable": 4
   },
   "mikroplasty": {
-   "studies": 1139,
+   "studies": 1140,
    "metas": 10,
    "usable": 0
   },
   "plasty": {
-   "studies": 2461,
+   "studies": 2463,
    "metas": 29,
    "usable": 8
   },
@@ -636,8 +636,8 @@
    "usable": 0
   },
   "bilkoviny": {
-   "studies": 4325,
-   "metas": 168,
+   "studies": 4326,
+   "metas": 169,
    "usable": 26
   },
   "dzus": {
@@ -676,12 +676,12 @@
    "usable": 1
   },
   "cukrleky": {
-   "studies": 19605,
+   "studies": 19606,
    "metas": 1502,
    "usable": 321
   },
   "rehab": {
-   "studies": 6780,
+   "studies": 6781,
    "metas": 334,
    "usable": 45
   },
@@ -726,9 +726,9 @@
    "usable": 24
   },
   "rapa": {
-   "studies": 1486,
-   "metas": 13,
-   "usable": 2
+   "studies": 988,
+   "metas": 5,
+   "usable": 0
   },
   "nadvaha": {
    "studies": 3560,
@@ -841,7 +841,7 @@
    "usable": 53
   },
   "zrak": {
-   "studies": 2439,
+   "studies": 2440,
    "metas": 49,
    "usable": 7
   },
@@ -851,7 +851,7 @@
    "usable": 27
   },
   "kojeni": {
-   "studies": 6029,
+   "studies": 6030,
    "metas": 185,
    "usable": 24
   },
@@ -876,7 +876,7 @@
    "usable": 1
   },
   "soja": {
-   "studies": 4096,
+   "studies": 4097,
    "metas": 147,
    "usable": 38
   },
@@ -976,7 +976,7 @@
    "usable": 11
   },
   "ubrat": {
-   "studies": 457,
+   "studies": 458,
    "metas": 24,
    "usable": 3
   },
@@ -1026,7 +1026,7 @@
    "usable": 8
   },
   "pece": {
-   "studies": 9855,
+   "studies": 9857,
    "metas": 186,
    "usable": 6
   },
@@ -1036,7 +1036,7 @@
    "usable": 0
   },
   "redeni": {
-   "studies": 25513,
+   "studies": 25520,
    "metas": 1320,
    "usable": 539
   },
@@ -1066,12 +1066,12 @@
    "usable": 5
   },
   "zloutenka": {
-   "studies": 5350,
+   "studies": 5351,
    "metas": 154,
    "usable": 41
   },
   "revize": {
-   "studies": 8574,
+   "studies": 8575,
    "metas": 236,
    "usable": 40
   },
@@ -1081,7 +1081,7 @@
    "usable": 16
   },
   "poctive": {
-   "studies": 10853,
+   "studies": 10854,
    "metas": 387,
    "usable": 29
   },
@@ -1104,9 +1104,54 @@
    "studies": 485,
    "metas": 14,
    "usable": 1
+  },
+  "zelezo": {
+   "studies": 1572,
+   "metas": 48,
+   "usable": 14
+  },
+  "metformin": {
+   "studies": 1457,
+   "metas": 47,
+   "usable": 16
+  },
+  "letnicas": {
+   "studies": 50,
+   "metas": 2,
+   "usable": 0
+  },
+  "skripani": {
+   "studies": 593,
+   "metas": 13,
+   "usable": 0
+  },
+  "vecer": {
+   "studies": 476,
+   "metas": 29,
+   "usable": 10
+  },
+  "statin70": {
+   "studies": 456,
+   "metas": 19,
+   "usable": 7
+  },
+  "stent": {
+   "studies": 2533,
+   "metas": 146,
+   "usable": 57
+  },
+  "stolice": {
+   "studies": 5219,
+   "metas": 138,
+   "usable": 23
+  },
+  "teplo": {
+   "studies": 130,
+   "metas": 1,
+   "usable": 0
   }
  },
- "uniqueMetas": 25074,
- "checked": "2026-12-30",
- "uniqueStudies": 667556
+ "uniqueMetas": 25326,
+ "checked": "2026-12-31",
+ "uniqueStudies": 673117
 }

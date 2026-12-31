@@ -3,7 +3,7 @@
 Kolik minut života ti přidá běh, hrst ořechů nebo vitamin D. Na co se zaměřit a co pustit z hlavy. Česky a anglicky, pro 235 zemí, bez registrace.
 Statická stránka bez závislostí: `site/`. Data počítají skripty v `scripts/`.
 
-**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 218 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
+**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 227 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
 
 ## Jak to funguje
 
@@ -19,6 +19,8 @@ Duplicity (`current` v `site/model.js`): metaanalýzy sdílejí původní studie
 Ze studie s více modely se bere číslo s nejúplnější úpravou, z více dávek to pro dávku na kartě. Přepočet (`power`) jen když studie aspoň polovinu toho rozdílu opravdu pokryla. `info` u záznamu = studie neměřily délku života zdravých lidí (jen nemocní, jen rakovina, jen moč nebo krev): ukážou se s popisem `what`, minuty z nich nejsou. `people` u něj shrnuje, co studie na lidech ukázaly. `doubt` = odborný rozbor vysvětlil celý účinek zkreslením, počítá se nula. `wild` = studie se mezi sebou skoro úplně rozcházejí (1 = I² nad 95 %), nebo výsledek podle odborného rozboru závisí na způsobu měření (PMID toho rozboru, musí být i v `more`). Důkaz je pak nejvýš slabý.
 
 Jiné druhy důkazů (`lab` v `data/evidence.json`): `who` = zařazení karcinogenu podle IARC, `chem` = látka za daných podmínek prokazatelně vzniká nebo se uvolňuje, `bio` = pokusy na zvířatech a buňkách, `trial` = randomizované pokusy na lidech, které místo délky života měřily tlak, cholesterol, kondici, váhu nebo infarkty, `gen` = mendelovská randomizace (kdo se s nějakým sklonem narodil), `nat` = přirozený pokus (zákaz kouření, konec přídělu cukru), `twin` = dvojčata, z nichž návyk má jen jedno, `long` = losované pokusy, které spočítaly úmrtí, ale nejsou hlavním číslem. Každý má větu pro čtenáře (`say`), citaci a směr (`way`). Říkají, jak jistá škoda nebo prospěch je, ne kolik to dělá na délce života, takže do minut ani do známky nevstupují a v appce mají vlastní bublinu. Test hlídá, že číslo ve větě stojí v citaci.
+
+Příčina (`judge` v `scripts/build.mjs`): sledování lidí samo nepozná, jestli návyk život prodlužuje, nebo ho jen mají zdravější lidé. Když slabý důkaz potvrdí (`back`) aspoň dva druhy z `gen`, `twin`, `nat`, je střední. Když některý hledal a nenašel nic (`none`) a žádný další nemluví pro, je nejvýš slabý. Číslo se tím nemění.
 
 Výpočet (`throughCauses` a `chain` v `site/model.js`, bublina „Výpočet:“) má dvě cesty. Přes příčiny úmrtí: poměry rizik nemocí a výsledků ze seznamu `BIG` v `scripts/build.mjs` (srdce a cévy, rakovina celkem, zápal plic, jícen, žaludek, játra, kůže, cirhóza, nehody, pády) × podíl té příčiny na úmrtích v daném věku, pohlaví a zemi (`cod` v `site/c/*.json`, WHO). Přes tlak a cholesterol: změna z pokusů (`n` u záznamu `trial`) × účinek léků na úmrtnost. Slouží jako kontrola: „sedí“ = doloží aspoň polovinu čísla ze studií, „jen část“ aspoň pětinu, a to jen tam, kde známe srdce i rakovinu. Hlavním číslem je jen u návyků s `calc: 1` v katalogu, kde délku života nikdo neměřil, a vždy jako slabý důkaz. Porovnat průměrné věky úmrtí nejde: na mrtvici umírají lidé stejně staří jako na všechno ostatní.
 
@@ -45,7 +47,7 @@ Adresy drží `data/slugs.json`: jednou zapsaná se nemění, ani když se návy
 
 ## Aktualizace
 
-`.github/workflows/update.yml` běží každý měsíc. Nová metaanalýza projde sama jen tehdy, když jde o stejné srovnání, obecnou populaci a jednoznačné číslo.
+`.github/workflows/update.yml` běží každý měsíc. Nová metaanalýza projde sama jen tehdy, když jde o stejné srovnání, obecnou populaci a jednoznačné číslo. `scripts/fresh.mjs` k tomu do `data/novinky.md` vypíše nové velké pokusy a studie s geny, dvojčaty a přirozenými pokusy, protože metaanalýza je často dožene až za roky. Ty nic nezapočítají, musí je přečíst člověk. Ručně: `npm run fresh` (nebo `node scripts/fresh.mjs 12` za poslední rok). Přečtené práce drží `data/seen.json`.
 Zbytek vypíše do `data/novinky.md`. Když se výsledek hodně pohne nebo časopis použitou práci stáhl, otevře pull request a čeká na člověka.
 
 Úmrtnost a rizikové faktory zemí se mění pomalu, `scripts/countries.py` stačí pustit jednou za dva roky (Python, soubor `mx1dt.rda` z balíčku wpp2024) a po něm `scripts/causes.py` na příčiny úmrtí.

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { aligned, effects, isAllCause, quoted } from '../scripts/lib/extract.mjs';
+import { about } from '../scripts/fresh.mjs';
 import { parseArticles } from '../scripts/lib/pubmed.mjs';
 const first = s => { const [e] = effects(s); return e && [e.est, e.lo, e.hi]; };
 
@@ -36,4 +37,11 @@ test('výčet s „respectively“: n-té číslo patří n-tému výsledku', ()
   assert.deepEqual(e.map(x => [x.est, aligned(s, x)]), [[0.81, 'other'], [0.91, 'other'], [0.74, 'other'], [0.77, 'all']]);
   // Když počet výsledků a čísel nesedí, radši nic.
   const bad = s.replace('CHD, ', ''); assert.equal(aligned(bad, effects(bad)[0]), null);
+});
+test('čerstvé studie: název najde správný návyk a šum neprojde', () => {
+  assert.ok(about('Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults.').includes('statin70'));
+  assert.ok(about('Structured Exercise after Adjuvant Chemotherapy for Colon Cancer.').includes('aerobni'));
+  assert.ok(about('Aspirin in Patients with Chronic Coronary Syndrome Receiving Oral Anticoagulation.').includes('aspirin'));
+  assert.ok(!about('Genetic risk factors and causal associations with sudden cardiac arrest').includes('rentgen'));   // „CT“ uvnitř slova „factors“
+  assert.deepEqual(about('Single-cell eQTL-driven Mendelian randomization prioritises candidate genes for alcohol use'), []);
 });

@@ -238,5 +238,14 @@
 "rtut": ["rtut-v-rybach","mercury-in-fish"],
 "uklid": ["cistici-spreje","cleaning-sprays"],
 "chlor": ["chlor-ve-vode","chlorine-in-tap-water"],
-"plisen": ["plisen-v-byte","mould-at-home"]
+"plisen": ["plisen-v-byte","mould-at-home"],
+"statin70": ["statin-po-sedmdesatce","statin-after-70"],
+"vecer": ["leky-na-tlak-vecer","blood-pressure-pills-at-night"],
+"stent": ["stent-bez-infarktu","stent-without-a-heart-attack"],
+"stolice": ["test-stolice","stool-test"],
+"metformin": ["metformin-bez-cukrovky","metformin-without-diabetes"],
+"zelezo": ["zelezo-v-tabletach","iron-pills"],
+"teplo": ["zatepleny-byt","warm-insulated-home"],
+"skripani": ["skripani-zubu","teeth-grinding"],
+"letnicas": ["zmena-casu","clock-change"]
 }

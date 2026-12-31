@@ -1,6 +1,6 @@
 import { planGain, LEAST } from './model.js';
 import { T } from './i18n.js';
-import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, pick, way, how } from './view.js';
+import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how } from './view.js';
 
 const $ = id => document.getElementById(id);
 const load = f => fetch(new URL(f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
@@ -65,7 +65,7 @@ function brief() {
   // Návyk s podmínkou, kterou člověk nepotvrdil (kouření, samota, tlak…), do přehledu nepatří: nevíme, jestli se ho týká.
   const sure = a => a.filter(r => !r.i.ask), best = P.sure.slice(0, 7), off = sure(P.drop).slice(0, 7);
   $('b-do').innerHTML = best.map(({ i, g }) => `<li><b>${esc(i.name[L])}</b><span>${signed(g.perDay)}</span></li>`).join('');
-  $('b-off').innerHTML = off.map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${i.hr ? t.zero : t.unprovenS}</span></li>`).join('');
+  $('b-off').innerHTML = off.map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${nil(i)}</span></li>`).join('');
   const dunno = sure(P.open).filter(x => x.i.top);
   $('b-open').innerHTML = dunno.length ? `${esc(fill(t.dunno, { l: list(dunno.map(x => low(x.i.name[L]))) }))} <a href="#open-box">${t.more3}</a>` : '';
   const safe = sure(P.care).sort((a, b) => (b.i.top ?? 0) - (a.i.top ?? 0)).slice(0, 6);
@@ -211,7 +211,8 @@ function learn() {
 function match(text) {
   const asked = words2(text); if (!asked.length) return [];
   const one = (e, w) => Math.max(0, ...e.at.map(([points, have]) => (have.some(h => h === w) ? points + 5 : have.some(h => h.startsWith(w)) ? points : w.length > 4 && have.some(h => h.startsWith(w.slice(0, w.length > 6 ? -3 : -1))) ? points * 0.6 : 0)));
-  return index.map(e => { const p = asked.map(w => one(e, w)); return { e, p: Math.min(...p) && p.reduce((a, b) => a + b) / p.length + (e.full.startsWith(asked.join(' ')) ? 20 : 0) }; })
+  const mine = new Set(P.items.map(i => i.id));   // co pro tebe neplatí, ustoupí tomu, co platí
+  return index.map(e => { const p = asked.map(w => one(e, w)); return { e, p: Math.min(...p) && p.reduce((a, b) => a + b) / p.length + (e.full.startsWith(asked.join(' ')) ? 20 : 0) - (e.ill || mine.has(e.id) ? 0 : 19) }; })
     .filter(x => x.p > 0).sort((a, b) => b.p - a.p).slice(0, 8).map(x => x.e);
 }
 // Sjede na návyk nebo nemoc. Když ho schovává filtr skupiny, filtr zruší.
