@@ -37,6 +37,14 @@ test('pool: přesnější studie má větší váhu, rozpor zvětší nejistotu'
   const p = m.pool([A, B]);
   assert.ok(Math.exp(p.logHR) < 0.83); assert.ok(p.se > m.pool([A]).se);
 });
+test('pool: samostatné studie na různých lidech nejistotu zmenší, metaanalýzy a hádka ne', () => {
+  const a = { est: .85, lo: .78, hi: .92 }, b = { est: .87, lo: .80, hi: .93 }, one = s => ({ ...s, kind: 'one' }), se = (...l) => m.pool(l).se, no = { est: .97, lo: .9, hi: 1.05 };
+  assert.ok(se(one(a), one(b)) < Math.min(se(a), se(b)) && se(a, b) >= Math.min(se(a), se(b)));
+  near(se(one(a), one(a)), se(a) / Math.SQRT2, 1e-12);                      // jako běžná metaanalýza s náhodnými efekty
+  near(se(a, one(a)), Math.hypot(se(a), se(a)) / 2, 1e-12);
+  near(se(one(a), one(no)), se(a, no), 1e-12);                              // jedna z nich nic neprokázala
+  near(m.pool([one(a), one(b)]).logHR, m.pool([a, b]).logHR, 1e-12);        // číslo zůstává, mění se jen rozmezí
+});
 test('pool: přepočet dávky mocninou', () => {
   near(Math.exp(m.pool([{ est: 0.9, lo: 0.85, hi: 0.953, power: 2 }]).logHR), 0.81, 1e-9);
 });

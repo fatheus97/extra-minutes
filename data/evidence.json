@@ -10919,6 +10919,17 @@
      "journal": "Br J Sports Med",
      "title": "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis.",
      "quote": "Our meta-analysis showed that running participation is associated with 27%, 30% and 23% lower risk of all-cause (pooled adjusted hazard ratio (HR)=0.73; 95% confidence interval (CI) 0.68 to 0.79), cardiovascular (HR=0.70; 95% CI 0.49 to 0.98) and cancer (HR=0.77; 95% CI 0.68 to 0.87) mortality, respectively, compared with no running."
+    },
+    {
+     "pmid": "38658416",
+     "est": 0.73,
+     "lo": 0.57,
+     "hi": 0.94,
+     "author": "Oja",
+     "year": 2024,
+     "journal": "Sports Med Open",
+     "title": "Health Benefits of Different Sports: a Systematic Review and Meta-Analysis of Longitudinal and Intervention Studies Including 2.6 Million Adult Participants.",
+     "quote": "… < 0.050); (3) handball has favourable effects on body composition and cardiorespiratory fitness (p < 0.050); (4) running reduces the risk of all-cause mortality by 23% (HR = 0.77; 95% CI: 0.70, 0.85), cancer mortality by 20% (HR = 0.80; 95% CI: 0.72, 0.89) and cardiovascular mortality by 27% (HR = 0.73; 95% CI: 0.57, 0.94) and improves body composition, cardiovascular function at rest and cardiorespiratory fitness (p < 0.010); and (5) …"
     }
    ]
   },
@@ -10941,6 +10952,17 @@
      "journal": "Br J Sports Med",
      "title": "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis.",
      "quote": "Our meta-analysis showed that running participation is associated with 27%, 30% and 23% lower risk of all-cause (pooled adjusted hazard ratio (HR)=0.73; 95% confidence interval (CI) 0.68 to 0.79), cardiovascular (HR=0.70; 95% CI 0.49 to 0.98) and cancer (HR=0.77; 95% CI 0.68 to 0.87) mortality, respectively, compared with no running."
+    },
+    {
+     "pmid": "38658416",
+     "est": 0.8,
+     "lo": 0.72,
+     "hi": 0.89,
+     "author": "Oja",
+     "year": 2024,
+     "journal": "Sports Med Open",
+     "title": "Health Benefits of Different Sports: a Systematic Review and Meta-Analysis of Longitudinal and Intervention Studies Including 2.6 Million Adult Participants.",
+     "quote": "… function at rest, cardiorespiratory fitness and bone strength (p < 0.050); (3) handball has favourable effects on body composition and cardiorespiratory fitness (p < 0.050); (4) running reduces the risk of all-cause mortality by 23% (HR = 0.77; 95% CI: 0.70, 0.85), cancer mortality by 20% (HR = 0.80; 95% CI: 0.72, 0.89) and cardiovascular mortality by 27% (HR = 0.73; 95% CI: 0.57, 0.94) and improves body composition, cardiovascular …"
     }
    ]
   },
@@ -12142,8 +12164,8 @@
    "out": "umrti",
    "design": "cohort",
    "contrast": [
-    "desetina lidí s nejvíc světlem ve dne proti polovině s nejmenším",
-    "the tenth of people with the brightest days vs the half with the dimmest"
+    "víc světla ve dne proti málu, třeba 2 hodiny venku proti půlhodině",
+    "more daylight vs little, such as 2 hours outdoors vs half an hour"
    ],
    "studies": [
     {
@@ -12157,7 +12179,32 @@
      "author": "Windred",
      "year": 2024,
      "journal": "Proc Natl Acad Sci U S A",
-     "title": "Brighter nights and darker days predict higher mortality risk: A prospective analysis of personal light exposure in >88,000 individuals."
+     "title": "Brighter nights and darker days predict higher mortality risk: A prospective analysis of personal light exposure in >88,000 individuals.",
+     "same": 1
+    },
+    {
+     "pmid": "40444275",
+     "est": 0.9,
+     "lo": 0.86,
+     "hi": 0.93,
+     "kind": "one",
+     "author": "Nazeeh",
+     "year": 2025,
+     "journal": "Environ Epidemiol",
+     "title": "The association between time spent outdoors during daylight and mortality among participants of the Adventist Health Study 2 Cohort.",
+     "quote": "Compared with spending 30 min/day during daylight in warmer months, spending 2 hours/day was associated with a lower risk of all-cause (hazard ratio: 0.90; 95% confidence interval = 0.86, 0.93), CVD (0.89; 0.83, 0.95), and noncancer non-CVD mortalities (0.83; 0.78, 0.89), but was not significantly associated with cancer mortality risk (1.02; 0.93, 1.13) after adjusting for physical activity and important confounders."
+    },
+    {
+     "pmid": "43126442",
+     "est": 0.84,
+     "lo": 0.82,
+     "hi": 0.87,
+     "kind": "one",
+     "author": "Gu",
+     "year": 2026,
+     "journal": "J Invest Dermatol",
+     "title": "Long-term sun exposure is associated with reduced all-cause mortality and distinct immune-metabolic signatures: Sun-BEEM, mortality and molecular signatures.",
+     "quote": "High versus low exposure was associated with lower all-cause mortality (hazard ratio 0.84, 95% confidence interval 0.82-0.87)."
     }
    ]
   },
@@ -14258,8 +14305,8 @@
    "out": "umrti",
    "design": "cohort",
    "contrast": [
-    "bez tabáku proti lidem, kteří kouří jen doutníky nebo jen vodní dýmku",
-    "no tobacco vs people who smoke only cigars or only a waterpipe"
+    "bez tabáku proti lidem, kteří kouří jen doutníky, dýmku nebo vodní dýmku",
+    "no tobacco vs people who smoke only cigars, a pipe or a waterpipe"
    ],
    "studies": [
     {
@@ -14287,6 +14334,19 @@
      "journal": "Int J Epidemiol",
      "title": "Waterpipe tobacco smoking and risk of all-cause mortality: a prospective cohort study.",
      "quote": "The mortality risk was significantly elevated in dual smokers using WTP and cigarettes (HR = 1.55, 95% CI = 1.35-1.79) and exclusive WTP smokers (HR = 1.38, 95% CI = 1.21-1.57)."
+    },
+    {
+     "pmid": "14559754",
+     "est": 1.44,
+     "lo": 1.19,
+     "hi": 1.74,
+     "kind": "one",
+     "power": -1,
+     "author": "Shaper",
+     "year": 2003,
+     "journal": "Int J Epidemiol",
+     "title": "Pipe and cigar smoking and major cardiovascular events, cancer incidence and all-cause mortality in middle-aged British men.",
+     "quote": "Compared with never smokers, pipe/cigar smokers (primary and secondary combined) showed significantly higher risk of major CHD events (relative risk [RR] = 1.69, 95% CI: 1.32, 2.14) and stroke events (RR = 1.62, 95% CI: 1.08, 2.41) and of cardiovascular, non-cardiovascular, and total mortality (RR = 1.49, 95% CI: 1.13, 1.96, RR = 1.40, 95% CI: 1.08, 1.83 and RR = 1.44, 95% CI: 1.19, 1.74, respectively), after adjustment for lifestyle and biological characteristics."
     }
    ]
   },
@@ -15052,10 +15112,9 @@
    "i": "lehky",
    "out": "umrti",
    "design": "cohort",
-   "wild": "34006506",
    "contrast": [
-    "3 až 5 hodin lehkého pohybu denně proti méně než 3 hodinám",
-    "3 to 5 hours of light movement a day vs under 3 hours"
+    "3 až 5 hodin lehkého pohybu denně proti těm, kdo ho mají nejmíň",
+    "3 to 5 hours of light movement a day vs people who get the least"
    ],
    "studies": [
     {
@@ -15080,6 +15139,18 @@
      "journal": "Br J Sports Med",
      "title": "How does light-intensity physical activity associate with adult cardiometabolic health and mortality? Systematic review with meta-analysis of experimental and observational studies.",
      "quote": "Six out of eight prospective observational studies that were entered in the meta-analysis reported that more time spent in daily light activity reduced risk of all-cause mortality (pooled HR 0.71; 95% CI 0.62 to 0.83)."
+    },
+    {
+     "pmid": "41201595",
+     "est": 0.82,
+     "lo": 0.73,
+     "hi": 0.93,
+     "kind": "one",
+     "author": "Sun",
+     "year": 2025,
+     "journal": "J Sport Health Sci",
+     "title": "Associations of accelerometer-measured light-intensity physical activity with mortality and incidence of cardiovascular diseases and cancers: A prospective cohort study.",
+     "quote": "For all-cause mortality, compared with participants in the lowest quartile of LPA (<3.9 h/day), the hazard ratios (HRs) and 95% confidence intervals (95%CIs) were 0.82 (95%CI: 0.73‒0.93) for those with 3.9 to <5.0 h/day, 0.75 (95%CI: 0.66‒0.85) for those with 5.0 to <6.1 h/day, and 0.77 (95%CI: 0.68‒0.88) for those with ≥6.1 h/day, respectively."
     }
    ]
   },
@@ -18013,6 +18084,29 @@
      "quote": "Hazard ratios and confidence intervals adjusted for potential confounders were assessed.In multivariable analyses, frequent episodes of strong anger were associated with an increased risk of heart failure, atrial fibrillation, and CVD mortality [hazard ratios (95% confidence intervals) = 1.19 (1.04-1.37), 1.16 (1.06-1.28), and 1.23 (1.09-1.40), respectively]."
     }
    ]
+  },
+  {
+   "i": "stres",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "klid v práci proti velkým nárokům bez možnosti rozhodovat",
+    "a calm job vs high demands with little control"
+   ],
+   "studies": [
+    {
+     "pmid": "42704022",
+     "est": 1.14,
+     "lo": 1.01,
+     "hi": 1.27,
+     "power": -1,
+     "author": "Giusti",
+     "year": 2026,
+     "journal": "Scand J Work Environ Health",
+     "title": "Job strain and cardiovascular mortality over long-term follow-up: a harmonized multicohort individual participant data meta-analysis.",
+     "quote": "High JS was associated with CVD mortality [hazard ratio (HR) 1.14, 95% confidence interval (CI) 1.01-1.27], with no evidence of heterogeneity."
+    }
+   ]
   }
  ],
  "lab": [
@@ -19075,25 +19169,6 @@
      "journal": "Br J Sports Med",
      "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials.",
      "quote": "Pairwise analyses demonstrated significant reductions in resting SBP and DBP following aerobic exercise training (-4.49/-2.53 mm Hg, p<0.001), dynamic resistance training (-4.55/-3.04 mm Hg, p<0.001), combined training (-6.04/-2.54 mm Hg, p<0.001), high-intensity interval training (-4.08/-2.50 mm Hg, p<0.001) and isometric exercise training (-8.24/-4.00 mm Hg, p<0.001)."
-    }
-   ]
-  },
-  {
-   "i": "kolo",
-   "kind": "trial",
-   "way": "fit",
-   "say": [
-    "Malý pokus: kdo začal do práce jezdit na kole, zvedl kondici o 10,5 %. Ostatním klesla.",
-    "A small trial: people who started cycling to work gained 10.5% in fitness. The others lost some."
-   ],
-   "studies": [
-    {
-     "pmid": "40179036",
-     "author": "Novis",
-     "year": 2025,
-     "journal": "Eur J Sport Sci",
-     "title": "Effects of Commuter Cycling on Physical Activity, Cardiometabolic Health and Body Composition.",
-     "quote": "max increased in CYC (10.5 ± 16.2%), decreased in CON (-2.8 ± 12.3%) (p = 0.03)."
     }
    ]
   },
@@ -20169,25 +20244,6 @@
    ]
   },
   {
-   "i": "pasivni",
-   "kind": "nat",
-   "way": "help",
-   "say": [
-    "Po zákazech kouření na veřejnosti skončilo v nemocnici s infarktem o 12 % méně lidí.",
-    "After smoking bans in public places, 12% fewer people were admitted with a heart attack."
-   ],
-   "studies": [
-    {
-     "pmid": "25328861",
-     "author": "Jones",
-     "year": 2014,
-     "journal": "Curr Environ Health Rep",
-     "title": "Cardiovascular Events Following Smoke-Free Legislations: An Updated Systematic Review and Meta-Analysis.",
-     "quote": "Following the enactment of smoke-free legislations, there was a 12 % reduction in hospitalizations for acute coronary events (pooled RR: 0.88, 95 % CI: 0.85-0.90)."
-    }
-   ]
-  },
-  {
    "i": "radon",
    "kind": "who",
    "way": "1",
@@ -20306,25 +20362,6 @@
      "journal": "Sports Med",
      "title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials.",
      "quote": "When compared with endurance training, there was a possibly small beneficial effect for HIT (1.2 mL.kg(-1).min(-1); ±0.9 mL.kg(-1).min(-1))"
-    }
-   ]
-  },
-  {
-   "i": "hiit",
-   "kind": "gen",
-   "way": "none",
-   "say": [
-    "Kdo má lepší kondici už v genech, nežije déle.",
-    "People born with genes for better fitness do not live longer."
-   ],
-   "studies": [
-    {
-     "pmid": "38864459",
-     "author": "Kjaergaard",
-     "year": 2025,
-     "journal": "J Clin Endocrinol Metab",
-     "title": "Cardiorespiratory Fitness, Body Composition, Diabetes, and Longevity: A 2-Sample Mendelian Randomization Study.",
-     "quote": "Despite being a strong predictor of mortality, VO2max is not causally associated with T2D or longevity."
     }
    ]
   },
@@ -24572,6 +24609,398 @@
      "journal": "Nat Commun",
      "title": "Air pollution below US regulatory standards and cardiovascular diseases using a double negative control approach.",
      "quote": "With analyses separately restricted to low-pollution areas (PM2.5 < 9 μg/m³, NO2 < 75.2 µg/m3 [40 ppb], warm-season O3 < 88.2 μg/m3 [45 ppb]), we observed positive associations of the three pollutants with hospitalization rates of stroke, heart failure, and atrial fibrillation and flutter."
+    }
+   ]
+  },
+  {
+   "i": "pasivni",
+   "kind": "nat",
+   "way": "back",
+   "say": [
+    "Když Skotsko zakázalo kouření v hospodách a na veřejnosti, ubylo lidí s infarktem o 17 %, v Anglii bez zákazu jen o 4 %. Nejvíc ubyli ti, kdo nikdy nekouřili: o 21 %.",
+    "When Scotland banned smoking in pubs and public places, hospital admissions for heart attacks fell by 17%, in England without a ban by only 4%. They fell most in people who had never smoked: by 21%."
+   ],
+   "studies": [
+    {
+     "pmid": "18669427",
+     "author": "Pell",
+     "year": 2008,
+     "journal": "N Engl J Med",
+     "title": "Smoke-free legislation and hospitalizations for acute coronary syndrome.",
+     "quote": "Overall, the number of admissions for acute coronary syndrome decreased from 3235 to 2684--a 17% reduction (95% confidence interval, 16 to 18)--as compared with a 4% reduction in England (which has no such legislation) during the same period and a mean annual decrease of 3% (maximum decrease, 9%) in Scotland during the decade preceding the study."
+    },
+    {
+     "pmid": "18669427",
+     "author": "Pell",
+     "year": 2008,
+     "journal": "N Engl J Med",
+     "title": "Smoke-free legislation and hospitalizations for acute coronary syndrome.",
+     "quote": "There was a 14% reduction in the number of admissions for acute coronary syndrome among smokers, a 19% reduction among former smokers, and a 21% reduction among persons who had never smoked."
+    },
+    {
+     "pmid": "25328861",
+     "author": "Jones",
+     "year": 2014,
+     "journal": "Curr Environ Health Rep",
+     "title": "Cardiovascular Events Following Smoke-Free Legislations: An Updated Systematic Review and Meta-Analysis.",
+     "quote": "Following the enactment of smoke-free legislations, there was a 12 % reduction in hospitalizations for acute coronary events (pooled RR: 0.88, 95 % CI: 0.85-0.90)."
+    }
+   ]
+  },
+  {
+   "i": "pasivni",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Lidé s geny, které je častěji přivedly do zakouřené práce, měli víc mrtvic a nejspíš i infarktů. Víc rakoviny plic se u nich neukázalo.",
+    "People with genes that more often led them to smoky workplaces had more strokes and probably more heart attacks. More lung cancer did not show up."
+   ],
+   "studies": [
+    {
+     "pmid": "37788476",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Nicotine Tob Res",
+     "title": "Assessing Causality Between Second-Hand Smoking and Potentially Associated Diseases in Multiple Systems: A Two-Sample Mendelian Randomization Study.",
+     "quote": "As shown in Figure 2 , according to the IVW-FE model, we discovered that SHS has a robust significant positive causal correlation with AF and stroke ( p = 6.64E-04 and 5.68E-07, OR = 2.030 and 2.494, 95% CI = 1.350 to 3.051 and 1.743 to 3.569).",
+     "full": 1
+    },
+    {
+     "pmid": "37788476",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Nicotine Tob Res",
+     "title": "Assessing Causality Between Second-Hand Smoking and Potentially Associated Diseases in Multiple Systems: A Two-Sample Mendelian Randomization Study.",
+     "quote": "However, SHS in the workplace might not be associated with lung cancer ( p = .722, OR = 0.862, 95% CI = 0.381 to 1.953)",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "optimismus",
+   "kind": "gen",
+   "way": "help",
+   "say": [
+    "Kdo má geny pro spokojenější povahu, jeho rodiče žili déle. Starší menší studie ale vliv na srdce nenašla.",
+    "People with genes for a more contented nature had parents who lived longer. An older, smaller study found no effect on the heart, though."
+   ],
+   "studies": [
+    {
+     "pmid": "38886532",
+     "author": "Ye",
+     "year": 2024,
+     "journal": "Nat Hum Behav",
+     "title": "Mendelian randomization evidence for the causal effect of mental well-being on healthy aging.",
+     "quote": "Similar association patterns were seen for resilience (β [95% CI] ranging from 0.97 [0.82-1.12] to 1.04 [0.91-1.17] s.d.), self-rated health (0.61 [0.43-0.79] to 0.76 [0.59-0.93] points), healthspan (odds ratio [95% CI] ranging from 1.23 [1.02-1.48] to 1.35 [1.11-1.65]) and parental lifespan (1.77 [0.010-3.54] to 2.95 [1.13-4.76] years)."
+    },
+    {
+     "pmid": "30254091",
+     "author": "Wootton",
+     "year": 2018,
+     "journal": "BMJ",
+     "title": "Evaluation of the causal effects between subjective wellbeing and cardiometabolic health: mendelian randomisation study.",
+     "quote": "No clear evidence of a causal effect was seen between subjective wellbeing and the other cardiometabolic health measures, in either direction."
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Dvě genetické studie, dva výsledky: jedna našla u lidí se sklonem snídani vynechávat víc infarktů, druhá ne.",
+    "Two genetic studies, two results: one found more heart attacks in people prone to skipping breakfast, the other did not."
+   ],
+   "studies": [
+    {
+     "pmid": "39058860",
+     "author": "Guo",
+     "year": 2024,
+     "journal": "Medicine (Baltimore)",
+     "title": "Causal relationship between breakfast skipping and myocardial infarction: Two-sample Mendelian randomization.",
+     "quote": "The study discovered a notable association between breakfast skipping and an increased risk of MI (odds ratios: 1.34, 95% confidence intervals: 1.03-1.76, P = .027)."
+    },
+    {
+     "pmid": "38220394",
+     "author": "Xia",
+     "year": 2024,
+     "journal": "Clin Nutr ESPEN",
+     "title": "Breakfast skipping and traits of cardiometabolic health: A mendelian randomization study.",
+     "quote": "MR results indicated no causal relationship between breakfast shipping with coronary heart disease (odds ratio [OR]: 1.079, 95 % confidence interval [CI]: 0.817-1.426; p = 0.591), stroke (OR: 0.877, 95 % CI: 0.680-1.131; p = 0.311), and type 2 diabetes mellitus (OR: 1.114, 95 % CI: 0.631-1.970; p = 0.709)."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Lidé s geny pro dlouhé sezení u televize mají víc infarktů. U sezení u počítače a v autě se to nepotvrdilo.",
+    "People with genes for long hours in front of the TV have more heart attacks. For sitting at a computer or in a car this was not confirmed."
+   ],
+   "studies": [
+    {
+     "pmid": "36163216",
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Genetic liability to sedentary behavior in relation to myocardial infarction and heart failure: A mendelian randomization study.",
+     "quote": "Genetically determined television watching was associated with MI (odds ratio [OR], 1.38; 95% CI, 1.19-1.59; p = 1.9 × 10-5) and HF (OR, 1.23; 95%CI, 1.09-1.38; p = 7.0 × 10-4) but not AF."
+    },
+    {
+     "pmid": "36163216",
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Nutr Metab Cardiovasc Dis",
+     "title": "Genetic liability to sedentary behavior in relation to myocardial infarction and heart failure: A mendelian randomization study.",
+     "quote": "No consistent evidence was found for the causal effect of computer use and driving on MI, HF, or AF."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Sklon konopí někdy zkusit riziko infarktu ani mrtvice nezvýšil. Sklon k závislosti na něm ale souvisel s mrtvicí a slabším srdcem.",
+    "A genetic tendency to try cannabis did not raise the risk of heart attack or stroke. A tendency to become addicted, though, went with stroke and a weaker heart."
+   ],
+   "studies": [
+    {
+     "pmid": "38093188",
+     "author": "de La Harpe",
+     "year": 2023,
+     "journal": "BMC Cardiovasc Disord",
+     "title": "Cannabis use and atherosclerotic cardiovascular disease: a Mendelian randomization study.",
+     "quote": "There was no causal effect of cannabis use on the risk of CAD (odds ratio (OR) per ever-users vs. never-users 0.93; 95% confidence interval (CI), 0.83 to 1.03) or IS (OR 1.05; 95%CI, 0.93 to 1.19)."
+    },
+    {
+     "pmid": "36277767",
+     "author": "Chen",
+     "year": 2022,
+     "journal": "Front Cardiovasc Med",
+     "title": "Association of cannabis use disorder with cardiovascular diseases: A two-sample Mendelian randomization study.",
+     "quote": "The genetic liability to cannabis use disorder was associated with an augmented risk of coronary artery disease, myocardial infarction, atrial fibrillation, heart failure, deep venous thrombosis, pulmonary embolism, and stroke."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "nat",
+   "way": "back",
+   "say": [
+    "Když americké státy povolily léčebné konopí, přibylo v nich úmrtí na srdce: u mužů o 2,3 %, u žen o 1,3 %.",
+    "When US states allowed medical cannabis, deaths from heart disease rose there: by 2.3% in men and 1.3% in women."
+   ],
+   "studies": [
+    {
+     "pmid": "29227828",
+     "author": "Abouk",
+     "year": 2018,
+     "journal": "Int J Drug Policy",
+     "title": "Examining the relationship between medical cannabis laws and cardiovascular deaths in the US.",
+     "quote": "For men, there is a statistically significant 2.3% increase in the rate of cardiac death following passage. For women, there is a 1.3% increase that is also statistically significant."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "Když partner zemřel na nemoc, která s chudobou ani způsobem života nesouvisí, umírali vdovci i tak častěji. U vdov se to nepotvrdilo. Partner tedy nejspíš chrání hlavně muže.",
+    "When a partner died of a disease unrelated to poverty or way of life, widowers still died more often. In widows this was not confirmed. So a partner probably protects mainly men."
+   ],
+   "studies": [
+    {
+     "pmid": "18513810",
+     "author": "Espinosa",
+     "year": 2008,
+     "journal": "J Health Econ",
+     "title": "Heightened mortality after the death of a spouse: marriage protection or marriage selection?",
+     "quote": "Some causes of death are correlated with socioeconomic characteristics while others are not. Equality in the bereavement effect across these two types of death would signal a causal relationship while no bereavement effect for uncorrelated causes of death would indicate an omitted variables bias. Results indicate that the observed effect for women is subject to an omitted variables bias but the estimates for men indicate a causal relationship."
+    },
+    {
+     "pmid": "38226410",
+     "author": "Kulu",
+     "year": 2024,
+     "journal": "Demography",
+     "title": "Partnership Status, Health, and Mortality: Selection or Protection?",
+     "quote": "We observe some selection into and out of unions on unobserved health characteristics, but the mortality differences by partnership status persist. The study offers strong support for the marital protection hypothesis and extends it to nonmarital partnerships."
+    }
+   ]
+  },
+  {
+   "i": "kultura",
+   "kind": "nat",
+   "way": "none",
+   "say": [
+    "Ve Švýcarsku a v Polsku sledovali tytéž lidi řadu let. Kdo začal chodit za kulturou častěji, tomu se zdraví nezlepšilo.",
+    "In Switzerland and Poland the same people were followed for years. Those who started going out for culture more often did not get healthier."
+   ],
+   "studies": [
+    {
+     "pmid": "27491889",
+     "author": "Węziak-Białowolska",
+     "year": 2016,
+     "journal": "Public Health",
+     "title": "Attendance of cultural events and involvement with the arts-impact evaluation on health and well-being from a Swiss household panel survey.",
+     "quote": "Results showed that long-term health and well-being did not improve significantly as a result of any specific activity in the cultural arena."
+    },
+    {
+     "pmid": "27495252",
+     "author": "Węziak-Białowolska",
+     "year": 2016,
+     "journal": "BMC Public Health",
+     "title": "Cultural events - does attendance improve health? Evidence from a Polish longitudinal study.",
+     "quote": "Results confirmed positive association between cultural attendance and self-reported health. However, in contrast to the often suggested positive causative relationship, such a link was not confirmed by the study."
+    }
+   ]
+  },
+  {
+   "i": "vira",
+   "kind": "nat",
+   "way": "none",
+   "say": [
+    "V izraelských kibucech umírali věřící i nevěřící stejně často, a obojí míň než lidé ve městech. Rozhoduje tedy nejspíš společenství, ne víra.",
+    "In Israeli kibbutzim religious and secular members died equally often, and both less than people in cities. So what matters is probably the community, not the faith."
+   ],
+   "studies": [
+    {
+     "pmid": "41722002",
+     "author": "Pinchas-Mizrachi",
+     "year": 2026,
+     "journal": "J Relig Health",
+     "title": "Revisiting the Link Between Communal Context, Religiosity and Mortality: A 31-Year Historical Cohort Study of Kibbutzim and Ultra-Orthodox Communities in Israel.",
+     "quote": "Religious and secular kibbutz members exhibited similar mortality rates, both kibbutz groups having a lower mortality rate than urban Ultra-Orthodox and urban non-Ultra-Orthodox residents."
+    }
+   ]
+  },
+  {
+   "i": "drina",
+   "kind": "gen",
+   "way": "back",
+   "say": [
+    "Geny pro pohyb ve volném čase souvisejí s lepším zdravím a delším životem. U genů pro pohyb v práci je ten přínos menší.",
+    "Genes for exercise in free time go with better health and a longer life. For genes for physical activity at work the benefit is smaller."
+   ],
+   "studies": [
+    {
+     "pmid": "40691405",
+     "author": "Galimberti",
+     "year": 2025,
+     "journal": "Nat Genet",
+     "title": "A contextual genomic perspective on physical activity and its relationship to health, well being and illness.",
+     "quote": "Leisure-time PA was genetically distinct from PA at home or work, with the latter two showing less health benefit with respect to health outcomes and lifespan."
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "kind": "trial",
+   "way": "calm",
+   "say": [
+    "Jediná noc s rozsvíceným pokojem zrychlila spícím lidem tep a ráno zhoršila účinek inzulinu. Slabé světélko cukr v krvi nezměnilo.",
+    "A single night with the room light on sped up sleepers’ heartbeat and made insulin work worse in the morning. A faint glow did not change blood sugar."
+   ],
+   "studies": [
+    {
+     "pmid": "35286195",
+     "author": "Mason",
+     "year": 2022,
+     "journal": "Proc Natl Acad Sci U S A",
+     "title": "Light exposure during sleep impairs cardiometabolic function.",
+     "quote": "This laboratory study shows that, in healthy adults, one night of moderate (100 lx) light exposure during sleep increases nighttime heart rate, decreases heart rate variability (higher sympathovagal balance), and increases next-morning insulin resistance when compared to sleep in a dimly lit (<3 lx) environment."
+    },
+    {
+     "pmid": "34153798",
+     "author": "Chamorro",
+     "year": 2021,
+     "journal": "Sleep Med",
+     "title": "Acute mild dim light at night slightly modifies sleep but does not affect glucose homeostasis in healthy men.",
+     "quote": "Glucose, insulin, and c-peptide were not altered by dLAN (all p > 0.14)."
+    }
+   ]
+  },
+  {
+   "i": "denni",
+   "kind": "trial",
+   "way": "steady",
+   "say": [
+    "Třináct lidí s cukrovkou strávilo 4,5 pracovního dne u okna a stejně dlouho pod umělým světlem. U okna měli cukr déle v normě.",
+    "Thirteen people with diabetes spent 4.5 office days by a window and the same under artificial light. By the window their blood sugar stayed in the normal range for longer."
+   ],
+   "studies": [
+    {
+     "pmid": "41418772",
+     "author": "Harmsen",
+     "year": 2026,
+     "journal": "Cell Metab",
+     "title": "Natural daylight during office hours improves glucose control and whole-body substrate metabolism.",
+     "quote": "In a randomized crossover design (NCT05263232), 13 individuals with type 2 diabetes were exposed to natural daylight facilitated through windows vs. constant artificial lighting during office hours for 4.5 consecutive days. Continuous glucose monitoring revealed that participants spent more time in the normal glucose range, and whole-body substrate metabolism shifted toward a greater reliance on fat oxidation during daylight."
+    }
+   ]
+  },
+  {
+   "i": "kolo",
+   "kind": "trial",
+   "way": "fit",
+   "say": [
+    "Kdo v pokusu 8 týdnů dojížděl do práce na kole, zvedl kondici o 2,6 jednotky proti ostatním. Tlak ani váha se v malých pokusech průkazně nezměnily.",
+    "People who cycled to work for 8 weeks in a trial gained 2.6 units of fitness over the others. Blood pressure and weight did not clearly change in small trials."
+   ],
+   "studies": [
+    {
+     "pmid": "21708185",
+     "author": "Møller",
+     "year": 2011,
+     "journal": "Prev Med",
+     "title": "The effect on cardiorespiratory fitness after an 8-week period of commuter cycling--a randomized controlled study in adults.",
+     "quote": "After 8 weeks VO(2)max (mL O(2) min(-1)) and cardiorespiratory fitness (mL O(2) kg(-1) min(-1)) were significantly improved in the cycling group when compared to the control group. Delta change in VO(2)max between groups equaled 206 mL O(2) min(-1) (p=0.005) and delta change in cardiorespiratory fitness equaled 2.6 mL O(2) kg(-1) min(-1) (p=0.003)."
+    },
+    {
+     "pmid": "38658416",
+     "author": "Oja",
+     "year": 2024,
+     "journal": "Sports Med Open",
+     "title": "Health Benefits of Different Sports: a Systematic Review and Meta-Analysis of Longitudinal and Intervention Studies Including 2.6 Million Adult Participants.",
+     "quote": "We did not find significant effects of cycling on body mass, body mass index (BMI), systolic blood pressure and diastolic blood pressure ( p > 0.05 for all; Table 1 and Additional file 6 ).",
+     "full": 1
+    },
+    {
+     "pmid": "40179036",
+     "author": "Novis",
+     "year": 2025,
+     "journal": "Eur J Sport Sci",
+     "title": "Effects of Commuter Cycling on Physical Activity, Cardiometabolic Health and Body Composition.",
+     "quote": "max increased in CYC (10.5 ± 16.2%), decreased in CON (-2.8 ± 12.3%) (p = 0.03)."
+    }
+   ]
+  },
+  {
+   "i": "hiit",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Kdo má lepší kondici už v genech, nežije déle. Jedna ze dvou studií u něj ale našla méně cukrovky.",
+    "People born with genes for better fitness do not live longer. One of two studies did find less diabetes in them, though."
+   ],
+   "studies": [
+    {
+     "pmid": "38864459",
+     "author": "Kjaergaard",
+     "year": 2025,
+     "journal": "J Clin Endocrinol Metab",
+     "title": "Cardiorespiratory Fitness, Body Composition, Diabetes, and Longevity: A 2-Sample Mendelian Randomization Study.",
+     "quote": "Despite being a strong predictor of mortality, VO2max is not causally associated with T2D or longevity."
+    },
+    {
+     "pmid": "37400433",
+     "author": "Cai",
+     "year": 2023,
+     "journal": "Nat Commun",
+     "title": "Causal associations between cardiorespiratory fitness and type 2 diabetes.",
+     "quote": "In a Mendelian Randomisation framework, we demonstrate that higher genetically predicted fitness is causally associated with lower risk of type 2 diabetes independent of adiposity."
     }
    ]
   }

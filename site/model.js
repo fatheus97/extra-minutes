@@ -69,9 +69,9 @@ export function current(list, year) {
   return count(fresh) >= 3 ? fresh : a;
 }
 
-// Spojení více metaanalýz téhož srovnání.
-// Metaanalýzy sdílejí část původních studií, takže nejsou nezávislé. Váha je podle přesnosti,
-// ale nejistota se bere, jako by byly plně korelované, plus rozptyl mezi nimi (DerSimonian-Laird).
+// Spojení více prací o témž srovnání, váha je podle přesnosti.
+// Metaanalýzy sdílejí část původních studií, takže nejsou nezávislé: jejich nejistota se bere, jako by byly plně korelované, plus rozptyl mezi nimi (DerSimonian-Laird).
+// Samostatné studie (kind 'one') mají každá jiné lidi (o to se stará `same`), a tak nejistotu zmenšují. Jen když každá práce zvlášť prokázala stejný směr: když se hádají, víc lidí jistotu nepřidá.
 export function pool(list) {
   const x = list.map(e => {
     const k = e.power ?? 1;
@@ -87,10 +87,11 @@ export function pool(list) {
   const tau2 = x.length > 1 ? Math.max(0, (Q - (x.length - 1)) / C) : 0;
   const v = x.map(i => 1 / (i.se ** 2 + tau2)), V = v.reduce((a, b) => a + b, 0);
   const mu = x.reduce((s, i, j) => s + v[j] * i.y, 0) / V;
-  const within = x.reduce((s, i, j) => s + v[j] / V * i.se, 0);
-  const se = Math.sqrt(within ** 2 + tau2);
   // Prokázala stejný směr každá práce zvlášť? Pak rozpor jen ve velikosti neznamená „neprokázáno“.
   const agree = x.every(i => Math.abs(i.y) > 1.959964 * i.se && i.y * mu > 0);
+  const own = j => agree && list[j].kind === 'one', w1 = v.map(i => i / V), sum = f => x.reduce((s, i, j) => s + f(i, w1[j], j), 0);
+  const within = sum((i, w, j) => own(j) ? 0 : w * i.se), block = sum((i, w, j) => own(j) ? 0 : w);
+  const se = Math.sqrt(within ** 2 + block ** 2 * tau2 + sum((i, w, j) => own(j) ? w ** 2 * (i.se ** 2 + tau2) : 0));
   // Jediná práce, jejíž zveřejněné rozmezí sahá na 1,00, neprokázala nic. Přepočet ze zaokrouhlených čísel by ji mohl o vlásek pustit.
   const edge = list.length === 1 && (list[0].lo - 1) * (list[0].hi - 1) <= 0;
   return { logHR: mu, se, tau2, k: x.length, agree, edge };
