@@ -146,6 +146,7 @@ test('kombinace: v jedné skupině se účinky nesčítají naplno', () => {
   const i = (id, group, l, had = 0) => ({ id, group, ramp: 0, had, hr: { logHR: l } });
   const sum = (a, all) => m.combine(a, all).reduce((s, e) => s + e.logHR, 0);
   near(sum([i('a', 'x', -.2), i('b', 'x', -.1)]), -.25, 1e-12); near(sum([i('a', 'x', -.2), i('b', 'y', -.1)]), -.3, 1e-12);
+  near(sum([i('a', 'x', -.2), { ...i('b', 'x', -.1), apart: 1 }]), -.3, 1e-12); near(m.kept([.5, .8], .4), 1, 1e-12); near(m.kept([.8, .5], .5), 0, 1e-12);
   // Co už člověk má, přidávaný návyk oslabí. Pořadí přidávání na součtu nic nemění.
   const have = i('b', 'x', 0, -.2), add = i('a', 'x', -.1);
   near(sum([add], [have, add]), -.05, 1e-12); near(sum([i('a', 'x', -.4)], [have]), -.3, 1e-12);

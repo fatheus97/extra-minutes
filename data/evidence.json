@@ -24045,6 +24045,535 @@
      "quote": "low-risk drinking was associated with higher cancer mortality (HR, 1.11; 95% CI, 1.01-1.22). While no associations were found for low- or moderate-risk drinking patterns vs occasional drinking among individuals without socioeconomic or health-related risk factors, low-risk drinking was associated with higher cancer mortality (HR, 1.15; 95% CI, 1.01-1.30)"
     }
    ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Kdo hodně sportoval, prožil mezi 50. a 75. rokem o 2,9 roku víc bez chronické nemoci než ten, kdo se nehýbal. V dobrém zdraví to bylo dokonce o 6,3 roku víc.",
+    "People who exercised a lot had 2.9 more years free of chronic disease between ages 50 and 75 than inactive people. In good health it was even 6.3 more years."
+   ],
+   "yr": 2.9,
+   "studies": [
+    {
+     "pmid": "29546375",
+     "author": "Leskinen",
+     "year": 2018,
+     "journal": "Age Ageing",
+     "title": "Physical activity level as a predictor of healthy and chronic disease-free life expectancy between ages 50 and 75.",
+     "quote": "On average, vigorously active men and women lived 6.3 years longer in good health and 2.9 years longer without chronic diseases between ages 50 and 75 compared to inactive individuals."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Kuřáci v 65 letech měli před sebou o 2,5 roku kratší život a o 2 roky dřív přestali zvládat chůzi.",
+    "At 65, smokers had 2.5 years less to live and lost their ability to get around 2 years earlier."
+   ],
+   "yr": 2,
+   "studies": [
+    {
+     "pmid": "33249489",
+     "author": "Kingston",
+     "year": 2021,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "The Impact of Smoking and Obesity on Disability-Free Life Expectancy in Older Australians.",
+     "quote": "Compared to those without either risk factor, high educated nonobese smokers at age 65 lived shorter lives (men and women: 2.5 years) and fewer years free of mobility disability (men: 2.1 years; women: 2.0 years), with similar results for ADL disability."
+    }
+   ]
+  },
+  {
+   "i": "hmotnost",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "V pokusu s lidmi s nadváhou a cukrovkou vedené hubnutí přidalo 0,9 roku bez postižení, i když celý život neprodloužilo. Lidé se silnou obezitou onemocní dřív: mezi 40. a 75. rokem přijdou muži o 8,5 a ženy o 7,3 zdravého roku.",
+    "In a trial of people with overweight and diabetes, guided weight loss added 0.9 years without disability, though not to total lifespan. People with severe obesity fall ill earlier: between 40 and 75 men lose 8.5 and women 7.3 healthy years."
+   ],
+   "yr": 0.9,
+   "studies": [
+    {
+     "pmid": "29545462",
+     "author": "Gregg",
+     "year": 2018,
+     "journal": "Diabetes Care",
+     "title": "Impact of Intensive Lifestyle Intervention on Disability-Free Life Expectancy: The Look AHEAD Study.",
+     "quote": "For a 60-year-old, this effect translates to 0.9 more disability-free years (12.0 years [95% CI 11.5-12.4] vs. 11.1 years [95% CI 10.6-11.7]) but no difference in total years of life."
+    },
+    {
+     "pmid": "30177479",
+     "author": "Nyberg",
+     "year": 2018,
+     "journal": "Lancet Public Health",
+     "title": "Obesity and loss of disease-free years owing to major non-communicable diseases: a multicohort study.",
+     "quote": "Disease-free years from age 40 years to 75 years associated with underweight (BMI <18.5 kg/m2), overweight (≥25 kg/m2 to <30 kg/m2), and obesity (class I [mild] ≥30 kg/m2 to <35 kg/m2; class II-III [severe] ≥35 kg/m2) compared with normal weight (≥18.5 kg/m2 to <25 kg/m2) were estimated."
+    },
+    {
+     "pmid": "30177479",
+     "author": "Nyberg",
+     "year": 2018,
+     "journal": "Lancet Public Health",
+     "title": "Obesity and loss of disease-free years owing to major non-communicable diseases: a multicohort study.",
+     "quote": "Compared with normal weight, the loss of disease-free years in men was 1.8 (95% CI -1.3 to 4.9) for underweight, 1.1 (0.7 to 1.5) for overweight, 3.9 (2.9 to 4.9) for class I obese, and 8.5 (7.1 to 9.8) for class II-III obese."
+    },
+    {
+     "pmid": "30177479",
+     "author": "Nyberg",
+     "year": 2018,
+     "journal": "Lancet Public Health",
+     "title": "Obesity and loss of disease-free years owing to major non-communicable diseases: a multicohort study.",
+     "quote": "The corresponding estimates for women were 0.0 (-1.4 to 1.4) for underweight, 1.1 (0.6 to 1.5) for overweight, 2.7 (1.5 to 3.9) for class I obese, and 7.3 (6.1 to 8.6) for class II-III obese."
+    },
+    {
+     "pmid": "30177479",
+     "author": "Nyberg",
+     "year": 2018,
+     "journal": "Lancet Public Health",
+     "title": "Obesity and loss of disease-free years owing to major non-communicable diseases: a multicohort study.",
+     "quote": "The loss of disease-free years associated with class II-III obesity varied between 7.1 and 10.0 years in subgroups of participants of different socioeconomic level, physical activity level, and smoking habit."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Lidé s nejlepším jídelníčkem prožili po padesátce 23,9 roku bez infarktu, mrtvice a cukrovky, s nejhorším 21,4 roku. Bylo to celkové skóre zdravého jídla, středomořské je mu hodně podobné.",
+    "People with the best diet had 23.9 years after 50 without heart attack, stroke or diabetes, those with the worst 21.4 years. It was an overall healthy-eating score, which is very close to the Mediterranean one."
+   ],
+   "yr": 2.5,
+   "from": [
+    23.9,
+    21.4
+   ],
+   "studies": [
+    {
+     "pmid": "31927573",
+     "author": "Lagström",
+     "year": 2020,
+     "journal": "Am J Clin Nutr",
+     "title": "Diet quality as a predictor of cardiometabolic disease-free life expectancy: the Whitehall II cohort study.",
+     "quote": "The number of cardiometabolic disease-free life-years after age 50 was 23.9 y (95% CI: 23.0, 24.9 y) for participants with the healthiest diet, that is, a higher score on the AHEI-2010, and 21.4 y (95% CI: 20.6, 22.3 y) for participants with the unhealthiest diet."
+    },
+    {
+     "pmid": "40128348",
+     "author": "Tessier",
+     "year": 2025,
+     "journal": "Nat Med",
+     "title": "Optimal dietary patterns for healthy aging.",
+     "quote": "The odds ratios for the highest quintile versus the lowest ranged from 1.45 (95% confidence interval (CI) = 1.35-1.57; healthful plant-based diet) to 1.86 (95% CI = 1.71-2.01; Alternative Healthy Eating Index)."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Osamělým lidem v izolaci přišla vážná tělesná nemoc dřív: ženám o 2,4 a mužům o 1,7 roku. Japonští senioři, kteří chodili aspoň na jednu společnou aktivitu, žili bez postižení 20,9 roku, ostatní 17,8.",
+    "Lonely, isolated people got a major physical disease earlier: women by 2.4 and men by 1.7 years. Older Japanese men who joined at least one group activity lived 20.9 years without disability, the others 17.8."
+   ],
+   "yr": 1.7,
+   "studies": [
+    {
+     "pmid": "42624836",
+     "author": "Wang",
+     "year": 2026,
+     "journal": "Nat Commun",
+     "title": "Associations of loneliness, social isolation and healthy lifestyle with life expectancy free of major physical disease and mental disorder.",
+     "quote": "At age 50, women and men experiencing both loneliness and social isolation, as compared to their counterparts experiencing neither, live 2.4 and 1.7 fewer years free of physical disease and 3.7 and 5.8 fewer years free of mental disorder, respectively."
+    },
+    {
+     "pmid": "33775973",
+     "author": "Matsuyama",
+     "year": 2022,
+     "journal": "J Epidemiol",
+     "title": "Association Between Social Participation and Disability-free Life Expectancy in Japanese Older People: The Ohsaki Cohort 2006 Study.",
+     "quote": "The results revealed that DFLE according to the number of social participations was 17.8 years (95% confidence interval [CI], 17.3-18.2) for no activities, 20.9 (95% CI, 20.4-21.5) for one activity, 21.5 (95% CI, 20.9-22.0) for two activities, and 22.7 (95% CI, 22.1-23.2) for three activities in men"
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Špatní spáči měli infarkt nebo mrtvici dřív: ženy o 1,80 a muži o 2,31 roku. Nejde jen o délku, počítalo se i chrápání, nespavost a únava přes den.",
+    "Poor sleepers had a heart attack or stroke earlier: women by 1.80 and men by 2.31 years. It is not only about hours; snoring, insomnia and daytime tiredness counted too."
+   ],
+   "yr": 1.8,
+   "studies": [
+    {
+     "pmid": "36859313",
+     "author": "Huang",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Influence of poor sleep on cardiovascular disease-free life expectancy: a multi-resource-based population cohort study.",
+     "quote": "We observed a gradual loss in CVD-free life expectancy toward poor sleep such as, compared with healthy sleepers, poor sleepers lost 1.80 [95% CI 0.96-2.75] and 2.31 [1.46-3.29] CVD-free years in females and males, respectively"
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Kdo se málo dívá na televizi, prožil asi o 0,8 roku víc bez infarktu, mrtvice a srdečního selhání.",
+    "People who watched little TV had about 0.8 more years without heart attack, stroke or heart failure."
+   ],
+   "yr": 0.8,
+   "studies": [
+    {
+     "pmid": "31495291",
+     "author": "Cuthbertson",
+     "year": 2019,
+     "journal": "J Am Heart Assoc",
+     "title": "Associations of Leisure-Time Physical Activity and Television Viewing With Life Expectancy Free of Nonfatal Cardiovascular Disease: The ARIC Study.",
+     "quote": "Compared with viewing more television, watching less television was associated with longer life expectancy free of CHD, stroke, and HF (≈0.8 year)"
+    }
+   ]
+  },
+  {
+   "i": "tlak",
+   "kind": "well",
+   "way": "well",
+   "say": [
+    "Lidé s vysokým tlakem dostali nemoc srdce nebo cév o 5 let dřív. Za život ji mělo 63 % z nich, s normálním tlakem 46 %.",
+    "People with high blood pressure developed heart or vessel disease 5 years earlier. Over a lifetime 63% of them had it, against 46% with normal pressure."
+   ],
+   "yr": 5,
+   "studies": [
+    {
+     "pmid": "24881994",
+     "author": "Rapsomaniki",
+     "year": 2014,
+     "journal": "Lancet",
+     "title": "Blood pressure and incidence of twelve cardiovascular diseases: lifetime risks, healthy life-years lost, and age-specific associations in 1·25 million people.",
+     "quote": "People with hypertension (blood pressure ≥140/90 mm Hg or those receiving blood pressure-lowering drugs) had a lifetime risk of overall cardiovascular disease at 30 years of age of 63.3% (95% CI 62.9-63.8) compared with 46.1% (45.5-46.8) for those with normal blood pressure, and developed cardiovascular disease 5.0 years earlier (95% CI 4.8-5.2)."
+    }
+   ]
+  },
+  {
+   "i": "optimismus",
+   "kind": "well",
+   "way": "old",
+   "say": [
+    "Nejoptimističtější ženy měly o 23 % větší šanci zestárnout bez vážné nemoci, s dobrou pamětí a pohyblivé.",
+    "The most optimistic women were 23% more likely to grow old free of major disease, with a good memory and still mobile."
+   ],
+   "studies": [
+    {
+     "pmid": "30573140",
+     "author": "James",
+     "year": 2019,
+     "journal": "Am J Prev Med",
+     "title": "Optimism and Healthy Aging in Women.",
+     "quote": "After adjusting for sociodemographic factors and depression, the most (top quartile) versus least (bottom quartile) optimistic women had a 23% greater likelihood of healthy aging (95% CI=1.16, 1.30)."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "well",
+   "way": "old",
+   "say": [
+    "Ženy, které jedly víc vlákniny a kvalitních sacharidů, častěji zestárly ve zdraví. Při nejhorším poměru sacharidů a vlákniny byla šance asi o třetinu menší.",
+    "Women who ate more fibre and good-quality carbohydrates more often grew old in good health. With the worst carbohydrate-to-fibre ratio the odds were about a third lower."
+   ],
+   "studies": [
+    {
+     "pmid": "40377936",
+     "author": "Ardisson Korat",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Dietary Carbohydrate Intake, Carbohydrate Quality, and Healthy Aging in Women.",
+     "quote": "A higher GI (OR, 0.76; 95% CI, 0.67-0.87) and carbohydrate-to-fiber ratio (OR, 0.71; 95% CI, 0.62-0.81) were inversely associated with healthy aging when comparing extreme quintiles."
+    }
+   ]
+  },
+  {
+   "i": "bilkoviny",
+   "kind": "well",
+   "way": "old",
+   "say": [
+    "Pomáhaly hlavně rostlinné: každá 3 % energie navíc zvedla šanci na zdravé stáří skoro o dvě pětiny. U živočišných byl rozdíl nepatrný.",
+    "Mostly the plant ones helped: every extra 3% of energy came with almost two fifths better odds of healthy ageing. With animal protein the gap was tiny."
+   ],
+   "studies": [
+    {
+     "pmid": "38309825",
+     "author": "Ardisson Korat",
+     "year": 2024,
+     "journal": "Am J Clin Nutr",
+     "title": "Dietary protein intake in midlife in relation to healthy aging - results from the prospective Nurses' Health Study cohort.",
+     "quote": "The ORs (95% confidence intervals) per 3%-energy increment with healthy aging were 1.05 (1.01, 1.10) for total protein, 1.07 (1.02, 1.11) for animal protein, 1.14 (1.06, 1.23) for dairy protein, and 1.38 (1.24, 1.54) for plant protein."
+    }
+   ]
+  },
+  {
+   "i": "lehky",
+   "kind": "well",
+   "way": "old",
+   "say": [
+    "Vyměnit hodinu televize za lehkou práci doma zvedlo šanci na zdravé stáří jen o kousek, za svižný pohyb o víc než čtvrtinu.",
+    "Swapping an hour of TV for light work at home raised the odds of healthy ageing only a little, for brisk exercise by more than a quarter."
+   ],
+   "studies": [
+    {
+     "pmid": "38861256",
+     "author": "Shi",
+     "year": 2024,
+     "journal": "JAMA Netw Open",
+     "title": "Sedentary Behaviors, Light-Intensity Physical Activity, and Healthy Aging.",
+     "quote": "Replacing 1 hour of sitting watching television with LPA-Home (OR, 1.08; 95% CI, 1.05-1.12), LPA-Work (OR, 1.10; 95% CI, 1.07-1.14), or MVPA (OR, 1.28; 95% CI, 1.23-1.34) was associated with increased odds of healthy aging."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Televize nemůže za smrtelné nehody, přesto s nimi vyšla spojená skoro stejně jako s infarkty: 1,06 proti 1,09. Autoři soudí, že za obojím stojí spíš to, jak jinak diváci žijí.",
+    "TV cannot cause fatal accidents, yet it was linked to them almost as much as to heart disease: 1.06 against 1.09. The authors think both reflect how else heavy viewers live."
+   ],
+   "studies": [
+    {
+     "pmid": "31959721",
+     "author": "Hamer",
+     "year": 2020,
+     "journal": "J Epidemiol Community Health",
+     "title": "Association between TV viewing and heart disease mortality: observational study using negative control outcome.",
+     "quote": "Associations were attenuated for both outcomes and were considerably converged after adjustment for confounders; IHD (HR=1.09, 95% CI, 1.06 to 1.12) and accidental death (HR=1.06, 95% CI, 0.98 to 1.15). The pattern of results for TV with an implausible outcome mirrored that of IHD, suggesting that observed associations between TV and heart disease are likely to be driven by confounding."
+    }
+   ]
+  },
+  {
+   "i": "schody",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Chůze po schodech doma nemůže zabránit rakovině plic, přesto s ní vyšla spojená stejně jako s úmrtím celkově. Účinek je proto nejspíš menší, než vypadá.",
+    "Climbing stairs at home cannot prevent lung cancer, yet it was linked to it just as much as to death overall. So the effect is probably smaller than it looks."
+   ],
+   "studies": [
+    {
+     "pmid": "33543604",
+     "author": "Sanchez-Lastra",
+     "year": 2021,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "Stair climbing and mortality: a prospective cohort study from the UK Biobank.",
+     "quote": "The association between stair climbing and lung cancer was similar to that of all-cause mortality. Climbing more than five flights of stairs at home per day was associated with a lower risk of all-cause and cancer mortality, but not CVD mortality, compared with those who did not take the stairs. The magnitude of the association was small and appeared susceptible to residual confounding."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Kdo se hýbal, umíral méně na srdce (0,75), ale o něco méně i při nehodách (0,86), i když to druhé jisté není. Pohyb podle autorů opravdu chrání, jen o něco méně, než studie ukazují. I proto od našich čísel strháváme.",
+    "People who moved more died less of heart disease (0.75) but slightly less in accidents too (0.86), where it is not certain. The authors conclude that exercise really protects, just somewhat less than studies suggest. That is one reason we discount our numbers."
+   ],
+   "studies": [
+    {
+     "pmid": "30541040",
+     "author": "Hamer",
+     "year": 2019,
+     "journal": "Int J Epidemiol",
+     "title": "Examining associations between physical activity and cardiovascular mortality using negative control outcomes.",
+     "quote": "Physical activity (per SD unit increase in MET-hr-wk) was inversely associated with CVD [hazard ratio (HR) = 0.75; 95% confidence interval (CI), 0.70, 0.80]; the point estimate between physical activity and accidental death was in the same direction but of lesser magnitude (HR = 0.86; 95% CI: 0.69, 1.07)."
+    },
+    {
+     "pmid": "30541040",
+     "author": "Hamer",
+     "year": 2019,
+     "journal": "Int J Epidemiol",
+     "title": "Examining associations between physical activity and cardiovascular mortality using negative control outcomes.",
+     "quote": "Inverse associations between physical activity and risk of CVD mortality are likely causal but of a smaller magnitude than commonly observed."
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Ve velké americké studii umírali lidé pijící kávu méně i na úrazy a nehody. To káva sotva dokáže, takže část jejího účinku je nejspíš klam.",
+    "In a large US study, coffee drinkers died less of injuries and accidents too. Coffee can hardly do that, so part of its effect is probably an illusion."
+   ],
+   "studies": [
+    {
+     "pmid": "22591295",
+     "author": "Freedman",
+     "year": 2012,
+     "journal": "N Engl J Med",
+     "title": "Association of coffee drinking with total and cause-specific mortality.",
+     "quote": "Inverse associations were observed for deaths due to heart disease, respiratory disease, stroke, injuries and accidents, diabetes, and infections, but not for deaths due to cancer."
+    },
+    {
+     "pmid": "22591295",
+     "author": "Freedman",
+     "year": 2012,
+     "journal": "N Engl J Med",
+     "title": "Association of coffee drinking with total and cause-specific mortality.",
+     "quote": "We examined the association of coffee drinking with subsequent total and cause-specific mortality among 229,119 men and 173,141 women in the National Institutes of Health-AARP Diet and Health Study who were 50 to 71 years of age at baseline."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "V japonské studii umírali lidé s vlákninou v jídle méně i na úrazy. Část účinku tedy dělá to, že žijí zdravěji i jinak.",
+    "In a Japanese study, people who ate more fibre died less of injuries too. So part of the effect comes from living healthier in other ways."
+   ],
+   "studies": [
+    {
+     "pmid": "31990973",
+     "author": "Katagiri",
+     "year": 2020,
+     "journal": "Am J Clin Nutr",
+     "title": "Dietary fiber intake and total and cause-specific mortality: the Japan Public Health Center-based prospective study.",
+     "quote": "Increased quintiles of dietary fiber intake were significantly associated with decreased mortality due to total cardiovascular disease (CVD), respiratory disease, and injury in both men and women, whereas dietary fiber intake was inversely associated with cancer mortality in men but not women."
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "V japonské studii umíraly ženy, které jedly hodně brokolice a zelí, méně i na úrazy. Část účinku zeleniny je tedy nejspíš klam.",
+    "In a Japanese study, women who ate a lot of broccoli and cabbage died less of injuries too. So part of the effect of vegetables is probably an illusion."
+   ],
+   "studies": [
+    {
+     "pmid": "29739681",
+     "author": "Mori",
+     "year": 2019,
+     "journal": "Clin Nutr",
+     "title": "Cruciferous vegetable intake and mortality in middle-aged adults: A prospective cohort study.",
+     "quote": "Cruciferous vegetable intake was associated with lower cancer mortality in men, as well as with heart disease-, cerebrovascular disease-, and injury-related mortality in women."
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Kdo jedl víc průmyslového jídla, umíral častěji i při nehodách. To jídlem nebude, takže část jeho škody je nejspíš klam.",
+    "People who ate more ultra-processed food died more often in accidents too. Food is not to blame for that, so part of its harm is probably an illusion."
+   ],
+   "studies": [
+    {
+     "pmid": "37989797",
+     "author": "Morales-Berstein",
+     "year": 2024,
+     "journal": "Eur J Nutr",
+     "title": "Ultra-processed foods, adiposity and risk of head and neck cancer and oesophageal adenocarcinoma in the European Prospective Investigation into Cancer and Nutrition study: a mediation analysis.",
+     "quote": "UPF consumption was positively associated with accidental death in the negative control analysis."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Svobodní Japonci umírali častěji na srdce (3,05), ale i na vnější příčiny jako nehody (2,18). Zčásti tedy jde o to, kdo partnera najde, a o život s menším rizikem.",
+    "Never-married Japanese men died more of heart disease (3.05) but also of external causes such as accidents (2.18). So it is partly about who finds a partner and about a less risky life."
+   ],
+   "studies": [
+    {
+     "pmid": "17484786",
+     "author": "Ikeda",
+     "year": 2007,
+     "journal": "BMC Public Health",
+     "title": "Marital status and mortality among Japanese men and women: the Japan Collaborative Cohort Study.",
+     "quote": "Compared with married men, never-married men showed higher risks of mortality from cardiovascular disease [relative risk (RR) = 3.05, 95% confidence interval (CI) 2.03-4.60], respiratory disease (RR = 2.43, 95%CI 1.27-4.63), external causes (RR = 2.18, 95%CI 1.05-4.54) and all causes (RR = 1.91, 95%CI 1.51-2.42) after adjustment for potentially confounding variables."
+    }
+   ]
+  },
+  {
+   "i": "chripka",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Ve starší studii umírali očkovaní o 51 % méně i mimo chřipkovou sezonu, kdy očkování chránit nemůže. Po lepším očištění rozdíl zmizel. Novější finská studie touto zkouškou prošla.",
+    "In an older study, vaccinated people died 51% less even outside flu season, when the shot cannot protect them. After better adjustment the gap was gone. A newer Finnish study passed this check."
+   ],
+   "studies": [
+    {
+     "pmid": "18556629",
+     "author": "Eurich",
+     "year": 2008,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Mortality reduction with influenza vaccine in patients with pneumonia outside \"flu\" season: pleiotropic benefits or residual confounding?",
+     "quote": "The 51% reduction in mortality with vaccination initially observed in patients with pneumonia who did not have influenza was most likely a result of confounding."
+    },
+    {
+     "pmid": "34505568",
+     "author": "Baum",
+     "year": 2021,
+     "journal": "Euro Surveill",
+     "title": "Spotlight influenza: Estimation of influenza vaccine effectiveness in elderly people with assessment of residual confounding by negative control outcomes, Finland, 2012/13 to 2019/20.",
+     "quote": "The adjusted off-season hazard ratio estimates varied between 1.00 (95% CI: 0.94-1.05) and 1.08 (95% CI: 1.01-1.15), indicating that residual confounding was absent or negligible."
+    }
+   ]
+  },
+  {
+   "i": "rehab",
+   "kind": "ctrl",
+   "way": "pass",
+   "say": [
+    "Kdo na cvičení po infarktu chodil, měl méně dalších infarktů, ale zlomenin stejně jako ostatní. Rozdíl tedy nedělá jen to, že chodí zdravější lidé.",
+    "People who attended exercise after a heart attack had fewer further attacks but just as many fractures as the rest. So the gap is not only down to healthier people showing up."
+   ],
+   "studies": [
+    {
+     "pmid": "31592930",
+     "author": "Bush",
+     "year": 2020,
+     "journal": "J Cardiopulm Rehabil Prev",
+     "title": "Effect of Initiating Cardiac Rehabilitation After Myocardial Infarction on Subsequent Hospitalization in Older Adults.",
+     "quote": "At 1 yr post-discharge, CR initiators had a lower risk of recurrent MI (4.2% [95% CI, 3.5-5.1]), cardiovascular (15.7% [95% CI, 14.3-17.2]), and all-cause (30.4% [95% CI, 28.8-32.1]) hospitalization than noninitiators (5.2% [95% CI, 5.0-5.5]; 18.0% [95% CI, 17.6-18.4]; and 33.2% [95% CI, 32.5-33.8], respectively). There was no difference in fracture risk (negative control outcome)."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "ctrl",
+   "way": "pass",
+   "say": [
+    "Studie, která odečetla i neznámé vlivy, našla škodu na srdci a mozku dál, a to i ve vzduchu čistším, než žádají americké limity.",
+    "A study that also removed unknown influences still found harm to the heart and brain, even in air cleaner than US limits require."
+   ],
+   "studies": [
+    {
+     "pmid": "39349441",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Nat Commun",
+     "title": "Air pollution below US regulatory standards and cardiovascular diseases using a double negative control approach.",
+     "quote": "We use a double negative control approach to examine the association between long-term exposure to air pollution at low concentration and cardiovascular hospitalizations among US Medicare beneficiaries aged ≥65 years between 2000 and 2016."
+    },
+    {
+     "pmid": "39349441",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Nat Commun",
+     "title": "Air pollution below US regulatory standards and cardiovascular diseases using a double negative control approach.",
+     "quote": "With analyses separately restricted to low-pollution areas (PM2.5 < 9 μg/m³, NO2 < 75.2 µg/m3 [40 ppb], warm-season O3 < 88.2 μg/m3 [45 ppb]), we observed positive associations of the three pollutants with hospitalization rates of stroke, heart failure, and atrial fibrillation and flutter."
+    }
+   ]
   }
  ],
  "chain": {
@@ -24512,6 +25041,112 @@
      "journal": "BMJ",
      "title": "Time to benefit for colorectal cancer screening: survival meta-analysis of flexible sigmoidoscopy trials.",
      "quote": "It took 9.4 years (7.6 to 11.3) to observe an absolute risk reduction of 0.001 (one colorectal cancer related death prevented for every 1000 flexible sigmoidoscopy screenings). Our findings suggest that screening flexible sigmoidoscopy is most appropriate for older adults with a life expectancy greater than approximately 10 years."
+    }
+   ]
+  }
+ ],
+ "mix": [
+  {
+   "id": "sila",
+   "ids": [
+    "sila"
+   ],
+   "alone": [
+    0.71,
+    0.89
+   ],
+   "both": 0.6,
+   "studies": [
+    {
+     "pmid": "32611588",
+     "author": "Zhao",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Recommended physical activity and all cause and cause specific mortality in US adults: prospective cohort study.",
+     "quote": "Compared with those who did not meet the physical activity guidelines (n=268 193), those who engaged in recommended muscle strengthening activity (n=21 428; hazard ratio 0.89, 95% confidence interval 0.85 to 0.94) or aerobic activity (n=113 851; 0.71, 0.69 to 0.72) were found to be at reduced risk of all cause mortality; and even larger survival benefits were found in those engaged in both activities (n=76 384; 0.60, 0.57 to 0.62)."
+    },
+    {
+     "pmid": "31104484",
+     "author": "Saeidifard",
+     "year": 2019,
+     "journal": "Eur J Prev Cardiol",
+     "title": "The association of resistance training with mortality: A systematic review and meta-analysis.",
+     "quote": "The meta-analysis showed that, compared with no exercise, resistance training was associated with 21% (hazard ratio (95% confidence interval (CI)), 0.79 (0.69-0.91)) and 40% (hazard ratio (95% CI), 0.60 (0.49-0.72)) lower all-cause mortality alone and when combined with aerobic exercise, respectively."
+    }
+   ]
+  },
+  {
+   "id": "skupiny",
+   "alone": [
+    0.76,
+    0.81
+   ],
+   "both": 0.64,
+   "studies": [
+    {
+     "pmid": "42868966",
+     "author": "Dong",
+     "year": 2026,
+     "journal": "JACC Adv",
+     "title": "Associations of Physical Activity and Diet Quality With Mortality and Cardiovascular Disease in Cardiovascular-Kidney-Metabolic Syndrome.",
+     "quote": "High PA was associated with lower risks of all-cause mortality (HR: 0.76 [95% CI: 0.74-0.79]), composite CVD mortality (0.74 [0.70-0.77]), and incident composite CVD (0.90 [0.88-0.92]); for high diet quality, corresponding HRs (95% CIs) were 0.81 (0.77-0.85), 0.81 (0.75-0.88), and 0.87 (0.84-0.90). PA showed nonlinear associations with these outcomes, plateauing at approximately 2,500 metabolic equivalent min/wk. High PA combined with high diet quality showed stronger inverse associations with all-cause mortality (0.64 [0.60-0.68])"
+    },
+    {
+     "pmid": "35811091",
+     "author": "Ding",
+     "year": 2022,
+     "journal": "Br J Sports Med",
+     "title": "Physical activity, diet quality and all-cause cardiovascular disease and cancer mortality: a prospective study of 346 627 UK Biobank participants.",
+     "quote": "No additive or multiplicative interactions between physical activity categories and dietary quality was found."
+    }
+   ]
+  },
+  {
+   "id": "jidlo",
+   "studies": [
+    {
+     "pmid": "33067162",
+     "author": "Morze",
+     "year": 2020,
+     "journal": "J Acad Nutr Diet",
+     "title": "Diet Quality as Assessed by the Healthy Eating Index, Alternate Healthy Eating Index, Dietary Approaches to Stop Hypertension Score, and Health Outcomes: A Second Update of a Systematic Review and Meta-Analysis of Cohort Studies.",
+     "quote": "Diets of the highest quality, as assessed by the Healthy Eating Index, Alternate Healthy Eating Index, and Dietary Approaches to Stop Hypertension scores, were inversely associated with risk of all-cause mortality (RR 0.80, 95% CI 0.79 to 0.82, I2 = 68%, n= 23)"
+    }
+   ]
+  }
+ ],
+ "well": [
+  {
+   "id": "styl",
+   "studies": [
+    {
+     "pmid": "32250383",
+     "author": "Nyberg",
+     "year": 2020,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Healthy Lifestyle With Years Lived Without Major Chronic Diseases.",
+     "quote": "sociated with 9.9 (95% CI 6.7-13.1) additional years without chronic diseases in men and 9.4 (95% CI 5.4-13.3) additional years in women"
+    },
+    {
+     "pmid": "31915124",
+     "author": "Li",
+     "year": 2020,
+     "journal": "BMJ",
+     "title": "Healthy lifestyle and life expectancy free of cancer, cardiovascular disease, and type 2 diabetes: prospective cohort study.",
+     "quote": "at age 50 was 23.7 years (95% confidence interval 22.6 to 24.7) for women who adopted no low risk lifestyle factors, in contrast to 34.4 years (33.1 to 35.5) for women who adopted four or five low risk factors."
+    }
+   ]
+  },
+  {
+   "id": "pokus",
+   "studies": [
+    {
+     "pmid": "29545462",
+     "author": "Gregg",
+     "year": 2018,
+     "journal": "Diabetes Care",
+     "title": "Impact of Intensive Lifestyle Intervention on Disability-Free Life Expectancy: The Look AHEAD Study.",
+     "quote": "For a 60-year-old, this effect translates to 0.9 more disability-free years (12.0 years [95% CI 11.5-12.4] vs. 11.1 years [95% CI 10.6-11.7]) but no difference in total years of life."
     }
    ]
   }

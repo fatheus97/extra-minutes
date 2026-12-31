@@ -79,7 +79,7 @@ export function build() {
     const mine = ev.effects.filter(e => e.i === it.id), death = mine.filter(e => e.out === 'umrti'), one = death.find(e => !e.level && !e.info), per = death.filter(e => e.level);
     const info = death.find(e => e.info);   // studie neměřily délku života zdravých lidí po změně návyku: ukážeme je, minuty z nich nepočítáme
     // Jiný druh důkazu než studie na lidech: zařazení podle WHO, chemie, pokusy na zvířatech a buňkách. Do minut nevstupuje.
-    const raw = ev.lab.filter(l => l.i === it.id), lab = raw.map(({ kind, way, say, studies }) => ({ kind, way, say, studies: quotes(studies) }));
+    const raw = ev.lab.filter(l => l.i === it.id), lab = raw.map(({ kind, way, say, yr, studies }) => ({ kind, way, say, ...(yr && { yr }), studies: quotes(studies) }));
     const { src, ...lev } = LEVELS[it.id] ?? {};
     // Dopočet z pokusů: o kolik návyk změnil tlak nebo cholesterol × co stejná změna dělá s úmrtností.
     const n = raw.find(l => l.n)?.n, via = n && M.chain(n, per1[n.by]), calc = via && { by: n.by, v: n.est, logHR: r(via.logHR), lo: r(via.lo), hi: r(via.hi) };
@@ -100,7 +100,7 @@ export function build() {
   return {
     updated: log.checked, uniqueStudies: log.uniqueStudies, uniqueMetas: log.uniqueMetas, used: new Set(ev.effects.flatMap(e => current(e.studies, year).map(s => s.pmid))).size,
     bias: ev.bias, factors: ev.factors, groups: GROUPS, items, checks: checks(ev.factors, items, year),
-    causes: { ...base.causes, big: BIG }, chain: ev.chain, late: ev.late.map(({ pmid, i, now, always, author, year, quote }) => ({ pmid, i, now, always, a: author, y: year, q: quote })), ramp: src(ev.ramp), fade: src(ev.fade),
+    causes: { ...base.causes, big: BIG }, chain: ev.chain, late: ev.late.map(({ pmid, i, now, always, author, year, quote }) => ({ pmid, i, now, always, a: author, y: year, q: quote })), ramp: src(ev.ramp), fade: src(ev.fade), mix: src(ev.mix), well: src(ev.well), ctrl: src(ev.lab.filter(l => l.kind === 'ctrl' && ['aerobni', 'televize', 'kava'].includes(l.i))),
     diseases: DISEASES.filter(d => base.diseases[d.id]).map(({ q, term, ...d }) => ({ ...d, ...base.diseases[d.id] }))
   };
 }

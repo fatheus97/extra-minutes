@@ -189,11 +189,18 @@ export function rank(list) {
 // Průměr vlastnosti (náběh, slábnutí) vážený velikostí účinku.
 const mix = (list, get, w = list.reduce((s, [l]) => s + Math.abs(l), 0)) => (w ? list.reduce((s, [l, i]) => s + get(i) * Math.abs(l), 0) / w : 0);
 const fadeOf = i => i.fade ?? FADE;
+// `apart` = účinek se podle studií přičítá celý, i když je skupina stejná (posilování vedle běhu, `mix` v data/evidence.json).
+const set = i => (i.apart ? i.id : i.group);
+// Kolik z druhého účinku zbude, když se spojí se silnějším: alone = poměry rizik zvlášť, both = dohromady.
+export function kept(alone, both) {
+  const [a, b] = alone.map(Math.log).sort((x, y) => x - y);
+  return (Math.log(both) - a) / b;
+}
 // Co přibude, když člověk k tomu, co už má (`had` u všech návyků), přidá návyky `add`.
 export function combine(add, all = add) {
   const extra = new Map(add.map(i => [i.id, i])), pool = [...all, ...add.filter(i => !all.some(a => a.id === i.id))];
-  return [...new Set(add.map(i => i.group))].map(g => {
-    const mine = pool.filter(i => i.group === g), mineAdd = add.filter(i => i.group === g).map(i => [i.hr.logHR, i]);
+  return [...new Set(add.map(set))].map(g => {
+    const mine = pool.filter(i => set(i) === g), mineAdd = add.filter(i => set(i) === g).map(i => [i.hr.logHR, i]);
     return {
       logHR: rank(mine.map(i => (i.had ?? 0) + (extra.get(i.id)?.hr.logHR ?? 0))) - rank(mine.map(i => i.had ?? 0)),
       ramp: mix(mineAdd, i => i.ramp), fade: mix(mineAdd, fadeOf)
@@ -203,7 +210,7 @@ export function combine(add, all = add) {
 // O kolik se člověk liší od typického obyvatele tím, na jakých úrovních je. Pohyb a alkohol už počítá personBase.
 export function habitBase(all) {
   const mine = all.filter(i => i.levels && !i.prof);
-  return [...new Set(mine.map(i => i.group))].map(g => { const a = mine.filter(i => i.group === g); return { l: rank(a.map(i => i.had)), fade: mix(a.map(i => [i.had, i]), fadeOf) }; });
+  return [...new Set(mine.map(set))].map(g => { const a = mine.filter(i => set(i) === g); return { l: rank(a.map(i => i.had)), fade: mix(a.map(i => [i.had, i]), fadeOf) }; });
 }
 
 // Kolik minut denně musí návyk přidat, aby stálo za to se jím zabývat. Míň zaokrouhlujeme na nulu, u slabého důkazu chceme dvojnásobek.

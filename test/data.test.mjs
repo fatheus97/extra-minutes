@@ -8,7 +8,7 @@ import { accept } from '../scripts/update.mjs';
 import { INTERVENTIONS, DISEASES } from '../data/catalog.mjs';
 import { TEXT } from '../data/text.mjs';
 import { LEVELS, WHEN, PROF } from '../data/levels.mjs';
-import { current, danger, late, fading, FACTOR } from '../site/model.js';
+import { current, danger, late, fading, kept, FACTOR } from '../site/model.js';
 import { T } from '../site/i18n.js';
 
 const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
@@ -129,7 +129,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed'], when: ['t1', 't12', 't24', 't36', 't120', 'slow'], age: ['still', 'more', 'fade', 'mixed', 'harm'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed'], when: ['t1', 't12', 't24', 't36', 't120', 'slow'], age: ['still', 'more', 'fade', 'mixed', 'harm'], well: ['well', 'old'], ctrl: ['pass', 'part', 'fake'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
     twin: ['back', 'none', 'mixed', 'few', 'ldl', 'help'], long: ['back', 'hint', 'same', 'mixed'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
@@ -141,6 +141,9 @@ test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z
     for (const s of l.studies) assert.ok(/^\d+$/.test(s.pmid) && s.quote && s.author && s.year && s.title && !/^RETRACT/i.test(s.title), `${id} ${s.pmid}`);
     const said = new Set(l.studies.flatMap(s => [...numbers(s.quote), String(s.year)]).flatMap(n => [n, String(Math.round(+n))]));
     for (const say of l.say) for (const n of numbers(say.replace(/\b(E171|Q10)\b/g, ''))) assert.ok(said.has(n), `${id}: ${n} není v citaci`);
+    // Roky navíc stojí v citaci samy, nebo jako rozdíl dvou čísel z ní.
+    if (l.way === 'well') assert.ok(l.from ? l.from.every(n => said.has(String(n))) && Math.abs(l.from[0] - l.from[1] - l.yr) < 0.05 : l.studies.some(s => numbers(s.quote).some(n => +n === l.yr || Math.round(+n * 10) / 10 === l.yr)), `${id}: ${l.yr}`);
+    else assert.equal(l.yr, undefined, id);
     if (l.kind === 'who') assert.ok(l.studies.some(s => /International Agency|IARC|group 1 carcinogen/i.test(s.quote)), id);
   }
 });
@@ -185,6 +188,15 @@ test('stárnutí a náběh účinku: čísla stojí v citaci a model se jimi ř�
   const s = ev.ramp.find(f => f.gain), full = s.gain.map(([rr, y]) => y / (Math.log(rr) / Math.log(s.full)));
   for (const n of [...s.gain.flat(), s.full]) assert.ok(said(s).includes(n), `${n} není v citaci`);
   assert.ok(Math.abs((full[0] + full[1]) / 2 - s.years) < 2);
+});
+test('sčítání: co se podle studií přičítá celé, a proč se skupiny násobí', () => {
+  const nums = s => (s.replace(/(?<!\d)\.(?=\d)/g, '0.').match(/\d+(\.\d+)?/g) ?? []).map(Number), by = Object.fromEntries(ev.mix.map(m => [m.id, m]));
+  for (const m of ev.mix) {
+    assert.ok(m.studies.length && m.studies.every(s => s.quote && s.author && s.year), m.id);
+    const said = m.studies.flatMap(s => nums(s.quote)); for (const v of [...m.alone ?? [], m.both].filter(Boolean)) assert.ok(said.includes(v), `${m.id}: ${v} není v citaci`);
+  }
+  assert.ok(kept(by.sila.alone, by.sila.both) > 1 && kept(by.skupiny.alone, by.skupiny.both) > 0.75);
+  assert.deepEqual(INTERVENTIONS.filter(i => i.apart).map(i => i.id), by.sila.ids);
 });
 test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
   for (const i of site.items) if (i.swap) {
