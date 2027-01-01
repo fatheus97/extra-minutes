@@ -12644,12 +12644,27 @@
    "out": "umrti",
    "design": "cohort",
    "info": 1,
-   "people": "mixed",
+   "people": "help",
    "contrast": [
     "jen e‑cigareta proti cigaretám",
     "e-cigarettes only vs cigarettes"
    ],
    "studies": [
+    {
+     "pmid": "38552720",
+     "est": 0.64,
+     "lo": 0.41,
+     "hi": 0.99,
+     "author": "Xie",
+     "year": 2024,
+     "journal": "Prev Med",
+     "title": "Association of cigarette and electronic cigarette use patterns with all-cause mortality: A national cohort study of 145,390 US adults.",
+     "quote": "Current e-cigarette use in combination with former smoking was associated with a lower mortality risk than current exclusive cigarette smoking (HR 0.64; 95% CI, 0.41-0.99).",
+     "what": [
+      "všechna úmrtí, bývalí kuřáci na e‑cigaretě, USA",
+      "all deaths, former smokers who vape, USA"
+     ]
+    },
     {
      "pmid": "41702869",
      "est": 0.76,
@@ -15684,6 +15699,18 @@
      "journal": "Nicotine Tob Res",
      "title": "Cigarette Smoking Reduction and Health Risks: A Systematic Review and Meta-analysis.",
      "quote": "Compared with continuing heavy smokers, we found decreased lung cancer risk for those who reduced CPD by more than 50% (RR = 0.72, 95% CI: 0.52, 0.91), from heavy to moderate (RR = 0.66, 95% CI: 0.46, 0.85), and from heavy to light (RR = 0.60, 95% CI: 0.49, 0.72)."
+    },
+    {
+     "pmid": "35298026",
+     "est": 0.83,
+     "lo": 0.77,
+     "hi": 0.88,
+     "kind": "one",
+     "author": "Yoo",
+     "year": 2022,
+     "journal": "Cancer",
+     "title": "Effect of smoking reduction, cessation, and resumption on cancer risk: A nationwide cohort study.",
+     "quote": "Reducers I exhibited a decreased risk of all cancers (adjusted hazard ratio [aHR], 0.96; 95% confidence interval [CI], 0.93-0.99), smoking-related cancers (aHR, 0.95; 95% CI, 0.92-0.99), and lung cancer (aHR, 0.83; 95% CI, 0.77-0.88)."
     }
    ]
   },
@@ -15869,8 +15896,8 @@
    "out": "umrti",
    "design": "cohort",
    "contrast": [
-    "kultura jednou nebo dvakrát za rok proti nikdy",
-    "culture once or twice a year vs never"
+    "kultura jednou nebo několikrát za rok proti nikdy nebo skoro nikdy",
+    "culture once or a few times a year vs never or hardly ever"
    ],
    "studies": [
     {
@@ -15884,6 +15911,46 @@
      "journal": "BMJ",
      "title": "The art of life and death: 14 year follow-up analyses of associations between arts engagement and mortality in the English Longitudinal Study of Ageing.",
      "quote": "People who engaged with receptive arts activities on an infrequent basis (once or twice a year) had a 14% lower risk of dying at any point during the follow-up (809/3042 deaths, hazard ratio 0.86, 95% confidence interval 0.77 to 0.96) compared with those who never engaged (837/1762 deaths)."
+    },
+    {
+     "pmid": "37086102",
+     "est": 1.3,
+     "lo": 1.1,
+     "hi": 1.5,
+     "kind": "one",
+     "power": -1,
+     "full": 1,
+     "author": "Jensen",
+     "year": 2024,
+     "journal": "Scand J Public Health",
+     "title": "Arts and culture engagement and mortality: A population-based prospective cohort study.",
+     "quote": "Table III shows that no theatre/cinema visit during the past year was associated with significantly higher HRRs of all-cause mortality throughout the multiple analyses: HRR 1.3 (95% CI 1.1–1.5) in full model 4"
+    },
+    {
+     "pmid": "40410697",
+     "est": 0.71,
+     "lo": 0.6,
+     "hi": 0.85,
+     "kind": "one",
+     "full": 1,
+     "author": "Nenonen",
+     "year": 2025,
+     "journal": "BMC Public Health",
+     "title": "Cultural activities and all-cause mortality among Finnish adults: a 19-year follow-up.",
+     "quote": "regarding event participation, in model 3 the HR for mortality for women with high levels of engagement was 0.73 (CI 0.55–0.96), and the corresponding HR for women with intermediate levels of engagement was 0.71 (0.60–0.85)"
+    },
+    {
+     "pmid": "40410697",
+     "est": 0.75,
+     "lo": 0.64,
+     "hi": 0.89,
+     "kind": "one",
+     "full": 1,
+     "author": "Nenonen",
+     "year": 2025,
+     "journal": "BMC Public Health",
+     "title": "Cultural activities and all-cause mortality among Finnish adults: a 19-year follow-up.",
+     "quote": "In model 3, men with high levels of engagement had a HR of 0.68 (CI 0.52–0.87) compared with men with low levels of engagement, and men with intermediate levels of engagement had a HR of 0.75 (CI 0.64–0.89)"
     }
    ]
   },
@@ -18174,6 +18241,22 @@
      "journal": "J Womens Health (Larchmt)",
      "title": "Association Between Anger and Mortality in Women and Men: A Prospective Cohort Study in a Japanese Community.",
      "quote": "After adjusting for potential confounders, we found a significant positive association between the trait anger score and the risk of cardiovascular mortality for women, with a hazard ratio for high versus low score of trait anger of 1.81 (95% confidence interval 0.91-3.63, p for trend = 0.04), but not for men."
+    },
+    {
+     "pmid": "33901055",
+     "est": 1.17,
+     "lo": 1.01,
+     "hi": 1.34,
+     "kind": "one",
+     "what": [
+      "úmrtí na srdce a cévy, muži v USA",
+      "heart and artery deaths, men in the USA"
+     ],
+     "author": "Trudel-Fitzgerald",
+     "year": 2021,
+     "journal": "Psychosom Med",
+     "title": "Specificity in Associations of Anger Frequency and Expression With Different Causes of Mortality Over 20 Years.",
+     "quote": "However, cardiovascular mortality risk was greater with higher anger frequency (HR = 1.17, 95% CI = 1.01-1.34), whereas cancer mortality risk was greater with higher anger expression (HR = 1.14, 95% CI = 0.98-1.33)."
     }
    ]
   },
@@ -19603,6 +19686,87 @@
      "quote": "Compared to individuals with an average of 1.5-2.5 h/day of outdoor light, individuals who spent <1.5 h/day or >2.5 h/day in outdoor light both had an elevated risk of T2D, and the risk of T2D related to <1.5 h/day outdoor light time was much higher (hazard ratio [HR] = 1.10, 95 % confidence interval [CI]: 1.06 to 1.15)."
     }
    ]
+  },
+  {
+   "i": "ubrat",
+   "out": "ichs",
+   "design": "cohort",
+   "contrast": [
+    "kuřáci, kteří ubrali aspoň polovinu, proti těm, kdo kouřili stejně",
+    "smokers who cut down by at least half vs those who smoked the same"
+   ],
+   "studies": [
+    {
+     "pmid": "34431997",
+     "est": 0.99,
+     "lo": 0.92,
+     "hi": 1.06,
+     "kind": "one",
+     "author": "Jeong",
+     "year": 2021,
+     "journal": "Eur Heart J",
+     "title": "Smoking cessation, but not reduction, reduces cardiovascular disease incidence.",
+     "quote": "The risk of stroke and MI incidence in reducers I (aHR 1.02, 95% CI 0.97-1.08 and aHR 0.99, 95% CI 0.92-1.06, respectively) and reducers II (aHR 1.00, 95% CI 0.95-1.05 and aHR 0.97, 95% CI 0.92-1.04, respectively) was not significantly different from the risk in sustainers."
+    },
+    {
+     "pmid": "12775785",
+     "est": 1.15,
+     "lo": 0.94,
+     "hi": 1.4,
+     "kind": "one",
+     "author": "Godtfredsen",
+     "year": 2003,
+     "journal": "J Epidemiol Community Health",
+     "title": "Smoking reduction, smoking cessation, and incidence of fatal and non-fatal myocardial infarction in Denmark 1976-1998: a pooled cohort study.",
+     "quote": "Smoking reduction was not associated with reduced risk of myocardial infarction, hazard ratio 1.15 (95% confidence intervals 0.94 to 1.40)."
+    }
+   ]
+  },
+  {
+   "i": "ubrat",
+   "out": "mrtvice",
+   "design": "cohort",
+   "contrast": [
+    "kuřáci, kteří ubrali aspoň polovinu, proti těm, kdo kouřili stejně",
+    "smokers who cut down by at least half vs those who smoked the same"
+   ],
+   "studies": [
+    {
+     "pmid": "34431997",
+     "est": 1.02,
+     "lo": 0.97,
+     "hi": 1.08,
+     "kind": "one",
+     "author": "Jeong",
+     "year": 2021,
+     "journal": "Eur Heart J",
+     "title": "Smoking cessation, but not reduction, reduces cardiovascular disease incidence.",
+     "quote": "The risk of stroke and MI incidence in reducers I (aHR 1.02, 95% CI 0.97-1.08 and aHR 0.99, 95% CI 0.92-1.06, respectively) and reducers II (aHR 1.00, 95% CI 0.95-1.05 and aHR 0.97, 95% CI 0.92-1.04, respectively) was not significantly different from the risk in sustainers."
+    }
+   ]
+  },
+  {
+   "i": "schody",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "110 až 150 schodů denně proti žádnému",
+    "110 to 150 steps of stairs a day vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "36243314",
+     "est": 0.86,
+     "lo": 0.8,
+     "hi": 0.91,
+     "kind": "one",
+     "author": "Wu",
+     "year": 2023,
+     "journal": "J Sport Health Sci",
+     "title": "Stair climbing, genetic predisposition, and the risk of incident type 2 diabetes: A large population-based prospective cohort study.",
+     "quote": "Compared with participants who reported no stair climbing, those who climbed stairs regularly had a lower risk of incident T2D (10-50 steps/day: hazard ratio (HR) = 0.95, 95% confidence interval (95%CI): 0.89-1.00; 60-100 steps/day: HR = 0.92, 95%CI: 0.87-0.98; 110-150 steps/day: HR = 0.86, 95%CI: 0.80-0.91; >150 steps/day: HR = 0.93, 95%CI: 0.87-0.99, p for trend = 0.0007)."
+    }
+   ]
   }
  ],
  "lab": [
@@ -20581,10 +20745,10 @@
   {
    "i": "kroky",
    "kind": "trial",
-   "way": "bp",
+   "way": "cvd",
    "say": [
-    "Chůze snížila horní tlak asi o 4.",
-    "Walking lowered systolic pressure by about 4 mmHg."
+    "Chůze snížila horní tlak asi o 4. V Anglii rozdělil los 1297 lidí a část dostala krokoměr a plán chůze. Za 4 roky měli infarktů a mrtvic asi o dvě třetiny méně (0,34) a zlomenin skoro o polovinu (0,56). Infarktů ale bylo v obou skupinách pod 20, takže skutečný účinek může být mnohem menší.",
+    "Walking lowered systolic pressure by about 4 mmHg. In England 1,297 people were split at random and some got a pedometer and a walking plan. Over 4 years they had about two thirds fewer heart attacks and strokes (0.34) and almost half as many fractures (0.56). But there were under 20 heart events in each group, so the real effect may be much smaller."
    ],
    "studies": [
     {
@@ -20594,6 +20758,14 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Walking for hypertension.",
      "quote": "Primary outcome We found moderate-certainty evidence suggesting that walking reduces systolic blood pressure (SBP) (MD -4.11 mmHg, 95% CI -5.22 to -3.01; 73 studies, n = 5060)."
+    },
+    {
+     "pmid": "31237875",
+     "author": "Harris",
+     "year": 2019,
+     "journal": "PLoS Med",
+     "title": "Effect of pedometer-based walking interventions on long-term health outcomes: Prospective 4-year follow-up of two randomised controlled trials using routine primary care data.",
+     "quote": "Data were downloaded for 1,297 (98%) of 1,321 trial participants. Event rates were low (<20 per group) for outcomes, apart from fractures and falls. Cox hazard ratios for time to first event post-randomisation for interventions versus controls were nonfatal cardiovascular 0.24 (95% confidence interval [CI] 0.07-0.77, p = 0.02), total cardiovascular 0.34 (95% CI 0.12-0.91, p = 0.03), diabetes 0.75 (95% CI 0.42-1.36, p = 0.34), depression 0.98 (95% CI 0.46-2.07, p = 0.96), and fractures 0.56 (95% CI 0.35-0.90, p = 0.02)."
     }
    ],
    "n": {
@@ -20784,8 +20956,8 @@
    "kind": "trial",
    "way": "cvd",
    "say": [
-    "Infarkt, mrtvici nebo smrt na srdce mělo 3,8 % lidí s olivovým olejem, 3,4 % s ořechy a 4,4 % bez diety. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně.",
-    "A heart attack, stroke or cardiac death hit 3.8% of people given olive oil, 3.4% given nuts and 4.4% without the diet. Some people there were not assigned at random, but the result was similar without them."
+    "Infarkt, mrtvici nebo smrt na srdce mělo 3,8 % lidí s olivovým olejem, 3,4 % s ořechy a 4,4 % bez diety. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně. Druhý španělský pokus to potvrdil: z 1002 lidí s nemocným srdcem mělo další příhodu 87 na středomořské stravě a 111 na nízkotučné.",
+    "A heart attack, stroke or cardiac death hit 3.8% of people given olive oil, 3.4% given nuts and 4.4% without the diet. Some people there were not assigned at random, but the result was similar without them. A second Spanish trial confirmed it: of 1,002 people with heart disease, 87 on the Mediterranean diet had another event versus 111 on a low-fat diet."
    ],
    "studies": [
     {
@@ -20803,6 +20975,14 @@
      "journal": "N Engl J Med",
      "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
      "quote": "Results were similar after the omission of 1588 participants whose study-group assignments were known or suspected to have departed from the protocol."
+    },
+    {
+     "pmid": "35525255",
+     "author": "Delgado-Lista",
+     "year": 2022,
+     "journal": "Lancet",
+     "title": "Long-term secondary prevention of cardiovascular disease with a Mediterranean diet and a low-fat diet (CORDIOPREV): a randomised controlled trial.",
+     "quote": "From Oct 1, 2009, to Feb 28, 2012, a total of 1002 patients were enrolled, 500 (49.9%) in the low-fat diet group and 502 (50.1%) in the Mediterranean diet group. The mean age was 59.5 years (SD 8.7) and 827 (82.5%) of 1002 patients were men. The primary endpoint occurred in 198 participants: 87 in the Mediterranean diet group and 111 in the low-fat group (crude rate per 1000 person-years: 28.1 [95% CI 27.9-28.3] in the Mediterranean diet group vs 37.7 [37.5-37.9] in the low-fat group, log-rank p=0.039). Multivariable-adjusted hazard ratios (HRs) of the different models ranged from 0.719 (95% CI 0.541-0.957) to 0.753 (0.568-0.998) in favour of the Mediterranean diet."
     }
    ]
   },
@@ -20811,8 +20991,8 @@
    "kind": "trial",
    "way": "cvd",
    "say": [
-    "Středomořská strava s olivovým olejem: infarkt, mrtvici nebo smrt na srdce mělo 3,8 % lidí. V kontrolní skupině 4,4 %. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně.",
-    "On a Mediterranean diet with olive oil 3.8% had a heart attack, stroke or cardiac death. In the control group it was 4.4%. Some people there were not assigned at random, but the result was similar without them."
+    "Středomořská strava s olivovým olejem: infarkt, mrtvici nebo smrt na srdce mělo 3,8 % lidí. V kontrolní skupině 4,4 %. Část lidí tam nerozdělil los, bez nich to ale vyšlo podobně. Druhý španělský pokus to potvrdil: z 1002 lidí s nemocným srdcem mělo další příhodu 87 na středomořské stravě s olivovým olejem a 111 na nízkotučné. Zčásti ho ale platila nadace olivářů.",
+    "On a Mediterranean diet with olive oil 3.8% had a heart attack, stroke or cardiac death. In the control group it was 4.4%. Some people there were not assigned at random, but the result was similar without them. A second Spanish trial confirmed it: of 1,002 people with heart disease, 87 on a Mediterranean diet with olive oil had another event versus 111 on a low-fat diet. It was partly paid for by an olive growers’ foundation, though."
    ],
    "studies": [
     {
@@ -20830,6 +21010,22 @@
      "journal": "N Engl J Med",
      "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
      "quote": "Results were similar after the omission of 1588 participants whose study-group assignments were known or suspected to have departed from the protocol."
+    },
+    {
+     "pmid": "35525255",
+     "author": "Delgado-Lista",
+     "year": 2022,
+     "journal": "Lancet",
+     "title": "Long-term secondary prevention of cardiovascular disease with a Mediterranean diet and a low-fat diet (CORDIOPREV): a randomised controlled trial.",
+     "quote": "From Oct 1, 2009, to Feb 28, 2012, a total of 1002 patients were enrolled, 500 (49.9%) in the low-fat diet group and 502 (50.1%) in the Mediterranean diet group. The mean age was 59.5 years (SD 8.7) and 827 (82.5%) of 1002 patients were men. The primary endpoint occurred in 198 participants: 87 in the Mediterranean diet group and 111 in the low-fat group (crude rate per 1000 person-years: 28.1 [95% CI 27.9-28.3] in the Mediterranean diet group vs 37.7 [37.5-37.9] in the low-fat group, log-rank p=0.039). Multivariable-adjusted hazard ratios (HRs) of the different models ranged from 0.719 (95% CI 0.541-0.957) to 0.753 (0.568-0.998) in favour of the Mediterranean diet."
+    },
+    {
+     "pmid": "35525255",
+     "author": "Delgado-Lista",
+     "year": 2022,
+     "journal": "Lancet",
+     "title": "Long-term secondary prevention of cardiovascular disease with a Mediterranean diet and a low-fat diet (CORDIOPREV): a randomised controlled trial.",
+     "quote": "Fundacion Patrimonio Comunal Olivarero; Fundacion Centro para la Excelencia en Investigacion sobre Aceite de Oliva y Salud; local, regional, and national Spanish Governments; European Union."
     }
    ]
   },
@@ -20984,8 +21180,8 @@
    "kind": "trial",
    "way": "eat",
    "say": [
-    "Na průmyslovém jídle snědli lidé o 508 kcal denně víc a za dva týdny přibrali 0,9 kg.",
-    "On ultra-processed food people ate 508 kcal a day more and gained 0.9 kg in two weeks."
+    "Na průmyslovém jídle snědli lidé o 508 kcal denně víc a za dva týdny přibrali 0,9 kg. V britském pokusu drželi lidé dva jídelníčky podle oficiálních rad. Na obou zhubli, na nezpracovaném jídle ale dvakrát víc (o 2,06 % váhy proti 1,05 %).",
+    "On ultra-processed food people ate 508 kcal a day more and gained 0.9 kg in two weeks. In a British trial people followed two diets built on official advice. They lost weight on both, but twice as much on minimally processed food (2.06% of body weight versus 1.05%)."
    ],
    "studies": [
     {
@@ -20995,6 +21191,14 @@
      "journal": "Cell Metab",
      "title": "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake.",
      "quote": "Energy intake was greater during the ultra-processed diet (508 ± 106 kcal/day; p = 0.0001), with increased consumption of carbohydrate (280 ± 54 kcal/day; p < 0.0001) and fat (230 ± 53 kcal/day; p = 0.0004), but not protein (-2 ± 12 kcal/day; p = 0.85). Weight changes were highly correlated with energy intake (r = 0.8, p < 0.0001), with participants gaining 0.9 ± 0.3 kg (p = 0.009) during the ultra-processed diet and losing 0.9 ± 0.3 kg (p = 0.007) during the unprocessed diet."
+    },
+    {
+     "pmid": "40760353",
+     "author": "Dicken",
+     "year": 2025,
+     "journal": "Nat Med",
+     "title": "Ultraprocessed or minimally processed diets following healthy dietary guidelines on weight and cardiometabolic health: a randomized, crossover trial.",
+     "quote": "MPF (%WC, -2.06 (95% confidence interval (CI), -2.99, -1.13) and UPF (%WC, -1.05 (95% CI, -1.98, -0.13)) resulted in weight loss, with significantly greater %WC on MPF (Δ%WC, -1.01 (95% CI, -1.87, -0.14), P = 0.024"
     }
    ]
   },
@@ -26177,8 +26381,8 @@
    "kind": "gen",
    "way": "help",
    "say": [
-    "Kdo má geny pro spokojenější povahu, jeho rodiče žili déle. Starší menší studie ale vliv na srdce nenašla.",
-    "People with genes for a more contented nature had parents who lived longer. An older, smaller study found no effect on the heart, though."
+    "Kdo má geny pro spokojenější povahu, jeho rodiče žili déle a on sám má asi o dvě pětiny méně infarktů, mrtvic a úmrtí na srdce (0,61). Dělá to hlavně to, že mívá méně depresí. Starší menší studie vliv na srdce nenašla.",
+    "People with genes for a more contented nature had parents who lived longer, and they themselves have about two fifths fewer heart attacks, strokes and heart deaths (0.61). That is mainly because they get less depression. An older, smaller study found no effect on the heart."
    ],
    "studies": [
     {
@@ -26196,6 +26400,22 @@
      "journal": "BMJ",
      "title": "Evaluation of the causal effects between subjective wellbeing and cardiometabolic health: mendelian randomisation study.",
      "quote": "No clear evidence of a causal effect was seen between subjective wellbeing and the other cardiometabolic health measures, in either direction."
+    },
+    {
+     "pmid": "40958224",
+     "author": "Shen",
+     "year": 2025,
+     "journal": "Medicine (Baltimore)",
+     "title": "Genetic association and potential mediators between subjective well-being and cardiovascular events: A bidirectional two-sample, two-step Mendelian randomization study.",
+     "quote": "In univariable MR, each 1-standard-deviation increase in genetically predicted SWB reduced the odds of MACE by 39% (odds ratio = 0.61; 95% confidence interval, 0.50-0.74; P = 5.82 × 10⁻⁷)."
+    },
+    {
+     "pmid": "35571065",
+     "author": "Rukh",
+     "year": 2022,
+     "journal": "Front Genet",
+     "title": "Evidence of a Causal Link Between the Well-Being Spectrum and the Risk of Myocardial Infarction: A Mendelian Randomization Study.",
+     "quote": "This study provides evidence that a higher WBS is causally associated with a decreased risk of developing CVD and, more specifically, myocardial infarction; moreover, the association is mainly driven by depressive symptoms."
     }
    ]
   },
@@ -27599,6 +27819,620 @@
      "journal": "N Engl J Med",
      "title": "Long-term mortality after gastric bypass surgery.",
      "quote": "cause-specific mortality in the surgery group decreased by 56% for coronary artery disease (2.6 vs. 5.9 per 10,000 person-years, P=0.006), by 92% for diabetes (0.4 vs. 3.4 per 10,000 person-years, P=0.005), and by 60% for cancer (5.5 vs. 13.3 per 10,000 person-years, P<0.001). However, rates of death not caused by disease, such as accidents and suicide, were 58% higher in the surgery group than in the control group (11.1 vs. 6.4 per 10,000 person-years, P=0.04)."
+    }
+   ]
+  },
+  {
+   "i": "vape",
+   "kind": "chg",
+   "way": "sick",
+   "say": [
+    "Korejští kuřáci, kteří po zákroku na srdci přešli na e‑cigaretu, měli míň dalších příhod než ti, kdo kouřili dál (0,82). Kdo přešel úplně, byl na tom líp než ten, kdo kouřil obojí (0,71). Kuřákům s nemocnými plícemi ubylo infarktů a mrtvic (0,80), rakoviny plic ale prokazatelně ne (0,94).",
+    "Korean smokers who switched to e-cigarettes after a heart procedure had fewer further events than those who kept smoking (0.82). Switching completely beat using both (0.71). Smokers with lung disease had fewer heart attacks and strokes (0.80), but no proven drop in lung cancer (0.94)."
+   ],
+   "studies": [
+    {
+     "pmid": "39429032",
+     "author": "Kang",
+     "year": 2025,
+     "journal": "Eur Heart J",
+     "title": "Prognosis after switching to electronic cigarettes following percutaneous coronary intervention: a Korean nationwide study.",
+     "quote": "When continued combustible cigarette users were used as the reference, the multivariable-adjusted hazard ratios with 95% confidence intervals for MACE were 0.82 (0.69-0.98) for switchers to E-cigarettes and 0.87 (0.79-0.96) for successful quitters. Compared with dual users, entirely switching to E-cigarettes was associated with a significantly lower MACE risk (hazard ratio 0.71; 95% confidence interval 0.51-0.99)."
+    },
+    {
+     "pmid": "41680780",
+     "author": "Kim",
+     "year": 2026,
+     "journal": "Respir Res",
+     "title": "E-cigarette switching in COPD: reduced cardiovascular events without improvement in respiratory outcomes.",
+     "quote": "Switching to e-cigarettes was not associated with a lower risk of lung cancer (aHR, 0.94; 95% CI, 0.65–1.37) or COPD exacerbations (aHR, 0.98; 95% CI, 0.84–1.14) but was associated with a reduced risk of MACCE (aHR, 0.80; 95% CI, 0.66–0.97)."
+    }
+   ]
+  },
+  {
+   "i": "ubrat",
+   "kind": "chg",
+   "way": "noch",
+   "say": [
+    "Korejci s cukrovkou, kteří ubrali aspoň polovinu cigaret, neumírali méně, spíš o něco víc (1,14). Nejspíš proto, že ubírá hlavně ten, komu už není dobře. Kdo přestal úplně, umíral méně (0,90).",
+    "Koreans with diabetes who cut their cigarettes by at least half did not die less often, if anything slightly more (1.14). Probably because it is mostly people already unwell who cut down. Those who quit completely died less often (0.90)."
+   ],
+   "studies": [
+    {
+     "pmid": "37516874",
+     "author": "Jeong",
+     "year": 2023,
+     "journal": "Cardiovasc Diabetol",
+     "title": "Smoking behavior change and risk of cardiovascular disease incidence and mortality in patients with type 2 diabetes mellitus.",
+     "quote": "All-cause mortality … Quitter … 0.90 (0.86–0.94) … Reducer I … 1.14 (1.08–1.21)",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "stres",
+   "kind": "trial",
+   "way": "mi",
+   "say": [
+    "Stres v práci přímo žádný takový pokus nezkoušel. Ale lidé s nemocným srdcem, kterým los přidělil psychologickou pomoc, měli o pětinu míň infarktů (0,79) a míň jich na srdce zemřelo (0,81). Celkových úmrtí průkazně neubylo. V americkém pokusu kurz zvládání stresu srazil podíl lidí s další příhodou ze 33 na 18 %.",
+    "No such trial tested work stress directly. But people with heart disease who were randomly given psychological help had a fifth fewer heart attacks (0.79) and fewer heart deaths (0.81). Deaths overall did not clearly fall. In a US trial a stress management course cut the share of people with another event from 33% to 18%."
+   ],
+   "studies": [
+    {
+     "pmid": "39321711",
+     "author": "Nie",
+     "year": 2024,
+     "journal": "J Psychosom Res",
+     "title": "Effects of psychological interventions on clinical outcomes in patients with cardiovascular diseases: A systematic review and meta-analysis.",
+     "quote": "Our results showed that psychological interventions could reduce cardiac mortality (RR = 0.81, 95 % CI = 0.68 to 0.96) and the occurrence of myocardial infarction (MI) (RR = 0.79, 95 % CI = 0.69 to 0.89), arrhythmia (RR = 0.61, 95 % CI = 0.42 to 0.89) and angina (RR = 0.92, 95 % CI = 0.87 to 0.97). However, no statistically significant differences were detected in the risk of all-cause mortality, all-cause rehospitalization rates, cardiac rehospitalization rates, revascularization, heart failure (HF), or stroke between the psychological intervention and control groups."
+    },
+    {
+     "pmid": "27045127",
+     "author": "Blumenthal",
+     "year": 2016,
+     "journal": "Circulation",
+     "title": "Enhancing Cardiac Rehabilitation With Stress Management Training: A Randomized, Clinical Efficacy Trial.",
+     "quote": "Participants in the CR+SMT group exhibited lower rates of clinical events compared with those in the CR-alone group (18% versus 33%; hazard ratio=0.49; 95% confidence interval, 0.25-0.95; P=0.035)"
+    }
+   ]
+  },
+  {
+   "i": "leceni",
+   "kind": "trial",
+   "way": "cvd",
+   "say": [
+    "V americkém pokusu s 235 lidmi nad 60 let s depresí měli ti se zdravým srdcem po vedené léčbě za 8 let infarkt nebo mrtvici méně často, 28 proti 47 %. Kdo měl srdce nemocné už předem, tomu to nepomohlo. Skupiny byly malé.",
+    "In a US trial of 235 people over 60 with depression, those with a healthy heart who got managed treatment had a heart attack or stroke less often over 8 years, 28% versus 47%. It did not help those whose heart was already ill. The groups were small."
+   ],
+   "studies": [
+    {
+     "pmid": "24367124",
+     "author": "Stewart",
+     "year": 2014,
+     "journal": "Psychosom Med",
+     "title": "Effect of collaborative care for depression on risk of cardiovascular events: data from the IMPACT randomized controlled trial.",
+     "quote": "we conducted an 8-year follow-up study of the Indiana sites of the Improving Mood-Promoting Access to Collaborative Treatment (IMPACT) randomized controlled trial. Participants were 235 primary care patients 60 years or older with major depression or dysthymia who were randomized to a 12-month collaborative care program involving antidepressants and psychotherapy (85 without and 35 with baseline CVD) or usual care (83 without and 32 with baseline CVD)."
+    },
+    {
+     "pmid": "24367124",
+     "author": "Stewart",
+     "year": 2014,
+     "journal": "Psychosom Med",
+     "title": "Effect of collaborative care for depression on risk of cardiovascular events: data from the IMPACT randomized controlled trial.",
+     "quote": "IMPACT patients without baseline CVD had a 48% lower risk of an event than did usual care patients (28% versus 47%, hazard ratio = 0.52, 95% confidence interval = 0.31-0.86)."
+    },
+    {
+     "pmid": "24367124",
+     "author": "Stewart",
+     "year": 2014,
+     "journal": "Psychosom Med",
+     "title": "Effect of collaborative care for depression on risk of cardiovascular events: data from the IMPACT randomized controlled trial.",
+     "quote": "The likelihood of an event did not differ between IMPACT and usual care patients with baseline CVD (86% versus 81%, hazard ratio = 1.19, 95% confidence interval, 0.70-2.03)."
+    }
+   ]
+  },
+  {
+   "i": "meditace",
+   "kind": "long",
+   "way": "hint",
+   "say": [
+    "Los rozdělil 201 Američanů s nemocným srdcem. Kdo se učil transcendentální meditaci, měl za 5,4 roku asi o polovinu méně úmrtí, infarktů a mrtvic dohromady (0,52). Pokus je ale malý a vedli ho lidé z univerzity, která tuhle meditaci sama učí.",
+    "201 Americans with heart disease were split at random. Those who learned transcendental meditation had about half as many deaths, heart attacks and strokes combined over 5.4 years (0.52). But the trial is small and was run by people from a university that teaches this meditation itself."
+   ],
+   "studies": [
+    {
+     "pmid": "23149426",
+     "author": "Schneider",
+     "year": 2012,
+     "journal": "Circ Cardiovasc Qual Outcomes",
+     "title": "Stress reduction in the secondary prevention of cardiovascular disease: randomized, controlled trial of transcendental meditation and health education in Blacks.",
+     "quote": "This was a randomized, controlled trial of 201 black men and women with coronary heart disease who were randomized to the TM program or health education."
+    },
+    {
+     "pmid": "23149426",
+     "author": "Schneider",
+     "year": 2012,
+     "journal": "Circ Cardiovasc Qual Outcomes",
+     "title": "Stress reduction in the secondary prevention of cardiovascular disease: randomized, controlled trial of transcendental meditation and health education in Blacks.",
+     "quote": "During an average follow-up of 5.4 years, there was a 48% risk reduction in the primary end point in the TM group (hazard ratio, 0.52; 95% confidence interval, 0.29-0.92; P=0.025)."
+    }
+   ]
+  },
+  {
+   "i": "krev",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "Lidem s ucpanými tepnami v nohách pouštěli v americkém pokusu každý půlrok krev, aby měli míň železa. Zemřelo jich 20 %, bez pouštění 23 %. Takový rozdíl může být náhoda.",
+    "In a US trial, people with blocked leg arteries had blood drawn every 6 months to lower their iron. 20% of them died, versus 23% without it. A gap that size may be chance."
+   ],
+   "studies": [
+    {
+     "pmid": "17299195",
+     "author": "Zacharski",
+     "year": 2007,
+     "journal": "JAMA",
+     "title": "Reduction of iron stores and cardiovascular outcomes in patients with peripheral arterial disease: a randomized controlled trial.",
+     "quote": "Patients were assigned to a control group (n = 641) or to a group undergoing reduction of iron stores by phlebotomy with removal of defined volumes of blood at 6-month intervals"
+    },
+    {
+     "pmid": "17299195",
+     "author": "Zacharski",
+     "year": 2007,
+     "journal": "JAMA",
+     "title": "Reduction of iron stores and cardiovascular outcomes in patients with peripheral arterial disease: a randomized controlled trial.",
+     "quote": "All-cause deaths occurred in 148 patients (23%) in the control group and in 125 (20%) in the iron-reduction group (hazard ratio (HR), 0.85; 95% confidence interval (CI), 0.67-1.08; P = .17)."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "long",
+   "way": "hint",
+   "say": [
+    "Stačila krátká rada od lékaře: lidí, kteří hodně pili, pak v pokusech umíralo asi o polovinu míň (0,47). Úmrtí tam ale bylo málo a v australském pokusu po 10 letech rozdíl nezbyl žádný.",
+    "A short talk with a doctor was enough: in trials, heavy drinkers then died about half as often (0.47). But there were few deaths, and in an Australian trial no difference was left after 10 years."
+   ],
+   "studies": [
+    {
+     "pmid": "15200579",
+     "author": "Cuijpers",
+     "year": 2004,
+     "journal": "Addiction",
+     "title": "The effects on mortality of brief interventions for problem drinking: a meta-analysis.",
+     "quote": "The pooled relative risk (RR) of dying was 0.47 for the four studies with verified mortality rates (95% CI: 0.25, 0.89)."
+    },
+    {
+     "pmid": "15200579",
+     "author": "Cuijpers",
+     "year": 2004,
+     "journal": "Addiction",
+     "title": "The effects on mortality of brief interventions for problem drinking: a meta-analysis.",
+     "quote": "Although the overall death rate was low in the population of problem drinkers, brief interventions do appear to reduce mortality."
+    },
+    {
+     "pmid": "12084136",
+     "author": "Wutzke",
+     "year": 2002,
+     "journal": "Addiction",
+     "title": "The long-term effectiveness of brief interventions for unsafe alcohol consumption: a 10-year follow-up.",
+     "quote": "Analysis at 10 years failed to find any differences in outcomes between intervention and control groups in median consumption, mean reduction in consumption from baseline to follow-up, mortality and ICD-10 diagnoses of alcohol dependence or harmful alcohol use."
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "Americký pokus s 3088 ženami po rakovině prsu: kdo přidal o 65 % víc zeleniny, neumíral za 7,3 roku méně (10,1 proti 10,3 %). I druhé skupině ale radili 5 porcí denně, takže to sedí s tím, že nad pět už se nezíská nic.",
+    "A US trial of 3,088 women after breast cancer: those who added 65% more vegetables did not die less often over 7.3 years (10.1% versus 10.3%). But the other group was also advised to eat 5 servings a day, so it fits with there being no gain beyond five."
+   ],
+   "studies": [
+    {
+     "pmid": "17635889",
+     "author": "Pierce",
+     "year": 2007,
+     "journal": "JAMA",
+     "title": "Influence of a diet very high in vegetables, fruit, and fiber and low in fat on prognosis following treatment for breast cancer: the Women's Healthy Eating and Living (WHEL) randomized trial.",
+     "quote": "Multi-institutional randomized controlled trial of dietary change in 3088 women previously treated for early stage breast cancer who were 18 to 70 years old at diagnosis."
+    },
+    {
+     "pmid": "17635889",
+     "author": "Pierce",
+     "year": 2007,
+     "journal": "JAMA",
+     "title": "Influence of a diet very high in vegetables, fruit, and fiber and low in fat on prognosis following treatment for breast cancer: the Women's Healthy Eating and Living (WHEL) randomized trial.",
+     "quote": "provided with print materials describing the \"5-A-Day\" dietary guidelines."
+    },
+    {
+     "pmid": "17635889",
+     "author": "Pierce",
+     "year": 2007,
+     "journal": "JAMA",
+     "title": "Influence of a diet very high in vegetables, fruit, and fiber and low in fat on prognosis following treatment for breast cancer: the Women's Healthy Eating and Living (WHEL) randomized trial.",
+     "quote": "servings of vegetables, +65%; fruit, +25%; fiber, +30%, and energy intake from fat, -13%."
+    },
+    {
+     "pmid": "17635889",
+     "author": "Pierce",
+     "year": 2007,
+     "journal": "JAMA",
+     "title": "Influence of a diet very high in vegetables, fruit, and fiber and low in fat on prognosis following treatment for breast cancer: the Women's Healthy Eating and Living (WHEL) randomized trial.",
+     "quote": "Over the mean 7.3-year follow-up, 256 women in the intervention group (16.7%) vs 262 in the comparison group (16.9%) experienced an invasive breast cancer event (adjusted hazard ratio, 0.96; 95% confidence interval, 0.80-1.14; P = .63), and 155 intervention group women (10.1%) vs 160 comparison group women (10.3%) died (adjusted hazard ratio, 0.91; 95% confidence interval, 0.72-1.15; P = .43)."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "V britském pokusu s 2033 muži po infarktu ti, kterým poradili jíst víc vlákniny z obilí, neumírali za 2 roky méně než ostatní. Na nemocné srdce to tedy rychle nezabere. Jestli to zdravým pomůže za desítky let, losovaný pokus neříká.",
+    "In a British trial of 2,033 men after a heart attack, those advised to eat more cereal fibre did not die less often over 2 years. So it is no quick fix for a sick heart. Whether it helps healthy people over decades, the trial cannot say."
+   ],
+   "studies": [
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "2033 men who had recovered from MI were allocated to receive or not to receive advice on each of three dietary factors: a reduction in fat intake and an increase in the ratio of polyunsaturated to saturated fat, an increase in fatty fish intake, and an increase in cereal fibre intake."
+    },
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "Subjects given fibre advice had a slightly higher mortality than other subjects (not significant)."
+    },
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "The 2 year incidence of reinfarction plus death from ischaemic heart disease was not significantly affected by any of the dietary regimens."
+    }
+   ]
+  },
+  {
+   "i": "celozrnne",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "V britském pokusu s 2033 muži po infarktu ti, kterým poradili jíst víc vlákniny z obilí, neumírali za 2 roky méně než ostatní. Na nemocné srdce to tedy rychle nezabere. Jestli to zdravým pomůže za desítky let, losovaný pokus neříká.",
+    "In a British trial of 2,033 men after a heart attack, those advised to eat more cereal fibre did not die less often over 2 years. So it is no quick fix for a sick heart. Whether it helps healthy people over decades, the trial cannot say."
+   ],
+   "studies": [
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "2033 men who had recovered from MI were allocated to receive or not to receive advice on each of three dietary factors: a reduction in fat intake and an increase in the ratio of polyunsaturated to saturated fat, an increase in fatty fish intake, and an increase in cereal fibre intake."
+    },
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "Subjects given fibre advice had a slightly higher mortality than other subjects (not significant)."
+    },
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "The 2 year incidence of reinfarction plus death from ischaemic heart disease was not significantly affected by any of the dietary regimens."
+    }
+   ]
+  },
+  {
+   "i": "ryby",
+   "kind": "long",
+   "way": "mixed",
+   "say": [
+    "Dva britské pokusy si odporují. Mezi 2033 muži po infarktu umírali ti, kterým poradili tučné ryby, za 2 roky o 29 % méně. U 3114 mužů s anginou pectoris se to nepotvrdilo a na srdce jich zemřelo naopak víc (1,26), hlavně těch, kdo brali kapsle s rybím olejem.",
+    "Two British trials contradict each other. Among 2,033 men after a heart attack, those advised to eat oily fish died 29% less often over 2 years. In 3,114 men with angina this was not confirmed, and more of them died of heart disease (1.26), mainly those taking fish oil capsules."
+   ],
+   "studies": [
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "2033 men who had recovered from MI were allocated to receive or not to receive advice on each of three dietary factors: a reduction in fat intake and an increase in the ratio of polyunsaturated to saturated fat, an increase in fatty fish intake, and an increase in cereal fibre intake."
+    },
+    {
+     "pmid": "2571009",
+     "author": "Burr",
+     "year": 1989,
+     "journal": "Lancet",
+     "title": "Effects of changes in fat, fish, and fibre intakes on death and myocardial reinfarction: diet and reinfarction trial (DART).",
+     "quote": "The subjects advised to eat fatty fish had a 29% reduction in 2 year all-cause mortality compared with those not so advised."
+    },
+    {
+     "pmid": "12571649",
+     "author": "Burr",
+     "year": 2003,
+     "journal": "Eur J Clin Nutr",
+     "title": "Lack of benefit of dietary advice to men with angina: results of a controlled trial.",
+     "quote": "A total of 3114 men under 70 y of age with angina."
+    },
+    {
+     "pmid": "12571649",
+     "author": "Burr",
+     "year": 2003,
+     "journal": "Eur J Clin Nutr",
+     "title": "Lack of benefit of dietary advice to men with angina: results of a controlled trial.",
+     "quote": "All-cause mortality was not reduced by either form of advice, and no other effects were attributable to fruit advice. Risk of cardiac death was higher among subjects advised to take oily fish than among those not so advised; the adjusted hazard ratio was 1.26 (95% confidence interval 1.00, 1.58; P=0.047), and even greater for sudden cardiac death (1.54; 95% CI 1.06, 2.23; P=0.025). The excess risk was largely located among the subgroup given fish oil capsules."
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "kind": "long",
+   "way": "mixed",
+   "say": [
+    "V americkém pokusu s kakaovým výtažkem zemřelo míň lidí na srdce a cévy (0,73). Všech úmrtí dohromady ale průkazně neubylo (0,89, rozmezí 0,77 až 1,03). Výtažek ale není čokoláda.",
+    "In a US trial of a cocoa extract, fewer people died of heart and artery disease (0.73). But deaths overall did not clearly fall (0.89, range 0.77 to 1.03). The extract is not chocolate, though."
+   ],
+   "studies": [
+    {
+     "pmid": "35294962",
+     "author": "Sesso",
+     "year": 2022,
+     "journal": "Am J Clin Nutr",
+     "title": "Effect of cocoa flavanol supplementation for the prevention of cardiovascular disease events: the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial.",
+     "quote": "For secondary endpoints, HRs were 0.73 (95% CI: 0.54, 0.98) for CVD death, 0.87 (95% CI: 0.66, 1.16) for MI, 0.91 (95% CI: 0.70, 1.17) for stroke, 0.95 (95% CI: 0.77, 1.17) for coronary revascularization, neutral for other individual cardiovascular endpoints, and 0.89 (95% CI: 0.77, 1.03) for all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "taichi",
+   "kind": "long",
+   "way": "mixed",
+   "say": [
+    "Indický pokus rozdělil 3959 lidí po infarktu. Po jógové rehabilitaci mělo další příhodu nebo zemřelo 6,7 % lidí, po běžné radě 7,4 %, rozdíl může být náhoda. V malém pokusu po operaci srdce umírali muži s jógou méně než muži s obyčejným cvičením (0,41), tak velký účinek je ale podezřelý.",
+    "An Indian trial split 3,959 people after a heart attack. With yoga-based rehab 6.7% had another event or died, with usual advice 7.4%; the gap may be chance. In a small trial after heart surgery, men doing yoga died less often than men doing ordinary exercise (0.41), but an effect that large is suspicious."
+   ],
+   "studies": [
+    {
+     "pmid": "32241371",
+     "author": "Prabhakaran",
+     "year": 2020,
+     "journal": "J Am Coll Cardiol",
+     "title": "Yoga-Based Cardiac Rehabilitation After Acute Myocardial Infarction: A Randomized Trial.",
+     "quote": "This study recruited 3,959 patients with acute myocardial infarction with a median and minimum follow-up of 22 and 6 months."
+    },
+    {
+     "pmid": "32241371",
+     "author": "Prabhakaran",
+     "year": 2020,
+     "journal": "J Am Coll Cardiol",
+     "title": "Yoga-Based Cardiac Rehabilitation After Acute Myocardial Infarction: A Randomized Trial.",
+     "quote": "MACE occurred in 131 (6.7%) patients in the Yoga-CaRe group and 146 (7.4%) patients in the enhanced standard care group (hazard ratio with Yoga-CaRe: 0.90; 95% confidence interval [CI]: 0.71 to 1.15; p = 0.41)."
+    },
+    {
+     "pmid": "40514390",
+     "author": "Majumdar",
+     "year": 2025,
+     "journal": "Sci Rep",
+     "title": "Long-term mortality and MACE outcomes of yoga-based cardiac rehabilitation in patients with CABG: a 15-year legacy study of a randomized controlled trial.",
+     "quote": "Participants of the YCRP group exhibited significantly reduced risk of all-cause mortality [HR = 0.41 (95% CI = 0.16-0.91, P = 0.02)"
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "long",
+   "way": "mixed",
+   "say": [
+    "Ve Finsku los vybral z 235 osamělých lidí nad 74 let, kdo bude tři měsíce chodit do skupinky na psaní, cvičení nebo umění. Za 2 roky z nich žilo 97 %, z ostatních 90 %, jen těsně za hranicí náhody. Souhrn 106 pokusů s nemocnými ale ukazuje, že samotná duševní podpora šanci na přežití nezvedla (1,01). Zvedla ji ta, která lidi vedla i ke zdravějším návykům (1,35).",
+    "In Finland, 235 lonely people over 74 were split at random and some joined a small group for writing, exercise or art for three months. After 2 years 97% of them were alive versus 90% of the rest, only just beyond chance. But a review of 106 trials in patients shows that emotional support alone did not raise the odds of survival (1.01). Support that also nudged people towards healthier habits did (1.35)."
+   ],
+   "studies": [
+    {
+     "pmid": "19223606",
+     "author": "Pitkala",
+     "year": 2009,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Effects of psychosocial group rehabilitation on health, use of health care services, and mortality of older persons suffering from loneliness: a randomized, controlled trial.",
+     "quote": "A total of 235 older people (>74 years) suffering from loneliness participated. Intervention was implemented in 15 groups (each with 7-8 participants and 2 professional group leaders) meeting for 3 months altogether 12 times. Group intervention aimed to empower elderly people, and to promote their peer support and social integration. Intervention was based on the effects of closed-group dynamics. The groups had the following activities according to the participants' interests: (a) therapeutic writing and group psychotherapy, (b) group exercise and discussions, and (c) art activities."
+    },
+    {
+     "pmid": "19223606",
+     "author": "Pitkala",
+     "year": 2009,
+     "journal": "J Gerontol A Biol Sci Med Sci",
+     "title": "Effects of psychosocial group rehabilitation on health, use of health care services, and mortality of older persons suffering from loneliness: a randomized, controlled trial.",
+     "quote": "At 2 years, survival was 97% in the intervention group (95% confidence interval [CI], 91-99) and 90% in the control group (95% CI, 85-95) (p = .047)."
+    },
+    {
+     "pmid": "34003832",
+     "author": "Smith",
+     "year": 2021,
+     "journal": "PLoS Med",
+     "title": "Effects of psychosocial support interventions on survival in inpatient and outpatient healthcare settings: A meta-analysis of 106 randomized controlled trials.",
+     "quote": "Of 42,054 studies searched, 106 RCTs including 40,280 patients met inclusion criteria."
+    },
+    {
+     "pmid": "34003832",
+     "author": "Smith",
+     "year": 2021,
+     "journal": "PLoS Med",
+     "title": "Effects of psychosocial support interventions on survival in inpatient and outpatient healthcare settings: A meta-analysis of 106 randomized controlled trials.",
+     "quote": "between the 31 psychosocial behavioral support interventions having an explicit focus on improving coping/motivation to engage in health behaviors (OR = 1.35, 95% CI = 1.20 to 1.52, p < 0.001) and the 56 interventions emphasizing social/emotional support (OR = 1.01, 95% CI = 0.87 to 1.16, p = 0.94)",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "Japonské město otevřelo seniorům kluby a vědci srovnali lidi i podle toho, jak blízko ke klubu bydlí, protože to o jejich zdraví nic neříká. Kdo do klubu chodil, přišel za 5 let o soběstačnost asi o polovinu méně často (0,50).",
+    "A Japanese town opened clubs for older people, and researchers also compared people by how close to a club they lived, because that says nothing about their health. Those who went lost their independence about half as often over 5 years (0.50)."
+   ],
+   "studies": [
+    {
+     "pmid": "25888596",
+     "author": "Hikichi",
+     "year": 2015,
+     "journal": "J Epidemiol Community Health",
+     "title": "Effect of a community intervention programme promoting social interactions on functional disability prevention for older adults: propensity score matching and instrumental variable analyses, JAGES Taketoyo study.",
+     "quote": "In the 5 years after the first salon was launched, the salon participants showed a 6.3% lower incidence of functional disability compared with non-participants."
+    },
+    {
+     "pmid": "25888596",
+     "author": "Hikichi",
+     "year": 2015,
+     "journal": "J Epidemiol Community Health",
+     "title": "Effect of a community intervention programme promoting social interactions on functional disability prevention for older adults: propensity score matching and instrumental variable analyses, JAGES Taketoyo study.",
+     "quote": "we conducted Cox regression with propensity score matching (PSM) and an instrumental variable (IV) analysis, using the number of community salons within a radius of 350 m from the participant's home as an instrument."
+    },
+    {
+     "pmid": "25888596",
+     "author": "Hikichi",
+     "year": 2015,
+     "journal": "J Epidemiol Community Health",
+     "title": "Effect of a community intervention programme promoting social interactions on functional disability prevention for older adults: propensity score matching and instrumental variable analyses, JAGES Taketoyo study.",
+     "quote": "Similar results were observed using PSM (HR 0.52, 95% CI 0.33 to 0.83) and IV-Cox analysis (HR 0.50, 95% CI 0.34 to 0.74)."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Osamělí lidé mají víc různých nemocí. U 20 z 26 z nich ale geny nepotvrdily, že by je způsobila samota, ani u srdce a cukrovky. Jiná genetická studie našla malý vliv na anginu pectoris (1,07). Pocit samoty tedy může být zčásti příznak, ne příčina. Studie měřily pocit, ne to, jestli člověk opravdu nikoho nevídá.",
+    "Lonely people get more diseases of many kinds. But for 20 of 26 of them genes did not confirm loneliness as the cause, including heart disease and diabetes. Another genetic study found a small effect on angina (1.07). So feeling lonely may partly be a symptom, not a cause. These studies measured the feeling, not whether people really see no one."
+   ],
+   "studies": [
+    {
+     "pmid": "39284978",
+     "author": "Liang",
+     "year": 2024,
+     "journal": "Nat Hum Behav",
+     "title": "Observational and genetic evidence disagree on the association between loneliness and risk of multiple diseases.",
+     "quote": "After Benjamini‒Hochberg correction and multiple sensitivity analyses within the MR framework, non-causal associations were identified between genetic liability to loneliness and 20 out of the 26 specific diseases, including cardiovascular diseases, type 2 diabetes mellitus, obesity, chronic liver diseases, chronic kidney disease, most neurological diseases and the other common diseases. Genetic liability to loneliness was only potentially causally associated with the remaining six diseases."
+    },
+    {
+     "pmid": "39720741",
+     "author": "Yan",
+     "year": 2024,
+     "journal": "J Multidiscip Healthc",
+     "title": "Assessing the Causal Impact of Social Isolation on Angina Risk: Evidence from a Two-Sample Mendelian Randomization Study.",
+     "quote": "Our findings suggest that a higher genetic predisposition to social isolation and loneliness is significantly associated with an increased risk of developing angina (Odds Ratio [OR] = 1.07, 95% confidence interval [Cl]: 1.03-1.11, P< 0.01)."
+    }
+   ]
+  },
+  {
+   "i": "dovolena",
+   "kind": "ctrl",
+   "way": "pass",
+   "say": [
+    "Kdyby častěji jezdili na dovolenou jen zdravější muži, umírali by méně i na jiné nemoci než srdeční. Tam ale rozdíl nebyl (0,98). Méně umírali jen na srdce a cévy (0,71).",
+    "If only healthier men took holidays, they would also die less often of other diseases. But there was no difference there (0.98). They died less often only of heart and artery disease (0.71)."
+   ],
+   "studies": [
+    {
+     "pmid": "11020089",
+     "author": "Gump",
+     "year": 2000,
+     "journal": "Psychosom Med",
+     "title": "Are vacations good for your health? The 9-year mortality experience after the multiple risk factor intervention trial.",
+     "quote": "For cause of death, the RRs were 0.71 (95% CI, 0.58-0.89) and 0.98 (95% CI, 0.78-1.23) for cardiovascular and noncardiovascular causes, respectively."
+    }
+   ]
+  },
+  {
+   "i": "dobrovolnik",
+   "kind": "trial",
+   "way": "steps",
+   "say": [
+    "V Baltimoru los určil, kdo bude dva roky pomáhat dětem ve školách. Ženy pak chodily asi o 1500 kroků denně víc než ty, které nepomáhaly. U mužů se nezměnilo nic.",
+    "In Baltimore chance decided who would help children in schools for two years. The women then walked about 1,500 steps a day more than those who did not help. In men nothing changed."
+   ],
+   "studies": [
+    {
+     "pmid": "26340864",
+     "author": "Varma",
+     "year": 2016,
+     "journal": "Am J Prev Med",
+     "title": "Effect of Community Volunteering on Physical Activity: A Randomized Controlled Trial.",
+     "quote": "At 24 months, women, but not men, in the intervention group showed an increased amount of walking activity, averaging 1,500.3 (95% CI=77.6, 2,922.9) greater steps/day compared with the control group."
+    }
+   ]
+  },
+  {
+   "i": "zahrada",
+   "kind": "trial",
+   "way": "stress",
+   "say": [
+    "V Denveru los určil, kdo dostane záhon v komunitní zahradě. Ti pak byli méně ve stresu a přibylo jim vlákniny v jídle i pohybu, průměrně asi o 6 minut denně. Tak malý rozdíl je ale nejistý a váha se nezměnila.",
+    "In Denver chance decided who got a plot in a community garden. They then felt less stress and got more fibre and movement, on average about 6 minutes a day. A gap that small is uncertain, though, and weight did not change."
+   ],
+   "studies": [
+    {
+     "pmid": "36608945",
+     "author": "Litt",
+     "year": 2023,
+     "journal": "Lancet Planet Health",
+     "title": "Effects of a community gardening intervention on diet, physical activity, and anthropometry outcomes in the USA (CAPS): an observer-blind, randomised controlled trial.",
+     "quote": "we recruited individuals who were on Denver Urban Garden waiting lists for community gardens in Denver and Aurora (CO, USA), aged 18 years or older, and had not gardened in the past 2 years."
+    },
+    {
+     "pmid": "36608945",
+     "author": "Litt",
+     "year": 2023,
+     "journal": "Lancet Planet Health",
+     "title": "Effects of a community gardening intervention on diet, physical activity, and anthropometry outcomes in the USA (CAPS): an observer-blind, randomised controlled trial.",
+     "quote": "Significant time-by-intervention effects were observed for fibre intake (p=0.034), with mean between-group difference (intervention minus control) at T2 of 1.41 g per day (99.5% CI -2.09 to 4.92), and for moderate-to-vigorous physical activity (p=0.012), with mean between-group difference of 5.80 min per day (99.5% CI -4.44 to 16.05)."
+    },
+    {
+     "pmid": "36608945",
+     "author": "Litt",
+     "year": 2023,
+     "journal": "Lancet Planet Health",
+     "title": "Effects of a community gardening intervention on diet, physical activity, and anthropometry outcomes in the USA (CAPS): an observer-blind, randomised controlled trial.",
+     "quote": "We found no significant time-by-intervention interactions for combined fruit and vegetable intake, Healthy Eating Index (measured using Healthy Eating Index-2010), sedentary time, BMI, and waist circumference (all p>0.04). Difference score models showed greater reductions between T1 and T2 in perceived stress and anxiety among participants in the intervention group than among those in the control group."
+    }
+   ]
+  },
+  {
+   "i": "pravidelny",
+   "kind": "chg",
+   "way": "bp",
+   "say": [
+    "Jedenáct lidí s vysokým tlakem chodilo dva týdny spát každý den ve stejnou dobu. Horní tlak jim klesl o 4. Nebyl tam ale nikdo na srovnání, takže je to jen první náznak.",
+    "Eleven people with high blood pressure went to bed at the same time every night for two weeks. Their systolic pressure fell by 4 mmHg. But there was no comparison group, so it is only a first hint."
+   ],
+   "studies": [
+    {
+     "pmid": "41357358",
+     "author": "Thosar",
+     "year": 2025,
+     "journal": "Sleep Adv",
+     "title": "Bedtime regularization as a potential adjunct therapy for hypertension: a proof-of-concept study.",
+     "quote": "Eleven people with hypertension (four males/seven females, age: mean 53 [range 45-62 years]), body mass index (32 ± 6 kg/m2), but no other chronic disease were studied."
+    },
+    {
+     "pmid": "41357358",
+     "author": "Thosar",
+     "year": 2025,
+     "journal": "Sleep Adv",
+     "title": "Bedtime regularization as a potential adjunct therapy for hypertension: a proof-of-concept study.",
+     "quote": "Bedtime regularization significantly reduced 24-h systolic BP (-4 ± 4 mmHg) and diastolic BP (-3 ± 3 mmHg), mainly due to reduced nighttime systolic BP (-5 ± 7 mmHg) and diastolic BP (-4 ± 5 mmHg), all p < .05."
     }
    ]
   }

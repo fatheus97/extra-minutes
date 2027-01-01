@@ -129,7 +129,7 @@ test('strašáci: „neprokázáno“ jen když žádná ukázaná studie škodu
 });
 test('jiné druhy důkazů: platný druh i směr, dva jazyky a každé číslo z věty stojí v citaci', () => {
   const ids = new Set(INTERVENTIONS.map(i => i.id)), ways = { who: ['1', '2A', '2B'], chem: ['harm', 'less'], bio: ['harm', 'help', 'none', 'mixed'],
-    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps', 'calm', 'steady', 'crash', 'liver', 'sick'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed', 'gain', 'salty', 'stress'], when: ['now', 't1', 't12', 't24', 't36', 't120', 'slow'], age: ['still', 'more', 'fade', 'mixed', 'harm'], well: ['well', 'old'], ctrl: ['pass', 'part', 'fake'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
+    trial: ['bp', 'ldl', 'ldlup', 'fit', 'kg', 'eat', 'cvd', 'mi', 'sugar', 'power', 'nokg', 'nomem', 'none', 'mixed', 'tiny', 'quit', 'clot', 'stone', 'butter', 'bpup', 'sleep', 'hosp', 'horm', 'safe', 'cold', 'stress', 'pulse', 'steps', 'calm', 'steady', 'crash', 'liver', 'sick'], chg: ['live', 'maybe', 'sick', 'noch', 'added', 'mixed', 'gain', 'salty', 'stress', 'bp'], when: ['now', 't1', 't12', 't24', 't36', 't120', 'slow'], age: ['still', 'more', 'fade', 'mixed', 'harm'], well: ['well', 'old'], ctrl: ['pass', 'part', 'fake'], gen: ['back', 'none', 'mixed', 'help', 'harm'], nat: ['back', 'help', 'harm', 'none', 'mixed'],
     twin: ['back', 'none', 'mixed', 'few', 'ldl', 'help'], long: ['back', 'hint', 'same', 'mixed'], case: ['harm'] };
   // „12 190“ i „12,190“ → 12190, desetinná čárka → tečka
   const plain = s => s.replace(/(\d)[ \u00a0,](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.(?=\d)/g, '0.'), numbers = s => plain(s).match(/\d+(\.\d+)?/g) ?? [];
@@ -205,10 +205,14 @@ test('levná jistota: výměnu má jen to, co má i důkaz škody', () => {
   }
   for (const e of ev.effects.filter(e => e.info)) assert.ok(['none', 'mixed', 'few', 'harm', 'help'].includes(e.people), e.i);
 });
-test('příčina: dva druhy studií zvednou slabý důkaz na střední, hledání bez nálezu ho srazí, číslo zůstane', () => {
+test('příčina: dva druhy studií zvednou slabý důkaz na střední, tři střední na silný, hledání bez nálezu ho srazí, číslo zůstane', () => {
   const l = (...a) => a.map(x => { const [kind, way] = x.split(' '); return { kind, way }; }), hr = grade => ({ grade, logHR: -0.2 }), g = (n, design, ...a) => judge(hr(n), design, l(...a)).grade;
   assert.equal(g(1, 'cohort', 'gen back', 'nat back'), 2);
   assert.equal(g(1, 'cohort', 'gen back', 'trial bp'), 1);
+  assert.equal(g(2, 'cohort', 'gen back', 'twin back', 'nat back'), 3);
+  assert.equal(g(2, 'cohort', 'gen back', 'twin back', 'long back'), 3);
+  assert.equal(g(2, 'cohort', 'gen back', 'twin back', 'long hint'), 2);
+  assert.equal(g(1, 'cohort', 'gen back', 'twin back', 'nat back'), 2);
   assert.equal(g(2, 'cohort', 'gen none'), 1);
   assert.equal(g(2, 'cohort', 'gen none', 'twin mixed'), 2);
   assert.equal(g(3, 'rct', 'gen none'), 3);

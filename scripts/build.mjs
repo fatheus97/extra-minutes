@@ -50,11 +50,13 @@ export function result(studies, design, bias, wild) {
 // Víc vět z jedné práce patří pod jeden odkaz.
 const quotes = a => [...new Set(a.map(s => s.pmid))].map(p => { const own = a.filter(s => s.pmid === p), [s] = own; return { pmid: p, a: s.author, y: s.year, j: s.journal, q: own.map(s => s.quote).join(' […] ') }; });
 // Sledování lidí samo nepozná příčinu. Potvrdí-li ji aspoň dva ze tří druhů studií, které to umějí (geny, dvojčata, přirozený pokus), je důkaz aspoň střední.
+// Potvrdí-li ji aspoň tři druhy (počítají se i losované pokusy, které spočítaly úmrtí), je silný.
 // Když ji žádný nepotvrdil a některý hledal a nenašel nic, je nejvýš slabý. Stejně tak, když návyk neobstál ve zkoušce na klam. Číslo se nemění.
 const CAUSAL = ['gen', 'twin', 'nat'];
 export function judge(hr, design, lab) {
-  const said = w => lab.filter(l => CAUSAL.includes(l.kind) && l.way === w).length;
+  const said = w => lab.filter(l => CAUSAL.includes(l.kind) && l.way === w).length, sure = said('back') + lab.filter(l => l.kind === 'long' && l.way === 'back').length;
   if (design !== 'cohort' || !hr || hr.wild) return hr;
+  if (hr.grade === 2 && sure > 2) return { ...hr, grade: 3, cause: 2 };
   if (hr.grade === 1 && said('back') > 1) return { ...hr, grade: 2, cause: 1 };
   if (hr.grade === 2 && said('none') && !said('back') && !said('mixed')) return { ...hr, grade: 1, cause: -1 };
   if (hr.grade === 2 && !said('back') && lab.some(l => l.kind === 'ctrl' && l.way === 'fake')) return { ...hr, grade: 1, cause: -2 };
