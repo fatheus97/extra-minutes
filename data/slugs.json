@@ -266,5 +266,9 @@
 "taurin": ["taurin","taurine"],
 "spermid": ["spermidin","spermidine"],
 "krk": ["krupnuti-krku","neck-cracking"],
-"vztek": ["vybuchy-vzteku","outbursts-of-anger"]
+"vztek": ["vybuchy-vzteku","outbursts-of-anger"],
+"digestor": ["digestor-pri-vareni","cooker-hood"],
+"light": ["light-cigarety","light-cigarettes"],
+"respirator": ["respirator-ve-smogu","respirator-in-smog"],
+"cohlasic": ["hlasic-oxidu-uhelnateho","carbon-monoxide-alarm"]
 }

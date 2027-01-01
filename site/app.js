@@ -1,6 +1,6 @@
 import { planGain, LEAST } from './model.js';
 import { T } from './i18n.js';
-import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how } from './view.js';
+import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, whole, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how } from './view.js';
 
 const $ = id => document.getElementById(id);
 const load = f => fetch(new URL(f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
@@ -45,7 +45,7 @@ function row({ i, g }, max) {
   const w = v => Math.max(0, Math.min(100, v / max * 72)), hi = w(g.perDayHi), lo = w(g.perDayLo), name = `<b>${esc(i.name[L])}</b>`;
   return `<div class="row" id="n-${i.id}" data-id="${i.id}">${i.ask ? '' : `<input type="checkbox" id="p-${i.id}" data-p="${i.id}"${S.plan.includes(i.id) ? ' checked' : ''}>`}
     <div class="what">${i.ask ? `<div class="nm">${name}</div>` : `<label class="nm" for="p-${i.id}">${name}</label>`}${way(i)}</div>
-    <div class="num"><b>${signed(g.perUnit)}</b><span>${esc(i.daily ? t.aDay : i.unit[L])}</span></div>
+    <div class="num"><b>${signed(g.perUnit)}</b><span>${esc(i.daily ? t.aDay : i.unit[L])}</span><span class="all">${esc(whole(g))}</span></div>
     <div class="bar" title="${fill(t.perDay, { t: time(g.perDay) })}"><i style="width:${w(g.perDay)}%"></i><u style="left:${lo}%;width:${hi - lo}%"></u></div>
     <p class="say">${esc(i.say[L])}${tags(i, { g })}</p>
     ${detail(i, g)}<div class="acts">${i.ask ? btn(i, 'on', false, t.mine) : i.levels ? '' : S.on.includes(i.id) ? btn(i, 'on', true, t.notMine) : btn(i, 'h', false, t.doing)}</div></div>`;
@@ -58,13 +58,13 @@ function rows() {
   const show = (id, a, max) => { const h = a.filter(r => !S.group || r.i.group === S.group).map(r => row(r, max)).join(''); $(id).innerHTML = h; if ($(id + '-box')) $(id + '-box').hidden = !h; };
   show('list', P.sure, max); show('ask', P.ask, most(P.ask)); show('weak', P.weak, max);
   $('have-box').hidden = !P.have.length;
-  $('have').innerHTML = P.have.map(({ i, keeps, most }) => `<div class="got" id="n-${i.id}"><b>${esc(i.name[L])}</b><span>${most ? t.near : Math.round(keeps) >= LEAST.firm ? fill(t.keeps, { t: signed(keeps) }) : ''}</span>${i.levels ? pick(i) : btn(i, 'h', true, t.doing)}</div>`).join('');
+  $('have').innerHTML = P.have.map(({ i, keeps, most }) => `<div class="got" id="n-${i.id}"><b>${esc(i.name[L])}</b><span>${most ? t.near : Math.round(keeps.perDay) >= LEAST.firm ? fill(t.keeps, { t: signed(keeps.perDay), y: whole(keeps) }) : ''}</span>${i.levels ? pick(i) : btn(i, 'h', true, t.doing)}</div>`).join('');
 }
 // Stručně nahoře: na co se zaměřit a co pustit z hlavy. Obojí má stejné místo.
 function brief() {
   // Návyk s podmínkou, kterou člověk nepotvrdil (kouření, samota, tlak…), do přehledu nepatří: nevíme, jestli se ho týká.
   const sure = a => a.filter(r => !r.i.ask), best = P.sure.slice(0, 7), off = sure(P.drop).slice(0, 7);
-  $('b-do').innerHTML = best.map(({ i, g }) => `<li><b>${esc(i.name[L])}</b><span>${signed(g.perDay)}</span></li>`).join('');
+  $('b-do').innerHTML = best.map(({ i, g }) => `<li><b>${esc(i.name[L])}</b><span>${signed(g.perDay)}<small>${esc(whole(g))}</small></span></li>`).join('');
   $('b-off').innerHTML = off.map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${nil(i)}</span></li>`).join('');
   const dunno = sure(P.open).filter(x => x.i.top);
   $('b-open').innerHTML = dunno.length ? `${esc(fill(t.dunno, { l: list(dunno.map(x => low(x.i.name[L]))) }))} <a href="#open-box">${t.more3}</a>` : '';

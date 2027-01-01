@@ -30,7 +30,7 @@ const W = {
     go: 'Spočítat podle sebe', table: 'Kolik minut to přidá', cols: ['Kdo', 'Odkud kam', 'Denně', 'Za život'], tnote: 'Průměrní lidé v Česku. Rozmezí v závorce je nejistota studií.', proof: 'Z čeho to víme',
     ills: 'Vliv na nemoci', related: 'Další: {g}', back: 'Všechno od A do Z', updated: 'Aktualizováno {d}.', risk: 'Riziko o {p} nižší',
     iTtl: '{d}: jak snížit riziko', iLead: 'Během života ji dostane {l}.', im: '{n} ze 100 mužů', iz: '{n} ze 100 žen', ib: '{n} ze 100 lidí', from: '(od {n} let)', iNo: 'Žádný návyk zatím nemá dost dobrých studií.', iTable: 'Co riziko snižuje', iCols: ['Co', 'Muži', 'Ženy', 'Riziko'], iNote: 'O kolik lidí ze 100 onemocní během života míň. Průměrní lidé v Česku.', iAsk: 'Jen když se tě to týká', iZero: 'Neprokázáno', iSrc: 'Studie', iOther: 'Další nemoci',
-    aTtl: 'Od A do Z: co prodlužuje život, co je zbytečné a co škodí', aH: 'Všechno od A do Z', aLead: '{n} návyků, jídel, doplňků, vyšetření a obav a {d} nemocí. Co se o nich ví a z jakých studií.', aCols: ['Co', 'Muž, 40 let', 'Žena, 40 let'], aNote: 'Průměrní lidé v Česku. Minuty života za den.', na: 'netýká se', ills2: 'Nemoci', crumb: 'Od A do Z', path: 'vse',
+    aTtl: 'Od A do Z: co prodlužuje život, co je zbytečné a co škodí', aH: 'Všechno od A do Z', aLead: '{n} návyků, jídel, doplňků, vyšetření a obav a {d} nemocí. Co se o nich ví a z jakých studií.', aCols: ['Co', 'Muž, 40 let', 'Žena, 40 let'], aNote: 'Průměrní lidé v Česku. Minuty života za den a pod nimi součet za celý život.', na: 'netýká se', ills2: 'Nemoci', crumb: 'Od A do Z', path: 'vse',
     ogAlt: 'Mřížka let života, poslední dvě políčka jsou žlutá', desc: 'Kolik minut života ti přidá běh, ořechy nebo vitamin D a co pustit z hlavy. {n} návyků a {d} nemocí, spočítáno z metaanalýz, bez registrace.', lost: 'Tahle stránka tu není', lostGo: 'Na hlavní stránku', example: 'Příklad: {w}, Česko.'
   },
   en: {
@@ -43,7 +43,7 @@ const W = {
     go: 'Work it out for yourself', table: 'How many minutes it adds', cols: ['Who', 'From and to', 'Per day', 'Over a lifetime'], tnote: 'Average people in the United States. The range in brackets is the uncertainty of the studies.', proof: 'How we know',
     ills: 'Effect on diseases', related: 'More: {g}', back: 'Everything from A to Z', updated: 'Updated {d}.', risk: 'Risk {p} lower',
     iTtl: '{d}: how to lower your risk', iLead: 'Over a lifetime {l} get it.', im: '{n} in 100 men', iz: '{n} in 100 women', ib: '{n} in 100 people', from: '(from age {n})', iNo: 'No habit has enough good studies yet.', iTable: 'What lowers the risk', iCols: ['What', 'Men', 'Women', 'Risk'], iNote: 'How many fewer people in 100 get it over a lifetime. Average people in the United States.', iAsk: 'Only if it applies to you', iZero: 'Unproven', iSrc: 'Studies', iOther: 'Other diseases',
-    aTtl: 'A to Z: what adds years to life, what is pointless and what harms', aH: 'Everything from A to Z', aLead: '{n} habits, foods, supplements, checks and worries, and {d} diseases. What is known about each and from which studies.', aCols: ['What', 'Man, 40', 'Woman, 40'], aNote: 'Average people in the United States. Minutes of life per day.', na: 'does not apply', ills2: 'Diseases', crumb: 'A to Z', path: 'all',
+    aTtl: 'A to Z: what adds years to life, what is pointless and what harms', aH: 'Everything from A to Z', aLead: '{n} habits, foods, supplements, checks and worries, and {d} diseases. What is known about each and from which studies.', aCols: ['What', 'Man, 40', 'Woman, 40'], aNote: 'Average people in the United States. Minutes of life per day, with the lifetime total underneath.', na: 'does not apply', ills2: 'Diseases', crumb: 'A to Z', path: 'all',
     ogAlt: 'A grid of years of life with the last two squares in yellow', desc: 'How many minutes of life running, nuts or vitamin D add, and what to stop worrying about. {n} habits and {d} diseases, worked out from meta-analyses, no sign-up.', lost: 'This page does not exist', lostGo: 'Go to the home page', example: 'Example: {w}, United States.'
   }
 };
@@ -65,7 +65,7 @@ function place(P, id) {
 const word = r => { if (r.kind === 'min') return signed(r.g.perDay); const { n, u } = verdict(r); return u && r.kind !== 'care' ? `${n} (${u})` : n; };
 const cap = s => s[0].toUpperCase() + s.slice(1);
 // Tady se lidé neptají, jestli to škodí, ale jestli to k něčemu je.
-const HOPE = ['bio', 'lepek', 'oleje', 'soja'];
+const HOPE = ['bio', 'lepek', 'oleje', 'soja', 'light'];
 
 /* ---------- kostra ---------- */
 const flat = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
@@ -148,7 +148,7 @@ export function pages() {
       for (const { id } of D.items) {
         const r = place(P, id); if (!r) continue;
         const { i } = r, one = { p, who, kind: r.kind, r, text: word(r), i };
-        if (r.kind === 'min') Object.assign(one, { m: V.time(r.g.perDay), day: signed(r.g.perDay), life: `${span(r.g.years)} <small>(${span(Math.max(0, r.g.yearsLo))} ${t.loc === 'cs-CZ' ? 'až' : 'to'} ${span(r.g.yearsHi)})</small>`, way: i.levels && i.goal !== null ? `${at(i)} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : i.dose[L] });
+        if (r.kind === 'min') Object.assign(one, { m: V.time(r.g.perDay), day: signed(r.g.perDay), all: V.whole(r.g), life: `${span(r.g.years)} <small>(${span(Math.max(0, r.g.yearsLo))} ${t.loc === 'cs-CZ' ? 'až' : 'to'} ${span(r.g.yearsHi)})</small>`, way: i.levels && i.goal !== null ? `${at(i)} → ${i.levels.at[i.goal].l[L]}` : i.air ? `${fill(t.air, { v: nf(P.p.pm, 0) })} → ${t.airGoal}` : i.dose[L] });
         // Podrobnosti a bubliny patří k prvnímu člověku, kterého se návyk týká.
         if (!items[id]) Object.assign(one, { tags: tags(i, r.kind === 'min' ? { g: r.g } : { tiny: r.tiny, ill: r.kind === 'good' && r.ill, shelf: r.shelf }), detail: detail(i, r.g ?? null, r.tiny, r.most, r.kind === 'good' && r.ill), sum: V.calc(i).sick });
         (items[id] ??= []).push(one);
@@ -183,7 +183,7 @@ ${dis.length ? `<h2>${w.ills}</h2><table><tbody>${dis.map(({ d, x }) => `<tr><td
 ${ul(same, up)}`;
       out[P1] = page({ lang, title: h1, h1, desc: cut(`${name}: ${answer} ${i.say[L]}`, 158), path: P1, alt: alt(it.id), answer, go: `#n-${it.id}`, body, cite, about: { '@type': 'Thing', name }, crumbs: [[t.name, `${lang}/`], [w.crumb, all[lang]], [name, P1]] });
       const at40 = s => a.find(x => x.p.sex === s && x.p.age === 40 && !x.p.smoke);
-      (rowsAZ[it.group] ??= []).push([name, P1, at40('m')?.text ?? (a.find(x => x.p.sex === 'm') ? `${a.find(x => x.p.sex === 'm').text} (${a.find(x => x.p.sex === 'm').who})` : w.na), at40('z')?.text ?? (a.find(x => x.p.sex === 'z') ? `${a.find(x => x.p.sex === 'z').text} (${a.find(x => x.p.sex === 'z').who})` : w.na), cond, answer, i.say[L]]);
+      (rowsAZ[it.group] ??= []).push([name, P1, at40('m')?.text ?? (a.find(x => x.p.sex === 'm') ? `${a.find(x => x.p.sex === 'm').text} (${a.find(x => x.p.sex === 'm').who})` : w.na), at40('z')?.text ?? (a.find(x => x.p.sex === 'z') ? `${a.find(x => x.p.sex === 'z').text} (${a.find(x => x.p.sex === 'z').who})` : w.na), cond, answer, i.say[L], at40('m')?.all, at40('z')?.all]);
       sheet[lang].push({ name, url: SITE + P1, answer, say: i.say[L], cite, kind, day: one.day, r, cond, id: it.id, text: one.text, group: it.group, swap: i.swap?.[L] });
     }
 
@@ -209,7 +209,7 @@ ${ul(D.diseases.filter(o => o.id !== d.id).map(o => [o.name[L], path('d-' + o.id
     /* od A do Z */
     const abc = a => a.sort((x, y) => x[0].localeCompare(y[0], t.loc)), dis = abc(D.diseases.map(d => [d.name[L], path('d-' + d.id, lang)]));
     out[all[lang]] = page({ lang, title: w.aTtl, h1: w.aH, desc: fill(w.aLead, { n: D.items.length, d: D.diseases.length }), path: all[lang], alt: all, answer: fill(w.aLead, { n: D.items.length, d: D.diseases.length }), go: '', crumbs: [[t.name, `${lang}/`], [w.crumb, all[lang]]],
-      body: `<p class="small">${w.aNote}</p>${Object.entries(D.groups).map(([g, n]) => `<h2>${esc(n[L])}</h2><table class="nums"><thead><tr>${w.aCols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${abc(rowsAZ[g]).map(([name, p, a, b, c]) => `<tr><td><a href="${up}${p}">${esc(name)}</a>${c ? `<small>${esc(c)}</small>` : ''}</td><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`).join('')}<h2>${w.ills2}</h2>${ul(dis, up)}` });
+      body: `<p class="small">${w.aNote}</p>${Object.entries(D.groups).map(([g, n]) => `<h2>${esc(n[L])}</h2><table class="nums"><thead><tr>${w.aCols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${abc(rowsAZ[g]).map(([name, p, a, b, c, , , x, y]) => `<tr><td><a href="${up}${p}">${esc(name)}</a>${c ? `<small>${esc(c)}</small>` : ''}</td><td>${esc(a)}${x ? `<small>${esc(x)}</small>` : ''}</td><td>${esc(b)}${y ? `<small>${esc(y)}</small>` : ''}</td></tr>`).join('')}</tbody></table>`).join('')}<h2>${w.ills2}</h2>${ul(dis, up)}` });
     names.push({ lang, nav: up2 => `<nav class="az" lang="${lang}"><details><summary>${w.back}</summary>${Object.entries(D.groups).map(([g, n]) => `<h3>${esc(n[L])}</h3>${ul(rowsAZ[g].map(x => [x[0], x[1]]), up2)}`).join('')}<h3>${w.ills2}</h3>${ul(dis, up2)}<p><a href="${up2}${all[lang]}">${w.aTtl}</a></p></details></nav>` });
   }
 
@@ -221,12 +221,12 @@ function home(p, lang, sheet, names) {
   const w = W[lang], t = T[lang], up = p ? '../' : '', url = SITE + p, L = lang === 'cs' ? 0 : 1, C = land(lang), desc = fill(w.desc, { n: D.items.length, d: D.diseases.length });
   const P = person(lang, C, { sex: 'm', age: 40 }), how = V.how(), by = Object.fromEntries(sheet.filter(x => !x.ill).map(x => [x.id, x]));
   const a = (id, text) => `<a href="${by[id].url.replace(SITE, up)}">${esc(text)}</a>`;
-  const card = (id, n) => `<div class="zero"><div class="n"><b${/\d/.test(n) ? '' : ' class="w"'}>${esc(n)}</b></div><div><h3>${a(id, by[id].name)}${by[id].cond ? ` <small>${esc(by[id].cond)}</small>` : ''}</h3><p>${esc(by[id].say)}</p></div></div>`;
+  const card = (id, n, all) => `<div class="zero"><div class="n"><b${/\d/.test(n) ? '' : ' class="w"'}>${esc(n)}</b>${all ? `<span>${esc(all)}</span>` : ''}</div><div><h3>${a(id, by[id].name)}${by[id].cond ? ` <small>${esc(by[id].cond)}</small>` : ''}</h3><p>${esc(by[id].say)}</p></div></div>`;
   const ids = {
-    'b-do': P.sure.slice(0, 7).map(({ i, g }) => `<li><b>${esc(i.name[L])}</b><span>${signed(g.perDay)}</span></li>`).join(''),
+    'b-do': P.sure.slice(0, 7).map(({ i, g }) => `<li><b>${esc(i.name[L])}</b><span>${signed(g.perDay)}<small>${esc(V.whole(g))}</small></span></li>`).join(''),
     'b-off': P.drop.filter(x => !x.i.ask).slice(0, 7).map(({ i }) => `<li><b>${esc(i.name[L])}</b><span>${V.nil(i)}</span></li>`).join(''),
     'b-safe': P.care.filter(x => !x.i.ask).slice(0, 6).map(({ i }) => `<li><b>${esc((i.thing ?? i.name)[L])}</b><span>${esc(i.swap[L])}</span></li>`).join(''),
-    ...Object.fromEntries([['list', P.sure], ['ask', P.ask], ['weak', P.weak]].map(([k, r]) => [k, r.map(({ i, g }) => card(i.id, signed(g.perDay))).join('')])),
+    ...Object.fromEntries([['list', P.sure], ['ask', P.ask], ['weak', P.weak]].map(([k, r]) => [k, r.map(({ i, g }) => card(i.id, signed(g.perDay), V.whole(g))).join('')])),
     ...Object.fromEntries([['care', P.care], ['zeros', P.drop], ['open', P.open], ['good', P.good]].map(([k, r]) => [k, r.map(x => card(x.i.id, verdict(x).n)).join('')])),
     'd-list': sheet.filter(x => x.ill).map(x => `<div class="dr"><b><a href="${x.url.replace(SITE, up)}">${esc(x.name)}</a></b><span></span><span>${esc(x.answer)}</span></div>`).join(''),
     's-zero': fill(t.sZero, { f: LEAST.firm, w: LEAST.weak }), left: '', ...how

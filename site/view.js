@@ -21,7 +21,9 @@ export function time(min) {                                 // 45 s, 7 min, 3,5 
   return unit(Math.round(a / 1440), 'day');
 }
 export const signed = m => (m < 0 ? '−' : '+') + time(m);
-export const span = y => (y >= 0.95 ? year(y) : Math.round(y * 12) >= 2 ? unit(Math.round(y * 12), 'month') : unit(Math.round(y * 365.25), 'day'));
+export const span = y => (y >= 0.95 ? year(y) : y * 12 >= 3 ? unit(Math.round(y * 12), 'month') : unit(Math.round(y * 365.25), 'day'));
+// Totéž za celý život: 53 dní, 1,2 roku.
+export const whole = g => fill(t.whole, { y: (g.years < 0 ? '−' : '') + span(Math.abs(g.years)) });
 export const share = v => nf(Math.abs(v) * 100, Math.abs(v) < 0.095 ? 1 : 0) + (L ? '%' : ' %');
 export const pct = l => share(1 - Math.exp(l));
 
@@ -39,7 +41,7 @@ export function compute() {
   // Drobnosti a nejisté drobky do žebříčku nepatří.
   const good = rows.filter(r => worth(r.i.hr.grade, r.g.perDay)).sort((a, b) => b.g.perDay - a.g.perDay), mine = good.filter(r => !r.i.ask), sure = r => r.i.hr.grade > 1;
   // Co drží návyk, který už člověk má: kolik by ztratil, kdyby přestal.
-  const keeps = i => { const l = i.had; return !i.levels && l < 0 ? gain(mu, p.age, base, { ...i, hr: { logHR: l, lo: l, hi: l } }, items.map(x => (x.id === i.id ? { ...x, had: 0 } : x))).perDay : 0; };
+  const keeps = i => { const l = i.had; return !i.levels && l < 0 ? gain(mu, p.age, base, { ...i, hr: { logHR: l, lo: l, hi: l } }, items.map(x => (x.id === i.id ? { ...x, had: 0 } : x))) : { perDay: 0, years: 0 }; };
   // Co se do žebříčku nedostalo. U návyků s úrovněmi si pamatujeme, jestli je účinek malý celý, nebo ho má člověk většinu za sebou.
   const rest = items.filter(i => !i.have && !good.some(r => r.i.id === i.id)).map(i => {
     const most = i.levels && i.hr?.logHR < 0 && worth(i.full.grade, gain(mu, p.age, from(i), { ...i, hr: i.full }, items).perDay);
@@ -179,7 +181,7 @@ export function helps(a) {
 export const nil = i => i.hr ? t.zero : i.people === 'mixed' ? t.slight : t.unprovenS;
 // Co o návyku říct jedním slovem, když nemá minuty: 0 min, škodí, studie se hádají…
 export function verdict({ i, ill, clash, shelf }) {
-  if (i.hr?.logHR > 0) { const g = gain(P.mu, P.p.age, P.base, i, P.items); return { n: signed(g.perUnit), u: i.unit[L] }; }
+  if (i.hr?.logHR > 0) { const g = gain(P.mu, P.p.age, P.base, i, P.items); return { n: signed(g.perUnit), u: `${i.unit[L]}, ${whole(g)}` }; }
   if (shelf === 'good' && ill) return { n: `−${pct(ill.l)}`, u: low(ill.d.name[L]) };
   if (shelf === 'care') { const v = calc(i).sick?.v; return { n: t.danger[danger(i)], u: v > 0 ? fill(t.sized, { m: v < 1 ? t.under1 : time(v) }) : t.unsized }; }
   if (shelf === 'open') return { n: clash ? t.clash : i.hr || i.people || Object.keys(i.dis).length || trials(i).length ? t.scarce : t.blank, u: '' };

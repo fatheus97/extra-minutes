@@ -18107,6 +18107,243 @@
      "quote": "High JS was associated with CVD mortality [hazard ratio (HR) 1.14, 95% confidence interval (CI) 1.01-1.27], with no evidence of heterogeneity."
     }
    ]
+  },
+  {
+   "i": "digestor",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "vaření s odtahem nad sporákem proti vaření bez něj",
+    "cooking with an exhaust over the stove vs cooking without one"
+   ],
+   "studies": [
+    {
+     "pmid": "31972151",
+     "est": 0.78,
+     "lo": 0.69,
+     "hi": 0.89,
+     "kind": "one",
+     "author": "Yu",
+     "year": 2020,
+     "journal": "Lancet Glob Health",
+     "title": "Cooking fuels and risk of all-cause and cardiopulmonary mortality in urban China: a prospective cohort study.",
+     "quote": "Use of ventilation was associated with lower all-cause mortality risk, even among persistent clean fuel users (HR 0.78, 0.69-0.89)."
+    },
+    {
+     "pmid": "29614179",
+     "est": 0.91,
+     "lo": 0.85,
+     "hi": 0.96,
+     "kind": "one",
+     "author": "Yu",
+     "year": 2018,
+     "journal": "JAMA",
+     "title": "Association of Solid Fuel Use With Risk of Cardiovascular and All-Cause Mortality in Rural China.",
+     "quote": "Among solid fuel users, use of ventilated cookstoves was also associated with lower risk of cardiovascular mortality (ARD, 33 [95% CI, -9 to 75]; HR, 0.89 [95% CI, 0.80-0.99]) and all-cause mortality (ARD, 87 [95% CI, 20-153]; HR, 0.91 [95% CI, 0.85-0.96])."
+    }
+   ]
+  },
+  {
+   "i": "digestor",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "vaření s odtahem nad sporákem proti vaření bez něj",
+    "cooking with an exhaust over the stove vs cooking without one"
+   ],
+   "studies": [
+    {
+     "pmid": "31972151",
+     "est": 0.75,
+     "lo": 0.66,
+     "hi": 0.83,
+     "kind": "one",
+     "full": 1,
+     "author": "Yu",
+     "year": 2020,
+     "journal": "Lancet Glob Health",
+     "title": "Cooking fuels and risk of all-cause and cardiopulmonary mortality in urban China: a prospective cohort study.",
+     "quote": "Participants cooking with ventilation had lower risks of all-cause mortality (HR 0.81, 95% CI 0.76–0.87) and cardiovascular mortality (0.75, 0.66–0.83) compared with those cooking without ventilation ( figure 3 ), regardless of cooking fuel types."
+    },
+    {
+     "pmid": "29614179",
+     "est": 0.89,
+     "lo": 0.8,
+     "hi": 0.99,
+     "kind": "one",
+     "author": "Yu",
+     "year": 2018,
+     "journal": "JAMA",
+     "title": "Association of Solid Fuel Use With Risk of Cardiovascular and All-Cause Mortality in Rural China.",
+     "quote": "Among solid fuel users, use of ventilated cookstoves was also associated with lower risk of cardiovascular mortality (ARD, 33 [95% CI, -9 to 75]; HR, 0.89 [95% CI, 0.80-0.99]) and all-cause mortality (ARD, 87 [95% CI, 20-153]; HR, 0.91 [95% CI, 0.85-0.96])."
+    }
+   ]
+  },
+  {
+   "i": "digestor",
+   "out": "plice",
+   "design": "cohort",
+   "contrast": [
+    "dobré větrání kuchyně proti špatnému, hlavně nekuřačky v Číně",
+    "good vs poor kitchen ventilation, mostly non-smoking women in China"
+   ],
+   "studies": [
+    {
+     "pmid": "29164315",
+     "est": 1.2,
+     "lo": 1.1,
+     "hi": 1.31,
+     "power": -1,
+     "author": "Jia",
+     "year": 2018,
+     "journal": "J Cancer Res Clin Oncol",
+     "title": "The risk of lung cancer among cooking adults: a meta-analysis of 23 observational studies.",
+     "quote": "When sub grouped by ventilation condition, the pooled OR for poor ventilation was 1.20 (95% CI 1.10, 1.31, I 2 = 2%) compared to good ventilation."
+    },
+    {
+     "pmid": "27284248",
+     "est": 2.11,
+     "lo": 1.54,
+     "hi": 2.89,
+     "power": -1,
+     "author": "Xue",
+     "year": 2016,
+     "journal": "Onco Targets Ther",
+     "title": "Association between cooking oil fume exposure and lung cancer among Chinese nonsmoking women: a meta-analysis.",
+     "quote": "The risk ratios with a 95% CI were 1.74 (95% CI =1.57-1.94) and 2.11 (95% CI =1.54-2.89), respectively. Cooking oil fume exposure as well as not using a kitchen ventilator when cooking was significantly associated with lung cancer among nonsmoking women (Z=10.07, P<0.00001; Z=4.65, P<0.00001)."
+    }
+   ]
+  },
+  {
+   "i": "krb",
+   "out": "prs",
+   "design": "cohort",
+   "contrast": [
+    "bez krbu a kamen na dřevo proti topení aspoň jednou týdně",
+    "no wood stove or fireplace vs using one at least once a week"
+   ],
+   "studies": [
+    {
+     "pmid": "28728136",
+     "est": 1.17,
+     "lo": 1.02,
+     "hi": 1.34,
+     "kind": "one",
+     "power": -1,
+     "sex": "z",
+     "author": "White",
+     "year": 2017,
+     "journal": "Environ Health Perspect",
+     "title": "Indoor Wood-Burning Stove and Fireplace Use and Breast Cancer in a Prospective Cohort Study.",
+     "quote": "Having an indoor wood-burning stove/fireplace in the longest adult residence was associated with a higher breast cancer risk [HR=1.11 (95% CI: 1.01, 1.22)]; the risk increased with average frequency of use [≥once/week, HR=1.17 (95% CI: 1.02, 1.34)] (p for trend=0.01)."
+    }
+   ]
+  },
+  {
+   "i": "light",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "rakovina plic: slabší cigarety proti běžným, obojí s filtrem",
+    "lung cancer: low-tar vs regular cigarettes, both with a filter"
+   ],
+   "studies": [
+    {
+     "pmid": "14715602",
+     "est": 1.02,
+     "lo": 0.9,
+     "hi": 1.16,
+     "kind": "one",
+     "what": [
+      "light, muži",
+      "light, men"
+     ],
+     "author": "Harris",
+     "year": 2004,
+     "journal": "BMJ",
+     "title": "Cigarette tar yields in relation to mortality from lung cancer in the cancer prevention study II prospective cohort, 1982-8.",
+     "quote": "There was no difference in risk among men who smoked brands rated as very low tar (1.17, 0.95 to 1.45) or low tar (1.02, 0.90 to 1.16) compared with those who smoked medium tar brands."
+    },
+    {
+     "pmid": "14715602",
+     "est": 0.95,
+     "lo": 0.82,
+     "hi": 1.11,
+     "kind": "one",
+     "what": [
+      "light, ženy",
+      "light, women"
+     ],
+     "author": "Harris",
+     "year": 2004,
+     "journal": "BMJ",
+     "title": "Cigarette tar yields in relation to mortality from lung cancer in the cancer prevention study II prospective cohort, 1982-8.",
+     "quote": "The same was seen for women (0.98, 0.80 to 1.21, and 0.95, 0.82 to 1.11, respectively)."
+    },
+    {
+     "pmid": "14715602",
+     "est": 1.17,
+     "lo": 0.95,
+     "hi": 1.45,
+     "kind": "one",
+     "what": [
+      "ultralight, muži",
+      "ultralight, men"
+     ],
+     "author": "Harris",
+     "year": 2004,
+     "journal": "BMJ",
+     "title": "Cigarette tar yields in relation to mortality from lung cancer in the cancer prevention study II prospective cohort, 1982-8.",
+     "quote": "There was no difference in risk among men who smoked brands rated as very low tar (1.17, 0.95 to 1.45) or low tar (1.02, 0.90 to 1.16) compared with those who smoked medium tar brands."
+    },
+    {
+     "pmid": "14715602",
+     "est": 0.98,
+     "lo": 0.8,
+     "hi": 1.21,
+     "kind": "one",
+     "what": [
+      "ultralight, ženy",
+      "ultralight, women"
+     ],
+     "author": "Harris",
+     "year": 2004,
+     "journal": "BMJ",
+     "title": "Cigarette tar yields in relation to mortality from lung cancer in the cancer prevention study II prospective cohort, 1982-8.",
+     "quote": "The same was seen for women (0.98, 0.80 to 1.21, and 0.95, 0.82 to 1.11, respectively)."
+    }
+   ]
+  },
+  {
+   "i": "cohlasic",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "lidé v domě, kde unikal oxid uhelnatý",
+    "people in homes with a carbon monoxide leak"
+   ],
+   "studies": [
+    {
+     "pmid": "32163299",
+     "est": 3.2,
+     "lo": 1.5,
+     "hi": 6.9,
+     "kind": "one",
+     "what": [
+      "otrava bez hlásiče proti otravě s hlásičem, který houkal",
+      "poisoning with no detector vs with one that went off"
+     ],
+     "author": "Christensen",
+     "year": 2020,
+     "journal": "Clin Toxicol (Phila)",
+     "title": "Carbon monoxide detector effectiveness in reducing poisoning, Wisconsin 2014-2016.",
+     "quote": "Linear regression analyses were used to assess the relationship between having a CO detector alarm and poisoning severity.Results: In logistic models, odds of CO poisoning were 3.2 times higher (95% CI: 1.5, 6.9) among those who had no CO detector compared to those who had a CO detector that alarmed."
+    }
+   ]
   }
  ],
  "lab": [
@@ -25001,6 +25238,325 @@
      "journal": "Nat Commun",
      "title": "Causal associations between cardiorespiratory fitness and type 2 diabetes.",
      "quote": "In a Mendelian Randomisation framework, we demonstrate that higher genetically predicted fitness is causally associated with lower risk of type 2 diabetes independent of adiposity."
+    }
+   ]
+  },
+  {
+   "i": "digestor",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Čínské vesnice, kde se vaří hlavně na dřevě, si rozdělil los. Kde začali zapínat digestoř, vdechovali lidé za 8 měsíců skoro o třetinu míň prachu a dolní tlak jim klesl o 3,9 %.",
+    "Chinese villages where people cook mainly with wood were split by a draw. Where people started using a cooker hood, within 8 months they breathed in almost a third less dust and their diastolic pressure fell by 3.9%."
+   ],
+   "studies": [
+    {
+     "pmid": "40554334",
+     "author": "Yang",
+     "year": 2025,
+     "journal": "J Hazard Mater",
+     "title": "Using ventilation hood during cooking reduced household air pollution exposure and brought cardiometabolic and pulmonary health benefits: A community-based, cluster-randomized controlled intervention study.",
+     "quote": "We conducted a cluster-randomized controlled intervention study of using ventilation hood during cooking at five economically underdeveloped villages in southwest China over an 8-month period, where wood remained the dominant cooking fuel. We assessed changes in personal 24-h PM2.5 exposure and indicators of cardiometabolic and pulmonary health pre- to post-intervention among 115 intervention and 60 control participants. We found significant reductions in 24-h average PM2.5 level after intervention by 29.6 % (95 % confidence interval [CI]: -57.8 %, -1.4 %). Favorable changes were also observed in heart rate variability (low frequency/high frequency ratio; 47.0 % [95 % CI: 2.4 %, 91.5 %]), diastolic blood pressure (-3.9 % [-7.5 %, -0.3 %]), hemoglobin A1c (-4.1 % [-6.8 %, -1.3 %]), and lung function (forced expiratory volume in one second/forced vital capacity; 8.0 % [0.7 %, 15.2 %]), with additional improvement in insulin sensitivity in per-protocol analysis."
+    }
+   ]
+  },
+  {
+   "i": "digestor",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "V americkém bytě ubrala digestoř po smažení asi 35 % nejjemnějších částic, otevřené okno 70 %. Zapni ji a k tomu větrej.",
+    "In an American flat a cooker hood removed about 35% of the finest particles after frying, an open window 70%. Use the hood and open the window too."
+   ],
+   "studies": [
+    {
+     "pmid": "34340070",
+     "author": "Xiang",
+     "year": 2021,
+     "journal": "Sci Total Environ",
+     "title": "Characterization of cooking-related ultrafine particles in a US residence and impacts of various intervention strategies.",
+     "quote": "Compared with the no-intervention scenario, keeping the kitchen windows open and using a kitchen range hood reduced the mean indoor average UFP concentrations during and 1 h after cooking by ~70% and ~35%, respectively."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Kdo vykouřil konopí, vdechl asi třikrát víc dehtu než ze stejně velké cigarety. Nezáleželo na tom, kolik v něm bylo THC. A bylinná cigareta bez tabáku měla v kouři oxidu uhelnatého víc než běžná. Škodí tedy sám kouř.",
+    "People who smoked cannabis inhaled about three times as much tar as from a cigarette of similar size. It did not matter how much THC it held. And a herbal cigarette without tobacco gave off more carbon monoxide than a regular one. So the smoke itself does harm."
+   ],
+   "studies": [
+    {
+     "pmid": "3340105",
+     "author": "Wu",
+     "year": 1988,
+     "journal": "N Engl J Med",
+     "title": "Pulmonary hazards of smoking marijuana as compared with tobacco.",
+     "quote": "As compared with smoking tobacco, smoking marijuana was associated with a nearly fivefold greater increment in the blood carboxyhemoglobin level, an approximately threefold increase in the amount of tar inhaled, and retention in the respiratory tract of one third more inhaled tar (P less than 0.001)."
+    },
+    {
+     "pmid": "3340105",
+     "author": "Wu",
+     "year": 1988,
+     "journal": "N Engl J Med",
+     "title": "Pulmonary hazards of smoking marijuana as compared with tobacco.",
+     "quote": "We conclude that smoking marijuana, regardless of tetrahydrocannabinol content, results in a substantially greater respiratory burden of carbon monoxide and tar than smoking a similar quantity of tobacco."
+    },
+    {
+     "pmid": "25874032",
+     "author": "Bak",
+     "year": 2015,
+     "journal": "Toxicol Res",
+     "title": "Safety assessment of mainstream smoke of herbal cigarette.",
+     "quote": "Carbon monoxide and benzo(α)pyrene contents in herbal cigarette \"A\" were higher than those in the general cigarette \"T\"."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "bio",
+   "way": "harm",
+   "say": [
+    "Potkanům zhoršil cévy kouř z konopí s THC i bez něj. Pára z vaporizéru dopadla stejně.",
+    "In rats, smoke from cannabis harmed blood vessels with or without THC. Vapour from a vaporiser did the same."
+   ],
+   "studies": [
+    {
+     "pmid": "27464788",
+     "author": "Wang",
+     "year": 2016,
+     "journal": "J Am Heart Assoc",
+     "title": "One Minute of Marijuana Secondhand Smoke Exposure Substantially Impairs Vascular Endothelial Function.",
+     "quote": "Impairment occurred even when marijuana lacked cannabinoids and rolling paper was omitted."
+    },
+    {
+     "pmid": "38014661",
+     "author": "Liu",
+     "year": 2023,
+     "journal": "J Am Heart Assoc",
+     "title": "Impairment of Endothelial Function by Aerosol From Marijuana Leaf Vaporizers.",
+     "quote": "Acute direct exposure and modeled secondhand exposure to marijuana leaf vaporizer aerosol, regardless of cannabinoid concentration or aerosol generation temperature, impair endothelial function in rats comparably to marijuana smoke."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "trial",
+   "way": "pulse",
+   "say": [
+    "I spolknuté THC v pokusu s placebem zrychlilo tep, tlak nezměnilo.",
+    "Even swallowed THC sped up the heart in a placebo-controlled trial. Blood pressure did not change."
+   ],
+   "studies": [
+    {
+     "pmid": "34665890",
+     "author": "Pabon",
+     "year": 2022,
+     "journal": "Psychophysiology",
+     "title": "Acute effects of oral delta-9-tetrahydrocannabinol (THC) on autonomic cardiac activity and their relation to subjective and anxiogenic effects.",
+     "quote": "Occasional female cannabis users participated in three laboratory sessions in which they received oral THC (7.5 and 15 mg) and placebo. Autonomic measures included heart rate (HR), blood pressure (BP), pre-ejection period (PEP) a measure of cardiac sympathetic functioning, and high frequency heart rate variability (HF-HRV) a measure of parasympathetic cardiac control. Autonomic responses were examined in relation to subjective drug effects. THC dose-dependently increased HR, decreased HF-HRV, and increased ratings of feeling a drug effect, cannabis-like intoxication, and anxiety. Although the drug did not significantly affect BP or PEP,"
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "chg",
+   "way": "sick",
+   "say": [
+    "Kašel, hleny a pískání na plicích po skončení mizí. Lidé, kteří přestali nebo hodně ubrali, na tom byli brzy jako ti, kdo konopí nekouří.",
+    "Coughing, phlegm and wheezing go away after quitting. People who stopped or cut down a lot ended up much like those who do not smoke cannabis."
+   ],
+   "studies": [
+    {
+     "pmid": "25837035",
+     "author": "Hancox",
+     "year": 2015,
+     "journal": "Eur Respir J",
+     "title": "Effects of quitting cannabis on respiratory symptoms.",
+     "quote": "Reducing or quitting cannabis use was associated with reductions in the prevalence of cough, sputum and wheeze to levels similar to nonusers."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Za rozdíl nejspíš nemůže jen tabák ani málo pohybu. Mezi lidmi, kteří nikdy nekouřili cigarety, měli ti s konopím každý den za sebou mrtvici asi dvakrát častěji. A podle senzorů se uživatelé hýbou stejně jako ostatní. U lidí s nemocným srdcem se ale rozdíl neukázal.",
+    "Tobacco or too little exercise alone probably cannot explain the gap. Among people who had never smoked cigarettes, daily cannabis users had had a stroke about twice as often. And motion sensors show that users move as much as others. In people with heart disease, though, no gap appeared."
+   ],
+   "studies": [
+    {
+     "pmid": "38415581",
+     "author": "Jeffers",
+     "year": 2024,
+     "journal": "J Am Heart Assoc",
+     "title": "Association of Cannabis Use With Cardiovascular Outcomes Among US Adults.",
+     "quote": "Among never-tobacco smokers, daily cannabis use was also associated with myocardial infarction (aOR, 1.49 [95% CI, 1.03-2.15]), stroke (aOR, 2.16 [95% CI, 1.43-3.25]), and the composite of coronary heart disease, myocardial infarction, and stroke (aOR, 1.77 [95% CI, 1.31-2.40])."
+    },
+    {
+     "pmid": "38739456",
+     "author": "Xue",
+     "year": 2025,
+     "journal": "Cannabis Cannabinoid Res",
+     "title": "Recent Cannabis Use and Accelerometer-Measured Physical Activity and Sedentary Behavior Among Young-to-Midlife Adults: An Analysis of the National Health and Nutrition Examination Survey from 2011 to 2014.",
+     "quote": "After covariate adjustment, recent cannabis use was not associated with daily sedentary time (adjusted incidence rate ratio [aIRR] 0.99, 95% confidence interval [CI]: 0.98-1.01) or daily MVPA time (aIRR 1.01, 95% CI: 0.98-1.04)."
+    },
+    {
+     "pmid": "40686207",
+     "author": "Keyhani",
+     "year": 2025,
+     "journal": "Circulation",
+     "title": "Association of Smoking Cannabis With Cardiovascular Events Among Veterans With Coronary Artery Disease.",
+     "quote": "Compared with veterans who did not smoke cannabis, smoking cannabis (past 30 days) was not associated with the composite outcome of acute myocardial infarction, stroke, and cardiovascular death (adjusted hazard ratio, 0.87 [95% CI, 0.61-1.24])."
+    }
+   ]
+  },
+  {
+   "i": "krb",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "Čeští vědci porovnali kouř ze čtyř kotlů. Z automatického, do kterého jdou i pelety, poškozoval DNA 100krát až 1000krát míň než ze starého prohořívacího. Kotel rozhodoval víc než palivo.",
+    "Czech scientists compared smoke from four boilers. From an automatic one, which also takes pellets, it damaged DNA 100 to 1,000 times less than from an old over-fire boiler. The boiler mattered more than the fuel."
+   ],
+   "studies": [
+    {
+     "pmid": "40863895",
+     "author": "Sikorova",
+     "year": 2025,
+     "journal": "Toxics",
+     "title": "The Genotoxic Potential of Organic Emissions from Domestic Boilers Combusting Biomass and Fossil Fuels.",
+     "quote": "In all measured variables (PM, PAHs, genotoxicity), the technology of the boilers was a more important factor in determining the genotoxic potential than the fuels burned. The highest levels of both bulky and 8-oxo-dG DNA adducts were induced by organics originating from the over-fire boiler, while the automatic boiler exhibited genotoxic potential that was ~1000- and 100-fold lower, respectively."
+    }
+   ]
+  },
+  {
+   "i": "krb",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "V Guatemale los rozdal kamna s komínem místo otevřeného ohně. Ženám s nimi byl dolní tlak o 3 mm nižší. Když lidé dýchali zředěný kouř ze dřeva, ztuhly jim tepny, v jiném pokusu se zdravými hasiči ale ne.",
+    "In Guatemala a draw decided who got a stove with a chimney instead of an open fire. Women who got one had diastolic pressure 3 mm lower. Breathing diluted wood smoke stiffened people’s arteries, but not in another trial with healthy firefighters."
+   ],
+   "studies": [
+    {
+     "pmid": "17637912",
+     "author": "McCracken",
+     "year": 2007,
+     "journal": "Environ Health Perspect",
+     "title": "Chimney stove intervention to reduce long-term wood smoke exposure lowers blood pressure among Guatemalan women.",
+     "quote": "After adjusting for age, body mass index, an asset index, smoking, secondhand tobacco smoke, apparent temperature, season, day of week, time of day, and a random subject intercept, the improved stove intervention was associated with 3.7 mm Hg lower SBP [95% confidence interval (CI), -8.1 to 0.6] and 3.0 mm Hg lower DBP (95% CI, -5.7 to -0.4) compared with controls."
+    },
+    {
+     "pmid": "23742058",
+     "author": "Unosson",
+     "year": 2013,
+     "journal": "Part Fibre Toxicol",
+     "title": "Exposure to wood smoke increases arterial stiffness and decreases heart rate variability in humans.",
+     "quote": "Central arterial stiffness, measured as augmentation index, augmentation pressure and pulse wave velocity, was higher after wood smoke exposure as compared to filtered air (p < 0.01 for all),"
+    },
+    {
+     "pmid": "25487196",
+     "author": "Hunter",
+     "year": 2014,
+     "journal": "Part Fibre Toxicol",
+     "title": "Effect of wood smoke exposure on vascular function and thrombus formation in healthy fire fighters.",
+     "quote": "Compared to filtered air, exposure to wood smoke increased blood carboxyhaemoglobin concentrations (1.3% versus 0.8%; P < 0.001), but had no effect on arterial pressure, augmentation index or pulse wave velocity (P > 0.05 for all)."
+    }
+   ]
+  },
+  {
+   "i": "krb",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "Australské město vyměnilo stará kamna za čistší topení a zimní prach klesl ze 44 na 27 mikrogramů. Mužů pak umíralo o 11,4 % míň, u všech dohromady ale pokles jistý nebyl.",
+    "An Australian town replaced old wood heaters and winter dust fell from 44 to 27 micrograms. Deaths among men then fell by 11.4%, but for everyone together the fall was not certain."
+   ],
+   "studies": [
+    {
+     "pmid": "23299843",
+     "author": "Johnston",
+     "year": 2013,
+     "journal": "BMJ",
+     "title": "Evaluation of interventions to reduce air pollution from biomass smoke on mortality in Launceston, Australia: retrospective analysis of daily mortality, 1994-2007.",
+     "quote": "Mean daily wintertime concentration of PM(10) (particulate matter with particle size <10 µm diameter) fell from 44 µg/m(3) during 1994-2000 to 27 µg/m(3) during 2001-07 in Launceston. The period of improved air quality was associated with small non-significant reductions in annual mortality. In males the observed reductions in annual mortality were larger and significant for all cause (-11.4%, 95% confidence interval -19.2% to -2.9%; P=0.01), cardiovascular (-17.9%, -30.6% to -2.8%; P=0.02), and respiratory (-22.8%, -40.6% to 0.3%; P=0.05) mortality."
+    }
+   ]
+  },
+  {
+   "i": "respirator",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "V sedmi pokusech vyšel s respirátorem horní tlak o 1,23 mm nižší, mohla to ale být náhoda. V pokusu s falešným respirátorem ten pravý ve dnech s čistším vzduchem srdci spíš překážel.",
+    "In seven trials systolic pressure was 1.23 mm lower with a respirator, but that could be chance. In a trial with a sham respirator, the real one was more of a burden on the heart on days with cleaner air."
+   ],
+   "studies": [
+    {
+     "pmid": "34438496",
+     "author": "Han",
+     "year": 2021,
+     "journal": "Environ Pollut",
+     "title": "Particulate respirator use and blood pressure: A systematic review and meta-analysis.",
+     "quote": "The use of a particulate respirator was associated with a -1.23 mmHg (95% confidence interval (CI): -2.53, 0.07) change in systolic blood pressure and a -1.57 mmHg (95% CI: -3.85, 0.71) change in mean arterial pressure."
+    },
+    {
+     "pmid": "37268147",
+     "author": "Meng",
+     "year": 2023,
+     "journal": "Sci Total Environ",
+     "title": "Cardiovascular effects of wearing respirators against particulate matter: A randomized crossover trial.",
+     "quote": "On less polluted days (PM2.5< 75 μg/m3), participants wearing true respirators showed lower levels of HRV and higher levels of heart rate compared with those wearing sham respirators."
+    }
+   ]
+  },
+  {
+   "i": "respirator",
+   "kind": "chem",
+   "way": "less",
+   "say": [
+    "Pořádný respirátor zachytil v pokusu 90 % prachu, falešný 19 %. Plyny, třeba oxid uhelnatý, ale nezastaví.",
+    "In a trial a proper respirator caught 90% of the dust, a sham one 19%. It does not stop gases such as carbon monoxide, though."
+   ],
+   "studies": [
+    {
+     "pmid": "37268147",
+     "author": "Meng",
+     "year": 2023,
+     "journal": "Sci Total Environ",
+     "title": "Cardiovascular effects of wearing respirators against particulate matter: A randomized crossover trial.",
+     "quote": "The filtration efficiency of true respirators was 90.1 % and that of sham ones was 18.7 %."
+    }
+   ]
+  },
+  {
+   "i": "cohlasic",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "Po zákonu o hlásičích v New Yorku hasiči odhalili skoro 7krát víc nebezpečných úniků. Úmrtí ale v USA klesala stejně ve státech, které hlásiče nařídily, i v ostatních.",
+    "After a law on alarms in New York, firefighters found nearly 7 times as many dangerous leaks. But across the US, deaths fell just as much in states that required alarms as in the others."
+   ],
+   "studies": [
+    {
+     "pmid": "26066948",
+     "author": "Wheeler-Martin",
+     "year": 2015,
+     "journal": "Am J Public Health",
+     "title": "Impact of Mandatory Carbon Monoxide Alarms: An Investigation of the Effects on Detection and Poisoning Rates in New York City.",
+     "quote": "Investigations that found indoor CO levels greater than 9 parts per million increased nearly 7-fold after the law (P < .001)."
+    },
+    {
+     "pmid": "27466698",
+     "author": "Hampson",
+     "year": 2016,
+     "journal": "Ann Am Thorac Soc",
+     "title": "U.S. Mortality Due to Carbon Monoxide Poisoning, 1999-2014. Accidental and Intentional Deaths.",
+     "quote": "The rate of decline in combined adjusted death rates from 1999 to 2014 in the 19 states that required residential CO alarms by 2010 was not different from that for the 31 states that did not require residential alarms (P = 0.982)."
     }
    ]
   }

@@ -3,7 +3,7 @@
 Kolik minut života ti přidá běh, hrst ořechů nebo vitamin D. Na co se zaměřit a co pustit z hlavy. Česky a anglicky, pro 235 zemí, bez registrace.
 Statická stránka bez závislostí: `site/`. Data počítají skripty v `scripts/`.
 
-**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 246 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
+**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 250 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
 
 ## Jak to funguje
 
