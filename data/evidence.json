@@ -20026,6 +20026,135 @@
      "quote": "RYR preparations reduced the mortality and MACEs (RR = 0.62, 95% CI [0.49, 0.78]; RR = 0.54, 95% CI [0.43, 0.66])."
     }
    ]
+  },
+  {
+   "i": "koureni",
+   "out": "pneumonie",
+   "design": "cohort",
+   "contrast": [
+    "nekuřák proti kuřákovi",
+    "never-smoker vs smoker"
+   ],
+   "studies": [
+    {
+     "pmid": "31318967",
+     "est": 1.52,
+     "lo": 1.13,
+     "hi": 2.04,
+     "power": -1,
+     "author": "Baskaran",
+     "year": 2019,
+     "journal": "PLoS One",
+     "title": "Effect of tobacco smoking on the risk of developing community acquired pneumonia: A systematic review and meta-analysis.",
+     "quote": "Meta-analysis showed that current smokers (pooled OR 2.17, 95% CI 1.70-2.76, n = 13 studies; pooled HR 1.52, 95% CI 1.13-2.04, n = 7 studies) and ex-smokers (pooled OR 1.49, 95% CI 1.26-1.75, n = 8 studies; pooled HR 1.18, 95% CI 0.91-1.52, n = 6 studies) were more likely to develop CAP compared to never smokers."
+    },
+    {
+     "pmid": "38722836",
+     "est": 1.42,
+     "lo": 1.35,
+     "hi": 1.49,
+     "kind": "one",
+     "power": -1,
+     "author": "Stattin",
+     "year": 2024,
+     "journal": "PLoS One",
+     "title": "Smoking is associated with higher risk of contracting bacterial infection and pneumonia, intensive care unit admission and death.",
+     "quote": "Compared to never smokers, current smokers at baseline had HR 1.17 (95% CI 1.13-1.21) of contracting infection and HR 1.64 (95% CI 1.52-1.77) dying in infection; HR 1.42 (95% CI 1.35-1.49) of contracting pneumonia and HR 1.70 (95% CI 1.55-1.87) of dying in pneumonia during follow-up."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "out": "pneumonie",
+   "design": "cohort",
+   "contrast": [
+    "ze 3 piv denně na nejvýš jedno",
+    "from 3 beers a day to one at most"
+   ],
+   "studies": [
+    {
+     "pmid": "30135186",
+     "est": 1.08,
+     "lo": 1.06,
+     "hi": 1.09,
+     "power": -2,
+     "full": 1,
+     "author": "Simou",
+     "year": 2018,
+     "journal": "BMJ Open",
+     "title": "Alcohol and the risk of pneumonia: a systematic review and meta-analysis.",
+     "quote": "… risk of CAP for every 10–20 g of pure alcohol consumed per day (equivalent to 1 drink/day) (pooled RR=1.08, 95% CI 1.06 to 1.09, p<0.0001; figure 3 )."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "out": "pneumonie",
+   "design": "cohort",
+   "contrast": [
+    "hodně pohybu proti málo",
+    "high vs low activity"
+   ],
+   "studies": [
+    {
+     "pmid": "34822066",
+     "est": 0.82,
+     "lo": 0.72,
+     "hi": 0.93,
+     "author": "Kunutsor",
+     "year": 2022,
+     "journal": "Geroscience",
+     "title": "Physical activity reduces the risk of pneumonia: systematic review and meta-analysis of 10 prospective studies involving 1,044,492 participants.",
+     "quote": "This association was significantly modified by type of outcome (p-value for meta-regression = .002): 0.82 (0.72-0.93) for incident pneumonia and 0.64 (0.59-0.70) for pneumonia-related mortality."
+    }
+   ]
+  },
+  {
+   "i": "sauna",
+   "out": "pneumonie",
+   "design": "cohort",
+   "contrast": [
+    "aspoň 2krát týdně proti nejvýš jednou, finští muži",
+    "at least twice a week vs once at most, Finnish men"
+   ],
+   "studies": [
+    {
+     "pmid": "33426640",
+     "est": 0.81,
+     "lo": 0.68,
+     "hi": 0.97,
+     "kind": "one",
+     "sex": "m",
+     "author": "Kunutsor",
+     "year": 2021,
+     "journal": "Eur J Clin Invest",
+     "title": "High fitness levels, frequent sauna bathing and risk of pneumonia in a cohort study: Are there potential implications for COVID-19?",
+     "quote": "Comparing high vs low FSB, the corresponding HR was 0.81 (0.68-0.97)."
+    }
+   ]
+  },
+  {
+   "i": "bariatr",
+   "out": "pneumonie",
+   "design": "cohort",
+   "contrast": [
+    "po operaci proti podobným lidem s obezitou bez ní",
+    "after surgery vs similar people with obesity without it"
+   ],
+   "studies": [
+    {
+     "pmid": "37211506",
+     "est": 0.87,
+     "lo": 0.78,
+     "hi": 0.98,
+     "kind": "one",
+     "author": "Chen",
+     "year": 2023,
+     "journal": "Surg Obes Relat Dis",
+     "title": "Reduced risk of pneumonia and influenza infection after bariatric surgery: a retrospective cohort study among patients with nondiabetic obesity in Taiwan.",
+     "quote": "Overall, there was a .87-fold (95% CI, .78-.98) reduced risk of pneumonia and influenza infection in the surgical group versus the control group."
+    }
+   ]
   }
  ],
  "lab": [
@@ -21036,25 +21165,6 @@
    }
   },
   {
-   "i": "aerobni",
-   "kind": "trial",
-   "way": "bp",
-   "say": [
-    "Vytrvalostní trénink snížil horní tlak o 4,49.",
-    "Aerobic training lowered systolic pressure by 4.49 mmHg."
-   ],
-   "studies": [
-    {
-     "pmid": "37491419",
-     "author": "Edwards",
-     "year": 2023,
-     "journal": "Br J Sports Med",
-     "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials.",
-     "quote": "Pairwise analyses demonstrated significant reductions in resting SBP and DBP following aerobic exercise training (-4.49/-2.53 mm Hg, p<0.001), dynamic resistance training (-4.55/-3.04 mm Hg, p<0.001), combined training (-6.04/-2.54 mm Hg, p<0.001), high-intensity interval training (-4.08/-2.50 mm Hg, p<0.001) and isometric exercise training (-8.24/-4.00 mm Hg, p<0.001)."
-    }
-   ]
-  },
-  {
    "i": "beh",
    "kind": "trial",
    "way": "bp",
@@ -21669,25 +21779,6 @@
    }
   },
   {
-   "i": "meditace",
-   "kind": "trial",
-   "way": "bp",
-   "say": [
-    "Lidem se zvýšeným tlakem ho meditace snížila asi o 9. Pokusy jsou ale malé.",
-    "In people with raised blood pressure meditation lowered it by about 9 mmHg. The trials are small, though."
-   ],
-   "studies": [
-    {
-     "pmid": "38350849",
-     "author": "Chen",
-     "year": 2024,
-     "journal": "BMC Cardiovasc Disord",
-     "title": "Effect of mindfulness-based interventions on people with prehypertension or hypertension: a systematic review and meta-analysis of randomized controlled trials.",
-     "quote": "Pooled effect sizes indicated reductions in systolic blood pressure (MD = - 9.12, 95% CI [- 12.18, - 6.05], p < 0.001), diastolic blood pressure (MD = - 5.66, 95% CI [- 8.88, - 2.43], p < 0.001), anxiety (SMD = - 4.10; 95% CI [- 6.49, - 1.71], p < 0.001), depression (SMD = - 1.70, 95%CI [- 2.95, - 0.44], p < 0.001) and perceived stress (SMD = - 5.91, 95%CI [- 8.74, - 3.09], p < 0.001) at post-intervention."
-    }
-   ]
-  },
-  {
    "i": "sluch",
    "kind": "trial",
    "way": "nomem",
@@ -21730,68 +21821,6 @@
      "journal": "Alzheimers Dement (N Y)",
      "title": "Speed of processing training results in lower risk of dementia.",
      "quote": "Speed training resulted in reduced risk of dementia (hazard ratio [HR] 0.71, 95% confidence interval [CI] 0.50-0.998, P = .049) compared to control, but memory and reasoning training did not (HR 0.79, 95% CI 0.57-1.11, P = .177 and HR 0.79, 95% CI 0.56-1.10, P = .163, respectively)."
-    }
-   ]
-  },
-  {
-   "i": "sauna",
-   "kind": "trial",
-   "way": "bp",
-   "say": [
-    "Sauna po cvičení snížila horní tlak o 8,0 proti cvičení bez ní. Pokus měl jen 47 lidí.",
-    "A sauna after exercise lowered systolic pressure by 8.0 mmHg compared with exercise alone. The trial had only 47 people."
-   ],
-   "studies": [
-    {
-     "pmid": "35785965",
-     "author": "Lee",
-     "year": 2022,
-     "journal": "Am J Physiol Regul Integr Comp Physiol",
-     "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function: a multi-arm, randomized controlled trial.",
-     "quote": "Participants (n = 47) aged 49 ± 9 with low physical activity levels and at least one traditional cardiovascular disease (CVD) risk factor were randomly assigned (1:1:1) to guideline-based regular exercise and 15-min postexercise sauna (EXS), guideline-based regular exercise (EXE), or control (CON) for 8 wk."
-    },
-    {
-     "pmid": "35785965",
-     "author": "Lee",
-     "year": 2022,
-     "journal": "Am J Physiol Regul Integr Comp Physiol",
-     "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function: a multi-arm, randomized controlled trial.",
-     "quote": "EXS displayed greater change in CRF (+2.7 mL/kg/min; 95% CI, +0.2 to +5.3 mL/kg/min), lower systolic BP (-8.0 mmHg; 95% CI, -14.6 to -1.4 mmHg), and lower total cholesterol levels compared with EXE."
-    }
-   ]
-  },
-  {
-   "i": "otuzovani",
-   "kind": "trial",
-   "way": "mixed",
-   "say": [
-    "Stres byl nižší až za 12 hodin po ponoření. Hned po něm stoupl zánět a imunita se nezměnila.",
-    "Stress was lower only 12 hours after the plunge. Inflammation rose right after it and immunity did not change."
-   ],
-   "studies": [
-    {
-     "pmid": "39879231",
-     "author": "Cain",
-     "year": 2025,
-     "journal": "PLoS One",
-     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
-     "quote": "The meta-analysis revealed significant increases in inflammation immediately (SMD: 1.03, [95% CI: 0.37, 1.68], p < 0.01) and 1 hour post CWI (SMD: 1.26, [95% CI: 0.59, 1.94], p < 0.01), indicating an acute inflammatory response."
-    },
-    {
-     "pmid": "39879231",
-     "author": "Cain",
-     "year": 2025,
-     "journal": "PLoS One",
-     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
-     "quote": "A significant reduction in stress was observed 12 hours post-CWI (SMD: -1.00, [95% CI: -1.40, -0.61], p < 0.01), however, no significant effects on stress were detected immediately (SMD: -0.09 [95% CI: -0.45, 0.63], p > 0.05), 1 hour (SMD: -0.29 [95% CI: -0.66, 0.08], p > 0.05), 24 hours (SMD: -0.06 [95% CI: -0.50, 0.38], p > 0.05), or 48 hours (SMD: 0.09 [95% CI: -0.28, 0.46], p > 0.05) post-exposure."
-    },
-    {
-     "pmid": "39879231",
-     "author": "Cain",
-     "year": 2025,
-     "journal": "PLoS One",
-     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
-     "quote": "While meta-analysis showed no significant effects on immune function immediately (SMD: -0.16 [95% CI: -0.82, 0.51], p > 0.05) or 1 hour (SMD: -0.18 [95% CI: -1.09, 0.74], p > 0.05) post-CWI"
     }
    ]
   },
@@ -22029,8 +22058,8 @@
    "kind": "gen",
    "way": "back",
    "say": [
-    "Kdo má geny, se kterými se snáz začne kouřit, dožije se vysokého věku méně často.",
-    "People with genes that make them more likely to start smoking reach a very old age less often."
+    "Kdo má geny, se kterými se snáz začne kouřit, dožije se vysokého věku méně často. A ti, kdo mají geny pro kouření, mívají asi o tři čtvrtiny častěji zápal plic.",
+    "People with genes that make them more likely to start smoking reach a very old age less often. And people with genes for smoking get pneumonia about three quarters more often."
    ],
    "studies": [
     {
@@ -22040,6 +22069,14 @@
      "journal": "J Intern Med",
      "title": "Cardiovascular risk factors and lifestyle behaviours in relation to longevity: a Mendelian randomization study.",
      "quote": "Risk factors associated with a lower odds of longevity included the following: genetic liability to type 2 diabetes (OR 0.88; 95% CI: 0.84;0.92), genetically predicted systolic and diastolic blood pressure (per 1-mmHg increase: 0.96; 0.94;0.97 and 0.95; 0.93;0.97), body mass index (per 1-SD increase: 0.80; 0.74;0.86), low-density lipoprotein cholesterol (per 1-SD increase: 0.75; 0.65;0.86) and smoking initiation (0.75; 0.66;0.85)."
+    },
+    {
+     "pmid": "36862322",
+     "author": "Zhu",
+     "year": 2023,
+     "journal": "Infect Dis Ther",
+     "title": "Causal Associations Between Tobacco, Alcohol Use and Risk of Infectious Diseases: A Mendelian Randomization Study.",
+     "quote": "Genetically predicted SmkInit was associated with an increased risk of sepsis (OR 1.353, 95% CI 1.079-1.696, P = 0.009), pneumonia (OR 1.770, 95% CI 1.464-2.141, P = 3.8 × 10-9) and UTI (OR 1.445, 95% CI 1.184-1.764, P = 3 × 10-4)."
     }
    ]
   },
@@ -23088,45 +23125,6 @@
      "quote": "The pooled analysis of studies revealed a significant mean glucose and insulin area under the curve (AUC) reduction in participants who consumed vinegar compared with the control group (standard mean difference=-0.60, 95%CI -1.08 to -0.11, p=0.01 and -1.30, 95%CI -1.98 to -0.62, p<0.001, respectively)."
     }
    ]
-  },
-  {
-   "i": "cesnek",
-   "kind": "trial",
-   "way": "ldl",
-   "say": [
-    "LDL cholesterol klesl v pokusech asi o 6 mg/dl, horní tlak asi o 5 mm.",
-    "In trials LDL cholesterol fell by about 6 mg/dl and systolic pressure by about 5 mm."
-   ],
-   "studies": [
-    {
-     "pmid": "40580481",
-     "author": "Behrouz",
-     "year": 2026,
-     "journal": "Nutr Rev",
-     "title": "Effects of Garlic Supplementation on Cardiovascular Risk Factors in Adults: A Comprehensive Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
-     "quote": "Consumption of garlic resulted in a significant improvement in serum levels of triglycerides (weighted mean difference [WMD]: -5.82, 95% CI: -8.16 to -3.49 mg/dL), total cholesterol (WMD: -10.21, 95% CI: -13.69 to -6.74 mg/dL), low-density lipoprotein cholesterol [WMD: -5.90, 95% CI: -10.51 to -1.29 mg/dL]"
-    },
-    {
-     "pmid": "26764326",
-     "author": "Ried",
-     "year": 2016,
-     "journal": "J Nutr",
-     "title": "Garlic Lowers Blood Pressure in Hypertensive Individuals, Regulates Serum Cholesterol, and Stimulates Immunity: An Updated Meta-analysis and Review.",
-     "quote": "Our updated meta-analysis on the effect of garlic on blood pressure, which included 20 trials with 970 participants, showed a mean ± SE decrease in systolic blood pressure (SBP) of 5.1 ± 2.2 mm Hg (P < 0.001) and a mean ± SE decrease in diastolic blood pressure (DBP) of 2.5 ± 1.6 mm Hg (P < 0.002) compared with placebo."
-    }
-   ],
-   "n": {
-    "by": "ldl",
-    "est": -0.1526,
-    "lo": -0.2718,
-    "hi": -0.0334,
-    "mg": [
-     -5.9,
-     -10.51,
-     -1.29
-    ],
-    "pmid": "40580481"
-   }
   },
   {
    "i": "zinek",
@@ -28668,103 +28666,6 @@
    ]
   },
   {
-   "i": "multivit",
-   "kind": "trial",
-   "way": "mem",
-   "say": [
-    "Ve třech amerických pokusech s lidmi nad 60 let vyšla paměť i celkové myšlení o kousek líp než po placebu, asi jako by zestárly o 2 roky méně. Lehkých poruch paměti ani demence ale za 3 roky neubylo, i když na to byl pokus malý.",
-    "In three US trials in people over 60, memory and overall thinking came out slightly better than on placebo, about as if they had aged 2 years less. But mild memory disorders and dementia did not fall over 3 years, though the trial was small for that."
-   ],
-   "studies": [
-    {
-     "pmid": "38244989",
-     "author": "Vyas",
-     "year": 2024,
-     "journal": "Am J Clin Nutr",
-     "title": "Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS.",
-     "quote": "COSMOS is a 2 × 2 factorial trial of cocoa extract (500 mg flavanols/d) and/or a daily MVM supplement for cardiovascular disease and cancer prevention among 21,442 United States adults aged ≥60 y."
-    },
-    {
-     "pmid": "38244989",
-     "author": "Vyas",
-     "year": 2024,
-     "journal": "Am J Clin Nutr",
-     "title": "Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS.",
-     "quote": "The meta-analysis of COSMOS substudies showed clear evidence of MVM benefits on global cognition [mean difference (95% CI) = 0.07 SU (0.03, 0.11); P = 0.0009] and episodic memory [mean difference (95% CI) = 0.06 SU (0.03, 0.10); P = 0.0007]; the magnitude of effect on global cognition was equivalent to reducing cognitive aging by 2 y."
-    },
-    {
-     "pmid": "37035889",
-     "author": "Sachs",
-     "year": 2023,
-     "journal": "Alzheimers Dement",
-     "title": "Impact of multivitamin-mineral and cocoa extract on incidence of mild cognitive impairment and dementia: Results from the COcoa Supplement and Multivitamin Outcomes Study for the Mind (COSMOS-Mind).",
-     "quote": "Over 3 years, 110 incident MCI and 14 incident dementia cases were adjudicated. Incidence rates did not vary by assignment to multivitamin-mineral or cocoa extract (all p's ≥ 0.05); however, statistical power was low."
-    }
-   ]
-  },
-  {
-   "i": "multivit",
-   "kind": "trial",
-   "way": "clock",
-   "say": [
-    "Dvoje z pěti hodin stárnutí v DNA se po něm za 2 roky o trochu zpomalily, zhruba o jeden až tři měsíce za rok. Co to znamená pro zdraví, je podle autorů nejasné.",
-    "Two of five DNA ageing clocks slowed slightly on it over 2 years, by roughly one to three months a year. What that means for health is unclear, the authors say."
-   ],
-   "studies": [
-    {
-     "pmid": "41803341",
-     "author": "Li",
-     "year": 2026,
-     "journal": "Nat Med",
-     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
-     "quote": "This prespecified ancillary study evaluated the 2-year effect of a daily MVM (Centrum Silver) and cocoa extract (500 mg cocoa flavanols per day, including 80 mg (-)-epicatechin) on five DNA methylation measures of biological aging (PCHannum, PCHorvath, PCPhenoAge, PCGrimAge and DunedinPACE) among 958 participants (482 women and 476 men) in the COcoa Supplement and Multivitamin Outcomes Study (COSMOS)."
-    },
-    {
-     "pmid": "41803341",
-     "author": "Li",
-     "year": 2026,
-     "journal": "Nat Med",
-     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
-     "quote": "Compared with placebo, daily MVM supplementation modestly reduced the rate of increase of second-generation epigenetic clocks, with a between-group difference in yearly change of -0.113 years (95% confidence interval (CI) -0.205 to -0.020; P = 0.017) for PCGrimAge and -0.214 years (-0.410 to -0.019; P = 0.032) for PCPhenoAge."
-    },
-    {
-     "pmid": "41803341",
-     "author": "Li",
-     "year": 2026,
-     "journal": "Nat Med",
-     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
-     "quote": "Although the statistically significant but small effects of daily MVM supplementation on slowing biological aging are encouraging, additional studies are needed to determine the clinical relevance of daily MVM supplementation on epigenetic clocks"
-    }
-   ]
-  },
-  {
-   "i": "vitd",
-   "kind": "trial",
-   "way": "predia",
-   "say": [
-    "Lidem s předstupněm cukrovky snížil riziko, že ji dostanou, o 15 %. Pro ostatní to podle autorů neplatí.",
-    "In people with prediabetes it cut the risk of getting diabetes by 15%. The authors say this does not apply to everyone else."
-   ],
-   "studies": [
-    {
-     "pmid": "36745886",
-     "author": "Pittas",
-     "year": 2023,
-     "journal": "Ann Intern Med",
-     "title": "Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials.",
-     "quote": "Vitamin D reduced risk for diabetes by 15% (hazard ratio, 0.85 [95% CI, 0.75 to 0.96]) in adjusted analyses, with a 3-year absolute risk reduction of 3.3% (CI, 0.6% to 6.0%)."
-    },
-    {
-     "pmid": "36745886",
-     "author": "Pittas",
-     "year": 2023,
-     "journal": "Ann Intern Med",
-     "title": "Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials.",
-     "quote": "Studies of people with prediabetes do not apply to the general population."
-    }
-   ]
-  },
-  {
    "i": "selen",
    "kind": "gen",
    "way": "none",
@@ -29235,51 +29136,6 @@
    ]
   },
   {
-   "i": "probio",
-   "kind": "trial",
-   "way": "gut",
-   "say": [
-    "Kdo je bral spolu s antibiotiky, měl o 37 % menší riziko průjmu.",
-    "People who took them along with antibiotics had a 37% lower risk of diarrhoea."
-   ],
-   "studies": [
-    {
-     "pmid": "34385227",
-     "author": "Goodman",
-     "year": 2021,
-     "journal": "BMJ Open",
-     "title": "Probiotics for the prevention of antibiotic-associated diarrhoea: a systematic review and meta-analysis.",
-     "quote": "The pooled analysis suggests that co-administration of probiotics with antibiotics reduces the risk of AAD in adults by 37% (risk ratio (RR)=0.63 (95% CI 0.54 to 0.73), p<0.00001)."
-    }
-   ]
-  },
-  {
-   "i": "probio",
-   "kind": "trial",
-   "way": "bp",
-   "n": {
-    "by": "sbp",
-    "est": -2.18,
-    "lo": -3.41,
-    "hi": -0.94,
-    "pmid": "36655084"
-   },
-   "say": [
-    "Probiotika snížila horní tlak o 2,18.",
-    "Probiotics lowered systolic pressure by 2.18 mmHg."
-   ],
-   "studies": [
-    {
-     "pmid": "36655084",
-     "author": "Zhao",
-     "year": 2023,
-     "journal": "Food Sci Nutr",
-     "title": "Long-term use of probiotics for the management of office and ambulatory blood pressure: A systematic review and meta-analysis of randomized, controlled trials.",
-     "quote": "Meta-analysis of 26 trials in 1624 participants demonstrated that probiotic consumption significantly decreased office systolic BP by 2.18 mmHg (95% confidence interval [CI], -3.41 to -0.94 mmHg) and diastolic BP by 1.07 mmHg (95% CI, -1.72 to -0.41 mmHg)."
-    }
-   ]
-  },
-  {
    "i": "kurkuma",
    "kind": "case",
    "way": "harm",
@@ -29483,6 +29339,1092 @@
      "journal": "Int J Cardiol",
      "title": "Cardiovascular mortality and N-terminal-proBNP reduced after combined selenium and coenzyme Q10 supplementation: a 5-year prospective randomized double-blind placebo-controlled trial among elderly Swedish citizens.",
      "quote": "A 5-year prospective randomized double-blind placebo-controlled trial among Swedish citizens aged 70 to 88 was performed in 443 participants given combined supplementation of selenium and coenzyme Q10 or a placebo."
+    }
+   ]
+  },
+  {
+   "i": "multivit",
+   "kind": "trial",
+   "way": "mem",
+   "say": [
+    "Ve třech amerických pokusech s lidmi nad 60 let vyšla paměť i celkové myšlení o kousek líp než po placebu, asi jako by zestárly o 2 roky méně. Lehkých poruch paměti ani demence ale za 3 roky neubylo, i když na to byl pokus malý.",
+    "In three US trials in people over 60, memory and overall thinking came out slightly better than on placebo, about as if they had aged 2 years less. But mild memory disorders and dementia did not fall over 3 years, though the trial was small for that."
+   ],
+   "studies": [
+    {
+     "pmid": "38244989",
+     "author": "Vyas",
+     "year": 2024,
+     "journal": "Am J Clin Nutr",
+     "title": "Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS.",
+     "quote": "COSMOS is a 2 × 2 factorial trial of cocoa extract (500 mg flavanols/d) and/or a daily MVM supplement for cardiovascular disease and cancer prevention among 21,442 United States adults aged ≥60 y."
+    },
+    {
+     "pmid": "38244989",
+     "author": "Vyas",
+     "year": 2024,
+     "journal": "Am J Clin Nutr",
+     "title": "Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS.",
+     "quote": "The meta-analysis of COSMOS substudies showed clear evidence of MVM benefits on global cognition [mean difference (95% CI) = 0.07 SU (0.03, 0.11); P = 0.0009] and episodic memory [mean difference (95% CI) = 0.06 SU (0.03, 0.10); P = 0.0007]; the magnitude of effect on global cognition was equivalent to reducing cognitive aging by 2 y."
+    },
+    {
+     "pmid": "37035889",
+     "author": "Sachs",
+     "year": 2023,
+     "journal": "Alzheimers Dement",
+     "title": "Impact of multivitamin-mineral and cocoa extract on incidence of mild cognitive impairment and dementia: Results from the COcoa Supplement and Multivitamin Outcomes Study for the Mind (COSMOS-Mind).",
+     "quote": "Over 3 years, 110 incident MCI and 14 incident dementia cases were adjudicated. Incidence rates did not vary by assignment to multivitamin-mineral or cocoa extract (all p's ≥ 0.05); however, statistical power was low."
+    }
+   ]
+  },
+  {
+   "i": "multivit",
+   "kind": "trial",
+   "way": "clock",
+   "say": [
+    "Dvoje z pěti hodin stárnutí v DNA se po něm za 2 roky o trochu zpomalily, zhruba o jeden až tři měsíce za rok. Co to znamená pro zdraví, je podle autorů nejasné.",
+    "Two of five DNA ageing clocks slowed slightly on it over 2 years, by roughly one to three months a year. What that means for health is unclear, the authors say."
+   ],
+   "studies": [
+    {
+     "pmid": "41803341",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Nat Med",
+     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
+     "quote": "This prespecified ancillary study evaluated the 2-year effect of a daily MVM (Centrum Silver) and cocoa extract (500 mg cocoa flavanols per day, including 80 mg (-)-epicatechin) on five DNA methylation measures of biological aging (PCHannum, PCHorvath, PCPhenoAge, PCGrimAge and DunedinPACE) among 958 participants (482 women and 476 men) in the COcoa Supplement and Multivitamin Outcomes Study (COSMOS)."
+    },
+    {
+     "pmid": "41803341",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Nat Med",
+     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
+     "quote": "Compared with placebo, daily MVM supplementation modestly reduced the rate of increase of second-generation epigenetic clocks, with a between-group difference in yearly change of -0.113 years (95% confidence interval (CI) -0.205 to -0.020; P = 0.017) for PCGrimAge and -0.214 years (-0.410 to -0.019; P = 0.032) for PCPhenoAge."
+    },
+    {
+     "pmid": "41803341",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Nat Med",
+     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
+     "quote": "Although the statistically significant but small effects of daily MVM supplementation on slowing biological aging are encouraging, additional studies are needed to determine the clinical relevance of daily MVM supplementation on epigenetic clocks"
+    }
+   ]
+  },
+  {
+   "i": "multivit",
+   "kind": "trial",
+   "way": "nosick",
+   "say": [
+    "Lidé, kteří ho v pokusech brali, neměli infekcí průkazně míň. Ve Skotsku ani v Nizozemsku se u starších lidí nezměnil počet rým ani dní nemoci, v americkém pokusu ani počet covidů. U mladších dospělých vyšel souhrn malých pokusů o něco líp (0,81), ale může to být náhoda. V jednom malém pokusu pomohl diabetikům, kterým vitaminy často chyběly.",
+    "People taking it in trials did not have provably fewer infections. In Scotland and the Netherlands, older people had as many colds and sick days as on placebo, and in a US trial as many cases of Covid. In younger adults a review of small trials came out slightly better (0.81), but that may be chance. In one small trial it helped people with diabetes, who were often short of vitamins."
+   ],
+   "studies": [
+    {
+     "pmid": "16081445",
+     "author": "Avenell",
+     "year": 2005,
+     "journal": "BMJ",
+     "title": "Effect of multivitamin and multimineral supplements on morbidity from infections in older people (MAVIS trial): pragmatic, randomised, double blind, placebo controlled trial.",
+     "quote": "Supplementation did not significantly affect contacts with primary care and days of infection per person (incidence rate ratio 0.96, 95% confidence interval 0.78 to 1.19 and 1.07, 0.90 to 1.27)."
+    },
+    {
+     "pmid": "12169075",
+     "author": "Graat",
+     "year": 2002,
+     "journal": "JAMA",
+     "title": "Effect of daily vitamin E and multivitamin-mineral supplementation on acute respiratory tract infections in elderly persons: a randomized controlled trial.",
+     "quote": "The incidence rate ratio of acute respiratory tract infection for multivitamin-mineral supplementation was 0.95 (95% confidence interval, 0.75-1.15; P =.58)"
+    },
+    {
+     "pmid": "42385272",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Am J Clin Nutr",
+     "title": "Multivitamin supplementation and COVID-19 incidence and symptom severity in the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized trial.",
+     "quote": "In intention-to-treat analysis, the hazard ratio for MVM compared with placebo was 0.93 for COVID-19 incidence [95% confidence interval (CI): 0.81, 1.07]."
+    },
+    {
+     "pmid": "16756533",
+     "author": "Stephen",
+     "year": 2006,
+     "journal": "J Hum Nutr Diet",
+     "title": "A systematic review of multivitamin and multimineral supplementation for infection.",
+     "quote": "There was no significant difference between those older people supplemented and those not supplemented in the number with at least one infection; relative risk (RR) 0.98 (95% CI 0.86, 1.11), P = 0.77. Similarly, there was no significant difference in the numbers in other adult groups who had at least one episode of infection between those supplemented and those taking placebo; (RR) 0.81 (95% CI 0.65, 1.00), P = 0.06."
+    },
+    {
+     "pmid": "12614088",
+     "author": "Barringer",
+     "year": 2003,
+     "journal": "Ann Intern Med",
+     "title": "Effect of a multivitamin and mineral supplement on infection and quality of life. A randomized, double-blind, placebo-controlled trial.",
+     "quote": "A multivitamin and mineral supplement reduced the incidence of participant-reported infection and related absenteeism in a sample of participants with type 2 diabetes mellitus and a high prevalence of subclinical micronutrient deficiency."
+    }
+   ]
+  },
+  {
+   "i": "multivit",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé, kteří mají díky genům v krvi víc zinku, selenu, železa, betakarotenu nebo vitaminů B12, C a D, neměli míň zápalů plic ani střevních a močových infekcí. Jen měď vyšla příznivě, a to u střevních.",
+    "People whose genes give them more zinc, selenium, iron, beta-carotene or vitamins B12, C and D in the blood did not have less pneumonia, fewer gut infections or fewer urinary infections. Only copper looked good, and only for gut infections."
+   ],
+   "studies": [
+    {
+     "pmid": "36882828",
+     "author": "Flatby",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Circulating levels of micronutrients and risk of infections: a Mendelian randomization study.",
+     "quote": "We performed Mendelian randomization (MR) analyses to evaluate the effect of blood levels of eight micronutrients (copper, iron, selenium, zinc, beta-carotene, vitamin B12, vitamin C, and vitamin D) on the risk of three infections (gastrointestinal infections, pneumonia, and urinary tract infections)."
+    },
+    {
+     "pmid": "36882828",
+     "author": "Flatby",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Circulating levels of micronutrients and risk of infections: a Mendelian randomization study.",
+     "quote": "There was no clear association between the other micronutrients and the risk of infection."
+    }
+   ]
+  },
+  {
+   "i": "vitd",
+   "kind": "trial",
+   "way": "predia",
+   "say": [
+    "Lidem s předstupněm cukrovky snížil riziko, že ji dostanou, o 15 %. Pro ostatní to podle autorů neplatí.",
+    "In people with prediabetes it cut the risk of getting diabetes by 15%. The authors say this does not apply to everyone else."
+   ],
+   "studies": [
+    {
+     "pmid": "36745886",
+     "author": "Pittas",
+     "year": 2023,
+     "journal": "Ann Intern Med",
+     "title": "Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials.",
+     "quote": "Vitamin D reduced risk for diabetes by 15% (hazard ratio, 0.85 [95% CI, 0.75 to 0.96]) in adjusted analyses, with a 3-year absolute risk reduction of 3.3% (CI, 0.6% to 6.0%)."
+    },
+    {
+     "pmid": "36745886",
+     "author": "Pittas",
+     "year": 2023,
+     "journal": "Ann Intern Med",
+     "title": "Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials.",
+     "quote": "Studies of people with prediabetes do not apply to the general population."
+    }
+   ]
+  },
+  {
+   "i": "vitd",
+   "kind": "trial",
+   "way": "nosick",
+   "say": [
+    "Před rýmou a chřipkou spolehlivě nechrání. V souhrnu 40 pokusů byl rozdíl malý (0,94) a může to být náhoda. Nezáleželo na dávce ani na tom, kolik ho lidé měli v krvi předtím. Ve velkých pokusech nebyl rozdíl skoro žádný (0,98).",
+    "It does not reliably protect against colds and flu. In a review of 40 trials the gap was small (0.94) and may be chance. Neither the dose nor how much people had in their blood beforehand made a difference. In the large trials there was almost no gap (0.98)."
+   ],
+   "studies": [
+    {
+     "pmid": "39993397",
+     "author": "Jolliffe",
+     "year": 2025,
+     "journal": "Lancet Diabetes Endocrinol",
+     "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data.",
+     "quote": "For the primary comparison of any vitamin D versus placebo, the intervention did not statistically significantly affect overall ARI risk (OR 0.94 [95% CI 0.88-1.00], p=0.057; 40 studies; 61 589 participants; I2=26.4%)."
+    },
+    {
+     "pmid": "39993397",
+     "author": "Jolliffe",
+     "year": 2025,
+     "journal": "Lancet Diabetes Endocrinol",
+     "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data.",
+     "quote": "Pre-specified subgroup analysis did not reveal evidence of effect modification by age, baseline vitamin D status, dosing frequency, or dose size."
+    },
+    {
+     "pmid": "39808630",
+     "author": "Autier",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Vitamin D, acute respiratory infections, and Covid-19: The curse of small-size randomised trials. A critical review with meta-analysis of randomised trials.",
+     "quote": "The SOR was 0.92 (0.86-0.99) for all trials, 0.69 (0.57-0.83) for trials including 25 to <248 patients and 0.98 (0.94-1.03) for trials including 248 to 16,000 patients (interaction p = 0.0001)."
+    }
+   ]
+  },
+  {
+   "i": "vitc",
+   "kind": "trial",
+   "way": "cold",
+   "say": [
+    "Před rýmou běžného člověka nechrání (0,97). Kdo ho ale bral pořád, měl ji o 8 % kratší. Začít až při rýmě spolehlivě nepomohlo. Výjimkou jsou maratonci, lyžaři a vojáci v mrazu: ti s ním onemocněli asi o polovinu míň často (0,48).",
+    "It does not protect an ordinary person from colds (0.97). But people who took it all the time had colds 8% shorter. Starting once you are ill did not reliably help. The exception is marathon runners, skiers and soldiers in the cold: they fell ill about half as often on it (0.48)."
+   ],
+   "studies": [
+    {
+     "pmid": "23440782",
+     "author": "Hemilä",
+     "year": 2013,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Vitamin C for preventing and treating the common cold.",
+     "quote": "the pooled RR was 0.97 (95% confidence interval (CI) 0.94 to 1.00). Five trials involving a total of 598 marathon runners, skiers and soldiers on subarctic exercises yielded a pooled RR of 0.48 (95% CI 0.35 to 0.64)."
+    },
+    {
+     "pmid": "23440782",
+     "author": "Hemilä",
+     "year": 2013,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Vitamin C for preventing and treating the common cold.",
+     "quote": "In adults the duration of colds was reduced by 8% (3% to 12%)"
+    },
+    {
+     "pmid": "23440782",
+     "author": "Hemilä",
+     "year": 2013,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Vitamin C for preventing and treating the common cold.",
+     "quote": "No consistent effect of vitamin C was seen on the duration or severity of colds in the therapeutic trials."
+    }
+   ]
+  },
+  {
+   "i": "probio",
+   "kind": "trial",
+   "way": "gut",
+   "say": [
+    "Kdo je bral spolu s antibiotiky, měl o 37 % menší riziko průjmu.",
+    "People who took them along with antibiotics had a 37% lower risk of diarrhoea."
+   ],
+   "studies": [
+    {
+     "pmid": "34385227",
+     "author": "Goodman",
+     "year": 2021,
+     "journal": "BMJ Open",
+     "title": "Probiotics for the prevention of antibiotic-associated diarrhoea: a systematic review and meta-analysis.",
+     "quote": "The pooled analysis suggests that co-administration of probiotics with antibiotics reduces the risk of AAD in adults by 37% (risk ratio (RR)=0.63 (95% CI 0.54 to 0.73), p<0.00001)."
+    }
+   ]
+  },
+  {
+   "i": "probio",
+   "kind": "trial",
+   "way": "bp",
+   "n": {
+    "by": "sbp",
+    "est": -2.18,
+    "lo": -3.41,
+    "hi": -0.94,
+    "pmid": "36655084"
+   },
+   "say": [
+    "Probiotika snížila horní tlak o 2,18.",
+    "Probiotics lowered systolic pressure by 2.18 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "36655084",
+     "author": "Zhao",
+     "year": 2023,
+     "journal": "Food Sci Nutr",
+     "title": "Long-term use of probiotics for the management of office and ambulatory blood pressure: A systematic review and meta-analysis of randomized, controlled trials.",
+     "quote": "Meta-analysis of 26 trials in 1624 participants demonstrated that probiotic consumption significantly decreased office systolic BP by 2.18 mmHg (95% confidence interval [CI], -3.41 to -0.94 mmHg) and diastolic BP by 1.07 mmHg (95% CI, -1.72 to -0.41 mmHg)."
+    }
+   ]
+  },
+  {
+   "i": "probio",
+   "kind": "trial",
+   "way": "sick",
+   "say": [
+    "V 16 pokusech jich s probiotiky onemocněla rýmou nebo jinou infekcí dýchacích cest asi o čtvrtinu míň (0,76) a byli dřív zdraví, o 1,22 dne. Jistota je ale nízká. Novější souhrn vidí u dospělých účinek menší (0,90) a záleží na tom, které bakterie v tabletě jsou.",
+    "In 16 trials about a quarter fewer people on probiotics caught a cold or another airway infection (0.76), and they recovered 1.22 days sooner. But certainty is low. A newer review sees a smaller effect in adults (0.90), and it depends on which bacteria are in the pill."
+   ],
+   "studies": [
+    {
+     "pmid": "36001877",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Probiotics for preventing acute upper respiratory tract infections.",
+     "quote": "We found that probiotics may reduce the number of participants diagnosed with URTIs (at least one event) (RR 0.76, 95% CI 0.67 to 0.87; P < 0.001; 16 studies, 4798 participants; low-certainty evidence);"
+    },
+    {
+     "pmid": "36001877",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Probiotics for preventing acute upper respiratory tract infections.",
+     "quote": "may reduce the mean duration of an episode of acute URTIs (MD -1.22 days, 95% CI -2.12 to -0.33; P = 0.007; 6 studies, 2406 participants; low-certainty evidence);"
+    },
+    {
+     "pmid": "40969681",
+     "author": "Zhu",
+     "year": 2025,
+     "journal": "EClinicalMedicine",
+     "title": "Comparative effectiveness of oral nutritional supplements in preventing respiratory tract infections among adults: a systematic review and network meta-analysis.",
+     "quote": "Compared with placebo, catechin (RR = 0.79, 95% CI: 0.66, 0.95; n = 5; high certainty), Bifidobacterium animalis (RR = 0.79, 95% CI: 0.63, 0.99; n = 3; moderate certainty), and multi-strain probiotics (RR = 0.90, 95% CI: 0.82, 0.98; n = 16; moderate certainty) were the most effective interventions for reducing RTI incidence."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Vytrvalostní trénink snížil horní tlak o 4,49.",
+    "Aerobic training lowered systolic pressure by 4.49 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "37491419",
+     "author": "Edwards",
+     "year": 2023,
+     "journal": "Br J Sports Med",
+     "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials.",
+     "quote": "Pairwise analyses demonstrated significant reductions in resting SBP and DBP following aerobic exercise training (-4.49/-2.53 mm Hg, p<0.001), dynamic resistance training (-4.55/-3.04 mm Hg, p<0.001), combined training (-6.04/-2.54 mm Hg, p<0.001), high-intensity interval training (-4.08/-2.50 mm Hg, p<0.001) and isometric exercise training (-8.24/-4.00 mm Hg, p<0.001)."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "trial",
+   "way": "mild",
+   "say": [
+    "Kdo v pokusech začal cvičit, nebyl nachlazený míň často. Rýma ale bývala mírnější a dní s příznaky bylo celkem o 2,24 míň. Jistota je nízká.",
+    "People who started exercising in trials did not catch fewer colds. But the colds were milder, and there were 2.24 fewer days with symptoms overall. Certainty is low."
+   ],
+   "studies": [
+    {
+     "pmid": "32246780",
+     "author": "Grande",
+     "year": 2020,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Exercise versus no exercise for the occurrence, severity, and duration of acute respiratory infections.",
+     "quote": "the number of symptom days during follow-up period (MD -2.24 days, 95% CI -3.50 to -0.98; 4 trials; 483 participants; low-certainty evidence)."
+    },
+    {
+     "pmid": "32246780",
+     "author": "Grande",
+     "year": 2020,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Exercise versus no exercise for the occurrence, severity, and duration of acute respiratory infections.",
+     "quote": "Exercise did not reduce the number of ARI episodes, proportion of participants experiencing at least one ARI during the study, or the number of symptom days per episode of illness. However, exercise reduced the severity of ARI symptoms (two studies) and the number of symptom days during the study follow-up period (four studies)."
+    }
+   ]
+  },
+  {
+   "i": "meditace",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Lidem se zvýšeným tlakem ho meditace snížila asi o 9. Pokusy jsou ale malé.",
+    "In people with raised blood pressure meditation lowered it by about 9 mmHg. The trials are small, though."
+   ],
+   "studies": [
+    {
+     "pmid": "38350849",
+     "author": "Chen",
+     "year": 2024,
+     "journal": "BMC Cardiovasc Disord",
+     "title": "Effect of mindfulness-based interventions on people with prehypertension or hypertension: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Pooled effect sizes indicated reductions in systolic blood pressure (MD = - 9.12, 95% CI [- 12.18, - 6.05], p < 0.001), diastolic blood pressure (MD = - 5.66, 95% CI [- 8.88, - 2.43], p < 0.001), anxiety (SMD = - 4.10; 95% CI [- 6.49, - 1.71], p < 0.001), depression (SMD = - 1.70, 95%CI [- 2.95, - 0.44], p < 0.001) and perceived stress (SMD = - 5.91, 95%CI [- 8.74, - 3.09], p < 0.001) at post-intervention."
+    }
+   ]
+  },
+  {
+   "i": "meditace",
+   "kind": "trial",
+   "way": "maysick",
+   "say": [
+    "Ve dvou amerických pokusech měli lidé po osmitýdenním kurzu míň nachlazení než ti, kdo nedělali nic: 27 proti 40 a 112 proti 134. Větší z pokusů ale nesplnil předem danou hranici jistoty.",
+    "In two US trials, people who took an eight-week course had fewer colds than those who did nothing: 27 versus 40 and 112 versus 134. But the larger trial missed the certainty bar it had set in advance."
+   ],
+   "studies": [
+    {
+     "pmid": "22778122",
+     "author": "Barrett",
+     "year": 2012,
+     "journal": "Ann Fam Med",
+     "title": "Meditation or exercise for preventing acute respiratory infection: a randomized controlled trial.",
+     "quote": "There were 27 ARI episodes and 257 days of ARI illness in the meditation group (n = 51), 26 episodes and 241 illness days in the exercise group (n = 47), and 40 episodes and 453 days in the control group (n = 51)."
+    },
+    {
+     "pmid": "29933369",
+     "author": "Barrett",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "Meditation or exercise for preventing acute respiratory infection (MEPARI-2): A randomized controlled trial.",
+     "quote": "In the MBSR group, 74 experienced 112 ARI episodes with 1045 days of ARI illness. Among exercisers, 84 had 120 episodes totaling 1010 illness days. Eighty-two of the controls had 134 episodes with 1210 days of ARI illness."
+    },
+    {
+     "pmid": "29933369",
+     "author": "Barrett",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "Meditation or exercise for preventing acute respiratory infection (MEPARI-2): A randomized controlled trial.",
+     "quote": "A prespecified multivariate zero-inflated regression model suggested reduced incidence for MBSR (p = 0.036) and lower global severity for EX (p = 0.042), compared to control, not quite attaining the p<0.025 prespecified cut-off for null hypothesis rejection."
+    }
+   ]
+  },
+  {
+   "i": "otuzovani",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Stres byl nižší až za 12 hodin po ponoření. Hned po něm stoupl zánět a imunita se nezměnila.",
+    "Stress was lower only 12 hours after the plunge. Inflammation rose right after it and immunity did not change."
+   ],
+   "studies": [
+    {
+     "pmid": "39879231",
+     "author": "Cain",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+     "quote": "The meta-analysis revealed significant increases in inflammation immediately (SMD: 1.03, [95% CI: 0.37, 1.68], p < 0.01) and 1 hour post CWI (SMD: 1.26, [95% CI: 0.59, 1.94], p < 0.01), indicating an acute inflammatory response."
+    },
+    {
+     "pmid": "39879231",
+     "author": "Cain",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+     "quote": "A significant reduction in stress was observed 12 hours post-CWI (SMD: -1.00, [95% CI: -1.40, -0.61], p < 0.01), however, no significant effects on stress were detected immediately (SMD: -0.09 [95% CI: -0.45, 0.63], p > 0.05), 1 hour (SMD: -0.29 [95% CI: -0.66, 0.08], p > 0.05), 24 hours (SMD: -0.06 [95% CI: -0.50, 0.38], p > 0.05), or 48 hours (SMD: 0.09 [95% CI: -0.28, 0.46], p > 0.05) post-exposure."
+    },
+    {
+     "pmid": "39879231",
+     "author": "Cain",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+     "quote": "While meta-analysis showed no significant effects on immune function immediately (SMD: -0.16 [95% CI: -0.82, 0.51], p > 0.05) or 1 hour (SMD: -0.18 [95% CI: -1.09, 0.74], p > 0.05) post-CWI"
+    }
+   ]
+  },
+  {
+   "i": "otuzovani",
+   "kind": "trial",
+   "way": "work",
+   "say": [
+    "V Nizozemsku los vybral z 3 018 lidí, kdo se bude měsíc na konci sprchy polévat studenou vodou. V práci pak chyběli o 29 % méně, i když nemocní se cítili stejně dlouho. Stačilo 30 sekund.",
+    "In the Netherlands, chance picked who among 3,018 people would end every shower with cold water for a month. They then missed 29% less work, even though they felt ill for just as many days. Thirty seconds was enough."
+   ],
+   "studies": [
+    {
+     "pmid": "27631616",
+     "author": "Buijze",
+     "year": 2016,
+     "journal": "PLoS One",
+     "title": "The Effect of Cold Showering on Health and Work: A Randomized Controlled Trial.",
+     "quote": "3018 participants between 18 and 65 years without severe comorbidity and no routine experience of cold showering were randomized (1:1:1:1) to a (hot-to-) cold shower for 30, 60, 90 seconds or a control group during 30 consecutive days followed by 60 days of showering cold at their own discretion for the intervention groups."
+    },
+    {
+     "pmid": "27631616",
+     "author": "Buijze",
+     "year": 2016,
+     "journal": "PLoS One",
+     "title": "The Effect of Cold Showering on Health and Work: A Randomized Controlled Trial.",
+     "quote": "A negative binomial regression model showed a 29% reduction in sickness absence for (hot-to-) cold shower regimen compared to the control group (incident rate ratio: 0.71, P = 0.003). For illness days there was no significant group effect."
+    },
+    {
+     "pmid": "27631616",
+     "author": "Buijze",
+     "year": 2016,
+     "journal": "PLoS One",
+     "title": "The Effect of Cold Showering on Health and Work: A Randomized Controlled Trial.",
+     "quote": "The duration of the cold shower did not influence outcome as there was no significant difference between intervention groups.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "sauna",
+   "kind": "trial",
+   "way": "bp",
+   "say": [
+    "Sauna po cvičení snížila horní tlak o 8,0 proti cvičení bez ní. Pokus měl jen 47 lidí.",
+    "A sauna after exercise lowered systolic pressure by 8.0 mmHg compared with exercise alone. The trial had only 47 people."
+   ],
+   "studies": [
+    {
+     "pmid": "35785965",
+     "author": "Lee",
+     "year": 2022,
+     "journal": "Am J Physiol Regul Integr Comp Physiol",
+     "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function: a multi-arm, randomized controlled trial.",
+     "quote": "Participants (n = 47) aged 49 ± 9 with low physical activity levels and at least one traditional cardiovascular disease (CVD) risk factor were randomly assigned (1:1:1) to guideline-based regular exercise and 15-min postexercise sauna (EXS), guideline-based regular exercise (EXE), or control (CON) for 8 wk."
+    },
+    {
+     "pmid": "35785965",
+     "author": "Lee",
+     "year": 2022,
+     "journal": "Am J Physiol Regul Integr Comp Physiol",
+     "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function: a multi-arm, randomized controlled trial.",
+     "quote": "EXS displayed greater change in CRF (+2.7 mL/kg/min; 95% CI, +0.2 to +5.3 mL/kg/min), lower systolic BP (-8.0 mmHg; 95% CI, -14.6 to -1.4 mmHg), and lower total cholesterol levels compared with EXE."
+    }
+   ]
+  },
+  {
+   "i": "sauna",
+   "kind": "trial",
+   "way": "maysick",
+   "say": [
+    "Pětadvacet lidí chodilo půl roku do sauny a stejný počet ne. Saunaři měli nachlazení míň často, v posledních třech měsících asi o polovinu. Pokus je ale malý a starý.",
+    "Twenty-five people used a sauna for six months and as many did not. The sauna group had fewer colds, about half as many in the last three months. But the trial is small and old."
+   ],
+   "studies": [
+    {
+     "pmid": "2248758",
+     "author": "Ernst",
+     "year": 1990,
+     "journal": "Ann Med",
+     "title": "Regular sauna bathing and the incidence of common colds.",
+     "quote": "Twenty-five volunteers were submitted to sauna bathing, with 25 controls abstaining from this or comparable procedures. In both groups the frequency, duration and severity of common colds were recorded for six months. There were significantly fewer episodes of common cold in the sauna group. This was found particularly during the last three months of the study period when the incidence was roughly halved compared to controls."
+    }
+   ]
+  },
+  {
+   "i": "cesnek",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "LDL cholesterol klesl v pokusech asi o 6 mg/dl, horní tlak asi o 5 mm.",
+    "In trials LDL cholesterol fell by about 6 mg/dl and systolic pressure by about 5 mm."
+   ],
+   "studies": [
+    {
+     "pmid": "40580481",
+     "author": "Behrouz",
+     "year": 2026,
+     "journal": "Nutr Rev",
+     "title": "Effects of Garlic Supplementation on Cardiovascular Risk Factors in Adults: A Comprehensive Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Consumption of garlic resulted in a significant improvement in serum levels of triglycerides (weighted mean difference [WMD]: -5.82, 95% CI: -8.16 to -3.49 mg/dL), total cholesterol (WMD: -10.21, 95% CI: -13.69 to -6.74 mg/dL), low-density lipoprotein cholesterol [WMD: -5.90, 95% CI: -10.51 to -1.29 mg/dL]"
+    },
+    {
+     "pmid": "26764326",
+     "author": "Ried",
+     "year": 2016,
+     "journal": "J Nutr",
+     "title": "Garlic Lowers Blood Pressure in Hypertensive Individuals, Regulates Serum Cholesterol, and Stimulates Immunity: An Updated Meta-analysis and Review.",
+     "quote": "Our updated meta-analysis on the effect of garlic on blood pressure, which included 20 trials with 970 participants, showed a mean ± SE decrease in systolic blood pressure (SBP) of 5.1 ± 2.2 mm Hg (P < 0.001) and a mean ± SE decrease in diastolic blood pressure (DBP) of 2.5 ± 1.6 mm Hg (P < 0.002) compared with placebo."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -0.1526,
+    "lo": -0.2718,
+    "hi": -0.0334,
+    "mg": [
+     -5.9,
+     -10.51,
+     -1.29
+    ],
+    "pmid": "40580481"
+   }
+  },
+  {
+   "i": "cesnek",
+   "kind": "trial",
+   "way": "maysick",
+   "say": [
+    "V jediném slušném pokusu se 146 lidmi bylo za 12 týdnů s česnekem 24 nachlazení, s placebem 65. Nikdo to zatím nezopakoval.",
+    "In the only decent trial, in 146 people, there were 24 colds in 12 weeks on garlic and 65 on placebo. Nobody has repeated it yet."
+   ],
+   "studies": [
+    {
+     "pmid": "25386977",
+     "author": "Lissiman",
+     "year": 2014,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Garlic for the common cold.",
+     "quote": "This trial randomly assigned 146 participants to either a garlic supplement (with 180 mg of allicin content) or a placebo (once daily)for 12 weeks. The trial reported 24 occurrences of the common cold in the garlic intervention group compared with 65 in the placebo group (P value < 0.001), resulting in fewer days of illness in the garlic group compared with the placebo group (111 versus 366)."
+    },
+    {
+     "pmid": "25386977",
+     "author": "Lissiman",
+     "year": 2014,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Garlic for the common cold.",
+     "quote": "A single trial suggested that garlic may prevent occurrences of the common cold but more studies are needed to validate this finding."
+    }
+   ]
+  },
+  {
+   "i": "chripka",
+   "kind": "trial",
+   "way": "sick",
+   "say": [
+    "Ze zdravých dospělých dostanou chřipku za sezonu s očkováním necelé 1 % lidí, bez něj asi 2 %. V roce, kdy se vakcína trefila do kolujícího viru, zameškali očkovaní v pokusu o 32 % míň práce. V roce, kdy se netrefila, nebyl rozdíl žádný.",
+    "Among healthy adults just under 1% get the flu in a season with the shot and about 2% without it. In a year when the vaccine matched the virus going round, vaccinated people in a trial missed 32% less work. In a year when it did not match, there was no gap."
+   ],
+   "studies": [
+    {
+     "pmid": "29388196",
+     "author": "Demicheli",
+     "year": 2018,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Vaccines for preventing influenza in healthy adults.",
+     "quote": "Healthy adults who receive inactivated parenteral influenza vaccine rather than no vaccine probably experience less influenza, from just over 2% to just under 1% (moderate-certainty evidence)."
+    },
+    {
+     "pmid": "11015795",
+     "author": "Bridges",
+     "year": 2000,
+     "journal": "JAMA",
+     "title": "Effectiveness and cost-benefit of influenza vaccination of healthy working adults: A randomized controlled trial.",
+     "quote": "Vaccine efficacy was 86% (P =.001), and vaccination reduced ILI, physician visits, and lost workdays by 34%, 42%, and 32%, respectively."
+    },
+    {
+     "pmid": "11015795",
+     "author": "Bridges",
+     "year": 2000,
+     "journal": "JAMA",
+     "title": "Effectiveness and cost-benefit of influenza vaccination of healthy working adults: A randomized controlled trial.",
+     "quote": "In this season, vaccination did not reduce ILI, physician visits, or lost workdays"
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "virus",
+   "way": "sick",
+   "say": [
+    "Vědci nakapali 164 zdravým lidem do nosu virus rýmy. Kdo předtím spal pod 5 hodin, onemocněl mnohem snáz (4,50) než ten, kdo spal přes 7. Ve starším pokusu onemocněli lidé se spánkem pod 7 hodin 2,94krát častěji než ti, kdo spali aspoň 8.",
+    "Researchers put a cold virus in the noses of 164 healthy people. Those who had been sleeping under 5 hours fell ill far more easily (4.50) than those who slept over 7. In an older trial, people sleeping under 7 hours fell ill 2.94 times more often than those who slept at least 8."
+   ],
+   "studies": [
+    {
+     "pmid": "26118561",
+     "author": "Prather",
+     "year": 2015,
+     "journal": "Sleep",
+     "title": "Behaviorally Assessed Sleep and Susceptibility to the Common Cold.",
+     "quote": "A total of 164 healthy men and women (age range, 18 to 55 y) volunteered for this study. Wrist actigraphy and sleep diaries assessed sleep duration and sleep continuity over 7 consecutive days. Participants were then quarantined and administered nasal drops containing the rhinovirus, and monitored over 5 days for the development of a clinical cold (defined by infection in the presence of objective signs of illness). Logistic regression analysis revealed that actigraphy- assessed shorter sleep duration was associated with an increased likelihood of development of a clinical cold. Specifically, those sleeping < 5 h (odds ratio [OR] = 4.50, 95% confidence interval [CI], 1.08-18.69) or sleeping between 5 to 6 h (OR = 4.24, 95% CI, 1.08-16.71) were at greater risk of developing the cold compared to those sleeping > 7 h per night; those sleeping 6.01 to 7 h were at no greater risk (OR = 1.66; 95% CI 0.40-6.95)."
+    },
+    {
+     "pmid": "19139325",
+     "author": "Cohen",
+     "year": 2009,
+     "journal": "Arch Intern Med",
+     "title": "Sleep habits and susceptibility to the common cold.",
+     "quote": "participants with less than 7 hours of sleep were 2.94 times (95% confidence interval [CI], 1.18-7.30) more likely to develop a cold than those with 8 hours or more of sleep."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "virus",
+   "way": "sick",
+   "say": [
+    "Vědci nakapali 276 zdravým lidem do nosu virus rýmy. Kdo se stýkal jen se 3 druhy lidí nebo míň (partner, rodiče, přátelé, kolegové a podobně), onemocněl 4,2krát častěji než ten, kdo jich měl aspoň 6. V jiném pokusu ale rozhodoval spíš pocit samoty: kdo se cítil osamělý, hlásil horší příznaky.",
+    "Researchers put a cold virus in the noses of 276 healthy people. Those who saw 3 kinds of people or fewer (a partner, parents, friends, colleagues and so on) fell ill 4.2 times more often than those with at least 6. In another trial it was more the feeling of loneliness that counted: lonely people reported worse symptoms."
+   ],
+   "studies": [
+    {
+     "pmid": "9200634",
+     "author": "Cohen",
+     "year": 1997,
+     "journal": "JAMA",
+     "title": "Social ties and susceptibility to the common cold.",
+     "quote": "A total of 276 healthy volunteers, aged 18 to 55 years, neither seropositive for human immunodeficiency virus nor pregnant."
+    },
+    {
+     "pmid": "9200634",
+     "author": "Cohen",
+     "year": 1997,
+     "journal": "JAMA",
+     "title": "Social ties and susceptibility to the common cold.",
+     "quote": "There was an adjusted relative risk of 4.2 comparing persons with fewest (1 to 3) to those with most (6 or more) types of social ties."
+    },
+    {
+     "pmid": "28358524",
+     "author": "LeRoy",
+     "year": 2017,
+     "journal": "Health Psychol",
+     "title": "Loneliness predicts self-reported cold symptoms after a viral challenge.",
+     "quote": "A hierarchical multiple regression revealed that baseline loneliness predicted self-reported cold symptoms over time (assessed via area under the curve), over and above demographic variables, season of participation, and depressive affect. Interestingly, social network size and diversity did not predict cold symptoms."
+    }
+   ]
+  },
+  {
+   "i": "stres",
+   "kind": "virus",
+   "way": "sick",
+   "say": [
+    "Vědci nakapali zdravým lidem do nosu virus rýmy. Čím víc byli předtím ve stresu, tím víc jich onemocnělo: od 27 % po 47 %. Krátký stres nevadil. Vadil ten, který trval aspoň měsíc, hlavně když lidé přišli o práci nebo se dlouho hádali s blízkými.",
+    "Researchers put a cold virus in the noses of healthy people. The more stress they had been under, the more of them fell ill: from 27% up to 47%. Short stress did no harm. What did was stress lasting a month or longer, mainly being out of work or long quarrels with people close to them."
+   ],
+   "studies": [
+    {
+     "pmid": "1713648",
+     "author": "Cohen",
+     "year": 1991,
+     "journal": "N Engl J Med",
+     "title": "Psychological stress and susceptibility to the common cold.",
+     "quote": "Infection rates ranged from approximately 74 percent to approximately 90 percent, according to levels of psychological stress, and the incidence of clinical colds ranged from approximately 27 percent to 47 percent."
+    },
+    {
+     "pmid": "9619470",
+     "author": "Cohen",
+     "year": 1998,
+     "journal": "Health Psychol",
+     "title": "Types of stressors that increase susceptibility to the common cold in healthy adults.",
+     "quote": "Although severe acute stressful life events (less than 1 month long) were not associated with developing colds, severe chronic stressors (1 month or longer) were associated with a substantial increase in risk of disease. This relation was attributable primarily to under- or unemployment and to enduring interpersonal difficulties with family or friends."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "virus",
+   "way": "sick",
+   "say": [
+    "Vědci nakapali 391 lidem do nosu některý z pěti virů, které napadají dýchací cesty. Kuřáci se nakazili snáz a pak i častěji onemocněli.",
+    "Researchers put one of five airway viruses in the noses of 391 people. Smokers caught it more easily and then fell ill more often."
+   ],
+   "studies": [
+    {
+     "pmid": "8363004",
+     "author": "Cohen",
+     "year": 1993,
+     "journal": "Am J Public Health",
+     "title": "Smoking, alcohol consumption, and susceptibility to the common cold.",
+     "quote": "The relations between smoking, alcohol consumption, and the incidence of documented clinical colds were prospectively studied among 391 subjects intentionally exposed to one of five respiratory viruses and 26 subjects given saline."
+    },
+    {
+     "pmid": "8363004",
+     "author": "Cohen",
+     "year": 1993,
+     "journal": "Am J Public Health",
+     "title": "Smoking, alcohol consumption, and susceptibility to the common cold.",
+     "quote": "Smokers were at greater risk for developing colds than nonsmokers because smokers were more likely both to develop infections and to develop illness following infection."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "virus",
+   "way": "mixed",
+   "say": [
+    "Tady pití překvapivě nevadilo. Když vědci nakapali lidem do nosu virus rýmy, nekuřáci, kteří popíjeli, onemocněli míň často. Platilo to do tří až čtyř sklenic denně. Kuřákům to nepomohlo.",
+    "Here drinking surprisingly did no harm. When researchers put a cold virus in people’s noses, non-smokers who drank fell ill less often. That held up to three or four drinks a day. It did not help smokers."
+   ],
+   "studies": [
+    {
+     "pmid": "8363004",
+     "author": "Cohen",
+     "year": 1993,
+     "journal": "Am J Public Health",
+     "title": "Smoking, alcohol consumption, and susceptibility to the common cold.",
+     "quote": "Greater numbers of alcoholic drinks (up to three or four per day) were associated with decreased risk for developing colds because drinking was associated with decreased illness following infection. However, the benefits of drinking occurred only among nonsmokers."
+    }
+   ]
+  },
+  {
+   "i": "optimismus",
+   "kind": "virus",
+   "way": "sick",
+   "say": [
+    "Vědci nakapali necelým dvěma stům zdravých lidí do nosu virus rýmy nebo chřipky. Kdo býval veselý, plný života a klidný, měl mnohem menší šanci, že onemocní, než ti nejméně veselí (2,9). Platilo to bez ohledu na to, jak byl kdo optimistický, takže asi chrání nálada, ne výhled do budoucna.",
+    "Researchers put a cold or flu virus in the noses of almost two hundred healthy people. Those who tended to be happy, lively and calm fell ill far less easily than the least cheerful (2.9). It held regardless of how optimistic they were, so it is probably mood that protects, not outlook."
+   ],
+   "studies": [
+    {
+     "pmid": "17101814",
+     "author": "Cohen",
+     "year": 2006,
+     "journal": "Psychosom Med",
+     "title": "Positive emotional style predicts resistance to illness after experimental exposure to rhinovirus or influenza a virus.",
+     "quote": "One hundred ninety-three healthy volunteers ages 21 to 55 years were assessed for a PES characterized by being happy, lively, and calm; a negative emotional style (NES) characterized by being anxious, hostile, and depressed; other cognitive and social dispositions; and self-reported health."
+    },
+    {
+     "pmid": "17101814",
+     "author": "Cohen",
+     "year": 2006,
+     "journal": "Psychosom Med",
+     "title": "Positive emotional style predicts resistance to illness after experimental exposure to rhinovirus or influenza a virus.",
+     "quote": "For both viruses, increased PES was associated with lower risk of developing an upper respiratory illness as defined by objective criteria (adjusted odds ratio comparing lowest with highest tertile = 2.9) and with reporting fewer symptoms than expected from concurrent objective markers of illness."
+    },
+    {
+     "pmid": "17101814",
+     "author": "Cohen",
+     "year": 2006,
+     "journal": "Psychosom Med",
+     "title": "Positive emotional style predicts resistance to illness after experimental exposure to rhinovirus or influenza a virus.",
+     "quote": "They were also independent of optimism, extraversion, mastery, self-esteem, purpose, and self-reported health."
+    }
+   ]
+  },
+  {
+   "i": "nossprej",
+   "kind": "trial",
+   "way": "sick",
+   "say": [
+    "Los rozdělil tisíce Britů, kteří bývají často nemocní nebo mají chronickou nemoc. Kdo měl po ruce obyčejný solný sprej a stříkal ho při prvních příznacích, byl za rok nemocný 17,7 dne, ostatní 21,8 dne. Míň chyběli i v práci. Sprej s gelem dopadl stejně a častěji po něm bolela hlava. Lidé ale věděli, co dostali, takže kus účinku může být dojem.",
+    "Chance divided thousands of Britons who are often ill or have a chronic disease. Those who had a plain saline spray at hand and used it at the first symptoms were ill for 17.7 days in a year, the others for 21.8 days. They also missed less work. A gel spray did the same and caused headaches more often. But people knew what they got, so part of the effect may be impression."
+   ],
+   "studies": [
+    {
+     "pmid": "41136239",
+     "author": "Little",
+     "year": 2026,
+     "journal": "Br J Gen Pract",
+     "title": "Nasal sprays and a behavioural intervention for respiratory tract infections in primary care: 12-month follow-up of a randomised open-label trial.",
+     "quote": "Usual care participants (n = 3052) had on average 21.8 (standard deviation [SD] 35.2) illness days, reduced by VFD (n = 3076; 17.8 [SD 27.9] days, adjusted incidence rate ratio [IRR] 0.84, 99% confidence interval [CI] = 0.79 to 0.90, P<0.0001), and saline (n = 3142; 17.7 [SD 21.1 ] days, IRR 0.83, 99% CI = 0.78 to 0.89, P<0.0001), but not the website (n = 2811; 19.5 [SD 31.2] days, IRR 0.94, 99% CI = 0.88 to 1.01, P = 0.03)."
+    },
+    {
+     "pmid": "41136239",
+     "author": "Little",
+     "year": 2026,
+     "journal": "Br J Gen Pract",
+     "title": "Nasal sprays and a behavioural intervention for respiratory tract infections in primary care: 12-month follow-up of a randomised open-label trial.",
+     "quote": "All interventions reduced symptom severity and work days lost, both spray groups reported lower intention to consult and fewer falls, and there were fewer antibiotic courses and practice visits with saline."
+    },
+    {
+     "pmid": "41136239",
+     "author": "Little",
+     "year": 2026,
+     "journal": "Br J Gen Pract",
+     "title": "Nasal sprays and a behavioural intervention for respiratory tract infections in primary care: 12-month follow-up of a randomised open-label trial.",
+     "quote": "Headaches were higher for VFD and lower for saline (7.8% and 3.4%, respectively; 4.7% usual care)."
+    },
+    {
+     "pmid": "39004091",
+     "author": "Little",
+     "year": 2024,
+     "journal": "Lancet Respir Med",
+     "title": "Nasal sprays and behavioural interventions compared with usual care for acute respiratory illness in primary care: a randomised, controlled, open-label, parallel-group trial.",
+     "quote": "Compared with participants in the usual care group, who had a mean of 8.2 (SD 16.1) days of illness, the number of days of illness was significantly lower in the gel-based spray group (mean 6.5 days [SD 12.8]; adjusted incidence rate ratio [IRR] 0.82 [99% CI 0.76-0.90]; p<0.0001) and the saline spray group (6.4 days [12.4]; 0.81 [0.74-0.88]; p<0.0001), but not in the group allocated to the behavioural website (7.4 days [14.7]; 0.97 [0.89-1.06]; p=0.46)."
+    }
+   ]
+  },
+  {
+   "i": "nossprej",
+   "kind": "trial",
+   "way": "cold",
+   "say": [
+    "V malém skotském pokusu si lidé při rýmě proplachovali nos slanou vodou a kloktali ji. Rýma skončila o 1,9 dne dřív a doma nakazili o 35 % míň lidí. Starší souhrn malých pokusů ale většinou rozdíl nenašel.",
+    "In a small Scottish trial, people with a cold rinsed their nose and gargled with salt water. The cold ended 1.9 days sooner and they infected 35% fewer people at home. But an older review of small trials mostly found no gap."
+   ],
+   "studies": [
+    {
+     "pmid": "30705369",
+     "author": "Ramalingam",
+     "year": 2019,
+     "journal": "Sci Rep",
+     "title": "A pilot, open labelled, randomised controlled trial of hypertonic saline nasal irrigation and gargling for the common cold.",
+     "quote": "In the intervention arm, duration of illness was lower by 1.9 days (p = 0.01), over-the-counter medications (OTCM) use by 36% (p = 0.004), transmission within household contacts by 35% (p = 0.006) and viral shedding by ≥0.5 log10/day (p = 0.04)."
+    },
+    {
+     "pmid": "25892369",
+     "author": "King",
+     "year": 2015,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Saline nasal irrigation for acute upper respiratory tract infections.",
+     "quote": "Most results showed no difference between nasal saline treatment and control."
+    }
+   ]
+  },
+  {
+   "i": "echinacea",
+   "kind": "trial",
+   "way": "maysick",
+   "say": [
+    "Nezávislý souhrn 12 srovnání nenašel v žádném z nich průkazný rozdíl. Všechna dohromady naznačují o 10 % až 20 % míň nemocných. Novější souhrn vidí čtvrtinu (0,75), ale část autorů si přivydělává u výrobce. Kdo už rýmu má, tomu ji nezkrátí.",
+    "An independent review of 12 comparisons found no proven gap in any of them. Together they hint at 10% to 20% fewer people falling ill. A newer review sees a quarter (0.75), but some of its authors earn money from a maker. Once you have a cold, it does not shorten it."
+   ],
+   "studies": [
+    {
+     "pmid": "24554461",
+     "author": "Karsch-Völk",
+     "year": 2014,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Echinacea for preventing and treating the common cold.",
+     "quote": "None of the 12 prevention comparisons reporting the number of patients with at least one cold episode found a statistically significant difference. However a post hoc pooling of their results, suggests a relative risk reduction of 10% to 20%."
+    },
+    {
+     "pmid": "24554461",
+     "author": "Karsch-Völk",
+     "year": 2014,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Echinacea for preventing and treating the common cold.",
+     "quote": "Of the seven treatment trials reporting data on the duration of colds, only one showed a significant effect of Echinacea over placebo."
+    },
+    {
+     "pmid": "38667040",
+     "author": "Gancitano",
+     "year": 2024,
+     "journal": "Antibiotics (Basel)",
+     "title": "Echinacea Reduces Antibiotics by Preventing Respiratory Infections: A Meta-Analysis (ERA-PRIMA).",
+     "quote": "Echinacea significantly reduced the monthly RTI occurrence, risk ratio (RR) 0.68 (95% CI 0.61-0.77) and number of patients with ≥1 RTI, RR = 0.75 [95% CI 0.69-0.81] corresponding to an odds ratio 0.53 [95% CI 0.42-0.67]."
+    },
+    {
+     "pmid": "38667040",
+     "author": "Gancitano",
+     "year": 2024,
+     "journal": "Antibiotics (Basel)",
+     "title": "Echinacea Reduces Antibiotics by Preventing Respiratory Infections: A Meta-Analysis (ERA-PRIMA).",
+     "quote": "R.S., W.C.A. and S.L.J. received honoraria from A.Vogel AG Switzerland for consulting work.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "echinacea",
+   "kind": "virus",
+   "way": "maysick",
+   "say": [
+    "Ve třech pokusech ji lidé brali a pak dostali do nosu virus rýmy. S placebem onemocnělo víc lidí než s echinaceou (1,55), rozdíl je ale na hraně náhody.",
+    "In three trials people took it and then got a cold virus in the nose. More people fell ill on placebo than on echinacea (1.55), but the gap borders on chance."
+   ],
+   "studies": [
+    {
+     "pmid": "16678640",
+     "author": "Schoop",
+     "year": 2006,
+     "journal": "Clin Ther",
+     "title": "Echinacea in the prevention of induced rhinovirus colds: a meta-analysis.",
+     "quote": "Based on the analysis, the likelihood of experiencing a clinical cold was 55% higher with placebo than with Echinacea (OR, 1.55 [95% CI, 1.02-2.36]; P<0.043)."
+    }
+   ]
+  },
+  {
+   "i": "hliva",
+   "kind": "trial",
+   "way": "maysick",
+   "say": [
+    "V malých pokusech měli lidé, kteří brali betaglukany, nachlazení míň často a kratší dobu. Studie se ale hodně liší. Betaglukan přímo z hlívy dostávaly děti z Česka, Slovenska a Srbska, které bývají často nemocné: za tři měsíce měly 2,35 infekce místo 2,77.",
+    "In small trials people who took beta-glucans had colds less often and for a shorter time. But the studies differ a lot. Beta-glucan from oyster mushroom itself was given to children from Czechia, Slovakia and Serbia who are often ill: they had 2.35 infections in three months instead of 2.77."
+   ],
+   "studies": [
+    {
+     "pmid": "33900466",
+     "author": "Zhong",
+     "year": 2021,
+     "journal": "Eur J Nutr",
+     "title": "Effects of yeast β-glucans for the prevention and treatment of upper respiratory tract infection in healthy subjects: a systematic review and meta-analysis.",
+     "quote": "The results showed that compared to the placebo group, yeast β-glucan could significantly reduce the incidence of URTIs (OR = 0.345, 95% CI = 0.192 to 0.620, p < 0.001), decrease the average number of URTI episodes (SMD = - 0.315, 95% CI = - 0.500 to - 0.130, p < 0.05), and decrease the duration of URTIs (SMD = - 0.312, 95% CI = - 0.561 to - 0.064, p < 0.001)."
+    },
+    {
+     "pmid": "33900466",
+     "author": "Zhong",
+     "year": 2021,
+     "journal": "Eur J Nutr",
+     "title": "Effects of yeast β-glucans for the prevention and treatment of upper respiratory tract infection in healthy subjects: a systematic review and meta-analysis.",
+     "quote": "However, due to the high heterogeneity and small number of included studies, more high-quality research and clinical trials are warranted."
+    },
+    {
+     "pmid": "41085920",
+     "author": "Jesenak",
+     "year": 2025,
+     "journal": "Adv Ther",
+     "title": "Novel Chewable Pleuran-Based Supplement Decreases Respiratory Tract Infections in Children: A Randomised Controlled Trial.",
+     "quote": "This international, multicentre, randomised, double-blind, placebo-controlled trial enrolled 249 children with RRTIs from Slovakia, Czech Republic, and Serbia."
+    },
+    {
+     "pmid": "41085920",
+     "author": "Jesenak",
+     "year": 2025,
+     "journal": "Adv Ther",
+     "title": "Novel Chewable Pleuran-Based Supplement Decreases Respiratory Tract Infections in Children: A Randomised Controlled Trial.",
+     "quote": "The active group experienced significantly fewer total RTIs versus placebo (2.35 ± 1.25 vs. 2.77 ± 1.78; P = 0.042), representing 15.2% reduction over 3 months."
+    }
+   ]
+  },
+  {
+   "i": "theanin",
+   "kind": "trial",
+   "way": "focus",
+   "say": [
+    "Po jedné dávce 200 mg lidé v testech rychleji vybrali správnou odpověď (0,51, tedy středně velký účinek). Souhrn má 31 pokusů, většinou malých. Spolu s kofeinem dělali v testu pozornosti i o něco míň chyb. Na stres stačil jen slabě a únavu nezmírnil.",
+    "After a single 200 mg dose people picked the right answer faster in tests (0.51, a medium effect). The review covers 31 trials, mostly small. Together with caffeine they also made slightly fewer mistakes in an attention test. It did little for stress and nothing for tiredness."
+   ],
+   "studies": [
+    {
+     "pmid": "42410082",
+     "author": "Gerolymos",
+     "year": 2026,
+     "journal": "Mol Psychiatry",
+     "title": "Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials.",
+     "quote": "We conducted a systematic review and meta-analysis of 31 randomised controlled trials (n = 1168) comparing oral L-theanine with placebo in healthy and clinical populations."
+    },
+    {
+     "pmid": "42410082",
+     "author": "Gerolymos",
+     "year": 2026,
+     "journal": "Mol Psychiatry",
+     "title": "Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials.",
+     "quote": "A single 200 mg dose taken 30-60 min before cognitive testing significantly improved choice reaction time (Standardised Mean Difference [SMD] = 0.51; 95% CI, 0.25-0.77), indicating enhanced attention. The reduction in acute stress was modest (SMD = 0.31) and largely influenced by studies with a high risk of bias. No significant effect on fatigue was observed."
+    },
+    {
+     "pmid": "40314930",
+     "author": "Payne",
+     "year": 2025,
+     "journal": "Nutr Rev",
+     "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "small-to-moderate differences were found between these interventions in the first hour (h1) and second hour (h2), that favoured theanine plus caffeine, with regard to cognition and mood outcomes such as choice reaction time (h1: SMD, -0.48; 95% CI, -1.01, 0.05), digit vigilance task accuracy (h2: SMD, 0.20; 95% CI, 0.02, 0.38), attention switching task accuracy (h2: SMD, 0.33; 95% CI, 0.13, 0.54), and overall mood (h2: SMD, 0.26; 95% CI,-0.10, 0.63)."
+    }
+   ]
+  },
+  {
+   "i": "theanin",
+   "kind": "trial",
+   "way": "halfcalm",
+   "say": [
+    "Kofein lidem v pokusu zvedl tlak a rozklepal je. Theanin ten vzestup tlaku brzdil, rozklepanost ale nezmírnil. Dávky byly 250 mg kofeinu a 200 mg theaninu.",
+    "In a trial caffeine raised people’s blood pressure and made them jittery. Theanine held the pressure rise back but did not ease the jitters. The doses were 250 mg of caffeine and 200 mg of theanine."
+   ],
+   "studies": [
+    {
+     "pmid": "17891480",
+     "author": "Rogers",
+     "year": 2008,
+     "journal": "Psychopharmacology (Berl)",
+     "title": "Time for tea: mood, blood pressure and cognitive performance effects of caffeine and theanine administered alone and together.",
+     "quote": "healthy adult participants (n = 48) received either 250-mg caffeine, 200-mg theanine, both or neither of these."
+    },
+    {
+     "pmid": "17891480",
+     "author": "Rogers",
+     "year": 2008,
+     "journal": "Psychopharmacology (Berl)",
+     "title": "Time for tea: mood, blood pressure and cognitive performance effects of caffeine and theanine administered alone and together.",
+     "quote": "Caffeine increased self-rated alertness and jitteriness and blood pressure. Theanine antagonised the effect of caffeine on blood pressure but did not significantly affect jitteriness, alertness or other aspects of mood."
+    }
+   ]
+  },
+  {
+   "i": "theanin",
+   "kind": "trial",
+   "way": "sleepq",
+   "say": [
+    "V 18 pokusech se lidem podle jejich slov spalo o kousek líp a usínali o něco rychleji. Často ho ale brali smíchaný s něčím dalším.",
+    "In 18 trials people said they slept a bit better and fell asleep slightly faster. But they often took it mixed with something else."
+   ],
+   "studies": [
+    {
+     "pmid": "40056718",
+     "author": "Bulman",
+     "year": 2025,
+     "journal": "Sleep Med Rev",
+     "title": "The effects of L-theanine consumption on sleep outcomes: A systematic review and meta-analysis.",
+     "quote": "Nineteen articles (N = 897 participants) were selected and 18 included in the meta-analysis."
+    },
+    {
+     "pmid": "40056718",
+     "author": "Bulman",
+     "year": 2025,
+     "journal": "Sleep Med Rev",
+     "title": "The effects of L-theanine consumption on sleep outcomes: A systematic review and meta-analysis.",
+     "quote": "L-theanine was shown to significantly improve subjective sleep onset latency (SMD = 0.15, 95 % CI [0.01, 0.29], p = 0.04; n = 10 studies), subjective daytime dysfunction (SMD = 0.33, 95 % CI [0.16, 0.49], p < 0.001; n = 9 studies), and overall subjective sleep quality score (SMD = 0.43, 95 % CI [0.04, 0.83], p = 0.03; n = 12 studies)."
+    },
+    {
+     "pmid": "40056718",
+     "author": "Bulman",
+     "year": 2025,
+     "journal": "Sleep Med Rev",
+     "title": "The effects of L-theanine consumption on sleep outcomes: A systematic review and meta-analysis.",
+     "quote": "however, the lack of studies on \"pure\" L-theanine warrants further investigation."
     }
    ]
   }
