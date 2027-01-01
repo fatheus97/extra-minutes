@@ -16687,6 +16687,36 @@
      "journal": "Environ Health",
      "title": "Association of residential dampness and mold with respiratory tract infections and bronchitis: a meta-analysis.",
      "quote": "ORs (95% CIs) from random effects models using studies adjusting for major confounding variables were, for bronchitis, 1.45 (1.32-1.59); for respiratory infections, 1.44 (1.31-1.59); for respiratory infections excluding nonspecific upper respiratory infections, 1.50 (1.32-1.70), and for respiratory infections in children or infants, 1.48 (1.33-1.65)."
+    },
+    {
+     "pmid": "23396522",
+     "est": 1.3,
+     "lo": 1,
+     "hi": 1.68,
+     "what": [
+      "nové astma u dospělých",
+      "new asthma in adults"
+     ],
+     "author": "Norbäck",
+     "year": 2013,
+     "journal": "Occup Environ Med",
+     "title": "Mould and dampness in dwelling places, and onset of asthma: the population-based cohort ECRHS.",
+     "quote": "There was an excess of new asthma in subjects in homes with reports on water damage (RR 1.46; 95% CI 1.09 to 1.94) and indoor moulds (RR=1.30; 95% CI 1.00 to 1.68) at baseline."
+    },
+    {
+     "pmid": "24028857",
+     "est": 1.82,
+     "lo": 1.56,
+     "hi": 2.12,
+     "what": [
+      "rýma",
+      "runny or blocked nose"
+     ],
+     "author": "Jaakkola",
+     "year": 2013,
+     "journal": "J Allergy Clin Immunol",
+     "title": "Association of indoor dampness and molds with rhinitis risk: a systematic review and meta-analysis.",
+     "quote": "The risk related to visible mold was also consistently increased (rhinitis: 1.82 [95% CI, 1.56-2.12]; AR: 1.51 [95% CI, 1.39-1.64]; rhinoconjunctivitis: 1.66 [95% CI, 1.27-2.18])."
     }
    ]
   },
@@ -20153,6 +20183,30 @@
      "journal": "Surg Obes Relat Dis",
      "title": "Reduced risk of pneumonia and influenza infection after bariatric surgery: a retrospective cohort study among patients with nondiabetic obesity in Taiwan.",
      "quote": "Overall, there was a .87-fold (95% CI, .78-.98) reduced risk of pneumonia and influenza infection in the surgical group versus the control group."
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "out": "pneumonie",
+   "design": "cohort",
+   "contrast": [
+    "byt bez vlhka a plísně proti vlhkému",
+    "home without damp or mould vs a damp one"
+   ],
+   "studies": [
+    {
+     "pmid": "33953443",
+     "est": 1.44,
+     "lo": 1.31,
+     "hi": 1.59,
+     "power": -1,
+     "full": 1,
+     "author": "Riggs",
+     "year": 2021,
+     "journal": "Bull World Health Organ",
+     "title": "Environmental burden of disease from unsafe and substandard housing, New Zealand, 2010-2017.",
+     "quote": "Respiratory infections · 31.8 (29.7–33.8) · 1.44 (1.31–1.59) · 12.3 (8.4–16.6)"
     }
    ]
   }
@@ -33012,6 +33066,264 @@
      "journal": "BMC Med",
      "title": "Change in habitual intakes of flavonoid-rich foods and mortality in US males and females.",
      "quote": "Conversely, a 3.5 servings/week increase in intakes of onions and grapefruit plus grapefruit juice was associated with a 5% and 6% higher risk of total mortality, respectively."
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "New York začal v roce 2019 v městských bytech soustavně odstraňovat plíseň. Návštěv pohotovosti kvůli astmatu pak bylo o 19 % míň, než se čekalo. Dospělým to pomohlo víc než dětem.",
+    "In 2019 New York began systematically removing mould from public housing. Visits to the emergency room for asthma then came out 19% lower than expected. It helped adults more than children."
+   ],
+   "studies": [
+    {
+     "pmid": "42640496",
+     "author": "Flores",
+     "year": 2026,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Impact of a large-scale mold intervention in public housing on asthma emergency department visits.",
+     "quote": "In 2019, NYCHA implemented Mold Busters, an evidence-based, authority-wide program to reduce mold in their buildings."
+    },
+    {
+     "pmid": "42640496",
+     "author": "Flores",
+     "year": 2026,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Impact of a large-scale mold intervention in public housing on asthma emergency department visits.",
+     "quote": "Mold Busters was associated with an average annual reduction of 7.2 (95% CI: -9.6, -4.8) asthma-related ED visits per 1000 residents, translating to 2200 fewer annual visits in 2022 to 2023 (19% lower than expected)."
+    },
+    {
+     "pmid": "42640496",
+     "author": "Flores",
+     "year": 2026,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Impact of a large-scale mold intervention in public housing on asthma emergency department visits.",
+     "quote": "Results were stronger among adults than children and in spring and winter months than in other months."
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "kind": "trial",
+   "way": "asthma",
+   "say": [
+    "Lidem s astmatem rozdělil domy los. Kde plíseň hned odstranili, tam se jim líp dýchalo, brali míň léků a měli mírnější rýmu. Přístroj na dech ale rozdíl nenaměřil. Souhrn dalších zásahů vyšel podobně: po opravě domů měli dospělí míň potíží s dechem.",
+    "Homes of people with asthma were split by a draw. Where the mould was removed right away, people breathed better, took less medication and had a milder runny nose. A breathing meter, though, showed no difference. A review of other repairs found much the same: adults had less trouble breathing once their homes were fixed."
+   ],
+   "studies": [
+    {
+     "pmid": "17389753",
+     "author": "Burr",
+     "year": 2007,
+     "journal": "Thorax",
+     "title": "Effects on patients with asthma of eradicating visible indoor mould: a randomised controlled trial.",
+     "quote": "Houses of patients with asthma were randomly allocated into two groups. In one group, indoor mould was removed, fungicide was applied and a fan was installed in the loft. In the control group, intervention was delayed for 12 months."
+    },
+    {
+     "pmid": "17389753",
+     "author": "Burr",
+     "year": 2007,
+     "journal": "Thorax",
+     "title": "Effects on patients with asthma of eradicating visible indoor mould: a randomised controlled trial.",
+     "quote": "Although there was no objective evidence of benefit, symptoms of asthma and rhinitis improved and medication use declined following removal of indoor mould. It is unlikely that this was entirely a placebo effect."
+    },
+    {
+     "pmid": "25715323",
+     "author": "Sauni",
+     "year": 2015,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Remediating buildings damaged by dampness and mould for preventing or reducing respiratory tract symptoms, infections and asthma.",
+     "quote": "Repairing houses decreased asthma-related symptoms in adults (among others, wheezing (odds ratio (OR) 0.64; 95% confidence interval (CI) 0.55 to 0.75) and respiratory infections (among others, rhinitis (OR 0.57; 95% CI 0.49 to 0.66), two studies, moderate-quality evidence)."
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Ve Francii měli víc potíží s dechem i lidé s malou skvrnou a s plochou plísně to rostlo. Lidé s astmatem si jí ale můžou víc všímat. Jak velké to riziko je: ve Švédsku dostane astma asi 5 dospělých z 1000 za rok. Kdyby jich v plesnivých bytech bylo o třetinu víc, je to za deset let asi jeden člověk navíc ze sta.",
+    "In France even people with a small patch had more breathing trouble, and it grew with the size of the mould. People with asthma may notice mould more, though. How big the risk is: in Sweden about 5 adults in 1,000 get asthma each year. If mouldy homes had a third more, that is about one extra person in a hundred over ten years."
+   ],
+   "studies": [
+    {
+     "pmid": "40602516",
+     "author": "Tsiavia",
+     "year": 2025,
+     "journal": "Environ Res",
+     "title": "Mouldy area size and asthma symptom score and control in adults: the CONSTANCES cohort.",
+     "quote": "Mouldy area size was significantly associated with higher risk of current asthma (all ORs≥1.29, p-trend<0.001) and increased asthma symptom score (all MSRs≥1.32, p-trend<0.001)."
+    },
+    {
+     "pmid": "40602516",
+     "author": "Tsiavia",
+     "year": 2025,
+     "journal": "Environ Res",
+     "title": "Mouldy area size and asthma symptom score and control in adults: the CONSTANCES cohort.",
+     "quote": "Mouldy area size was associated with current asthma and asthma symptom score, even for small sizes, adding new insight of the associations between mould contamination and asthma in adults."
+    },
+    {
+     "pmid": "34235212",
+     "author": "Räisänen",
+     "year": 2021,
+     "journal": "ERJ Open Res",
+     "title": "High but stable incidence of adult-onset asthma in northern Sweden over the last decades.",
+     "quote": "The crude incidence rate of physician-diagnosed asthma was 4.4 per 1000 person-years (men 3.8, women 5.5) from 1996 to 2006, and 4.8 per 1000 person-years (men 3.7, women 6.2) from 2006 to 2016."
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "kind": "grade",
+   "way": "lungs",
+   "say": [
+    "Lékařská směrnice prošla každou nemoc zvlášť. Za doložené má astma, rýmu, zánět průdušek a zápal plic. U rakoviny, únavového syndromu, autoimunitních nemocí a poškození nervů důkazy nestačí. Zdravý člověk se od bytové plísně nakazí málokdy, pozor musí dát lidé s oslabenou imunitou, astmatem nebo cystickou fibrózou. Testy na jedy plísní v krvi nemají smysl a počítání spor ve vzduchu jeden vlhký byt spolehlivě nepozná. Plochu do 0,5 metru čtverečního jde odstranit doma. Na Novém Zélandu odhadli, že vlhké a plesnivé byty tam stojí asi za 145 úmrtími ročně, hlavně na zápal plic. Ten ale zvlášť měřilo jen pár studií, tak s ním počítali stejně jako s jinými infekcemi, a náš výpočet taky.",
+    "A medical guideline went through each disease in turn. It counts asthma, a runny nose, bronchitis and pneumonia as shown. For cancer, chronic fatigue, autoimmune disease and nerve damage the evidence is not enough. Healthy people rarely catch an infection from household mould; those with weak immunity, asthma or cystic fibrosis need to take care. Blood tests for mould toxins make no sense, and counting spores in the air cannot reliably tell one damp home. A patch up to 0.5 square metres can be removed at home. New Zealand researchers estimated that damp and mouldy homes are behind about 145 deaths a year there, mostly from pneumonia. Only a few studies measured pneumonia on its own, so they treated it like other infections, and so does our calculation."
+   ],
+   "studies": [
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "In summary, it can be stated that there is sufficient evidence for an association between indoor moisture/mold exposure and the manifestation, progression, and exacerbation of allergic bronchial asthma (see Table 4 in chapter 2.3).",
+     "full": 1
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "In summary, it can be stated that there is sufficient evidence for an association between indoor moisture/mold exposure and pneumonia (see Table 4 in chapter 2.3).",
+     "full": 1
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "Inadequate or insufficient evidence for an association · Acute idiopathic pulmonary hemorrhage in children Airborne mycotoxicosis Arthritis Autoimmune diseases Cancer Chronic fatigue syndrome (CFS) Endocrinopathies Gastrointestinal effects Multiple Chemical Sensitivity (MCS) Multiple sclerosis Neuropsychological effects Neurotoxic effects",
+     "full": 1
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "In summary, it can be stated that there is sufficient evidence of an association between indoor moisture/mold exposure and bronchitis (see Table 4 in chapter 2.3).",
+     "full": 1
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "In summary, it can be stated that there is sufficient evidence for an association between indoor moisture/mold exposure and allergic rhinitis (see Table 4 in chapter 2.3).",
+     "full": 1
+    },
+    {
+     "pmid": "27986496",
+     "author": "Hurraß",
+     "year": 2017,
+     "journal": "Int J Hyg Environ Health",
+     "title": "Medical diagnostics for indoor mold exposure.",
+     "quote": "The risk of infections from indoor molds is low for healthy individuals."
+    },
+    {
+     "pmid": "27986496",
+     "author": "Hurraß",
+     "year": 2017,
+     "journal": "Int J Hyg Environ Health",
+     "title": "Medical diagnostics for indoor mold exposure.",
+     "quote": "Risk groups that must be protected are patients with immunosuppression and with mucoviscidosis (cystic fibrosis) with regard to infections and individuals with mucoviscidosis and asthma with regard to allergies."
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "There is currently no indication for the determination of mycotoxins in blood or urine in medical diagnostics for people with indoor mold exposure.",
+     "full": 1
+    },
+    {
+     "pmid": "21078183",
+     "author": "Fisk",
+     "year": 2010,
+     "journal": "Environ Health",
+     "title": "Association of residential dampness and mold with respiratory tract infections and bronchitis: a meta-analysis.",
+     "quote": "There were only seven findings for pneumonia from three studies",
+     "full": 1
+    },
+    {
+     "pmid": "34475494",
+     "author": "Mendell",
+     "year": 2022,
+     "journal": "J Expo Sci Environ Epidemiol",
+     "title": "Does evidence support measuring spore counts to identify dampness or mold in buildings? A literature review.",
+     "quote": "Evidence did not validate current interpretations of spore count data for identifying single damp homes."
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "During the cold season, the relative humidity in living areas should not exceed 50%.",
+     "full": 1
+    },
+    {
+     "pmid": "38756207",
+     "author": "Hurraß",
+     "year": 2024,
+     "journal": "Allergol Select",
+     "title": "AWMF mold guideline \"Medical clinical diagnostics for indoor mold exposure\" - Update 2023 AWMF Register No. 161/001.",
+     "quote": "Mold infestation of small to medium size (< 0.5 m 2 , only superficial infestation) with a known cause can often be removed by the affected person themselves, provided they are not allergic to mold or suffer from immunosuppression.",
+     "full": 1
+    },
+    {
+     "pmid": "33953443",
+     "author": "Riggs",
+     "year": 2021,
+     "journal": "Bull World Health Organ",
+     "title": "Environmental burden of disease from unsafe and substandard housing, New Zealand, 2010-2017.",
+     "quote": "Overall, we estimated approximately 68 deaths were attributable to falls ( Table 5 ), one death to household crowding, 16 deaths to cold and 145 deaths to dampness or mould ( Table 6 ), for a total of 229 deaths annually.",
+     "full": 1
+    },
+    {
+     "pmid": "33953443",
+     "author": "Riggs",
+     "year": 2021,
+     "journal": "Bull World Health Organ",
+     "title": "Environmental burden of disease from unsafe and substandard housing, New Zealand, 2010-2017.",
+     "quote": "Pneumonia or lower respiratory tract infection · 675 · 12.3 · 82.8 (56.9–112.1)",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "plisen",
+   "kind": "case",
+   "way": "harm",
+   "say": [
+    "U citlivých lidí umí plíseň vyvolat i alergický zánět plic. V texaském centru pro nemoci plic za ním u 54 z 231 pacientů s touhle nemocí stála plíseň doma.",
+    "In sensitive people mould can also set off an allergic inflammation of the lungs. At a Texas lung centre, mould at home was behind it in 54 of 231 patients with this disease."
+   ],
+   "studies": [
+    {
+     "pmid": "40338891",
+     "author": "Adams",
+     "year": 2025,
+     "journal": "PLoS One",
+     "title": "Hypersensitivity pneumonitis associated with home mold exposure: A retrospective cohort analysis.",
+     "quote": "Home mold exposure was identified as the culprit antigen in 54 of 231 hypersensitivity pneumonitis patients."
     }
    ]
   }
