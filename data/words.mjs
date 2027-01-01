@@ -53,7 +53,7 @@ export const WORDS = {
   nadech: ['dechový trenažér POWERbreathe nádechový sval tlak IMST', 'powerbreathe inspiratory trainer IMST'],
   protahovani: ['strečink ohebnost flexibilita mobilita', 'stretching flexibility mobility'],
   pozdni: ['pozdní večeře noční jedení lednice', 'late dinner midnight snack'],
-  vareni: ['vaření restaurace fastfood rozvoz wolt foodora obědy', 'takeaway delivery restaurant cooking'],
+  vareni: ['vaření restaurace rozvoz wolt foodora obědy', 'takeaway delivery restaurant cooking'], fastfood: ['mekáč mcdonald burger kfc hranolky kebab pizza rychlé občerstvení', 'mcdonalds burger kfc fries junk food takeaway'],
   kratom: ['krypton mitragynin 7-OH prášek z listů droga', 'mitragynine 7-OH'],
   cbd: ['konopný olej kanabidiol konopí', 'cannabidiol hemp oil'],
   auto: ['ojetina bezpečnost airbag ESP nehoda', 'used car safety airbag crash'],

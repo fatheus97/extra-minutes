@@ -3284,6 +3284,36 @@
      "journal": "Int Arch Occup Environ Health",
      "title": "Shift work, accelerated biological aging and mortality risk in US adults: a national prospective cohort study.",
      "quote": "Shift work was associated with significantly increased all-cause mortality after full adjustment (HR = 1.52; 95% CI 1.09-2.13)."
+    },
+    {
+     "pmid": "35502698",
+     "est": 1.12,
+     "lo": 1.06,
+     "hi": 1.18,
+     "kind": "one",
+     "power": -1,
+     "sex": "m",
+     "full": 1,
+     "author": "Niedhammer",
+     "year": 2022,
+     "journal": "J Biol Rhythms",
+     "title": "Shift and Night Work and All-Cause and Cause-Specific Mortality: Prospective Results From the STRESSJEM Study.",
+     "quote": "Current exposure … Night without shift work 1.12 [1.06-1.18]"
+    },
+    {
+     "pmid": "35502698",
+     "est": 1.11,
+     "lo": 0.88,
+     "hi": 1.4,
+     "kind": "one",
+     "power": -1,
+     "sex": "z",
+     "full": 1,
+     "author": "Niedhammer",
+     "year": 2022,
+     "journal": "J Biol Rhythms",
+     "title": "Shift and Night Work and All-Cause and Cause-Specific Mortality: Prospective Results From the STRESSJEM Study.",
+     "quote": "Current exposure … Night without shift work … 1.11 [0.88-1.40]"
     }
    ]
   },
@@ -11842,6 +11872,20 @@
      "journal": "Clin Nutr",
      "title": "Association between skipping breakfast and risk of cardiovascular disease and all cause mortality: A meta-analysis.",
      "quote": "Skipping breakfast was associated with elevated risk of cardiovascular disease (relative risk 1.22 95% confidence interval 1.10-1.35) and all cause mortality (relative risk 1.25 95% confidence interval 1.11-1.40) compared with eating breakfast regularly."
+    },
+    {
+     "pmid": "41903300",
+     "est": 0.99,
+     "lo": 0.85,
+     "hi": 1.17,
+     "kind": "one",
+     "power": -1,
+     "full": 1,
+     "author": "Cahill",
+     "year": 2026,
+     "journal": "J Nutr Health Aging",
+     "title": "Prospective study of breakfast frequency and timing and risk of myocardial infarction and coronary artery disease in community-dwelling older adults: The Cardiovascular Health Study.",
+     "quote": "… and dietary factors (1.01, 0.81–1.28 for MI and 0.99, 0.85–1.17 for CAD)"
     }
    ]
   },
@@ -12131,6 +12175,19 @@
      "year": 2024,
      "journal": "Sleep",
      "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study."
+    },
+    {
+     "pmid": "42871050",
+     "est": 1.19,
+     "lo": 1.11,
+     "hi": 1.29,
+     "kind": "one",
+     "power": -1,
+     "author": "Bai",
+     "year": 2026,
+     "journal": "Front Med (Lausanne)",
+     "title": "Night-to-night sleep variability and all-cause and cardiovascular mortality: a prospective cohort study with a complementary in vitro circadian-disruption experiment.",
+     "quote": "Each 1-hour increase in the across-night SD of sleep midpoint, sleep onset, and total sleep time was associated with all-cause mortality HRs of 1.22 (95% CI, 1.12-1.33), 1.19 (1.11-1.29), and 1.17 (1.05-1.31), respectively."
     }
    ]
   },
@@ -12252,6 +12309,19 @@
      "journal": "Med Sci Monit",
      "title": "Meta-analysis of self-reported daytime napping and risk of cardiovascular or all-cause mortality.",
      "quote": "Risk of all-cause mortality appeared to be more pronounced among persons with nap duration >60 min (RR 1.15; 95% CI 1.04-1.27) than persons with nap duration <60 min (RR 1.10; 95% CI 0.92-1.32)."
+    },
+    {
+     "pmid": "42008265",
+     "est": 1.13,
+     "lo": 1.04,
+     "hi": 1.23,
+     "kind": "one",
+     "power": -1,
+     "author": "Gao",
+     "year": 2026,
+     "journal": "JAMA Netw Open",
+     "title": "Objectively Measured Daytime Napping Patterns and All-Cause Mortality in Older Adults.",
+     "quote": "After adjusting for all covariates, longer daytime nap duration (adjusted hazard ratio [AHR] per 1-hour increase, 1.13; 95% CI, 1.04-1.23; P = .005) and higher nap frequency (AHR per additional daily nap, 1.07; 95% CI, 1.02-1.13; P = .003) at baseline were associated with increased mortality."
     }
    ]
   },
@@ -13704,6 +13774,64 @@
      "journal": "Public Health",
      "title": "Job strain and mortality ratio: a systematic review and meta-analysis of cohort studies.",
      "quote": "In men, the RR is 1.21, and the CI is 1.02-1.44 (P = 0.032), and in women, the RR is 0.97 and CI is 0.84-1.12 (P = 0.686)."
+    },
+    {
+     "pmid": "33079757",
+     "est": 1.3,
+     "lo": 1.24,
+     "hi": 1.36,
+     "kind": "one",
+     "power": -1,
+     "sex": "m",
+     "author": "Niedhammer",
+     "year": 2021,
+     "journal": "Psychosom Med",
+     "title": "Psychosocial Work Factors of the Job Strain Model and All-Cause Mortality: The STRESSJEM Prospective Cohort Study.",
+     "quote": "The associations of current exposure to job strain and mortality were found to have hazard ratios of 1.30 (95% confidence interval [CI] = 1.24-1.36) among men and 1.15 (95% CI = 1.06-1.25) among women."
+    },
+    {
+     "pmid": "33079757",
+     "est": 1.15,
+     "lo": 1.06,
+     "hi": 1.25,
+     "kind": "one",
+     "power": -1,
+     "sex": "z",
+     "author": "Niedhammer",
+     "year": 2021,
+     "journal": "Psychosom Med",
+     "title": "Psychosocial Work Factors of the Job Strain Model and All-Cause Mortality: The STRESSJEM Prospective Cohort Study.",
+     "quote": "The associations of current exposure to job strain and mortality were found to have hazard ratios of 1.30 (95% confidence interval [CI] = 1.24-1.36) among men and 1.15 (95% CI = 1.06-1.25) among women."
+    },
+    {
+     "pmid": "37522817",
+     "est": 1.1,
+     "lo": 1.07,
+     "hi": 1.13,
+     "kind": "one",
+     "power": -1,
+     "sex": "m",
+     "full": 1,
+     "author": "Pan",
+     "year": 2023,
+     "journal": "Scand J Work Environ Health",
+     "title": "Trajectories of psychosocial working conditions and all-cause and cause-specific mortality: a Swedish register-based cohort study.",
+     "quote": "All-cause mortality … Men … Model 3 … High strain 1.10 (1.07–1.13)"
+    },
+    {
+     "pmid": "37522817",
+     "est": 0.94,
+     "lo": 0.9,
+     "hi": 0.99,
+     "kind": "one",
+     "power": -1,
+     "sex": "z",
+     "full": 1,
+     "author": "Pan",
+     "year": 2023,
+     "journal": "Scand J Work Environ Health",
+     "title": "Trajectories of psychosocial working conditions and all-cause and cause-specific mortality: a Swedish register-based cohort study.",
+     "quote": "All-cause mortality … Women … Model 3 … High strain 0.94 (0.90–0.99)"
     }
    ]
   },
@@ -15263,6 +15391,18 @@
      "journal": "Epidemiology",
      "title": "Leisure time physical activity and mortality.",
      "quote": "We found lower mortality with participation in sports (for women, mortality rate ratio = 0.75, 95% confidence interval = 0.69-0.81; for men, 0.78, 0.73-0.84), cycling (for women, 0.77, 0.71-0.84; for men, 0.90, 0.84-0.96), or gardening (for women, 0.84, 0.78-0.91; for men, 0.73, 0.68-0.79) and in men participating in do-it-yourself activity (0.77, 0.71-0.84)."
+    },
+    {
+     "pmid": "42453656",
+     "est": 0.78,
+     "lo": 0.62,
+     "hi": 0.97,
+     "kind": "one",
+     "author": "Corley",
+     "year": 2026,
+     "journal": "J Environ Psychol",
+     "title": "Gardening, healthy aging, and longevity: Longitudinal evidence from 25 years of the Lothian Birth Cohort 1921.",
+     "quote": "Frequent gardeners had a 22 % lower mortality risk (HR = 0.78, 95 % CI: 0.62-0.97) than those who never or rarely gardened."
     }
    ]
   },
@@ -18814,8 +18954,8 @@
    "out": "kv",
    "design": "cohort",
    "contrast": [
-    "častější každoroční dovolená proti méně časté, muži ohrožení infarktem",
-    "more frequent yearly holidays vs less frequent, men at risk of a heart attack"
+    "víc placeného volna proti méně nebo žádnému",
+    "more paid time off vs less or none"
    ],
    "studies": [
     {
@@ -18829,6 +18969,18 @@
      "journal": "Psychosom Med",
      "title": "Are vacations good for your health? The 9-year mortality experience after the multiple risk factor intervention trial.",
      "quote": "For cause of death, the RRs were 0.71 (95% CI, 0.58-0.89) and 0.98 (95% CI, 0.78-1.23) for cardiovascular and noncardiovascular causes, respectively."
+    },
+    {
+     "pmid": "42305714",
+     "est": 0.68,
+     "lo": 0.49,
+     "hi": 0.94,
+     "kind": "one",
+     "author": "Swift",
+     "year": 2026,
+     "journal": "Health Aff Sch",
+     "title": "Paid time off and cardiovascular disease events: the Health and Retirement Study, 2010-2022.",
+     "quote": "In adjusted models, persons with access to paid time-off benefits had a 32% lower risk of a CVD event over 6-14 years (mean: 7.5 years) of follow-up (hazard ratio: 0.68; 95% CI: 0.49, 0.94)."
     }
    ]
   },
@@ -19207,6 +19359,248 @@
      "journal": "Public Health Nutr",
      "title": "Cooking frequency may enhance survival in Taiwanese elderly.",
      "quote": "Highly frequent cooking (>5 times/week, compared with never) predicted survival (hazard ratio (HR) = 0.47; 95 % CI, 0.36, 0.61); with adjustment for physical function, cognitive function, nutrition knowledge awareness and other covariates, HR was 0.59 (95 % CI, 0.41, 0.86)."
+    }
+   ]
+  },
+  {
+   "i": "fastfood",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "nejmíň fastfoodu proti nejvíc, Američané ve věku 50 až 76 let",
+    "least fast food vs most, Americans aged 50 to 76"
+   ],
+   "studies": [
+    {
+     "pmid": "27338763",
+     "est": 1.16,
+     "lo": 1.04,
+     "hi": 1.29,
+     "kind": "one",
+     "power": -1,
+     "author": "Barrington",
+     "year": 2016,
+     "journal": "Public Health Nutr",
+     "title": "Mortality outcomes associated with intake of fast-food items and sugar-sweetened drinks among older adults in the Vitamins and Lifestyle (VITAL) study.",
+     "quote": "Higher risk of total mortality was associated with greater intake of FFI (HR=1.16; 95 % CI 1.04, 1.29; P=0.004; comparing highest v."
+    }
+   ]
+  },
+  {
+   "i": "fastfood",
+   "out": "ichs",
+   "design": "cohort",
+   "contrast": [
+    "skoro žádný fastfood proti dvakrát týdně a častěji, Singapur",
+    "almost no fast food vs twice a week or more, Singapore"
+   ],
+   "studies": [
+    {
+     "pmid": "22753304",
+     "est": 1.56,
+     "lo": 1.18,
+     "hi": 2.06,
+     "kind": "one",
+     "power": -1,
+     "author": "Odegaard",
+     "year": 2012,
+     "journal": "Circulation",
+     "title": "Western-style fast food intake and cardiometabolic risk in an Eastern country.",
+     "quote": "Chinese Singaporeans with relatively frequent intake of Western-style fast food items (≥2 times per week) had an increased risk of developing type 2 diabetes mellitus (hazard ratio, 1.27; 95% confidence interval, 1.03-1.54) and dying of coronary heart disease (hazard ratio, 1.56; 95% confidence interval, 1.18-2.06) relative to their peers with little or no reported intake."
+    }
+   ]
+  },
+  {
+   "i": "fastfood",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "skoro žádný fastfood proti dvakrát týdně a častěji",
+    "almost no fast food vs twice a week or more"
+   ],
+   "studies": [
+    {
+     "pmid": "22753304",
+     "est": 1.27,
+     "lo": 1.03,
+     "hi": 1.54,
+     "kind": "one",
+     "power": -1,
+     "author": "Odegaard",
+     "year": 2012,
+     "journal": "Circulation",
+     "title": "Western-style fast food intake and cardiometabolic risk in an Eastern country.",
+     "quote": "Chinese Singaporeans with relatively frequent intake of Western-style fast food items (≥2 times per week) had an increased risk of developing type 2 diabetes mellitus (hazard ratio, 1.27; 95% confidence interval, 1.03-1.54) and dying of coronary heart disease (hazard ratio, 1.56; 95% confidence interval, 1.18-2.06) relative to their peers with little or no reported intake."
+    },
+    {
+     "pmid": "20016014",
+     "est": 1.4,
+     "lo": 1.14,
+     "hi": 1.73,
+     "kind": "one",
+     "power": -1,
+     "author": "Krishnan",
+     "year": 2010,
+     "journal": "Am J Clin Nutr",
+     "title": "Consumption of restaurant foods and incidence of type 2 diabetes in African American women.",
+     "quote": "Incidence rate ratios for > or = 2 such meals per week relative to none were 1.40 (95% CI: 1.14, 1.73) for hamburgers and 1.68 (95% CI: 1.36, 2.08) for fried chicken."
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "out": "ichs",
+   "design": "cohort",
+   "contrast": [
+    "polovina lidí s nejtmavšími nocemi proti desetině s nejsvětlejšími",
+    "the half of people with the darkest nights vs the tenth with the brightest"
+   ],
+   "studies": [
+    {
+     "pmid": "41129148",
+     "est": 1.32,
+     "lo": 1.18,
+     "hi": 1.46,
+     "kind": "one",
+     "power": -1,
+     "author": "Windred",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Light Exposure at Night and Cardiovascular Disease Incidence.",
+     "quote": "Compared with individuals with dark nights (0-50th percentiles), those with the brightest nights (91st-100th percentiles) had significantly higher risks of developing coronary artery disease (adjusted HR [aHR], 1.32; 95% CI, 1.18-1.46), myocardial infarction (aHR, 1.47; 95% CI, 1.26-1.71), heart failure (aHR, 1.56; 95% CI, 1.34-1.81), atrial fibrillation (aHR, 1.32; 95% CI, 1.18-1.46), and stroke (aHR, 1.28; 95% CI, 1.06-1.55)."
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "out": "mrtvice",
+   "design": "cohort",
+   "contrast": [
+    "polovina lidí s nejtmavšími nocemi proti desetině s nejsvětlejšími",
+    "the half of people with the darkest nights vs the tenth with the brightest"
+   ],
+   "studies": [
+    {
+     "pmid": "41129148",
+     "est": 1.28,
+     "lo": 1.06,
+     "hi": 1.55,
+     "kind": "one",
+     "power": -1,
+     "author": "Windred",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Light Exposure at Night and Cardiovascular Disease Incidence.",
+     "quote": "Compared with individuals with dark nights (0-50th percentiles), those with the brightest nights (91st-100th percentiles) had significantly higher risks of developing coronary artery disease (adjusted HR [aHR], 1.32; 95% CI, 1.18-1.46), myocardial infarction (aHR, 1.47; 95% CI, 1.26-1.71), heart failure (aHR, 1.56; 95% CI, 1.34-1.81), atrial fibrillation (aHR, 1.32; 95% CI, 1.18-1.46), and stroke (aHR, 1.28; 95% CI, 1.06-1.55)."
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "out": "selhani",
+   "design": "cohort",
+   "contrast": [
+    "polovina lidí s nejtmavšími nocemi proti desetině s nejsvětlejšími",
+    "the half of people with the darkest nights vs the tenth with the brightest"
+   ],
+   "studies": [
+    {
+     "pmid": "41129148",
+     "est": 1.56,
+     "lo": 1.34,
+     "hi": 1.81,
+     "kind": "one",
+     "power": -1,
+     "author": "Windred",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Light Exposure at Night and Cardiovascular Disease Incidence.",
+     "quote": "Compared with individuals with dark nights (0-50th percentiles), those with the brightest nights (91st-100th percentiles) had significantly higher risks of developing coronary artery disease (adjusted HR [aHR], 1.32; 95% CI, 1.18-1.46), myocardial infarction (aHR, 1.47; 95% CI, 1.26-1.71), heart failure (aHR, 1.56; 95% CI, 1.34-1.81), atrial fibrillation (aHR, 1.32; 95% CI, 1.18-1.46), and stroke (aHR, 1.28; 95% CI, 1.06-1.55)."
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "tmavá ložnice proti osvětlené",
+    "a dark bedroom vs a lit one"
+   ],
+   "studies": [
+    {
+     "pmid": "39070751",
+     "est": 1.53,
+     "lo": 1.32,
+     "hi": 1.77,
+     "kind": "one",
+     "power": -1,
+     "author": "Windred",
+     "year": 2024,
+     "journal": "Lancet Reg Health Eur",
+     "title": "Personal light exposure patterns and incidence of type 2 diabetes: analysis of 13 million hours of light sensor data and 670,000 person-years of prospective observation.",
+     "quote": "Compared to people with dark nights (0-50th percentiles), diabetes risk was incrementally higher across brighter night light exposure percentiles (50-70th: multivariable-adjusted HR = 1.29 [1.14-1.46]; 70-90th: 1.39 [1.24-1.57]; and 90-100th: 1.53 [1.32-1.77])."
+    },
+    {
+     "pmid": "31704511",
+     "est": 3.74,
+     "lo": 1.55,
+     "hi": 9.05,
+     "kind": "one",
+     "power": -1,
+     "author": "Obayashi",
+     "year": 2020,
+     "journal": "Sleep Med",
+     "title": "Bedroom lighting environment and incident diabetes mellitus: a longitudinal study of the HEIJO-KYO cohort.",
+     "quote": "Poisson regression models revealed that the incidence rate for diabetes was significantly higher in the LAN group (average ≥ 5 lux, N = 128) than the dark group (average < 5 lux, N = 550) (incidence rate ratio, 3.74; 95% confidence interval (CI), 1.55-9.05; p = 0.003)."
+    }
+   ]
+  },
+  {
+   "i": "denni",
+   "out": "demence",
+   "design": "cohort",
+   "contrast": [
+    "asi hodina a půl denně venku proti méně",
+    "about an hour and a half a day outdoors vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "35462547",
+     "est": 1.287,
+     "lo": 1.094,
+     "hi": 1.515,
+     "kind": "one",
+     "power": -1,
+     "author": "Ma",
+     "year": 2022,
+     "journal": "BMC Med",
+     "title": "Time spent in outdoor light is associated with the risk of dementia: a prospective cohort study of 362094 participants.",
+     "quote": "Cox hazard regression models showed a marked increase in risk at low exposure (HR=1.287, 95%CI 1.094-1.515) but a relatively slow increase at higher exposure (HR=1.070, 95%CI 1.031-1.10)."
+    }
+   ]
+  },
+  {
+   "i": "denni",
+   "out": "cukrovka",
+   "design": "cohort",
+   "contrast": [
+    "hodina a půl až dvě a půl denně venku proti méně",
+    "one and a half to two and a half hours a day outdoors vs less"
+   ],
+   "studies": [
+    {
+     "pmid": "37201819",
+     "est": 1.1,
+     "lo": 1.06,
+     "hi": 1.15,
+     "kind": "one",
+     "power": -1,
+     "author": "Lin",
+     "year": 2023,
+     "journal": "Sci Total Environ",
+     "title": "Association of time spent in outdoor light and genetic susceptibility with the risk of type 2 diabetes.",
+     "quote": "Compared to individuals with an average of 1.5-2.5 h/day of outdoor light, individuals who spent <1.5 h/day or >2.5 h/day in outdoor light both had an elevated risk of T2D, and the risk of T2D related to <1.5 h/day outdoor light time was much higher (hazard ratio [HR] = 1.10, 95 % confidence interval [CI]: 1.06 to 1.15)."
     }
    ]
   }
@@ -26249,8 +26643,8 @@
    "kind": "ctrl",
    "way": "part",
    "say": [
-    "Za rozdíl nejspíš nemůže jen tabák ani málo pohybu. Mezi lidmi, kteří nikdy nekouřili cigarety, měli ti s konopím každý den za sebou mrtvici asi dvakrát častěji. A podle senzorů se uživatelé hýbou stejně jako ostatní. U lidí s nemocným srdcem se ale rozdíl neukázal.",
-    "Tobacco or too little exercise alone probably cannot explain the gap. Among people who had never smoked cigarettes, daily cannabis users had had a stroke about twice as often. And motion sensors show that users move as much as others. In people with heart disease, though, no gap appeared."
+    "Za rozdíl nejspíš nemůže jen tabák ani málo pohybu. Mezi lidmi, kteří nikdy nekouřili cigarety, měli ti s konopím každý den za sebou mrtvici asi dvakrát častěji. A podle senzorů se uživatelé hýbou stejně jako ostatní. U lidí s nemocným srdcem se ale rozdíl neukázal. A ve švédské studii mužů sledovaných od vojny zbylo po odečtení cigaret jen nejisté zvýšení (1,47).",
+    "Tobacco or too little exercise alone probably cannot explain the gap. Among people who had never smoked cigarettes, daily cannabis users had had a stroke about twice as often. And motion sensors show that users move as much as others. In people with heart disease, though, no gap appeared. And in a Swedish study of men followed since military service, only an uncertain increase was left after cigarettes were taken out (1.47)."
    ],
    "studies": [
     {
@@ -26276,6 +26670,14 @@
      "journal": "Circulation",
      "title": "Association of Smoking Cannabis With Cardiovascular Events Among Veterans With Coronary Artery Disease.",
      "quote": "Compared with veterans who did not smoke cannabis, smoking cannabis (past 30 days) was not associated with the composite outcome of acute myocardial infarction, stroke, and cardiovascular death (adjusted hazard ratio, 0.87 [95% CI, 0.61-1.24])."
+    },
+    {
+     "pmid": "28028147",
+     "author": "Falkstedt",
+     "year": 2017,
+     "journal": "Stroke",
+     "title": "Cannabis, Tobacco, Alcohol Use, and the Risk of Early Stroke: A Population-Based Cohort Study of 45 000 Swedish Men.",
+     "quote": "Although an almost doubled risk of ischemic stroke was observed in those with cannabis use >50 times, this risk was attenuated when adjusted for tobacco usage: hazards ratio=1.47 (95% CI, 0.83-2.56)."
     }
    ]
   },
@@ -26939,6 +27341,264 @@
      "journal": "Accid Anal Prev",
      "title": "Vehicle registration year, age, and weight - Untangling the effects on crash risk.",
      "quote": "overall the effect of increasing weight is probably small or even negative because heavier vehicles impose greater risk on other car drivers, pedestrians, and cyclists."
+    }
+   ]
+  },
+  {
+   "i": "fastfood",
+   "kind": "chg",
+   "way": "gain",
+   "say": [
+    "18 zdravých Švédů jedlo čtyři týdny aspoň dvě jídla z fastfoodu denně a skoro se nehýbalo. Přibrali z 67,6 na 74 kg a nejvyšší hodnota jaterního testu ALT jim v průměru stoupla z 22 na 97. V USA přibrali ti, kdo tam chodili víc než dvakrát týdně, za 15 let o 4,5 kg víc než ostatní.",
+    "18 healthy Swedes ate at least two fast-food meals a day for four weeks and hardly moved. They went from 67.6 to 74 kg and the peak of their liver test ALT rose from 22 to 97 on average. In the USA, people who went more than twice a week gained 4.5 kg more over 15 years than the others."
+   ],
+   "studies": [
+    {
+     "pmid": "18276725",
+     "author": "Kechagias",
+     "year": 2008,
+     "journal": "Gut",
+     "title": "Fast-food-based hyper-alimentation can induce rapid and profound elevation of serum alanine aminotransferase in healthy subjects.",
+     "quote": "Subjects in the intervention group aimed for a body weight increase of 5-15% by eating at least two fast-food-based meals a day with the goal to double the regular caloric intake in combination with adoption of a sedentary lifestyle for 4 weeks."
+    },
+    {
+     "pmid": "18276725",
+     "author": "Kechagias",
+     "year": 2008,
+     "journal": "Gut",
+     "title": "Fast-food-based hyper-alimentation can induce rapid and profound elevation of serum alanine aminotransferase in healthy subjects.",
+     "quote": "Subjects in the intervention group increased from 67.6 (9.1) kg to 74.0 (11) kg in weight (p<0.001). Serum ALT increased from 22.1 (11.4) U/l at study start to an individual mean maximum level of 97 (103) U/l (range 19.4-447 U/l). Eleven of the 18 subjects persistently showed ALT above reference limits (women >19 U/l, men >30 U/l) during the intervention."
+    },
+    {
+     "pmid": "15639678",
+     "author": "Pereira",
+     "year": 2005,
+     "journal": "Lancet",
+     "title": "Fast-food habits, weight gain, and insulin resistance (the CARDIA study): 15-year prospective analysis.",
+     "quote": "By comparison with the average 15-year weight gain in participants with infrequent (less than once a week) fast-food restaurant use at baseline and follow-up (n=203), those with frequent (more than twice a week) visits to fast-food restaurants at baseline and follow-up (n=87) gained an extra 4.5 kg of bodyweight (p=0.0054) and had a two-fold greater increase in insulin resistance (p=0.0083)."
+    }
+   ]
+  },
+  {
+   "i": "vareni",
+   "kind": "chg",
+   "way": "salty",
+   "say": [
+    "Titíž Američané měli ve dnech, kdy jedli v obyčejné restauraci, o 187 kcal a 412 mg sodíku víc než ve dnech bez ní. Ve dnech s fastfoodem to bylo o 190 kcal a 297 mg. Běžná restaurace s obsluhou tedy v kaloriích a soli lepší nebyla.",
+    "On days when the same Americans ate at an ordinary restaurant, they got 187 kcal and 412 mg of sodium more than on days without it. On fast-food days it was 190 kcal and 297 mg. So for calories and salt, a regular sit-down restaurant was no better."
+   ],
+   "studies": [
+    {
+     "pmid": "26130301",
+     "author": "An",
+     "year": 2016,
+     "journal": "Eur J Clin Nutr",
+     "title": "Fast-food and full-service restaurant consumption and daily energy and nutrient intakes in US adults.",
+     "quote": "Fast-food and full-service restaurant consumption, respectively, were associated with a net increase in daily total energy intake of 190.29 and 186.74 kcal, total fat of 10.61 and 9.58 g, saturated fat of 3.49 and 2.46 g, cholesterol of 10.34 and 57.90 mg, and sodium of 297.47 and 411.92 mg."
+    }
+   ]
+  },
+  {
+   "i": "stres",
+   "kind": "nat",
+   "way": "mixed",
+   "say": [
+    "Když finská města propustila přes 18 % lidí, zbylým zaměstnancům se riziko smrti na srdce zhruba zdvojnásobilo (2,0, na samé hraně jistoty). Jiná finská studie ale u 85 833 lidí, kteří po propouštění v práci zůstali, žádný rozdíl nenašla.",
+    "When Finnish towns cut more than 18% of staff, the risk of dying from heart disease roughly doubled for those who stayed (2.0, right at the edge of certainty). Another Finnish study of 85,833 people who kept their jobs after layoffs found no difference at all."
+   ],
+   "studies": [
+    {
+     "pmid": "14980982",
+     "author": "Vahtera",
+     "year": 2004,
+     "journal": "BMJ",
+     "title": "Organisational downsizing, sickness absence, and mortality: 10-town prospective cohort study.",
+     "quote": "no downsizing (< 8% reduction), minor downsizing (8-18%), and major downsizing (> 18%)"
+    },
+    {
+     "pmid": "14980982",
+     "author": "Vahtera",
+     "year": 2004,
+     "journal": "BMJ",
+     "title": "Organisational downsizing, sickness absence, and mortality: 10-town prospective cohort study.",
+     "quote": "Cardiovascular mortality was 2.0 (95% confidence interval 1.0 to 3.9) times higher after major downsizing than after no downsizing."
+    },
+    {
+     "pmid": "18413437",
+     "author": "Martikainen",
+     "year": 2008,
+     "journal": "J Epidemiol Community Health",
+     "title": "The effects of workplace downsizing on cause-specific mortality: a register-based follow-up study of Finnish men and women remaining in employment.",
+     "quote": "Prospective population registration data containing detailed socioeconomic and demographic information on 85 833 Finnish employees aged 35-64 years at the beginning of 1994 or 1993 followed up for cause-specific mortality for 8 years."
+    },
+    {
+     "pmid": "18413437",
+     "author": "Martikainen",
+     "year": 2008,
+     "journal": "J Epidemiol Community Health",
+     "title": "The effects of workplace downsizing on cause-specific mortality: a register-based follow-up study of Finnish men and women remaining in employment.",
+     "quote": "There was no association between downsizing on any level (a 10-29%, 30-49% or 50-100% reduction in personnel) and increased all-cause mortality among those remaining in the downsized workplaces."
+    }
+   ]
+  },
+  {
+   "i": "prace",
+   "kind": "chg",
+   "way": "stress",
+   "say": [
+    "Firmy, které daly lidem čtyřdenní týden za stejný plat, po půl roce hlásily méně vyhoření a lepší zdraví. Šlo o 2896 lidí ve 141 firmách. Ve 12 firmách, které nic nezměnily, se to nestalo. Firmy se ale přihlásily samy.",
+    "Companies that gave people a four-day week for the same pay saw less burnout and better health after half a year. That was 2,896 people in 141 companies. In 12 companies that changed nothing it did not happen. The companies volunteered, though."
+   ],
+   "studies": [
+    {
+     "pmid": "40691306",
+     "author": "Fan",
+     "year": 2025,
+     "journal": "Nat Hum Behav",
+     "title": "Work time reduction via a 4-day workweek finds improvements in workers' well-being.",
+     "quote": "Analysis of pre- and post-trial data from 2,896 employees across 141 organizations in Australia, Canada, Ireland, New Zealand, the UK and the USA shows improvements in burnout, job satisfaction, mental health and physical health-a pattern not observed in 12 control companies."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Kuřačky umíraly na rakovinu plic 21krát častěji, ale při dopravních nehodách stejně často jako nekuřačky (0,85, rozdíl není jistý). Jiných úrazů a sebevražd ale měly víc. Malou část rozdílu tedy dělá i jiný způsob života, drtivou většinu cigarety.",
+    "Smokers died of lung cancer 21 times as often, but of traffic accidents just as often as never-smokers (0.85, the gap is not certain). They did have more other injuries and suicides, though. So a small part of the gap comes from a different way of life, the vast majority from cigarettes."
+   ],
+   "studies": [
+    {
+     "pmid": "23107252",
+     "author": "Pirie",
+     "year": 2013,
+     "journal": "Lancet",
+     "title": "The 21st century hazards of smoking and benefits of stopping: a prospective study of one million women in the UK.",
+     "quote": "The most extreme risk ratios were for chronic lung disease (risk ratio 35.3) and lung cancer (21.4)",
+     "full": 1
+    },
+    {
+     "pmid": "23107252",
+     "author": "Pirie",
+     "year": 2013,
+     "journal": "Lancet",
+     "title": "The 21st century hazards of smoking and benefits of stopping: a prospective study of one million women in the UK.",
+     "quote": "Suicide (ICD-10 X60–64,Y10–34): RR 1.40 (1.12–1.75); transport accident (V01–99): 0.85 (0.60–1.21); and other external: 2.51 (2.11–2.99)",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Kdo jedl čokolády nejvíc, umíral méně celkem (0,88) a stejně tak i na úrazy a nehody (0,88, tady ale jistota chybí). Čokoláda před úrazem nechrání. Účinek je tedy nejspíš z velké části klam.",
+    "Those who ate the most chocolate died less overall (0.88) and equally less from injuries and accidents (0.88, though that one is not certain). Chocolate does not prevent injuries. So much of the effect is probably an illusion."
+   ],
+   "studies": [
+    {
+     "pmid": "35460393",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "Eur J Epidemiol",
+     "title": "Relationship between chocolate consumption and overall and cause-specific mortality, systematic review and updated meta-analysis.",
+     "quote": "Our findings remained unchanged when we excluded the first 5 years of cohort follow-up (overall mortality, fifth versus first category: HR = 0.88, 95% CI: 0.84, 0.92",
+     "full": 1
+    },
+    {
+     "pmid": "35460393",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "Eur J Epidemiol",
+     "title": "Relationship between chocolate consumption and overall and cause-specific mortality, systematic review and updated meta-analysis.",
+     "quote": "Injuries and accidents … Model 3 1.00 0.86 (0.72, 1.03) 0.73 (0.60, 0.88) 0.79 (0.65, 0.96) 0.88 (0.73, 1.06)",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Japonci, kteří přes den spali, umírali častěji celkem (1,19), ale ještě o něco víc na úrazy a nehody (1,28). Zčásti si tedy přes den chodí lehnout ten, komu už něco je. Studie nerozlišila krátký a dlouhý spánek.",
+    "Japanese people who napped died more often overall (1.19), but even a little more from injuries and accidents (1.28). So napping is partly a sign that something is already wrong. The study did not separate short and long naps."
+   ],
+   "studies": [
+    {
+     "pmid": "19900974",
+     "author": "Tanabe",
+     "year": 2010,
+     "journal": "Int J Epidemiol",
+     "title": "Daytime napping and mortality, with a special reference to cardiovascular disease: the JACC study.",
+     "quote": "After adjustment for possible confounders, subjects with a daytime napping habit had elevated hazard ratios (HRs) for mortality from all causes [HR 1.19, 95% confidence interval (CI) 1.14-1.24, P < 0.001], CVD (HR 1.31, 95% CI 1.22-1.42, P < 0.001), non-cardiovascular/non-cancer internal diseases (HR 1.26, 95% CI 1.16-1.37, P < 0.001) and external causes (HR 1.28, 95% CI 1.10-1.50, P = 0.001), but not for cancer death (HR 1.03, 95% CI 0.96-1.10, P = 0.400)."
+    }
+   ]
+  },
+  {
+   "i": "kultura",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Finové, kteří žili kulturou nejvíc, umírali méně celkem (0,71), ale nejvíc na úrazy a nehody (0,46). Autoři sami píšou, že právě tím se jejich delší život z velké části vysvětlí. Divadlo před nehodou nechrání, takže jde spíš o opatrnější lidi.",
+    "Finns most involved in culture died less overall (0.71), but the biggest gap was in injuries and accidents (0.46). The authors themselves write that this largely explains their longer lives. Theatre does not prevent accidents, so it is more likely about careful people."
+   ],
+   "studies": [
+    {
+     "pmid": "19589351",
+     "author": "Väänänen",
+     "year": 2009,
+     "journal": "Prev Med",
+     "title": "Engagement in cultural activities and cause-specific mortality: prospective cohort study.",
+     "quote": "High engagement in cultural activities was independently associated with decreased all-cause mortality (hazard ratio 0.71, 95% CI 0.57-0.88) and external causes of death (hazard ratio 0.46, 95% CI 0.24-0.90) after adjustment for socio-demographic factors, socio-economic status, work stress, social characteristics, diabetes, and hypertension."
+    },
+    {
+     "pmid": "19589351",
+     "author": "Väänänen",
+     "year": 2009,
+     "journal": "Prev Med",
+     "title": "Engagement in cultural activities and cause-specific mortality: prospective cohort study.",
+     "quote": "Better overall survival of culturally engaged employees is largely attributable to their lower risk of death from external causes."
+    }
+   ]
+  },
+  {
+   "i": "smysl",
+   "kind": "ctrl",
+   "way": "part",
+   "say": [
+    "Japonci, kteří neviděli, proč žít, umírali častěji na srdce (1,6), ale i na úrazy, nehody a sebevraždy (1,9). Těm posledním může smysl života opravdu bránit, zbytek dělá nejspíš i jiný způsob života.",
+    "Japanese people who saw no reason to live died more often from heart disease (1.6), but also from injuries, accidents and suicide (1.9). Meaning in life may really prevent the last of these; the rest is probably also a different way of life."
+   ],
+   "studies": [
+    {
+     "pmid": "18596247",
+     "author": "Sone",
+     "year": 2008,
+     "journal": "Psychosom Med",
+     "title": "Sense of life worth living (ikigai) and mortality in Japan: Ohsaki Study.",
+     "quote": "As for the cause-specific mortality, subjects who did not find a sense of ikigai were significantly associated with an increased risk of cardiovascular disease (1.6; 1.3-2.0) and external cause mortality (1.9; 1.1-3.3), but not of the cancer mortality (1.3; 1.0-1.6)."
+    }
+   ]
+  },
+  {
+   "i": "bariatr",
+   "kind": "ctrl",
+   "way": "pass",
+   "say": [
+    "Operovaní umírali méně na infarkt (o 56 %), cukrovku (o 92 %) i rakovinu (o 60 %), ale ne na nehody a sebevraždy. Těch měli naopak o 58 % víc. Rozdíl tedy nedělá to, že na operaci jdou opatrnější lidé. Po operaci hlídej i psychiku.",
+    "Operated patients died less of coronary disease (by 56%), diabetes (by 92%) and cancer (by 60%), but not of accidents and suicide. Those were 58% higher. So the gap is not because more careful people choose surgery. After the operation, look after your mental health too."
+   ],
+   "studies": [
+    {
+     "pmid": "17715409",
+     "author": "Adams",
+     "year": 2007,
+     "journal": "N Engl J Med",
+     "title": "Long-term mortality after gastric bypass surgery.",
+     "quote": "cause-specific mortality in the surgery group decreased by 56% for coronary artery disease (2.6 vs. 5.9 per 10,000 person-years, P=0.006), by 92% for diabetes (0.4 vs. 3.4 per 10,000 person-years, P=0.005), and by 60% for cancer (5.5 vs. 13.3 per 10,000 person-years, P<0.001). However, rates of death not caused by disease, such as accidents and suicide, were 58% higher in the surgery group than in the control group (11.1 vs. 6.4 per 10,000 person-years, P=0.04)."
     }
    ]
   }

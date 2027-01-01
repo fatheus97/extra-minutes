@@ -3,7 +3,7 @@
 Kolik minut života ti přidá běh, hrst ořechů nebo vitamin D. Na co se zaměřit a co pustit z hlavy. Česky a anglicky, pro 235 zemí, bez registrace.
 Statická stránka bez závislostí: `site/`. Data počítají skripty v `scripts/`.
 
-**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 273 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
+**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 274 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
 
 ## Jak to funguje
 
@@ -25,7 +25,7 @@ Příčina (`judge` v `scripts/build.mjs`): sledování lidí samo nepozná, jes
 
 Kdo začal až později (`late` v `data/evidence.json` i `site/model.js`): studie, kde šlo proti stejným lidem srovnat toho, kdo návyk změnil, i toho, kdo tak žil pořád. Poměr logaritmů říká, jakou část zisku změna dá. Prostřední hodnota je v oddílu o tom, jak čísla vznikla.
 
-Kdy a v jakém věku: `when` = za jak dlouho se účinek v pokusech ukázal, `age` = co se s ním děje po šedesátce (`still` = drží, `fade` = váží míň). `well` = o kolik let déle bez nemoci nebo postižení (`yr`, případně rozdíl čísel `from`), `old` = větší šance zestárnout zdravě. `ctrl` = zkouška na klam: účinek na něco, na co návyk působit nemůže (nehody, úrazy). `fake` = vyšel stejně velký, takže návyk nejspíš klame, `part` = zčásti, `pass` = žádný. Ukazují se v detailu pod vlastním nadpisem, do minut ani do pravidla o příčině se nepočítají.
+Kdy a v jakém věku: `when` = za jak dlouho se účinek v pokusech ukázal, `age` = co se s ním děje po šedesátce (`still` = drží, `fade` = váží míň). `well` = o kolik let déle bez nemoci nebo postižení (`yr`, případně rozdíl čísel `from`), `old` = větší šance zestárnout zdravě. `ctrl` = zkouška na klam: účinek na něco, na co návyk působit nemůže (nehody, úrazy). `fake` = vyšel stejně velký, takže návyk nejspíš klame, `part` = zčásti, `pass` = žádný. Ukazují se v detailu pod vlastním nadpisem a do minut se nepočítají. `fake` ale stropuje důkaz na slabý, pokud příčinu nepotvrdil (`back`) žádný z druhů `gen`, `twin`, `nat`.
 Sčítání (`rank` a `combine` v `site/model.js`): ve skupině platí druhý účinek z poloviny, třetí ze čtvrtiny. `apart` v katalogu znamená, že se podle studií přičítá celý (posilování), doklady jsou v `mix` v `data/evidence.json`.
 Model je bere odsud: `fade` v `data/evidence.json` jsou poměry rizik u mladších a u starších, `fading` v `site/model.js` z nich spočítá, o kolik účinek po šedesátce ročně slábne. Pohyb (bez posilování, to ve studii nebylo), zdravé jídlo a blízcí lidé neslábnou, váha o 1,9 %. Kde to nikdo nezměřil, platí odhad 1,5 % (`FADE`). `ramp` tamtéž jsou studie, podle kterých účinek nabíhá (kouření 20 let, léky 2, prohlídky 10). Test hlídá, že čísla stojí v citaci a že je katalog i model opravdu používají.
 

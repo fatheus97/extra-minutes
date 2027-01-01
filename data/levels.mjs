@@ -102,6 +102,7 @@ export const WHEN = {
   pozdni: ['Jíš i po půlnoci', 'You eat after midnight'],
   kratom: ['Bereš kratom', 'You take kratom'],
   svetla: ['Jezdíš na kole v provozu', 'You cycle in traffic'],
+  fastfood: ['Jíš fastfood aspoň dvakrát týdně', 'You eat fast food at least twice a week'],
   dovolena: ['Dovolenou si skoro nebereš', 'You hardly ever take time off'],
   vyziva: ['Hubneš, i když nechceš', 'You are losing weight without trying'],
 };
