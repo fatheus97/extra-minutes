@@ -99,6 +99,10 @@ export const WHEN = {
   motorka: ['Jezdíš na motorce nebo na skútru', 'You ride a motorcycle or scooter'],
   lod: ['Jezdíš na loď, raft nebo paddleboard', 'You go boating, rafting or paddleboarding'],
   zbran: ['Máš doma střelnou zbraň', 'You have a firearm at home'],
+  pozdni: ['Jíš i po půlnoci', 'You eat after midnight'],
+  kratom: ['Bereš kratom', 'You take kratom'],
+  svetla: ['Jezdíš na kole v provozu', 'You cycle in traffic'],
+  dovolena: ['Dovolenou si skoro nebereš', 'You hardly ever take time off'],
   vyziva: ['Hubneš, i když nechceš', 'You are losing weight without trying'],
 };
 // Které pole nahoře o návyku rozhoduje.

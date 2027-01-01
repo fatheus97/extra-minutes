@@ -122,7 +122,7 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   if (u) out.push(`<a class="tag ${u.draw || u.firm ? 'yes' : 'half'}" href="#s-${i.id}" title="${t.hid.link}"><b>${t.kind.hid}</b> ${u.draw ? t.hid.draw : fill(t.hid.least, { e: nf(u.e, 1) })} ${mark}</a>`);
   if (ill) add(ill.e.design, t.way.ill, 'yes');
   else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', liver: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);
@@ -205,7 +205,7 @@ export function verdict({ i, ill, clash, shelf }) {
   if (i.hr?.logHR > 0) { const g = gain(P.mu, P.p.age, P.base, i, P.items); return { n: signed(g.perUnit), u: `${i.unit[L]}, ${whole(g)}` }; }
   if (shelf === 'good' && ill) return { n: `−${pct(ill.l)}`, u: low(ill.d.name[L]) };
   if (shelf === 'care') { const v = calc(i).sick?.v; return { n: t.danger[danger(i)], u: v > 0 ? fill(t.sized, { m: v < 1 ? t.under1 : time(v) }) : t.unsized }; }
-  if (shelf === 'open') return { n: clash ? t.clash : i.hr || i.people || Object.keys(i.dis).length || trials(i).length ? t.scarce : t.blank, u: '' };
+  if (shelf === 'open') return { n: clash ? t.clash : i.hr || i.people || Object.keys(i.dis).length || trials(i).length || i.lab?.some(l => l.kind === 'nat') ? t.scarce : t.blank, u: '' };
   return { n: i.hr || i.calm ? nil(i) : t.noNum, u: '' };
 }
 export const pick = i => i.levels.num ? `<span class="ex"><input type="number" inputmode="numeric" min="0" max="60000" step="any" data-ex="${i.id}" value="${i.cur.v}" aria-label="${esc(i.name[L])}: ${t.now}, ${esc(i.levels.num[L])}">${esc(i.levels.num[L])}</span>` : `<select data-lv="${i.id}" aria-label="${esc(i.name[L])}: ${t.now}">${i.ask ? `<option value="" selected>${t.unknown}</option>` : ''}${i.levels.at.map((l, k) => `<option value="${k}"${k === i.now && !i.ask ? ' selected' : ''}>${esc(l.l[L])}</option>`).join('')}</select>`;

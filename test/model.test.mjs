@@ -198,6 +198,7 @@ test('jistota škody: rozhoduje WHO a studie na lidech, ne počet bublin, a vým
   assert.equal(m.danger({ lab: [who('1')] }), 3);
   assert.equal(m.danger({ lab: [who('2A')] }), 2);
   assert.equal(m.danger({ lab: [bio], people: 'harm' }), 2);
+  assert.equal(m.danger({ lab: [bio, { kind: 'case', way: 'harm' }] }), 2);   // hlášené otravy
   assert.equal(m.danger({ lab: [who('2B'), bio] }), 1);
   assert.equal(m.danger({ lab: [who('1')], people: 'none' }), 1);
   const swap = ['a', 'a'];

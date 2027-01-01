@@ -235,7 +235,7 @@ export function danger(i) {
   const lab = i.lab ?? [], who = lab.find(l => l.kind === 'who')?.way;
   if (!who && i.people !== 'harm' && !lab.some(l => l.way === 'harm')) return 0;
   if (i.people === 'none') return 1;                  // u lidí se to hledalo a nenašlo
-  return who === '1' ? 3 : who === '2A' || i.people === 'harm' ? 2 : 1;
+  return who === '1' ? 3 : who === '2A' || i.people === 'harm' || lab.some(l => l.kind === 'case' && l.way === 'harm') ? 2 : 1;
 }
 
 // Kam patří návyk, který se do žebříčku nedostal:

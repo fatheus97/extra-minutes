@@ -1264,6 +1264,121 @@
    "studies": 134,
    "metas": 3,
    "usable": 0
+  },
+  "nadech": {
+   "studies": 71,
+   "metas": 10,
+   "usable": 0
+  },
+  "protahovani": {
+   "studies": 1113,
+   "metas": 62,
+   "usable": 0
+  },
+  "pozdni": {
+   "studies": 448,
+   "metas": 5,
+   "usable": 1
+  },
+  "vareni": {
+   "studies": 1131,
+   "metas": 15,
+   "usable": 2
+  },
+  "cbd": {
+   "studies": 705,
+   "metas": 24,
+   "usable": 1
+  },
+  "auto": {
+   "studies": 23,
+   "metas": 0,
+   "usable": 0
+  },
+  "svetla": {
+   "studies": 6,
+   "metas": 0,
+   "usable": 0
+  },
+  "ruce": {
+   "studies": 998,
+   "metas": 27,
+   "usable": 1
+  },
+  "kratom": {
+   "studies": 181,
+   "metas": 0,
+   "usable": 0
+  },
+  "dovolena": {
+   "studies": 381,
+   "metas": 7,
+   "usable": 0
+  },
+  "socsite": {
+   "studies": 366,
+   "metas": 16,
+   "usable": 0
+  },
+  "dech": {
+   "studies": 283,
+   "metas": 20,
+   "usable": 0
+  },
+  "zachranka": {
+   "studies": 1729,
+   "metas": 73,
+   "usable": 10
+  },
+  "ozivovani": {
+   "studies": 223,
+   "metas": 6,
+   "usable": 0
+  },
+  "samoprs": {
+   "studies": 1728,
+   "metas": 24,
+   "usable": 6
+  },
+  "vajecnik": {
+   "studies": 339,
+   "metas": 7,
+   "usable": 2
+  },
+  "ekg": {
+   "studies": 479,
+   "metas": 17,
+   "usable": 7
+  },
+  "galleri": {
+   "studies": 195,
+   "metas": 1,
+   "usable": 0
+  },
+  "stitna": {
+   "studies": 208,
+   "metas": 6,
+   "usable": 0
+  },
+  "znamenka": {
+   "studies": 207,
+   "metas": 1,
+   "usable": 0
+  },
+  "sova": {
+   "studies": 288,
+   "metas": 9,
+   "usable": 3
+  },
+  "ivf": {
+   "studies": 465,
+   "metas": 21,
+   "usable": 8
+  },
+  "vasektomie": {
+   "studies": 274,
+   "metas": 15,
+   "usable": 7
   }
  },
  "uniqueMetas": 25757,

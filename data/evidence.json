@@ -18344,6 +18344,871 @@
      "quote": "Linear regression analyses were used to assess the relationship between having a CO detector alarm and poisoning severity.Results: In logistic models, odds of CO poisoning were 3.2 times higher (95% CI: 1.5, 6.9) among those who had no CO detector compared to those who had a CO detector that alarmed."
     }
    ]
+  },
+  {
+   "i": "galleri",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "pokročilá rakovina: tři roky po sobě test krve proti běžné péči",
+    "advanced cancer: a yearly blood test for three years vs usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "42776074",
+     "est": 1.03,
+     "lo": 0.92,
+     "hi": 1.14,
+     "what": [
+      "nález ve 3. nebo 4. stadiu",
+      "found at stage III or IV"
+     ],
+     "kind": "one",
+     "author": "Sasieni",
+     "year": 2026,
+     "journal": "N Engl J Med",
+     "title": "Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis.",
+     "quote": "The incidence rate of stage III or IV cancer (primary end point) did not differ significantly between the groups (incidence rate ratio [intervention vs. control], 1.03; 95% confidence interval [CI], 0.92 to 1.14, P = 0.63)."
+    },
+    {
+     "pmid": "42776074",
+     "est": 0.86,
+     "lo": 0.74,
+     "hi": 1,
+     "what": [
+      "jen 4. stadium",
+      "stage IV only"
+     ],
+     "kind": "one",
+     "author": "Sasieni",
+     "year": 2026,
+     "journal": "N Engl J Med",
+     "title": "Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis.",
+     "quote": "The incidence rate ratio for stage IV cancer (a key secondary end point) after 3 screening rounds was 0.86 (95% CI, 0.74 to 1.00)."
+    }
+   ]
+  },
+  {
+   "i": "samoprs",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "úmrtí na rakovinu prsu: výuka samovyšetření proti žádné",
+    "deaths from breast cancer: taught self-examination vs not"
+   ],
+   "studies": [
+    {
+     "pmid": "12804462",
+     "est": 1.05,
+     "lo": 0.9,
+     "hi": 1.24,
+     "what": [
+      "Rusko a Šanghaj dohromady",
+      "Russia and Shanghai together"
+     ],
+     "author": "Kösters",
+     "year": 2003,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Regular self-examination or clinical examination for early detection of breast cancer.",
+     "quote": "There was no statistically significant difference in breast cancer mortality, relative risk 1.05 (95% confidence interval (CI) 0.90 to 1.24) (587 deaths in total)."
+    },
+    {
+     "pmid": "12671703",
+     "est": 1.01,
+     "lo": 0.92,
+     "hi": 1.12,
+     "what": [
+      "tři pokusy",
+      "three trials"
+     ],
+     "author": "Hackshaw",
+     "year": 2003,
+     "journal": "Br J Cancer",
+     "title": "Breast self-examination and death from breast cancer: a meta-analysis.",
+     "quote": "None of the trials of BSE training (in which most women reported practising it regularly) showed lower mortality in the BSE group (pooled relative risk 1.01, 95% CI 0.92-1.12)."
+    },
+    {
+     "pmid": "12359854",
+     "est": 1.04,
+     "lo": 0.82,
+     "hi": 1.33,
+     "what": [
+      "jen Šanghaj",
+      "Shanghai only"
+     ],
+     "kind": "one",
+     "author": "Thomas",
+     "year": 2002,
+     "journal": "J Natl Cancer Inst",
+     "title": "Randomized trial of breast self-examination in Shanghai: final results.",
+     "quote": "The cumulative breast cancer mortality rates through 10 to 11 years of follow-up were similar (cumulative risk ratio for women in the instruction group relative to that in the control group = 1.04, 95% confidence interval = 0.82 to 1.33; P =.72)."
+    }
+   ]
+  },
+  {
+   "i": "vajecnik",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "none",
+   "contrast": [
+    "pravidelná kontrola vaječníků proti žádné",
+    "regular ovarian screening vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "23822892",
+     "est": 1,
+     "lo": 0.96,
+     "hi": 1.06,
+     "what": [
+      "všechna úmrtí, deset pokusů",
+      "all deaths, ten trials"
+     ],
+     "author": "Reade",
+     "year": 2013,
+     "journal": "Gynecol Oncol",
+     "title": "Risks and benefits of screening asymptomatic women for ovarian cancer: a systematic review and meta-analysis.",
+     "quote": "Screening did not reduce all-cause mortality (relative risk (RR)=1.0, 95% confidence interval (CI) 0.96-1.06)"
+    },
+    {
+     "pmid": "29450530",
+     "est": 0.91,
+     "lo": 0.76,
+     "hi": 1.09,
+     "what": [
+      "rakovina vaječníků, ultrazvuk",
+      "ovarian cancer deaths, ultrasound"
+     ],
+     "author": "Henderson",
+     "year": 2018,
+     "journal": "JAMA",
+     "title": "Screening for Ovarian Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+     "quote": "In the 2 large screening trials (PLCO and UKCTOCS, n = 271 103), there was not a statistically significant difference in complete intention-to-screen analyses of ovarian, fallopian, and peritoneal cancer cases associated with screening (PLCO: rate ratio, 1.18 [95% CI, 0.82-1.71]; UKCTOCS: hazard ratio [HR], 0.91 [95% CI, 0.76-1.09] for transvaginal ultrasound and HR, 0.89 [95% CI, 0.74-1.08] for CA-125 ROCA)."
+    },
+    {
+     "pmid": "29450530",
+     "est": 0.89,
+     "lo": 0.74,
+     "hi": 1.08,
+     "what": [
+      "rakovina vaječníků, krevní test",
+      "ovarian cancer deaths, blood test"
+     ],
+     "author": "Henderson",
+     "year": 2018,
+     "journal": "JAMA",
+     "title": "Screening for Ovarian Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+     "quote": "In the 2 large screening trials (PLCO and UKCTOCS, n = 271 103), there was not a statistically significant difference in complete intention-to-screen analyses of ovarian, fallopian, and peritoneal cancer cases associated with screening (PLCO: rate ratio, 1.18 [95% CI, 0.82-1.71]; UKCTOCS: hazard ratio [HR], 0.91 [95% CI, 0.76-1.09] for transvaginal ultrasound and HR, 0.89 [95% CI, 0.74-1.08] for CA-125 ROCA)."
+    },
+    {
+     "pmid": "21642681",
+     "est": 1.18,
+     "lo": 0.82,
+     "hi": 1.71,
+     "what": [
+      "rakovina vaječníků, obojí",
+      "ovarian cancer deaths, both"
+     ],
+     "kind": "one",
+     "author": "Buys",
+     "year": 2011,
+     "journal": "JAMA",
+     "title": "Effect of screening on ovarian cancer mortality: the Prostate, Lung, Colorectal and Ovarian (PLCO) Cancer Screening Randomized Controlled Trial.",
+     "quote": "There were 118 deaths caused by ovarian cancer (3.1 per 10,000 person-years) in the intervention group and 100 deaths (2.6 per 10,000 person-years) in the usual care group (mortality RR, 1.18; 95% CI, 0.82-1.71)."
+    }
+   ]
+  },
+  {
+   "i": "ekg",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "hledání fibrilace proti běžné péči",
+    "screening for atrial fibrillation vs usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "39762136",
+     "est": 0.99,
+     "lo": 0.95,
+     "hi": 1.02,
+     "author": "Nyaga",
+     "year": 2025,
+     "journal": "Eur Heart J Qual Care Clin Outcomes",
+     "title": "Atrial fibrillation screening and clinical outcomes: a meta-analysis of randomized controlled trials.",
+     "quote": "There was no difference for major bleeding, (RR 0.99, 95% CI: 0.93-1.06, P = 0.830), haemorrhagic stroke (RR 0.94, 95% CI: 0.80-1.11, P = 0.497) and all-cause mortality (RR 0.99, 95% CI: 0.95-1.02, P = 0.411)."
+    },
+    {
+     "pmid": "40276326",
+     "est": 1.01,
+     "lo": 0.97,
+     "hi": 1.05,
+     "author": "Wahab",
+     "year": 2025,
+     "journal": "Lancet Reg Health Eur",
+     "title": "Systematic screening for atrial fibrillation with non-invasive devices: a systematic review and meta-analysis.",
+     "quote": "Pooled data from RCTs did not demonstrate an effect of screening on death (RR 1.01, 95% CI 0.97-1.05), cardiovascular hospitalisation (1.00, 95% CI 0.97-1.03), stroke (0.95, 95% CI 0.87-1.04) or bleeding (1.08, 95% CI 0.91-1.29)."
+    },
+    {
+     "pmid": "43052606",
+     "est": 0.98,
+     "lo": 0.95,
+     "hi": 1.02,
+     "author": "Rakab",
+     "year": 2026,
+     "journal": "Aging Clin Exp Res",
+     "title": "Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data.",
+     "quote": "However, there were no significant differences in stroke or systemic embolism (RR 0.95, 95% CI 0.89-1.01), all-cause mortality (RR 0.98, 95% CI 0.95-1.02), or major bleeding (RR 0.98, 95% CI 0.92-1.05)."
+    }
+   ]
+  },
+  {
+   "i": "ekg",
+   "out": "mrtvice",
+   "design": "rct",
+   "contrast": [
+    "hledání fibrilace proti běžné péči",
+    "screening for atrial fibrillation vs usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "39762136",
+     "est": 0.93,
+     "lo": 0.87,
+     "hi": 1,
+     "author": "Nyaga",
+     "year": 2025,
+     "journal": "Eur Heart J Qual Care Clin Outcomes",
+     "title": "Atrial fibrillation screening and clinical outcomes: a meta-analysis of randomized controlled trials.",
+     "quote": "Incident ischaemic stroke (RR 0.93, 0.87-1.00, P = 0.048) and thromboembolism including ischaemic stroke, transient ischaemic attack, or systemic embolism (0.93, 95% CI: 0.87-0.99, P = 0.026) were less frequent in individuals who underwent AF screening vs."
+    },
+    {
+     "pmid": "40276326",
+     "est": 0.95,
+     "lo": 0.87,
+     "hi": 1.04,
+     "author": "Wahab",
+     "year": 2025,
+     "journal": "Lancet Reg Health Eur",
+     "title": "Systematic screening for atrial fibrillation with non-invasive devices: a systematic review and meta-analysis.",
+     "quote": "Pooled data from RCTs did not demonstrate an effect of screening on death (RR 1.01, 95% CI 0.97-1.05), cardiovascular hospitalisation (1.00, 95% CI 0.97-1.03), stroke (0.95, 95% CI 0.87-1.04) or bleeding (1.08, 95% CI 0.91-1.29)."
+    },
+    {
+     "pmid": "43052606",
+     "est": 0.95,
+     "lo": 0.89,
+     "hi": 1.01,
+     "author": "Rakab",
+     "year": 2026,
+     "journal": "Aging Clin Exp Res",
+     "title": "Short-term and intermittent ECG-based screening for atrial fibrillation in older adults without known atrial fibrillation: a GRADE-assessed meta-analysis of randomized trials with time-to-event data.",
+     "quote": "However, there were no significant differences in stroke or systemic embolism (RR 0.95, 95% CI 0.89-1.01), all-cause mortality (RR 0.98, 95% CI 0.95-1.02), or major bleeding (RR 0.98, 95% CI 0.92-1.05)."
+    }
+   ]
+  },
+  {
+   "i": "zachranka",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "skoro úplné uzdravení po mrtvici: lék na rozpuštění sraženiny proti žádnému",
+    "near-full recovery after a stroke: clot-dissolving drug vs none"
+   ],
+   "studies": [
+    {
+     "pmid": "25106063",
+     "est": 1.75,
+     "lo": 1.35,
+     "hi": 2.27,
+     "what": [
+      "podaný do 3 hodin",
+      "given within 3 hours"
+     ],
+     "author": "Emberson",
+     "year": 2014,
+     "journal": "Lancet",
+     "title": "Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials.",
+     "quote": "Treatment within 3.0 h resulted in a good outcome for 259 (32.9%) of 787 patients who received alteplase versus 176 (23.1%) of 762 who received control (OR 1.75, 95% CI 1.35-2.27); delay of greater than 3.0 h, up to 4.5 h, resulted in good outcome for 485 (35.3%) of 1375 versus 432 (30.1%) of 1437 (OR 1.26, 95% CI 1.05-1.51); and delay of more than 4.5 h resulted in good outcome for 401 (32.6%) of 1229 versus 357 (30.6%) of 1166 (OR 1.15, 95% CI 0.95-1.40)."
+    },
+    {
+     "pmid": "25106063",
+     "est": 1.26,
+     "lo": 1.05,
+     "hi": 1.51,
+     "what": [
+      "do 4,5 hodiny",
+      "within 4.5 hours"
+     ],
+     "author": "Emberson",
+     "year": 2014,
+     "journal": "Lancet",
+     "title": "Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials.",
+     "quote": "Treatment within 3.0 h resulted in a good outcome for 259 (32.9%) of 787 patients who received alteplase versus 176 (23.1%) of 762 who received control (OR 1.75, 95% CI 1.35-2.27); delay of greater than 3.0 h, up to 4.5 h, resulted in good outcome for 485 (35.3%) of 1375 versus 432 (30.1%) of 1437 (OR 1.26, 95% CI 1.05-1.51); and delay of more than 4.5 h resulted in good outcome for 401 (32.6%) of 1229 versus 357 (30.6%) of 1166 (OR 1.15, 95% CI 0.95-1.40)."
+    },
+    {
+     "pmid": "25106063",
+     "est": 1.15,
+     "lo": 0.95,
+     "hi": 1.4,
+     "what": [
+      "po 4,5 hodině",
+      "after 4.5 hours"
+     ],
+     "author": "Emberson",
+     "year": 2014,
+     "journal": "Lancet",
+     "title": "Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials.",
+     "quote": "Treatment within 3.0 h resulted in a good outcome for 259 (32.9%) of 787 patients who received alteplase versus 176 (23.1%) of 762 who received control (OR 1.75, 95% CI 1.35-2.27); delay of greater than 3.0 h, up to 4.5 h, resulted in good outcome for 485 (35.3%) of 1375 versus 432 (30.1%) of 1437 (OR 1.26, 95% CI 1.05-1.51); and delay of more than 4.5 h resulted in good outcome for 401 (32.6%) of 1229 versus 357 (30.6%) of 1166 (OR 1.15, 95% CI 0.95-1.40)."
+    }
+   ]
+  },
+  {
+   "i": "ozivovani",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "přežití zástavy srdce",
+    "surviving a cardiac arrest"
+   ],
+   "studies": [
+    {
+     "pmid": "26061835",
+     "est": 2.15,
+     "lo": 1.88,
+     "hi": 2.45,
+     "what": [
+      "masáž srdce před příjezdem záchranky proti žádné",
+      "chest compressions before the ambulance came vs none"
+     ],
+     "kind": "one",
+     "author": "Hasselqvist-Ax",
+     "year": 2015,
+     "journal": "N Engl J Med",
+     "title": "Early cardiopulmonary resuscitation in out-of-hospital cardiac arrest.",
+     "quote": "When adjustment was made for a propensity score (which included the variables of age, sex, location of cardiac arrest, cause of cardiac arrest, initial cardiac rhythm, EMS response time, time from collapse to call for EMS, and year of event), CPR before the arrival of EMS was associated with an increased 30-day survival rate (odds ratio, 2.15; 95% confidence interval, 1.88 to 2.45)."
+    },
+    {
+     "pmid": "42724101",
+     "est": 1.74,
+     "lo": 1.39,
+     "hi": 2.19,
+     "what": [
+      "místa, kde se lidé učí oživovat, proti ostatním",
+      "places where people learn CPR vs others"
+     ],
+     "author": "Pan",
+     "year": 2026,
+     "journal": "Front Public Health",
+     "title": "Population-level association of layperson cardiopulmonary resuscitation training with survival after out-of-hospital cardiac arrest: a systematic review and meta-analysis.",
+     "quote": "In the training-modality-specific analyses, favorable associations were observed for both CPR-only training (OR = 1.74, 95% CI: 1.39-2.19) and CPR combined with AED training (OR = 1.42, 95% CI: 1.15-1.77)."
+    }
+   ]
+  },
+  {
+   "i": "auto",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "smrt řidiče při tragické nehodě, proti autu do 5 let",
+    "death of the driver in a fatal crash, vs a car up to 5 years old"
+   ],
+   "studies": [
+    {
+     "pmid": "40332934",
+     "est": 1.19,
+     "lo": 1.17,
+     "hi": 1.22,
+     "what": [
+      "auto staré 6 až 15 let",
+      "car 6 to 15 years old"
+     ],
+     "kind": "one",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Vehicle Age and Driver Assistance Technologies in Fatal Crashes Involving Teen and Middle-Aged Drivers.",
+     "quote": "Driving vehicles aged 6 to 15 years (adjusted risk ratio [aRR], 1.19; 95% CI, 1.17-1.22) or older than 15 years (aRR, 1.31; 95% CI, 1.28-1.34) was associated with significantly higher odds of driver death in fatal crashes compared with driving vehicles 5 years old or newer, independently of driver age."
+    },
+    {
+     "pmid": "40332934",
+     "est": 1.31,
+     "lo": 1.28,
+     "hi": 1.34,
+     "what": [
+      "auto starší 15 let",
+      "car over 15 years old"
+     ],
+     "kind": "one",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Vehicle Age and Driver Assistance Technologies in Fatal Crashes Involving Teen and Middle-Aged Drivers.",
+     "quote": "Driving vehicles aged 6 to 15 years (adjusted risk ratio [aRR], 1.19; 95% CI, 1.17-1.22) or older than 15 years (aRR, 1.31; 95% CI, 1.28-1.34) was associated with significantly higher odds of driver death in fatal crashes compared with driving vehicles 5 years old or newer, independently of driver age."
+    }
+   ]
+  },
+  {
+   "i": "ruce",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "učit mytí rukou mýdlem proti ničemu, chudší země",
+    "teaching handwashing with soap vs nothing, poorer countries"
+   ],
+   "studies": [
+    {
+     "pmid": "37121242",
+     "est": 0.95,
+     "lo": 0.71,
+     "hi": 1.27,
+     "what": [
+      "všechna úmrtí, jediná studie",
+      "all deaths, a single study"
+     ],
+     "author": "Ross",
+     "year": 2023,
+     "journal": "Lancet",
+     "title": "Effectiveness of handwashing with soap for preventing acute respiratory infections in low-income and middle-income countries: a systematic review and meta-analysis.",
+     "quote": "Interventions also reduced lower respiratory infections (0.78 [0.64-0.94], I2 64%; 12 comparisons) and upper respiratory infections (0.74 [0.59-0.93], I2 91%; seven comparisons), but not test-confirmed influenza (0.94 [0.42-2.11], I2 90%; three comparisons), test-confirmed COVID-19 (no comparisons), or all-cause mortality (prevalence ratio 0.95 [95% CI 0.71-1.27]; one comparison)."
+    }
+   ]
+  },
+  {
+   "i": "dovolena",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "častější každoroční dovolená proti méně časté, muži ohrožení infarktem",
+    "more frequent yearly holidays vs less frequent, men at risk of a heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "11020089",
+     "est": 0.83,
+     "lo": 0.71,
+     "hi": 0.97,
+     "kind": "one",
+     "author": "Gump",
+     "year": 2000,
+     "journal": "Psychosom Med",
+     "title": "Are vacations good for your health? The 9-year mortality experience after the multiple risk factor intervention trial.",
+     "quote": "The relative risk (RR) associated with more annual vacations during the trial was 0.83 (95% confidence interval [CI], 0.71-0.97) for all-cause mortality during the 9-year follow-up period."
+    }
+   ]
+  },
+  {
+   "i": "dovolena",
+   "out": "kv",
+   "design": "cohort",
+   "contrast": [
+    "častější každoroční dovolená proti méně časté, muži ohrožení infarktem",
+    "more frequent yearly holidays vs less frequent, men at risk of a heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "11020089",
+     "est": 0.71,
+     "lo": 0.58,
+     "hi": 0.89,
+     "kind": "one",
+     "author": "Gump",
+     "year": 2000,
+     "journal": "Psychosom Med",
+     "title": "Are vacations good for your health? The 9-year mortality experience after the multiple risk factor intervention trial.",
+     "quote": "For cause of death, the RRs were 0.71 (95% CI, 0.58-0.89) and 0.98 (95% CI, 0.78-1.23) for cardiovascular and noncardiovascular causes, respectively."
+    }
+   ]
+  },
+  {
+   "i": "sova",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "vyhraněné sovy proti skřivanům",
+    "definite evening types vs morning types"
+   ],
+   "studies": [
+    {
+     "pmid": "37322846",
+     "est": 1.09,
+     "lo": 1.01,
+     "hi": 1.18,
+     "what": [
+      "Finsko, 37 let",
+      "Finland, 37 years"
+     ],
+     "kind": "one",
+     "author": "Hublin",
+     "year": 2023,
+     "journal": "Chronobiol Int",
+     "title": "Chronotype and mortality - a 37-year follow-up study in Finnish adults.",
+     "quote": "The covariate adjusted model showed a 9% increase of all-cause mortality for the evening-type group (HR = 1.09, 95% CI 1.01-1.18), with attenuation mainly due to smoking and alcohol."
+    },
+    {
+     "pmid": "29642757",
+     "est": 1.1,
+     "lo": 1.02,
+     "hi": 1.18,
+     "what": [
+      "Británie, 6,5 roku",
+      "Britain, 6.5 years"
+     ],
+     "kind": "one",
+     "author": "Knutson",
+     "year": 2018,
+     "journal": "Chronobiol Int",
+     "title": "Associations between chronotype, morbidity and mortality in the UK Biobank cohort.",
+     "quote": "Compared to definite morning types, definite evening types had significantly increased risk of all-cause mortality (HR 1.10, 95% CI 1.02-1.18, p = 0.012)."
+    }
+   ]
+  },
+  {
+   "i": "vasektomie",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "muži po vasektomii proti ostatním",
+    "men after a vasectomy vs others"
+   ],
+   "studies": [
+    {
+     "pmid": "27646949",
+     "est": 1.01,
+     "lo": 0.93,
+     "hi": 1.1,
+     "what": [
+      "úmrtí na rakovinu prostaty",
+      "deaths from prostate cancer"
+     ],
+     "kind": "one",
+     "author": "Jacobs",
+     "year": 2016,
+     "journal": "J Clin Oncol",
+     "title": "Vasectomy and Prostate Cancer Incidence and Mortality in a Large US Cohort.",
+     "quote": "Results In the CPS-II cohort, vasectomy was not associated with prostate cancer mortality (HR, 1.01; 95% CI, 0.93 to 1.10)."
+    },
+    {
+     "pmid": "28834896",
+     "est": 0.9,
+     "lo": 0.81,
+     "hi": 1,
+     "what": [
+      "úmrtí na srdce a cévy",
+      "deaths from heart and vessel disease"
+     ],
+     "author": "Guo",
+     "year": 2017,
+     "journal": "Medicine (Baltimore)",
+     "title": "Vasectomy and cardiovascular disease risk: A systematic review and meta-analysis.",
+     "quote": "There was no statistically significant relationship between vasectomy and CVD risk (OR: 0.90, 95% CI: 0.81-1.00)."
+    },
+    {
+     "pmid": "32772072",
+     "est": 1.09,
+     "lo": 1.04,
+     "hi": 1.13,
+     "what": [
+      "nález rakoviny prostaty",
+      "prostate cancer found"
+     ],
+     "author": "Cheng",
+     "year": 2021,
+     "journal": "Carcinogenesis",
+     "title": "Vasectomy and prostate cancer risk: a meta-analysis of prospective studies.",
+     "quote": "There was a statistically significant higher risk of prostate cancer among men who underwent vasectomy (RR: 1.09, 95% CI: 1.04-1.13) with obvious heterogeneity among included studies (P < 0.001, I2 = 64.2%)."
+    }
+   ]
+  },
+  {
+   "i": "ivf",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "ženy po umělém oplodnění proti ostatním",
+    "women after IVF vs others"
+   ],
+   "studies": [
+    {
+     "pmid": "29846493",
+     "est": 0.92,
+     "lo": 0.79,
+     "hi": 1.07,
+     "what": [
+      "všechna úmrtí po víc než 10 letech",
+      "all deaths after more than 10 years"
+     ],
+     "kind": "one",
+     "author": "Vassard",
+     "year": 2018,
+     "journal": "Am J Epidemiol",
+     "title": "Mortality in Women Treated With Assisted Reproductive Technology-Addressing the Healthy Patient Effect.",
+     "quote": "With adjustment for relevant confounders, the risk of death was lower among ART-treated women during the first 2 years after ART treatment (hazard ratio (HR) = 0.68, 95% confidence interval (CI): 0.63, 0.74), but there was no apparent difference after 10 years (HR = 0.92, 95% CI: 0.79, 1.07)."
+    },
+    {
+     "pmid": "35143625",
+     "est": 0.97,
+     "lo": 0.9,
+     "hi": 1.04,
+     "what": [
+      "rakovina prsu",
+      "breast cancer"
+     ],
+     "author": "Cullinane",
+     "year": 2022,
+     "journal": "BJS Open",
+     "title": "Fertility treatment and breast-cancer incidence: meta-analysis.",
+     "quote": "Summary odds ratio of all included studies was 0.97 (95 per cent c.i. 0.90 to 1.04)."
+    },
+    {
+     "pmid": "39545878",
+     "est": 1.21,
+     "lo": 1,
+     "hi": 1.45,
+     "what": [
+      "rakovina vaječníků",
+      "ovarian cancer"
+     ],
+     "author": "Saso",
+     "year": 2025,
+     "journal": "Fertil Steril",
+     "title": "An umbrella review of meta-analyses regarding the incidence of female-specific malignancies after fertility treatment.",
+     "quote": "A statistically significant increase in incidence of ovarian (1,229/430,611 in FT group vs. 27,358/4,263,300 in no-FT group) cancer (odds ratio [OR], 1.21; 95% confidence interval [CI], 1.00-1.45) and borderline ovarian tumors (117/414,729 in FT group vs. 934/2,626,324 in no-FT group) (OR, 1.87; 95% CI, 1.18-2.97) was observed."
+    },
+    {
+     "pmid": "39710934",
+     "est": 1.04,
+     "lo": 0.88,
+     "hi": 1.23,
+     "what": [
+      "vážné nemoci srdce a cév",
+      "major heart and vessel disease"
+     ],
+     "author": "Pivato",
+     "year": 2025,
+     "journal": "Eur Heart J",
+     "title": "Cardiovascular safety of assisted reproductive technology: a meta-analysis.",
+     "quote": "The analysis found no significant increase in the long-term risk of major adverse cardiovascular events [ES 1.04, 95% confidence interval (CI) 0.88-1.23, I2 87.61%, P = .63], coronary heart disease (ES 0.88, 95% CI 0.71-1.10, I2 24.36%, P = .26), stroke (ES 1.21, 95% CI 0.92-1.59, I2 70.40%, P = .17), venous thromboembolism (ES 0.95, 95% CI 0.70-1.28, I2 49.13%, P = .73), hypertension (ES 1.08, 95% CI 0.88-1.32, I2 94.63%, P = .46), or diabetes (ES 1.03, 95% CI 0.86-1.22, I2 78.44%, P = .77)."
+    },
+    {
+     "pmid": "41670932",
+     "est": 1.17,
+     "lo": 1.11,
+     "hi": 1.24,
+     "what": [
+      "nemoci srdce a cév, novější souhrn",
+      "heart and vessel disease, newer review"
+     ],
+     "author": "Polymeropoulou",
+     "year": 2026,
+     "journal": "Endocrine",
+     "title": "Female infertility and long-term cardiovascular risk: a systematic review and meta-analysis.",
+     "quote": "Exposure to ART was associated with a higher risk of overall CVD across five studies (HR = 1.17, 95% CI 1.11–1.24; I² = 96%) and with increased incident stroke across four studies (HR = 1.12, 95% CI 1.03–1.23; I² = 60%), whereas no significant association was observed with CHD."
+    }
+   ]
+  },
+  {
+   "i": "protahovani",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "protahuje se proti neprotahuje, při stejném množství jiného pohybu",
+    "stretching vs not, with the same amount of other exercise"
+   ],
+   "studies": [
+    {
+     "pmid": "32520868",
+     "est": 0.9,
+     "lo": 0.83,
+     "hi": 0.97,
+     "kind": "one",
+     "author": "Sheehan",
+     "year": 2020,
+     "journal": "Med Sci Sports Exerc",
+     "title": "Associations of Exercise Types with All-Cause Mortality among U.S. Adults.",
+     "quote": "When adjusting for engagement in all exercise types and confounders, stretching (OR = 0.90, 95% CI = 0.83-0.97) and playing volleyball (OR = 0.53, 95% CI = 0.31-0.93) were uniquely associated with lower risks of mortality."
+    },
+    {
+     "pmid": "32660884",
+     "est": 0.83,
+     "lo": 0.62,
+     "hi": 1.11,
+     "kind": "one",
+     "full": 1,
+     "author": "Porter",
+     "year": 2020,
+     "journal": "Ann Epidemiol",
+     "title": "Participation in specific leisure-time activities and mortality risk among U.S. adults.",
+     "quote": "All-cause mortality … Stretching … Yes 102 6.38 (4.76, 8.00) 0.67 (0.51, 0.88) 0.83 (0.62, 1.11)"
+    }
+   ]
+  },
+  {
+   "i": "pozdni",
+   "out": "mrtvice",
+   "design": "cohort",
+   "contrast": [
+    "poslední jídlo před osmou večer proti jídlu po deváté",
+    "last meal before eight vs after nine"
+   ],
+   "studies": [
+    {
+     "pmid": "38097547",
+     "est": 1.28,
+     "lo": 1.05,
+     "hi": 1.55,
+     "kind": "one",
+     "power": -1,
+     "full": 1,
+     "author": "Palomar-Cros",
+     "year": 2023,
+     "journal": "Nat Commun",
+     "title": "Dietary circadian rhythms and cardiovascular disease risk in the prospective NutriNet-Santé cohort.",
+     "quote": "… compared to a last meal before 8PM, a last meal after 9PM was associated with a 28% higher risk of cerebrovascular disease (HR = 1.28, 95% CI 1.05–1.55, P -trend < 0.01)."
+    }
+   ]
+  },
+  {
+   "i": "pozdni",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "mixed",
+   "contrast": [
+    "proti lidem, kteří dojedli mezi sedmou a osmou večer",
+    "vs people whose last meal was between seven and eight"
+   ],
+   "studies": [
+    {
+     "pmid": "42538400",
+     "est": 1.27,
+     "lo": 1.06,
+     "hi": 1.54,
+     "what": [
+      "jídlo po půlnoci",
+      "eating after midnight"
+     ],
+     "kind": "one",
+     "author": "Hu",
+     "year": 2026,
+     "journal": "Eur J Clin Nutr",
+     "title": "Meal timing and eating window with all-cause and cardiovascular mortality and life expectancy: population-based cohort study.",
+     "quote": "Compared with a last meal within 19:00-20:00, the HR of all-cause mortality was 1.13 (1.03-1.25) for a last meal before 19:00, and 1.27 (1.06-1.54) for eating after midnight."
+    },
+    {
+     "pmid": "42538400",
+     "est": 1.13,
+     "lo": 1.03,
+     "hi": 1.25,
+     "what": [
+      "dojedli před sedmou",
+      "finished before seven"
+     ],
+     "kind": "one",
+     "author": "Hu",
+     "year": 2026,
+     "journal": "Eur J Clin Nutr",
+     "title": "Meal timing and eating window with all-cause and cardiovascular mortality and life expectancy: population-based cohort study.",
+     "quote": "Compared with a last meal within 19:00-20:00, the HR of all-cause mortality was 1.13 (1.03-1.25) for a last meal before 19:00, and 1.27 (1.06-1.54) for eating after midnight."
+    }
+   ]
+  },
+  {
+   "i": "vareni",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "úmrtí podle toho, jak často lidé jedí doma",
+    "deaths by how often people eat at home"
+   ],
+   "studies": [
+    {
+     "pmid": "33775622",
+     "est": 1.49,
+     "lo": 1.05,
+     "hi": 2.13,
+     "what": [
+      "jídlo zvenku dvakrát denně proti skoro nikdy, USA",
+      "eating out twice a day vs hardly ever, US"
+     ],
+     "kind": "one",
+     "author": "Du",
+     "year": 2021,
+     "journal": "J Acad Nutr Diet",
+     "title": "Association Between Frequency of Eating Away-From-Home Meals and Risk of All-Cause and Cause-Specific Mortality.",
+     "quote": "After adjustment for age, sex, race/ethnicity, socioeconomic status, dietary and lifestyle factors, and body mass index, the hazard ratio of mortality among participants who ate meals prepared away from home very frequently (2 meals or more per day) compared with those who seldom ate meals prepared away from home (fewer than 1 meal/wk) was 1.49 (95% CI 1.05 to 2.13) for all-cause mortality, 1.18 (95% CI 0.55 to 2.55) for cardiovascular mortality, and 1.67 (95% CI 0.87 to 3.21) for cancer mortality."
+    },
+    {
+     "pmid": "29360850",
+     "est": 0.88,
+     "lo": 0.72,
+     "hi": 1.08,
+     "what": [
+      "jídlo zvenku méně než jednou týdně proti třem a více, muži, USA",
+      "eating out less than once a week vs three times or more, men, US"
+     ],
+     "kind": "one",
+     "full": 1,
+     "author": "Kant",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "A prospective study of frequency of eating restaurant prepared meals and subsequent 9-year risk of all-cause and cardiometabolic mortality in US adults.",
+     "quote": "All-cause mortality … Model 3 N = 4478; events = 1214 0.88 (0.72, 1.08)"
+    },
+    {
+     "pmid": "29360850",
+     "est": 0.89,
+     "lo": 0.67,
+     "hi": 1.17,
+     "what": [
+      "totéž, ženy, USA",
+      "the same, women, US"
+     ],
+     "kind": "one",
+     "full": 1,
+     "author": "Kant",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "A prospective study of frequency of eating restaurant prepared meals and subsequent 9-year risk of all-cause and cardiometabolic mortality in US adults.",
+     "quote": "All-cause mortality … Model 3 N = 4591; events 968 0.89 (0.67, 1.17)"
+    },
+    {
+     "pmid": "22578892",
+     "est": 0.59,
+     "lo": 0.41,
+     "hi": 0.86,
+     "what": [
+      "senioři, kteří si vaří skoro denně, proti těm, kdo nevaří, Tchaj-wan",
+      "older people who cook almost daily vs those who never do, Taiwan"
+     ],
+     "kind": "one",
+     "author": "Chen",
+     "year": 2012,
+     "journal": "Public Health Nutr",
+     "title": "Cooking frequency may enhance survival in Taiwanese elderly.",
+     "quote": "Highly frequent cooking (>5 times/week, compared with never) predicted survival (hazard ratio (HR) = 0.47; 95 % CI, 0.36, 0.61); with adjustment for physical function, cognitive function, nutrition knowledge awareness and other covariates, HR was 0.59 (95 % CI, 0.41, 0.86)."
+    }
+   ]
   }
  ],
  "lab": [
@@ -25557,6 +26422,523 @@
      "journal": "Ann Am Thorac Soc",
      "title": "U.S. Mortality Due to Carbon Monoxide Poisoning, 1999-2014. Accidental and Intentional Deaths.",
      "quote": "The rate of decline in combined adjusted death rates from 1999 to 2014 in the 19 states that required residential CO alarms by 2010 was not different from that for the 31 states that did not require residential alarms (P = 0.982)."
+    }
+   ]
+  },
+  {
+   "i": "samoprs",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Ženy s nádorem, které si prsa předtím prohmatávaly, umíraly zhruba o třetinu méně (poměr 0,64). V pokusech, kde rozhodl los, ten rozdíl zmizel. Byly to prostě ženy, které o sebe víc dbají.",
+    "Women with cancer who had been checking their breasts died about a third less often (ratio 0.64). In trials decided by a draw that difference vanished. They were simply women who took better care of themselves."
+   ],
+   "studies": [
+    {
+     "pmid": "12671703",
+     "author": "Hackshaw",
+     "year": 2003,
+     "journal": "Br J Cancer",
+     "title": "Breast self-examination and death from breast cancer: a meta-analysis.",
+     "quote": "A lower risk of mortality or advanced breast cancer was only found in studies of women with breast cancer who reported practising BSE before diagnosis (mortality: pooled relative risk 0.64, 95% CI 0.56-0.73; advanced cancer, pooled relative risk 0.60, 95% CI 0.46-0.80). The results are probably due to bias and confounding. There was no difference in death rate in studies on women who detected their cancer during an examination (pooled relative risk 0.90, 95% CI 0.72-1.12). None of the trials of BSE training (in which most women reported practising it regularly) showed lower mortality in the BSE group (pooled relative risk 1.01, 95% CI 0.92-1.12)."
+    }
+   ]
+  },
+  {
+   "i": "vajecnik",
+   "kind": "long",
+   "way": "same",
+   "say": [
+    "Britský pokus sledoval 202 562 žen 16,3 roku. Nádory se kontrolou našly dřív, na rakovinu vaječníků přesto ve všech skupinách zemřelo 0,6 % žen.",
+    "A British trial followed 202,562 women for 16.3 years. Screening found tumours earlier, yet 0.6% of women in every group died of ovarian cancer."
+   ],
+   "studies": [
+    {
+     "pmid": "33991479",
+     "author": "Menon",
+     "year": 2021,
+     "journal": "Lancet",
+     "title": "Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial.",
+     "quote": "At a median follow-up of 16.3 years (IQR 15.1-17.3), 2055 women were diagnosed with tubal or ovarian cancer: 522 (1.0%) of 50 625 in the MMS group, 517 (1.0%) of 50 623 in the USS group, and 1016 (1.0%) of 101 314 in the no screening group. Compared with no screening, there was a 47.2% (95% CI 19.7 to 81.1) increase in stage I and 24.5% (-41.8 to -2.0) decrease in stage IV disease incidence in the MMS group. Overall the incidence of stage I or II disease was 39.2% (95% CI 16.1 to 66.9) higher in the MMS group than in the no screening group, whereas the incidence of stage III or IV disease was 10.2% (-21.3 to 2.4) lower. 1206 women died of the disease: 296 (0.6%) of 50 625 in the MMS group, 291 (0.6%) of 50 623 in the USS group, and 619 (0.6%) of 101 314 in the no screening group. No significant reduction in ovarian and tubal cancer deaths was observed in the MMS (p=0.58) or USS (p=0.36) groups compared with the no screening group."
+    },
+    {
+     "pmid": "33991479",
+     "author": "Menon",
+     "year": 2021,
+     "journal": "Lancet",
+     "title": "Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial.",
+     "quote": "of 1 243 282 women invited, 202 638 were recruited and randomly assigned, and 202 562 were included in the analysis"
+    }
+   ]
+  },
+  {
+   "i": "stitna",
+   "kind": "nat",
+   "way": "none",
+   "say": [
+    "V Jižní Koreji se štítná žláza začala běžně kontrolovat ultrazvukem. Nalezené rakoviny přibylo za devět let 6,4krát, skoro všechny nádory byly drobné. V krajích, kde se kontrolovalo nejvíc, se na ni ale neumíralo méně.",
+    "South Korea began checking thyroids by ultrasound as a matter of course. The cancers found rose 6.4-fold in nine years, almost all of them tiny. Yet regions that screened the most did not have fewer deaths from it."
+   ],
+   "studies": [
+    {
+     "pmid": "27903497",
+     "author": "Park",
+     "year": 2016,
+     "journal": "BMJ",
+     "title": "Association between screening and the thyroid cancer \"epidemic\" in South Korea: evidence from a nationwide study.",
+     "quote": "Between 1999 and 2008, the incidence of thyroid cancer increased 6.4-fold (95% confidence interval 4.9-fold to 8.4-fold), from 6.4 (95% confidence interval 6.2 to 6.6) per 100 000 population to 40.7 (40.2 to 41.2) per 100 000 population. Of the increase, 94.4% (34.4 per 100 000 population) were for tumours less than 20 mm, which were detected mainly by screening."
+    },
+    {
+     "pmid": "27627550",
+     "author": "Ahn",
+     "year": 2016,
+     "journal": "Thyroid",
+     "title": "Thyroid Cancer Screening in South Korea Increases Detection of Papillary Cancers with No Impact on Other Subtypes or Thyroid Cancer Mortality.",
+     "quote": "Thyroid screening was only associated with increased detection of papillary thyroid cancer (r = 0.74 [CI 0.59-0.88]); and not associated with mortality (r = -0.08 [CI -0.59-0.63]) due to thyroid cancer."
+    }
+   ]
+  },
+  {
+   "i": "znamenka",
+   "kind": "nat",
+   "way": "none",
+   "say": [
+    "Německo nabízí od 35 let kontrolu celé kůže každé dva roky. Úmrtí na melanom tam ubývalo o 1,8 % ročně. V sousedních zemích bez takového programu to bylo 2,2 %.",
+    "Germany offers a full skin check every two years from age 35. Melanoma deaths there fell by 1.8% a year. In neighbouring countries without such a programme it was 2.2%."
+   ],
+   "studies": [
+    {
+     "pmid": "42268621",
+     "author": "Hübner",
+     "year": 2026,
+     "journal": "JAMA Dermatol",
+     "title": "Population Skin Cancer Screening and Melanoma Mortality Rates.",
+     "quote": "This population-based, ecological comparative effectiveness study compared trends in melanoma mortality from 2009 to 2022 in Germany with those in neighboring countries without population-based SCS using data on melanoma mortality from the official cause-of-death statistics."
+    },
+    {
+     "pmid": "42268621",
+     "author": "Hübner",
+     "year": 2026,
+     "journal": "JAMA Dermatol",
+     "title": "Population Skin Cancer Screening and Melanoma Mortality Rates.",
+     "quote": "The German SCS program entitles men and women aged 35 years and older to a visual skin examination every 2 years, regardless of their individual skin cancer risk."
+    },
+    {
+     "pmid": "42268621",
+     "author": "Hübner",
+     "year": 2026,
+     "journal": "JAMA Dermatol",
+     "title": "Population Skin Cancer Screening and Melanoma Mortality Rates.",
+     "quote": "Pooled APC estimates are -1.8% (95% CI, -2.3% to -1.4%) for Germany and -2.2% (95% CI, -2.8% to -1.6%) for the non-German control regions; the difference was not statistically significant (P = .42)."
+    }
+   ]
+  },
+  {
+   "i": "zachranka",
+   "kind": "when",
+   "way": "now",
+   "say": [
+    "Každá ušetřená minuta před rozpuštěním sraženiny přidala v průměru 1,8 dne zdravého života. Když se sraženina vytahovala cévkou, bylo to 4,2 dne za minutu.",
+    "Every minute saved before the clot was dissolved added 1.8 days of healthy life on average. When the clot was pulled out through a catheter, it was 4.2 days per minute."
+   ],
+   "studies": [
+    {
+     "pmid": "24627114",
+     "author": "Meretoja",
+     "year": 2014,
+     "journal": "Stroke",
+     "title": "Stroke thrombolysis: save a minute, save a day.",
+     "quote": "Each minute of onset-to-treatment time saved granted on average 1.8 days of extra healthy life (95% prediction interval, 0.9-2.7)."
+    },
+    {
+     "pmid": "28455382",
+     "author": "Meretoja",
+     "year": 2017,
+     "journal": "Neurology",
+     "title": "Endovascular therapy for ischemic stroke: Save a minute-save a week.",
+     "quote": "Each minute saved in onset-to-treatment time granted on average 4.2 days of extra healthy life, with a 95% prediction interval 2.3-5.4."
+    }
+   ]
+  },
+  {
+   "i": "ozivovani",
+   "kind": "ctrl",
+   "way": "pass",
+   "say": [
+    "Nebylo to jen tím, že k někomu sanitka dojela dřív. I při stejně dlouhém čekání přežilo s masáží srdce víc než dvakrát tolik lidí: do 5 minut 14,5 % proti 6,3 %, do 10 minut 6,7 % proti 2,2 %.",
+    "It was not just that some ambulances came sooner. With equally long waits, more than twice as many survived with chest compressions: within 5 minutes 14.5% vs 6.3%, within 10 minutes 6.7% vs 2.2%."
+   ],
+   "studies": [
+    {
+     "pmid": "27881566",
+     "author": "Rajan",
+     "year": 2016,
+     "journal": "Circulation",
+     "title": "Association of Bystander Cardiopulmonary Resuscitation and Survival According to Ambulance Response Times After Out-of-Hospital Cardiac Arrest.",
+     "quote": "within 5 minutes, 30-day survival was 14.5% (95% confidence interval [CI]: 12.8-16.4) versus 6.3% (95% CI: 5.1-7.6), corresponding to 2.3 times higher chances of survival associated with bystander CPR; within 10 minutes, 30-day survival chances were 6.7% (95% CI: 5.4-8.1) versus 2.2% (95% CI: 1.5-3.1), corresponding to 3.0 times higher chances of 30-day survival associated with bystander CPR."
+    }
+   ]
+  },
+  {
+   "i": "svetla",
+   "kind": "trial",
+   "way": "crash",
+   "say": [
+    "V Dánsku los rozdal cyklistům světla, která svítí pořád. Srážek se zraněním pak měli o 47 % méně. S křiklavě žlutou bundou to bylo o 38 %. Nehody ale hlásili sami a věděli, co dostali.",
+    "In Denmark a draw gave cyclists lights that stay on all the time. They then had 47% fewer collisions with injury. With a bright yellow jacket it was 38%. But they reported crashes themselves and knew what they had been given."
+   ],
+   "studies": [
+    {
+     "pmid": "28778405",
+     "author": "Lahrmann",
+     "year": 2018,
+     "journal": "Accid Anal Prev",
+     "title": "Randomized trials and self-reported accidents as a method to study safety-enhancing measures for cyclists-two case studies.",
+     "quote": "The results showed that the incidence rate for multiparty bicycle accidents with personal injury was 47% lower for cyclists with permanent running light."
+    },
+    {
+     "pmid": "28778405",
+     "author": "Lahrmann",
+     "year": 2018,
+     "journal": "Accid Anal Prev",
+     "title": "Randomized trials and self-reported accidents as a method to study safety-enhancing measures for cyclists-two case studies.",
+     "quote": "The incidence rate for multiparty accidents with personal injury was 38% lower than the control group. The difference is statistically significant at the 5% level. The trials were not blind"
+    }
+   ]
+  },
+  {
+   "i": "ruce",
+   "kind": "trial",
+   "way": "sick",
+   "say": [
+    "Nakažených s rýmou, kašlem nebo chřipkou bylo v devíti pokusech o 14 % méně. Stejně to dopadlo i s obyčejným britským návodem po internetu, který v pokusu vyzkoušela polovina z 20 066 lidí.",
+    "In nine trials 14% fewer people caught a cold, cough or flu. A simple British online guide tried by half of 20,066 people did just as well."
+   ],
+   "studies": [
+    {
+     "pmid": "36715243",
+     "author": "Jefferson",
+     "year": 2023,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Physical interventions to interrupt or reduce the spread of respiratory viruses.",
+     "quote": "Comparing hand hygiene interventions with controls (i.e. no intervention), there was a 14% relative reduction in the number of people with ARIs in the hand hygiene group (RR 0.86, 95% CI 0.81 to 0.90; 9 trials, 52,105 participants; moderate-certainty evidence), suggesting a probable benefit."
+    },
+    {
+     "pmid": "26256072",
+     "author": "Little",
+     "year": 2015,
+     "journal": "Lancet",
+     "title": "An internet-delivered handwashing intervention to modify influenza-like illness and respiratory infection transmission (PRIMIT): a primary care randomised trial.",
+     "quote": "we enrolled 20,066 participants and randomly assigned them to receive intervention (n=10,040) or no intervention (n=10,026)."
+    },
+    {
+     "pmid": "26256072",
+     "author": "Little",
+     "year": 2015,
+     "journal": "Lancet",
+     "title": "An internet-delivered handwashing intervention to modify influenza-like illness and respiratory infection transmission (PRIMIT): a primary care randomised trial.",
+     "quote": "After 16 weeks, 4242 individuals (51%) in the intervention group reported one or more episodes of RTI compared with 5135 (59%) in the control group (multivariate risk ratio 0.86, 95% CI 0.83-0.89; p<0.0001)."
+    }
+   ]
+  },
+  {
+   "i": "dovolena",
+   "kind": "trial",
+   "way": "stress",
+   "say": [
+    "Los poslal čtyřicet manažerů na čtyři noci do hotelu, nebo domů. Stres klesl oběma skupinám a lepší nálada vydržela 45 dní. Na cestování tedy moc nezáleželo, na volnu ano.",
+    "A draw sent forty managers to a hotel for four nights, or home. Stress fell in both groups and they felt better for 45 days. So travel hardly mattered, time off did."
+   ],
+   "studies": [
+    {
+     "pmid": "29342844",
+     "author": "Blank",
+     "year": 2018,
+     "journal": "Int J Environ Res Public Health",
+     "title": "Short Vacation Improves Stress-Level and Well-Being in German-Speaking Middle-Managers-A Randomized Controlled Trial.",
+     "quote": "Data was obtained from 40 middle managers (67.5% men and 32.5% women). The intervention group (n = 20) spent a short vacation in a hotel outside their usual environment. The control group (n = 20) spent their vacation at home."
+    },
+    {
+     "pmid": "29342844",
+     "author": "Blank",
+     "year": 2018,
+     "journal": "Int J Environ Res Public Health",
+     "title": "Short Vacation Improves Stress-Level and Well-Being in German-Speaking Middle-Managers-A Randomized Controlled Trial.",
+     "quote": "Results indicated that one single short-term vacation, independent of the mode, has large, positive and immediate effects on perceived stress, recovery, strain, and well-being. Strain levels decreased to a greater extent in the intervention group compared to the control group. The effects can still be detected at 30 days (recovery) and 45 days (well-being and strain) post-vacation."
+    }
+   ]
+  },
+  {
+   "i": "sova",
+   "kind": "ctrl",
+   "way": "fake",
+   "say": [
+    "Za rozdíl mohly hlavně cigarety a alkohol, sovy jich mají v průměru víc. Mezi nekuřáky, kteří skoro nepili, neumírali večerní lidé dřív než ranní.",
+    "The gap was mostly down to cigarettes and alcohol, which night owls have more of on average. Among non-smokers who hardly drank, evening people did not die earlier than morning people."
+   ],
+   "studies": [
+    {
+     "pmid": "37322846",
+     "author": "Hublin",
+     "year": 2023,
+     "journal": "Chronobiol Int",
+     "title": "Chronotype and mortality - a 37-year follow-up study in Finnish adults.",
+     "quote": "The covariate adjusted model showed a 9% increase of all-cause mortality for the evening-type group (HR = 1.09, 95% CI 1.01-1.18), with attenuation mainly due to smoking and alcohol. Their importance was highlighted by observing no increased mortality among non-smokers who were at most light drinkers."
+    }
+   ]
+  },
+  {
+   "i": "nadech",
+   "kind": "trial",
+   "way": "bp",
+   "n": {
+    "by": "sbp",
+    "est": -7.93,
+    "lo": -12.08,
+    "hi": -3.78,
+    "pmid": "37803506"
+   },
+   "say": [
+    "Nádechy přes přístroj, který klade odpor, snížily horní tlak o 7,93 mm. Se stejným přístrojem bez odporu se nestalo nic. Pokusy ale byly malé a trvaly jen týdny.",
+    "Breathing in through a device that resists lowered systolic pressure by 7.93 mmHg. The same device without resistance did nothing. But the trials were small and lasted only weeks."
+   ],
+   "studies": [
+    {
+     "pmid": "37803506",
+     "author": "Li",
+     "year": 2023,
+     "journal": "J Clin Hypertens (Greenwich)",
+     "title": "A hypotensive protocol of inspiratory muscle strength training: Systematic review and meta-analysis with trial sequential analysis.",
+     "quote": "IMST achieved significant results in reducing systolic, diastolic, and mean arterial pressure (-7.93 [-12.08, -3.78]; -3.80 [-6.08, -1.53]; -4.90 [-13.76, 3.96])."
+    },
+    {
+     "pmid": "36107991",
+     "author": "Craighead",
+     "year": 2022,
+     "journal": "J Appl Physiol (1985)",
+     "title": "A multi-trial, retrospective analysis of the antihypertensive effects of high-resistance, low-volume inspiratory muscle strength training.",
+     "quote": "IMST (n = 67) reduced systolic BP (SBP) by 9 ± 6 mmHg (P < 0.01) and diastolic BP (DBP) by 4 ± 4 mmHg (P < 0.01). IMST-related reductions in SBP and DBP emerged by week 2 of training (-4 ± 8 mmHg and -3 ± 6 mmHg; P ≤ 0.01, respectively) and continued across the 6-wk intervention. SBP and DBP were unchanged with sham training (n = 61, all P > 0.05)."
+    }
+   ]
+  },
+  {
+   "i": "dech",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "V 17 pokusech klesl při pomalém dýchání horní tlak o 5,62 mm. Jenže když los rozdal pravý a falešný přístroj, tlak vyšel stejně. A po vyřazení pokusů, které platil výrobce přístroje, rozdíl zmizel.",
+    "In 17 trials slow breathing lowered systolic pressure by 5.62 mmHg. But when a draw handed out a real and a sham device, blood pressure came out the same. And once trials paid for by the maker were left out, the gap vanished."
+   ],
+   "studies": [
+    {
+     "pmid": "31331557",
+     "author": "Chaddha",
+     "year": 2019,
+     "journal": "Complement Ther Med",
+     "title": "Device and non-device-guided slow breathing to reduce blood pressure: A systematic review and meta-analysis.",
+     "quote": "Of 103 citations eligible for full-text review, 17 studies were included in the meta-analysis. Overall, slow breathing decreased SBP by -5.62 mmHg [-7.86, -3.38] and DBP by -2.97 mmHg [-4.28, -1.66]."
+    },
+    {
+     "pmid": "23752780",
+     "author": "Landman",
+     "year": 2013,
+     "journal": "JAMA Intern Med",
+     "title": "Device-guided breathing as treatment for hypertension in type 2 diabetes mellitus: a randomized, double-blind, sham-controlled trial.",
+     "quote": "There were no significant changes in systolic and diastolic blood pressure, with a difference in systolic blood pressure of 2.35 mm Hg (95% CI, -6.50 to 11.20) in favor of the control group and a difference in diastolic blood pressure of 2.25 mm Hg (95% CI, -2.16 to 6.67) in favor of the intervention group."
+    },
+    {
+     "pmid": "22495126",
+     "author": "Mahtani",
+     "year": 2012,
+     "journal": "J Hypertens",
+     "title": "Device-guided breathing exercises in the control of human blood pressure: systematic review and meta-analysis.",
+     "quote": "However, sensitivity analysis was carried out excluding the five trials sponsored by or involving the manufacturers of the device, which revealed no overall effect on BP using the device."
+    }
+   ]
+  },
+  {
+   "i": "kratom",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Z kratomu v těle vzniká 7-hydroxymitragynin, který působí na stejná místa jako morfin. Koncentráty z něj bývají silnější než morfin sám.",
+    "In the body kratom turns into 7-hydroxymitragynine, which acts on the same sites as morphine. Concentrates of it are often stronger than morphine itself."
+   ],
+   "studies": [
+    {
+     "pmid": "41275505",
+     "author": "Alsbrook",
+     "year": 2025,
+     "journal": "Pharm Biol",
+     "title": "From kratom to 7-hydroxymitragynine: evolution of a natural remedy into a public-health threat.",
+     "quote": "Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar affinity, greater efficacy than mitragynine, and often exceeding the potency of morphine."
+    },
+    {
+     "pmid": "41275505",
+     "author": "Alsbrook",
+     "year": 2025,
+     "journal": "Pharm Biol",
+     "title": "From kratom to 7-hydroxymitragynine: evolution of a natural remedy into a public-health threat.",
+     "quote": "Human pharmacokinetic studies show systemic exposure after kratom ingestion, but concentrated 7-OH products bypass metabolic formation, producing markedly higher exposures."
+    }
+   ]
+  },
+  {
+   "i": "kratom",
+   "kind": "bio",
+   "way": "mixed",
+   "say": [
+    "Potkanům tahle látka tlumila dech podobně jako morfin. Samotný mitragynin, kterého je v listech nejvíc, ho naopak zrychlil.",
+    "In rats this substance slowed breathing much as morphine does. Mitragynine, the main substance in the leaves, sped it up instead."
+   ],
+   "studies": [
+    {
+     "pmid": "41106041",
+     "author": "Zuarth Gonzalez",
+     "year": 2025,
+     "journal": "J Pharmacol Exp Ther",
+     "title": "Mitragynine and 7-hydroxymitragynine: Bidirectional effects on breathing in rats.",
+     "quote": "Morphine and 7-HMG induced significant respiratory depression, evidenced by reductions in breathing frequency, tidal volume, and minute volume."
+    },
+    {
+     "pmid": "41106041",
+     "author": "Zuarth Gonzalez",
+     "year": 2025,
+     "journal": "J Pharmacol Exp Ther",
+     "title": "Mitragynine and 7-hydroxymitragynine: Bidirectional effects on breathing in rats.",
+     "quote": "Conversely, mitragynine, kratom's most abundant alkaloid, unexpectedly increased respiratory frequency unaffected by naloxone."
+    }
+   ]
+  },
+  {
+   "i": "kratom",
+   "kind": "case",
+   "way": "harm",
+   "say": [
+    "Americká toxikologická centra řešila za necelých deset let 13 194 případů a 219 úmrtí. U 176 z nich bylo v těle i něco dalšího. Z pravidelných uživatelů v Malajsii jich byla víc než polovina silně závislá.",
+    "US poison centers handled 13,194 cases and 219 deaths in just under ten years. In 176 of them something else was in the body too. In Malaysia more than half of regular users were severely dependent."
+   ],
+   "studies": [
+    {
+     "pmid": "42013627",
+     "author": "Leonard",
+     "year": 2026,
+     "journal": "Am J Emerg Med",
+     "title": "Kratom exposure cases reported to United States Poison Centers: 2016-July 2025.",
+     "quote": "There were 13,194 exposures over the period."
+    },
+    {
+     "pmid": "42013627",
+     "author": "Leonard",
+     "year": 2026,
+     "journal": "Am J Emerg Med",
+     "title": "Kratom exposure cases reported to United States Poison Centers: 2016-July 2025.",
+     "quote": "There were 219 (1.6%) deaths (43 single-substance and 176 polysubstance)"
+    },
+    {
+     "pmid": "24698080",
+     "author": "Singh",
+     "year": 2014,
+     "journal": "Drug Alcohol Depend",
+     "title": "Kratom (Mitragyna speciosa) dependence, withdrawal symptoms and craving in regular users.",
+     "quote": "More than half of the regular users (>6 month of use) developed severe Kratom dependence problems, while 45% showed a moderate Kratom dependence."
+    }
+   ]
+  },
+  {
+   "i": "cbd",
+   "kind": "trial",
+   "way": "liver",
+   "say": [
+    "Po 28 dnech s CBD mělo 5,6 % zdravých lidí jaterní testy víc než trojnásobně nad normou, s placebem nikdo. Dávka 5 mg na kilo váhy denně patří k těm, které lidé berou i z volně prodejných kapek.",
+    "After 28 days on CBD, 5.6% of healthy people had liver tests more than three times above normal, on placebo none did. The dose, 5 mg per kilo of body weight a day, is within what people take from over-the-counter drops."
+   ],
+   "studies": [
+    {
+     "pmid": "40622698",
+     "author": "Florian",
+     "year": 2025,
+     "journal": "JAMA Intern Med",
+     "title": "Cannabidiol and Liver Enzyme Level Elevations in Healthy Adults: A Randomized Clinical Trial.",
+     "quote": "To study the effects of 4-weeks of twice-daily CBD use on the liver and endocrine hormones using a dose within the range consumers are taking with unregulated CBD products."
+    },
+    {
+     "pmid": "40622698",
+     "author": "Florian",
+     "year": 2025,
+     "journal": "JAMA Intern Med",
+     "title": "Cannabidiol and Liver Enzyme Level Elevations in Healthy Adults: A Randomized Clinical Trial.",
+     "quote": "Healthy participants were randomized to CBD, 5 mg/kg/d (2.5 mg/kg/d twice daily), or placebo for 28 days with weekly laboratory assessments."
+    },
+    {
+     "pmid": "40622698",
+     "author": "Florian",
+     "year": 2025,
+     "journal": "JAMA Intern Med",
+     "title": "Cannabidiol and Liver Enzyme Level Elevations in Healthy Adults: A Randomized Clinical Trial.",
+     "quote": "In 201 healthy participants (median age, 36 years [IQR, 30-43 years]; 89 women [44%]), 8 participants (5.6%; 95% CI, 1.8%-9.3%) in the CBD group and 0 participants (0%; 95% CI, 0%-7.6%) in the placebo group had liver enzyme level elevation greater than 3 times the upper limit of normal."
+    }
+   ]
+  },
+  {
+   "i": "socsite",
+   "kind": "trial",
+   "way": "mixed",
+   "say": [
+    "Když si lidé v pokusech sítě omezili, příznaků deprese trochu ubylo. Jiný souhrn deseti studií ale po úplném vysazení žádnou změnu nálady nenašel. Jestli je lepší omezit, nebo smazat, tedy jisté není.",
+    "When people cut down on social media in trials, symptoms of depression eased a little. But another review of ten studies found no change in mood after quitting completely. So it is not certain whether cutting down or deleting is better."
+   ],
+   "studies": [
+    {
+     "pmid": "41294782",
+     "author": "May",
+     "year": 2025,
+     "journal": "Eur J Investig Health Psychol Educ",
+     "title": "Reducing Social Media Use Decreases Depression Symptoms: A Meta-Analysis of Randomised Controlled Trials.",
+     "quote": "The results indicate that reducing social media use significantly decreases depressive symptoms, with an effect size of g = 0.25, 95% CI [0.10, 0.41], p < 0.001, after adjusting for publication bias."
+    },
+    {
+     "pmid": "41294782",
+     "author": "May",
+     "year": 2025,
+     "journal": "Eur J Investig Health Psychol Educ",
+     "title": "Reducing Social Media Use Decreases Depression Symptoms: A Meta-Analysis of Randomised Controlled Trials.",
+     "quote": "Although interventions aimed at reducing use of social media had twice the depression effect size of interventions aimed at abstinence from social media, the difference was not significant."
+    },
+    {
+     "pmid": "40038410",
+     "author": "Lemahieu",
+     "year": 2025,
+     "journal": "Sci Rep",
+     "title": "The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis.",
+     "quote": "In total, ten studies (N = 4674) were included, allowing an examination of 38 effect sizes across these three outcomes. The analyses revealed no significant effects of social media abstinence interventions on positive affect, negative affect, or life satisfaction."
+    }
+   ]
+  },
+  {
+   "i": "auto",
+   "kind": "nat",
+   "way": "help",
+   "say": [
+    "V Norsku ubylo zabitých a těžce zraněných řidičů o 6,7 % s každým novějším rokem první registrace auta. Řidič v těžším autě byl na tom líp, lidé kolem něj hůř.",
+    "In Norway, killed and seriously injured drivers fell by 6.7% with every later year of first registration. Drivers of heavier cars fared better, people around them worse."
+   ],
+   "studies": [
+    {
+     "pmid": "30447490",
+     "author": "Høye",
+     "year": 2019,
+     "journal": "Accid Anal Prev",
+     "title": "Vehicle registration year, age, and weight - Untangling the effects on crash risk.",
+     "quote": "It is estimated that the number of KSI car drivers in all types of crashes on average decreases by 6.7% for each consecutive registration year (-7.2% in car-car collisions and -6.0% in single vehicle crashes)"
+    },
+    {
+     "pmid": "30447490",
+     "author": "Høye",
+     "year": 2019,
+     "journal": "Accid Anal Prev",
+     "title": "Vehicle registration year, age, and weight - Untangling the effects on crash risk.",
+     "quote": "overall the effect of increasing weight is probably small or even negative because heavier vehicles impose greater risk on other car drivers, pedestrians, and cyclists."
     }
    ]
   }
