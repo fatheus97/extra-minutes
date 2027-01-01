@@ -20236,8 +20236,8 @@
    "info": 1,
    "people": "help",
    "contrast": [
-    "jak se daří lidem s astmatem, podle léků a kouření",
-    "how people with asthma fare, by medicine and smoking"
+    "jak se daří lidem s astmatem, podle léků, měření dechu a kouření",
+    "how people with asthma fare, by medicine, breathing test and smoking"
    ],
    "studies": [
     {
@@ -20254,6 +20254,36 @@
      "journal": "N Engl J Med",
      "title": "Low-dose inhaled corticosteroids and the prevention of death from asthma.",
      "quote": "On the basis of a continuous dose-response analysis, we calculated that the rate of death from asthma decreased by 21 percent with each additional canister of inhaled corticosteroids used in the previous year (adjusted rate ratio, 0.79; 95 percent confidence interval, 0.65 to 0.97)."
+    },
+    {
+     "pmid": "25323227",
+     "est": 1.09,
+     "lo": 0.89,
+     "hi": 1.34,
+     "what": [
+      "všechna úmrtí, astma a při měření volné průdušky, proti lidem bez astmatu",
+      "all deaths, asthma with open airways on testing vs people without asthma"
+     ],
+     "author": "Huang",
+     "year": 2015,
+     "journal": "Eur Respir J",
+     "title": "Asthma, airflow limitation and mortality risk in the general population.",
+     "quote": "The corresponding hazard ratios were 1.09 (95% CI 0.89-1.34) and 1.34 (95% CI 1.14-1.57) for the AL-/asthma+ and AL+/asthma- groups, respectively."
+    },
+    {
+     "pmid": "25323227",
+     "est": 2.14,
+     "lo": 1.64,
+     "hi": 2.79,
+     "what": [
+      "všechna úmrtí, astma a při měření zúžené průdušky, proti lidem bez astmatu",
+      "all deaths, asthma with narrowed airways on testing vs people without asthma"
+     ],
+     "author": "Huang",
+     "year": 2015,
+     "journal": "Eur Respir J",
+     "title": "Asthma, airflow limitation and mortality risk in the general population.",
+     "quote": "In multivariate Cox models, the AL+/asthma+ group had a 114% increased mortality risk during follow-up compared with the AL-/asthma- group (adjusted HR 2.14; 95% CI 1.64-2.79)."
     },
     {
      "pmid": "25914942",
@@ -33409,8 +33439,8 @@
    "kind": "trial",
    "way": "attacks",
    "say": [
-    "U lehkého astmatu měli losované pokusy tři cesty. Jen s úlevovým sprejem dostalo těžký záchvat 109 lidí z 1000, s kombinovaným inhalátorem podle potřeby 52. Proti každodennímu protizánětlivému vyšel kombinovaný podobně a lidé s ním vdechli míň protizánětlivého léku. Když se astma začne horšit, pomohlo dočasně zvednout dávku podle plánu od lékaře: záchvat mělo do roka 45 % lidí místo 52 %.",
-    "Trials in mild asthma compared three ways. With a reliever spray alone 109 people in 1,000 had a bad attack, with a combined inhaler taken when needed 52. Against a daily anti-inflammatory the combined one did about as well, and people breathed in less anti-inflammatory medicine. When asthma starts to worsen, raising the dose for a while, following a plan from the doctor, helped: 45% of people had an attack within a year instead of 52%."
+    "U lehkého astmatu měli losované pokusy tři cesty. Jen s úlevovým sprejem dostalo těžký záchvat 109 lidí z 1000, s kombinovaným inhalátorem podle potřeby 52. Proti každodennímu protizánětlivému vyšel kombinovaný podobně a lidé s ním vdechli míň protizánětlivého léku. Kdo má při měření dechu zhoršenou funkci plic, tomu lék jen podle potřeby stačit nemusí. Když se astma začne horšit, pomohlo dočasně zvednout dávku podle plánu od lékaře: záchvat mělo do roka 45 % lidí místo 52 %.",
+    "Trials in mild asthma compared three ways. With a reliever spray alone 109 people in 1,000 had a bad attack, with a combined inhaler taken when needed 52. Against a daily anti-inflammatory the combined one did about as well, and people breathed in less anti-inflammatory medicine. For people whose breathing test shows reduced lung function, medicine only when needed may not be enough. When asthma starts to worsen, raising the dose for a while, following a plan from the doctor, helped: 45% of people had an attack within a year instead of 52%."
    ],
    "studies": [
     {
@@ -33428,6 +33458,14 @@
      "journal": "Cochrane Database Syst Rev",
      "title": "Combination fixed-dose beta agonist and steroid inhaler as required for adults or children with mild asthma.",
      "quote": "FABA/ICS as required is as effective as regular ICS and reduced asthma-related hospital admissions or unscheduled healthcare visits, and average exposure to ICS, and is unlikely to be associated with an increase in adverse events."
+    },
+    {
+     "pmid": "39838356",
+     "author": "Pornsuriyasak",
+     "year": 2025,
+     "journal": "BMC Med",
+     "title": "Regular versus as-needed treatments for mild asthma in children, adolescents, and adults: a systematic review and network meta-analysis.",
+     "quote": "With varying degrees of heterogeneity, severe exacerbation risk in adolescents/adults might be lower with regular ICS/LABA or AN-ICS/FABA than regular ICS, where AN-ICS/FABA may not be suitable for patients with low FEV1."
     },
     {
      "pmid": "29504499",
@@ -33541,8 +33579,8 @@
    "kind": "grade",
    "way": "guide",
    "say": [
-    "Od roku 2019 světová doporučení nechtějí, aby kdokoli s astmatem používal jen úlevový sprej. Vždy k němu patří i lék proti zánětu. A diagnózu si nech potvrdit měřením dechu: v Kanadě se při novém vyšetření nepotvrdila u 33,1 % dospělých.",
-    "Since 2019 the global guideline has advised against using only a reliever spray for anyone with asthma. An anti-inflammatory medicine always belongs with it. And have the diagnosis confirmed with a breathing test: in Canada it was not confirmed in 33.1% of adults on re-examination."
+    "Od roku 2019 světová doporučení nechtějí, aby kdokoli s astmatem používal jen úlevový sprej. Vždy k němu patří i lék proti zánětu. Tablety na alergii ho nenahradí, v devatenácti pokusech dech skoro nezlepšily. Diagnózu si nech potvrdit měřením dechu: v Kanadě se při novém vyšetření nepotvrdila u 33,1 % dospělých.",
+    "Since 2019 the global guideline has advised against using only a reliever spray for anyone with asthma. An anti-inflammatory medicine always belongs with it. Allergy tablets do not replace it, in nineteen trials they barely improved breathing. Have the diagnosis confirmed with a breathing test: in Canada it was not confirmed in 33.1% of adults on re-examination."
    ],
    "studies": [
     {
@@ -33552,6 +33590,22 @@
      "journal": "Curr Opin Pulm Med",
      "title": "As-needed inhaled corticosteroids in asthma: from evidence to implementation.",
      "quote": "In 2019, the Global Initiative for Asthma (GINA) recommended against the use of short-acting beta agonist (SABA) monotherapy and officially endorsed the use of as-needed inhaled corticosteroid with a fast-acting bronchodilator [anti-inflammatory reliever (AIR)] as the preferred strategy across all treatment steps."
+    },
+    {
+     "pmid": "9387943",
+     "author": "Van Ganse",
+     "year": 1997,
+     "journal": "Eur Respir J",
+     "title": "Effects of antihistamines in adult asthma: a meta-analysis of clinical trials.",
+     "quote": "Nineteen studies were included in the meta-analysis."
+    },
+    {
+     "pmid": "9387943",
+     "author": "Van Ganse",
+     "year": 1997,
+     "journal": "Eur Respir J",
+     "title": "Effects of antihistamines in adult asthma: a meta-analysis of clinical trials.",
+     "quote": "Antihistamines had little effect on airway calibre (mean increase in morning PEFR: 13 L x min(-1); 95 CI: 8-18 L x min(-1)) and on use of inhaled beta-agonists (mean reduction in daily use: 0.4 doses; 95% CI: 0-0.8 doses). Sedation occurred more often with antihistamines than with placebo (p<0.001); additional side-effects were mentioned, including weight gain, altered taste, headache and dry mouth. Respiratory and systemic effects observed after repeated use of antihistamines do not support the use of these medications in the treatment of asthma;"
     },
     {
      "pmid": "28114551",
