@@ -22490,8 +22490,8 @@
    "kind": "long",
    "way": "back",
    "say": [
-    "Los určil, kdo dostane kurz odvykání. Do 14,5 roku v té skupině umíralo míň lidí, i když natrvalo přestala jen část.",
-    "A draw decided who got a course to quit. Over up to 14.5 years fewer people in that group died, even though only some of them quit."
+    "Los určil, kdo dostane kurz odvykání. Do 14,5 roku v té skupině umíralo míň lidí, i když natrvalo přestala jen část. Po 32,5 letech už byl celkový rozdíl malý a neprůkazný (1,05), zůstal jen u nemocí plic kromě rakoviny (1,21). Za tak dlouhou dobu nejspíš přestala kouřit i spousta lidí z druhé skupiny.",
+    "A draw decided who got a course to quit. Over up to 14.5 years fewer people in that group died, even though only some of them quit. After 32.5 years the overall gap was small and no longer clear (1.05), and stayed only for lung diseases other than cancer (1.21). Over so many years, though, many people in the other group had probably quit too."
    ],
    "studies": [
     {
@@ -22501,6 +22501,22 @@
      "journal": "Ann Intern Med",
      "title": "The effects of a smoking cessation intervention on 14.5-year mortality: a randomized clinical trial.",
      "quote": "At 5 years, 21.7% of special intervention participants had stopped smoking since study entry compared with 5.4% of usual care participants. After up to 14.5 years of follow-up, 731 patients died: 33% of lung cancer, 22% of cardiovascular disease, 7.8% of respiratory disease other than cancer, and 2.3% of unknown causes. All-cause mortality was significantly lower in the special intervention group than in the usual care group (8.83 per 1000 person-years vs. 10.38 per 1000 person-years; P = 0.03). The hazard ratio for mortality in the usual care group compared with the special intervention group was 1.18 (95% CI, 1.02 to 1.37)."
+    },
+    {
+     "pmid": "41164942",
+     "author": "Zhang",
+     "year": 2026,
+     "journal": "Am J Epidemiol",
+     "title": "The effects of a smoking cessation intervention on mortality after a 32.5-year follow-up period: a randomized clinical trial.",
+     "quote": "The hazard ratio for the usual care group compared with the special intervention group was 1.05 (95% CI, 0.97-1.18) at 32.5 years."
+    },
+    {
+     "pmid": "41164942",
+     "author": "Zhang",
+     "year": 2026,
+     "journal": "Am J Epidemiol",
+     "title": "The effects of a smoking cessation intervention on mortality after a 32.5-year follow-up period: a randomized clinical trial.",
+     "quote": "The cause-specific hazard ratio for the usual care group compared with the special intervention group for death due to respiratory disease that was not lung cancer was 1.21 (95% CI, 1.04-1.42) at 32.5 years, indicating that the smoking cessation program had a protective effect against death due to non-lung cancer respiratory disease, even after a long period."
     }
    ]
   },
@@ -23996,8 +24012,8 @@
    "kind": "long",
    "way": "mixed",
    "say": [
-    "U starších lidí v pokusech úmrtí neubylo, jenže hýbala se často i druhá skupina. V největším pokusu chodily pobízené ženy jen o 3,2 % víc než ostatní. Kdo ale po rakovině střeva tři roky cvičil s vedením, přežil častěji: po 8 letech žilo 90 % cvičících a 83 % ostatních.",
-    "In trials of older people deaths did not fall, but the other group was often active too. In the largest one, nudged women walked only 3.2% more than the rest. But people who exercised with guidance for three years after bowel cancer survived more often: after 8 years 90% of them were alive, against 83% of the others."
+    "U starších lidí v pokusech úmrtí neubylo, jenže hýbala se často i druhá skupina. V největším pokusu chodily pobízené ženy jen o 3,2 % víc než ostatní. Kdo ale po rakovině střeva tři roky cvičil s vedením, přežil častěji: po 8 letech žilo 90 % cvičících a 83 % ostatních. V Itálii měli lidé s cukrovkou 2. typu tři roky po sobě kurz, jak se víc hýbat. Po 10,3 roku jich zemřelo 18, v druhé skupině 35. Jenže rok cvičení s trenérem u jiných diabetiků po 16,2 roku nic nezměnil (88 a 95 úmrtí).",
+    "In trials of older people deaths did not fall, but the other group was often active too. In the largest one, nudged women walked only 3.2% more than the rest. But people who exercised with guidance for three years after bowel cancer survived more often: after 8 years 90% of them were alive, against 83% of the others. In Italy people with type 2 diabetes got a course on moving more three years in a row. After 10.3 years 18 of them had died, against 35 in the other group. But a year of exercise with a trainer changed nothing for other people with diabetes after 16.2 years (88 and 95 deaths)."
    ],
    "studies": [
     {
@@ -24039,6 +24055,30 @@
      "journal": "N Engl J Med",
      "title": "Structured Exercise after Adjuvant Chemotherapy for Colon Cancer.",
      "quote": "The 8-year overall survival was 90.3% in the exercise group and 83.2% in the health-education group (difference, 7.1 percentage points; 95% CI, 1.8 to 12.3)."
+    },
+    {
+     "pmid": "41571659",
+     "author": "Balducci",
+     "year": 2026,
+     "journal": "Nat Commun",
+     "title": "Effect of a behavioral counseling for adoption and maintenance of a physically active lifestyle on long-term mortality in people with type 2 diabetes: post hoc analysis of the Italian Diabetes and Exercise Study_2.",
+     "quote": "Participants are randomized 1:1 to a Control group receiving standard care and an Intervention group receiving a one-month theoretical and practical counseling targeting both PA and sedentary behavior, each year for 3 years."
+    },
+    {
+     "pmid": "41571659",
+     "author": "Balducci",
+     "year": 2026,
+     "journal": "Nat Commun",
+     "title": "Effect of a behavioral counseling for adoption and maintenance of a physically active lifestyle on long-term mortality in people with type 2 diabetes: post hoc analysis of the Italian Diabetes and Exercise Study_2.",
+     "quote": "After a 10.3-year follow-up, the number of deaths is significantly lower among Intervention than Control participants (18 vs 35, p = 0.010), mainly due to fewer cancer deaths."
+    },
+    {
+     "pmid": "41718726",
+     "author": "Balducci",
+     "year": 2026,
+     "journal": "Acta Diabetol",
+     "title": "Effect of a 1-year supervised exercise intervention on long-term mortality in people with type 2 diabetes.",
+     "quote": "A similar number of EXE and CON participants died over a mean 16.2-year follow-up (88 vs. 95, p = 0.536)."
     }
    ]
   },
@@ -24556,8 +24596,8 @@
    "kind": "chg",
    "way": "live",
    "say": [
-    "Kdo se během pěti let dostal z nečinnosti na 150 minut pohybu týdně, umíral skoro o čtvrtinu méně často. Souhrn 85 studií došel k podobnému výsledku.",
-    "People who went from inactive to 150 minutes of exercise a week over five years died almost a quarter less often. A review of 85 studies found much the same."
+    "Kdo se během pěti let dostal z nečinnosti na 150 minut pohybu týdně, umíral skoro o čtvrtinu méně často. Souhrn 85 studií došel k podobnému výsledku. Australanky, které se celá střední léta hýbaly podle doporučení, umíraly o polovinu méně než ty, které se nehýbaly (0,50).",
+    "People who went from inactive to 150 minutes of exercise a week over five years died almost a quarter less often. A review of 85 studies found much the same. Australian women who met the exercise guidelines all through midlife died half as often as those who never did (0.50)."
    ],
    "studies": [
     {
@@ -24583,6 +24623,14 @@
      "journal": "Br J Sports Med",
      "title": "Physical activity trajectories and accumulation over adulthood and their associations with all-cause and cause-specific mortality: a systematic review and meta-analysis.",
      "quote": "Consistently and increasingly active individuals had around 20-40% lower risk of all-cause mortality and 30-40% lower risk of CVD mortality;"
+    },
+    {
+     "pmid": "41886358",
+     "author": "Nguyen",
+     "year": 2026,
+     "journal": "PLoS Med",
+     "title": "Physical activity across mid-life and mortality outcomes in Australian women: A target trial emulation using a prospective cohort.",
+     "quote": "Comparing consistent adherence to MVPA recommendations with consistent non-adherence, there was evidence (Bayes factor [BF] = 5.71) for a protective effect for all-cause mortality (risk ratio [RR]: 0.50, 99.5% CI [0.27, 0.94]"
     }
    ]
   },
@@ -24921,8 +24969,8 @@
    "kind": "chg",
    "way": "live",
    "say": [
-    "Američané nad 50 let, kterým časem přibylo přátel nebo je vídali častěji, umírali méně. V jiné studii byl na tom přechodně osamělý člověk líp než ten, kdo byl sám pořád.",
-    "Americans over 50 who gained friends or saw them more often died less. In another study people isolated only for a time fared better than those always alone."
+    "Američané nad 50 let, kterým časem přibylo přátel nebo je vídali častěji, umírali méně. V jiné studii byl na tom přechodně osamělý člověk líp než ten, kdo byl sám pořád. Britové, kteří byli sami trvale, umírali víc než ti, kdo sami nebyli nikdy (1,42).",
+    "Americans over 50 who gained friends or saw them more often died less. In another study people isolated only for a time fared better than those always alone. Britons who were isolated all the time died more than those who never were (1.42)."
    ],
    "studies": [
     {
@@ -24956,6 +25004,14 @@
      "journal": "Geroscience",
      "title": "Associations of changes in social isolation and loneliness with all-cause mortality among older adults: a prospective cohort study.",
      "quote": "participants who experienced transient (HR: 1.28; 95% CI: 1.18-1.38) and persistent (HR: 1.39; 95% CI: 1.30-1.49) social isolation were associated with a higher all-cause mortality risk."
+    },
+    {
+     "pmid": "38801491",
+     "author": "Chen",
+     "year": 2024,
+     "journal": "J Epidemiol Glob Health",
+     "title": "Evaluation of Changes in Social Isolation and Loneliness with Incident Cardiovascular Events and Mortality.",
+     "quote": "compared with never social isolation, persistent social isolation was associated with the higher risk of incident CVD (hazard ratio [HR] 1.17, 95% confidence interval [CI] 1.03-1.33), all-cause (1.42, 1.12-1.81)"
     }
    ]
   },
@@ -25096,8 +25152,8 @@
    "kind": "chg",
    "way": "mixed",
    "say": [
-    "Kdo se z nadváhy dostal ve středním věku, umíral méně. Ve vyšším věku umírali ti, kdo výrazně zhubli, naopak víc. Ve stáří totiž často hubne nemoc.",
-    "People who shed excess weight in midlife died less often. In later life those who lost a lot died more often instead. In old age it is often illness that makes people lose weight."
+    "Kdo se z nadváhy dostal ve středním věku, umíral méně. Ve vyšším věku umírali ti, kdo výrazně zhubli, naopak víc. Ve stáří totiž často hubne nemoc. Záleží na tom, jestli hubneš schválně. Američanky po přechodu, které zhubly záměrně, umíraly míň (0,88). Platilo to i pro ty, kterým podle metru opravdu ubyl pas (0,91). Kdo zhubl nechtěně, umíral víc.",
+    "People who shed excess weight in midlife died less often. In later life those who lost a lot died more often instead. In old age it is often illness that makes people lose weight. What matters is whether you lose weight on purpose. American women after menopause who did so died less (0.88). That held for those whose measured waist really shrank too (0.91). Those who lost weight without trying died more."
    ],
    "studies": [
     {
@@ -25115,6 +25171,30 @@
      "journal": "BMJ",
      "title": "Weight change across adulthood in relation to all cause and cause specific mortality: prospective cohort study.",
      "quote": "An obese to non-obese weight change pattern from middle to late adulthood was associated with increased risk of all cause mortality (1.30, 1.16 to 1.45)"
+    },
+    {
+     "pmid": "40048162",
+     "author": "Hendryx",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Intentional Weight Loss, Waist Circumference Reduction, and Mortality Risk Among Postmenopausal Women.",
+     "quote": "Intentional weight loss measured by questionnaire was associated with lower subsequent mortality rates for all-cause mortality (HR, 0.88; 95% CI, 0.86-0.90), cancer mortality (HR, 0.87; 95% CI, 0.82-0.92), cardiovascular mortality (HR, 0.87; 95% CI, 0.83-0.91), and other mortality (HR, 0.89; 95% CI, 0.86-0.92), comparing loss of 5 pounds or more to stable weight."
+    },
+    {
+     "pmid": "40048162",
+     "author": "Hendryx",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Intentional Weight Loss, Waist Circumference Reduction, and Mortality Risk Among Postmenopausal Women.",
+     "quote": "Reported intentional weight loss coupled with measured WC loss was associated with lower rates of all-cause mortality (HR, 0.91; 95% CI, 0.86-0.95), cancer mortality (HR, 0.85; 95% CI, 0.76-0.95), and cardiovascular mortality (HR, 0.79; 95% CI, 0.72-0.87)."
+    },
+    {
+     "pmid": "40048162",
+     "author": "Hendryx",
+     "year": 2025,
+     "journal": "JAMA Netw Open",
+     "title": "Intentional Weight Loss, Waist Circumference Reduction, and Mortality Risk Among Postmenopausal Women.",
+     "quote": "Unintentional weight loss or unintentional WC loss were each associated with increased mortality risk for all groups, as were weight gain and WC gain."
     }
    ]
   },
@@ -25207,8 +25287,8 @@
    "kind": "chg",
    "way": "mixed",
    "say": [
-    "Kdo za 12 let přidal zdravé rostlinné jídlo, umíral o desetinu méně často. Starší Číňané, kteří maso vynechali úplně, ale umírali častěji.",
-    "People who added healthy plant foods over 12 years died a tenth less often. But older Chinese who gave up meat altogether died more often."
+    "Kdo za 12 let přidal zdravé rostlinné jídlo, umíral o desetinu méně často. Starší Číňané, kteří maso vynechali úplně, ale umírali častěji. Další čínská studie došla k opaku: starší lidé, kteří rostlinné stravy nejvíc ubrali, umírali o 32 % víc. Kdo jí přidal, na tom ale líp nebyl.",
+    "People who added healthy plant foods over 12 years died a tenth less often. But older Chinese who gave up meat altogether died more often. Another Chinese study found the opposite: older people who cut plant food the most died 32% more. But those who added it were no better off."
    ],
    "studies": [
     {
@@ -25234,6 +25314,22 @@
      "journal": "Nutr Metab Cardiovasc Dis",
      "title": "Vegetarian diets, dietary trajectories, and mortality risk among older adults: evidence from two nationally representative cohorts.",
      "quote": "In CLHLS, consistent vegetarianism and transitions from omnivory to vegetarianism were associated with elevated mortality risk."
+    },
+    {
+     "pmid": "38388116",
+     "author": "Huang",
+     "year": 2024,
+     "journal": "J Nutr Health Aging",
+     "title": "Association of changes in plant-based diet consumption with all-cause mortality among older adults in China: a prospective study from 2008 to 2019.",
+     "quote": "Compared with older adults whose plant-based diet indices were relatively stable, older adults with the greatest decrease (quintile 1) in PDI, hPDI, and uPDI had respectively 32% (95% CI, 19%-47%) higher, 21% (95% CI, 9%-33%) higher, and 10% (95% CI, 4%-21%) lower risk of death."
+    },
+    {
+     "pmid": "38388116",
+     "author": "Huang",
+     "year": 2024,
+     "journal": "J Nutr Health Aging",
+     "title": "Association of changes in plant-based diet consumption with all-cause mortality among older adults in China: a prospective study from 2008 to 2019.",
+     "quote": "while no significant associations of the increased PDI and hPDI with all-cause mortality were observed."
     }
    ]
   },
@@ -26519,8 +26615,8 @@
    "kind": "nat",
    "way": "back",
    "say": [
-    "Když Skotsko zakázalo kouření v hospodách a na veřejnosti, ubylo lidí s infarktem o 17 %, v Anglii bez zákazu jen o 4 %. Nejvíc ubyli ti, kdo nikdy nekouřili: o 21 %.",
-    "When Scotland banned smoking in pubs and public places, hospital admissions for heart attacks fell by 17%, in England without a ban by only 4%. They fell most in people who had never smoked: by 21%."
+    "Když Skotsko zakázalo kouření v hospodách a na veřejnosti, ubylo lidí s infarktem o 17 %, v Anglii bez zákazu jen o 4 %. Nejvíc ubyli ti, kdo nikdy nekouřili: o 21 %. V amerických okresech, které zakázaly kouření všude uvnitř, ubylo za 12 let úmrtí na srdce a cévy, o 12 na 100 000 lidí ročně.",
+    "When Scotland banned smoking in pubs and public places, hospital admissions for heart attacks fell by 17%, in England without a ban by only 4%. They fell most in people who had never smoked: by 21%. In US counties that banned smoking everywhere indoors, deaths from heart disease fell over 12 years, by 12 per 100,000 people a year."
    ],
    "studies": [
     {
@@ -26546,6 +26642,14 @@
      "journal": "Curr Environ Health Rep",
      "title": "Cardiovascular Events Following Smoke-Free Legislations: An Updated Systematic Review and Meta-Analysis.",
      "quote": "Following the enactment of smoke-free legislations, there was a 12 % reduction in hospitalizations for acute coronary events (pooled RR: 0.88, 95 % CI: 0.85-0.90)."
+    },
+    {
+     "pmid": "42340981",
+     "author": "Wu",
+     "year": 2026,
+     "journal": "JAMA Netw Open",
+     "title": "Comprehensive Smoke-Free Laws and Cardiovascular Disease Mortality in US Counties.",
+     "quote": "Implementation of comprehensive smoke-free laws was associated with a mean annual reduction of 12.0 (95% CI, -21.3 to -2.7) CVD deaths per 100 000 population over 12 postpolicy years."
     }
    ]
   },
@@ -28516,8 +28620,8 @@
    "kind": "gen",
    "way": "mixed",
    "say": [
-    "Osamělí lidé mají víc různých nemocí. U 20 z 26 z nich ale geny nepotvrdily, že by je způsobila samota, ani u srdce a cukrovky. Jiná genetická studie našla malý vliv na anginu pectoris (1,07). Pocit samoty tedy může být zčásti příznak, ne příčina. Studie měřily pocit, ne to, jestli člověk opravdu nikoho nevídá.",
-    "Lonely people get more diseases of many kinds. But for 20 of 26 of them genes did not confirm loneliness as the cause, including heart disease and diabetes. Another genetic study found a small effect on angina (1.07). So feeling lonely may partly be a symptom, not a cause. These studies measured the feeling, not whether people really see no one."
+    "Osamělí lidé mají víc různých nemocí. U 20 z 26 z nich ale geny nepotvrdily, že by je způsobila samota, ani u srdce a cukrovky. Jiná genetická studie našla malý vliv na anginu pectoris (1,07). Pocit samoty tedy může být zčásti příznak, ne příčina. Studie měřily pocit, ne to, jestli člověk opravdu nikoho nevídá. Naopak lidé, které geny vedou k tomu trávit volný čas mezi lidmi, měli míň nemocí srdce.",
+    "Lonely people get more diseases of many kinds. But for 20 of 26 of them genes did not confirm loneliness as the cause, including heart disease and diabetes. Another genetic study found a small effect on angina (1.07). So feeling lonely may partly be a symptom, not a cause. These studies measured the feeling, not whether people really see no one. On the other hand, people whose genes draw them to spend free time with others had less heart disease."
    ],
    "studies": [
     {
@@ -28535,6 +28639,14 @@
      "journal": "J Multidiscip Healthc",
      "title": "Assessing the Causal Impact of Social Isolation on Angina Risk: Evidence from a Two-Sample Mendelian Randomization Study.",
      "quote": "Our findings suggest that a higher genetic predisposition to social isolation and loneliness is significantly associated with an increased risk of developing angina (Odds Ratio [OR] = 1.07, 95% confidence interval [Cl]: 1.03-1.11, P< 0.01)."
+    },
+    {
+     "pmid": "39747453",
+     "author": "Kim",
+     "year": 2025,
+     "journal": "Nat Cardiovasc Res",
+     "title": "Association between genetically predicted leisure and social activities and cardiovascular disease and other health outcomes.",
+     "quote": "Genetically predicted LSA were associated with a reduced risk of several health outcomes, including coronary artery disease and coronary atherosclerosis."
     }
    ]
   },
@@ -30425,6 +30537,2481 @@
      "journal": "Sleep Med Rev",
      "title": "The effects of L-theanine consumption on sleep outcomes: A systematic review and meta-analysis.",
      "quote": "however, the lack of studies on \"pure\" L-theanine warrants further investigation."
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Největší kus přijde hned na začátku. Kolem 5000 až 7000 kroků denně se křivka láme a další kroky přidávají čím dál míň.",
+    "Most of it comes right at the start. Around 5,000 to 7,000 steps a day the curve bends, and further steps add less and less."
+   ],
+   "studies": [
+    {
+     "pmid": "40713949",
+     "author": "Ding",
+     "year": 2025,
+     "journal": "Lancet Public Health",
+     "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis.",
+     "quote": "For all-cause mortality, cardiovascular disease incidence, dementia, and falls, an inverse non-linear dose-response association was found, with inflection points at around 5000-7000 steps per day."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Skoro všechno dá doporučené minimum, tedy 150 minut svižného pohybu týdně: o 31 % nižší úmrtnost. Třikrát až pětkrát víc pohybu už jen 39 %. A škodit to nezačalo ani u těch, kdo se hýbali desetkrát víc.",
+    "The recommended minimum, 150 brisk minutes a week, gives you almost all of it: 31% lower mortality. Three to five times as much exercise gives only 39%. And it did not start to do harm even in people who did ten times the minimum."
+   ],
+   "studies": [
+    {
+     "pmid": "25844730",
+     "author": "Arem",
+     "year": 2015,
+     "journal": "JAMA Intern Med",
+     "title": "Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship.",
+     "quote": "The 2008 Physical Activity Guidelines for Americans recommended a minimum of 75 vigorous-intensity or 150 moderate-intensity minutes per week (7.5 metabolic-equivalent hours per week) of aerobic activity"
+    },
+    {
+     "pmid": "25844730",
+     "author": "Arem",
+     "year": 2015,
+     "journal": "JAMA Intern Med",
+     "title": "Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship.",
+     "quote": "An upper threshold for mortality benefit occurred at 3 to 5 times the physical activity recommendation (HR, 0.61 [95% CI, 0.59-0.62]); however, compared with the recommended minimum, the additional benefit was modest (31% vs 39%)."
+    },
+    {
+     "pmid": "25844730",
+     "author": "Arem",
+     "year": 2015,
+     "journal": "JAMA Intern Med",
+     "title": "Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship.",
+     "quote": "There was no evidence of harm at 10 or more times the recommended minimum (HR, 0.69 [95% CI, 0.59-0.78])."
+    }
+   ]
+  },
+  {
+   "i": "beh",
+   "kind": "dose",
+   "way": "any",
+   "say": [
+    "Jak často, jak dlouho ani jak rychle lidé běhali, nehrálo roli. Stačilo běhat aspoň trochu, třeba jednou týdně.",
+    "How often, how long or how fast people ran made no difference. Running at least a little was enough, even once a week."
+   ],
+   "studies": [
+    {
+     "pmid": "31685526",
+     "author": "Pedisic",
+     "year": 2020,
+     "journal": "Br J Sports Med",
+     "title": "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis.",
+     "quote": "A meta-regression analysis showed no significant dose-response trends for weekly frequency, weekly duration, pace and the total volume of running."
+    },
+    {
+     "pmid": "31685526",
+     "author": "Pedisic",
+     "year": 2020,
+     "journal": "Br J Sports Med",
+     "title": "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis.",
+     "quote": "Any amount of running, even just once a week, is better than no running"
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "kind": "dose",
+   "way": "mid",
+   "say": [
+    "Nejlíp vyšlo 30 až 60 minut týdně. Jestli delší posilování přidá ještě něco, zatím není jasné.",
+    "30 to 60 minutes a week came out best. Whether longer sessions add anything more is not clear yet."
+   ],
+   "studies": [
+    {
+     "pmid": "35228201",
+     "author": "Momma",
+     "year": 2022,
+     "journal": "Br J Sports Med",
+     "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies.",
+     "quote": "J-shaped associations with the maximum risk reduction (approximately 10-20%) at approximately 30-60 min/week of muscle-strengthening activities were found for all-cause mortality, CVD and total cancer"
+    },
+    {
+     "pmid": "35228201",
+     "author": "Momma",
+     "year": 2022,
+     "journal": "Br J Sports Med",
+     "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies.",
+     "quote": "however, the influence of a higher volume of muscle-strengthening activities on all-cause mortality, CVD and total cancer is unclear when considering the observed J-shaped associations."
+    }
+   ]
+  },
+  {
+   "i": "kolo",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Každá další dávka kola, zhruba hodina pohodové jízdy týdně, znamenala o dalších 9 % nižší úmrtnost.",
+    "Each extra dose of cycling, roughly an hour of easy riding a week, meant 9% lower mortality."
+   ],
+   "studies": [
+    {
+     "pmid": "33774807",
+     "author": "Zhao",
+     "year": 2021,
+     "journal": "Sports Med",
+     "title": "Association of Cycling with Risk of All-Cause and Cardiovascular Disease Mortality: A Systematic Review and Dose-Response Meta-analysis of Prospective Cohort Studies.",
+     "quote": "We found a linear association between cycling and all-cause mortality (Pnon-linearity = 0.208); the risk was reduced by 9% (RR 0.91, 95% CI 0.86-0.96) with each five metabolic equivalent of task (MET)-h/week increase in cycling."
+    }
+   ]
+  },
+  {
+   "i": "rakety",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "I málo hry pomohlo hodně a každá další hodina přidala míň než ta před ní. Kdo sportoval 2,6 až 4,5 hodiny týdně, umíral nejmíň. Nad 10 hodin týdně byl přínos menší.",
+    "Even a little play helped a lot, and each further hour added less than the one before. People who did sports 2.6 to 4.5 hours a week died least. Above 10 hours a week the gain was smaller."
+   ],
+   "studies": [
+    {
+     "pmid": "36001316",
+     "author": "Watts",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Leisure Time Physical Activity Types and Risks of All-Cause, Cardiovascular, and Cancer Mortality Among Older Adults.",
+     "quote": "Each activity showed a curvilinear dose-response association with mortality risk; low MET hours per week of physical activity for any given activity type were associated with a large reduction in mortality risk, with diminishing returns for each increment in activity thereafter."
+    },
+    {
+     "pmid": "34412854",
+     "author": "Schnohr",
+     "year": 2021,
+     "journal": "Mayo Clin Proc",
+     "title": "U-Shaped Association Between Duration of Sports Activities and Mortality: Copenhagen City Heart Study.",
+     "quote": "Compared with the reference group of 2.6 to 4.5 hours of weekly leisure-time sports activities, we found an increased risk for all-cause mortality for those with 0 hours (hazard ratio [HR], 1.51; 95% CI, 1.29 to 1.76), for those with 0.1 to 2.5 hours (HR, 1.24; 95% CI, 1.05 to 1.46), and for those with more than 10 hours (HR, 1.18; 95% CI, 1.00 to 1.39) of weekly leisure-time sports activities."
+    }
+   ]
+  },
+  {
+   "i": "zahrada",
+   "kind": "dose",
+   "way": "any",
+   "say": [
+    "Umírali míň ti, kdo na zahrádce vůbec něco dělali. Na počtu hodin nezáleželo, hodina navíc vyšla dokonce o 1 až 2 % hůř.",
+    "People who did any gardening at all died less. The number of hours did not matter, an extra hour even came out 1 to 2% worse."
+   ],
+   "studies": [
+    {
+     "pmid": "23867814",
+     "author": "Johnsen",
+     "year": 2013,
+     "journal": "Epidemiology",
+     "title": "Leisure time physical activity and mortality.",
+     "quote": "We found lower mortality with participation in sports (for women, mortality rate ratio = 0.75, 95% confidence interval = 0.69-0.81; for men, 0.78, 0.73-0.84), cycling (for women, 0.77, 0.71-0.84; for men, 0.90, 0.84-0.96), or gardening (for women, 0.84, 0.78-0.91; for men, 0.73, 0.68-0.79) and in men participating in do-it-yourself activity (0.77, 0.71-0.84)."
+    },
+    {
+     "pmid": "23867814",
+     "author": "Johnsen",
+     "year": 2013,
+     "journal": "Epidemiology",
+     "title": "Leisure time physical activity and mortality.",
+     "quote": "A weak adverse dose response was seen for walking and gardening, but the association was small (1-2% increase in mortality per additional hour)."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "kind": "dose",
+   "way": "over",
+   "say": [
+    "Do 6 až 8 hodin sezení denně se skoro nic neděje. Škodit začíná až víc, a to každá další hodina (1,04).",
+    "Up to 6 to 8 hours of sitting a day, almost nothing happens. It starts to harm only beyond that, with every further hour (1.04)."
+   ],
+   "studies": [
+    {
+     "pmid": "29589226",
+     "author": "Patterson",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+     "quote": "For total sedentary behaviour, the PA-adjusted relationship was non-linear for all-cause mortality (RR per 1 h/day: were 1.01 (1.00-1.01) ≤ 8 h/day; 1.04 (1.03-1.05) > 8 h/day of exposure)"
+    },
+    {
+     "pmid": "29589226",
+     "author": "Patterson",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+     "quote": "For all-cause and CVD mortality, a threshold of 6-8 h/day of total sitting and 3-4 h/day of TV viewing was identified, above which the risk is increased."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "kind": "dose",
+   "way": "over",
+   "say": [
+    "Do 3 až 4 hodin denně je škoda malá, nad tím roste rychleji (1,06 za každou další hodinu).",
+    "Up to 3 to 4 hours a day the harm is small, beyond that it grows faster (1.06 for every further hour)."
+   ],
+   "studies": [
+    {
+     "pmid": "29589226",
+     "author": "Patterson",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+     "quote": "Stronger PA-adjusted associations were found for TV viewing (h/day); non-linear for all-cause mortality (1.03 (1.01-1.04) ≤ 3.5 h/day; 1.06 (1.05-1.08) > 3.5 h/day)"
+    },
+    {
+     "pmid": "29589226",
+     "author": "Patterson",
+     "year": 2018,
+     "journal": "Eur J Epidemiol",
+     "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+     "quote": "For all-cause and CVD mortality, a threshold of 6-8 h/day of total sitting and 3-4 h/day of TV viewing was identified, above which the risk is increased."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Nemusíš ji držet dokonale. Každý bod ve stupnici navíc snížil úmrtnost o kousek (0,96).",
+    "You need not follow it perfectly. Every extra point on the scale lowered mortality a little (0.96)."
+   ],
+   "studies": [
+    {
+     "pmid": "41930792",
+     "author": "Nucci",
+     "year": 2026,
+     "journal": "Nutrition",
+     "title": "Adherence to the Mediterranean diet and all-cause mortality: A systematic review and meta-analysis within the Italian National Guidelines \"La Dieta Mediterranea\".",
+     "quote": "The pooled RR for all-cause mortality per 1-point increase in MD adherence was 0.96 (95% CI: 0.95-0.97), indicating a statistically significant protective effect."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "28 gramů, tedy jedna hrst, týdně navíc znamenalo 0,92. Stejná hrst každý den 0,78. Sedmkrát víc ořechů tedy nepomohlo sedmkrát víc.",
+    "An extra 28 grams, one handful, a week meant 0.92. The same handful every day meant 0.78. So seven times as many nuts did not help seven times as much."
+   ],
+   "studies": [
+    {
+     "pmid": "41350177",
+     "author": "Liu",
+     "year": 2026,
+     "journal": "Arch Cardiovasc Dis",
+     "title": "Nut consumption and risk of cardiovascular disease events and all-cause mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "With per 28-g increases in weekly nut intake, the RRs (95% CIs) for CHD, stroke, CVD, CVD mortality and all-cause mortality were 0.96 (0.95-0.97), 0.99 (0.97-1.01), 0.98 (0.97-0.99), 0.90 (0.86-0.94) and 0.92 (0.90-0.94), respectively."
+    },
+    {
+     "pmid": "27916000",
+     "author": "Aune",
+     "year": 2016,
+     "journal": "BMC Med",
+     "title": "Nut consumption and risk of cardiovascular disease, total cancer, all-cause and cause-specific mortality: a systematic review and dose-response meta-analysis of prospective studies.",
+     "quote": "The summary RRs per 28 grams/day increase in nut intake was for coronary heart disease, 0.71 (95% CI: 0.63-0.80, I2 = 47%, n = 11), stroke, 0.93 (95% CI: 0.83-1.05, I2 = 14%, n = 11), cardiovascular disease, 0.79 (95% CI: 0.70-0.88, I2 = 60%, n = 12), total cancer, 0.85 (95% CI: 0.76-0.94, I2 = 42%, n = 8), all-cause mortality, 0.78 (95% CI: 0.72-0.84, I2 = 66%, n = 15)"
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Stačí 5 porcí denně, třeba 2 kusy ovoce a 3 porce zeleniny. Víc už nic nepřidalo.",
+    "5 servings a day are enough, such as 2 pieces of fruit and 3 servings of vegetables. More added nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "33641343",
+     "author": "Wang",
+     "year": 2021,
+     "journal": "Circulation",
+     "title": "Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies.",
+     "quote": "Intake of ≈5 servings per day of fruit and vegetables, or 2 servings of fruit and 3 servings of vegetables, was associated with the lowest mortality, and above that level, higher intake was not associated with additional risk reduction."
+    }
+   ]
+  },
+  {
+   "i": "celozrnne",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Každých 16 gramů celozrnného denně navíc, tedy asi jedna porce, znamenalo nižší úmrtnost (0,93).",
+    "Every extra 16 grams of whole grain a day, about one serving, meant lower mortality (0.93)."
+   ],
+   "studies": [
+    {
+     "pmid": "27297341",
+     "author": "Zong",
+     "year": 2016,
+     "journal": "Circulation",
+     "title": "Whole Grain Intake and Mortality From All Causes, Cardiovascular Disease, and Cancer: A Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "For each 16-g/d increase in WG (≈1 serving per d), relative risks of total, CVD, and cancer mortality were 0.93 (95% CI, 0.92-0.94"
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Každých 10 gramů vlákniny denně navíc znamenalo o 10 % nižší úmrtnost.",
+    "Every extra 10 grams of fibre a day meant 10% lower mortality."
+   ],
+   "studies": [
+    {
+     "pmid": "25552267",
+     "author": "Yang",
+     "year": 2015,
+     "journal": "Am J Epidemiol",
+     "title": "Association between dietary fiber and lower risk of all-cause mortality: a meta-analysis of cohort studies.",
+     "quote": "There was a 10% reduction in risk for per each 10-g/day increase in fiber intake (relative risk = 0.90; 95% confidence interval: 0.86, 0.94"
+    }
+   ]
+  },
+  {
+   "i": "olivovy",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Pomáhalo do 22 gramů denně, to jsou necelé dvě lžíce. Víc už nic nepřidalo.",
+    "It helped up to 22 grams a day, a little under two tablespoons. More added nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "38568797",
+     "author": "Ke",
+     "year": 2024,
+     "journal": "Food Funct",
+     "title": "Olive oil intake and cardiovascular disease, cancer, and all-cause mortality: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Nonlinear relationships between olive oil intake and CVD and all-cause mortality were observed, with a reduced risk from intakes ranging from 0 to 18 g d-1 and 0 to 22 g d-1, respectively."
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Maso vynechat úplně nemusíš. Čím víc zdravé rostlinné stravy, tím nižší úmrtnost. U té nezdravé, třeba bílé mouky a slazených nápojů, to bylo naopak.",
+    "You need not drop meat altogether. The more healthy plant food, the lower the mortality. With the unhealthy kind, such as white flour and sugary drinks, it was the other way round."
+   ],
+   "studies": [
+    {
+     "pmid": "40018753",
+     "author": "Etesami",
+     "year": 2025,
+     "journal": "Food Funct",
+     "title": "The association between overall, healthy, and unhealthy plant-based diet indexes and risk of all-cause and cause-specific mortality: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Our dose-response meta-analysis showed a monotonic inverse association between adherence to oPDI and hPDI and a positive linear association between adherence to uPDI and risk of all-cause mortality."
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Každých 10 % jídla navíc z průmyslových výrobků znamenalo o 10 % vyšší úmrtnost.",
+    "Every extra 10% of food from factory products meant 10% higher mortality."
+   ],
+   "studies": [
+    {
+     "pmid": "40033461",
+     "author": "Liang",
+     "year": 2025,
+     "journal": "Syst Rev",
+     "title": "Ultra-processed foods and risk of all-cause mortality: an updated systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Furthermore, a 10% higher risk of all-cause mortality was detected with each 10% increment in UPF consumption (HR = 1.10, 95% CI 1.04-1.16"
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Každá porce uzenin denně navíc znamenala vyšší úmrtnost (1,15).",
+    "Every extra daily serving of processed meat meant higher mortality (1.15)."
+   ],
+   "studies": [
+    {
+     "pmid": "26143683",
+     "author": "Wang",
+     "year": 2016,
+     "journal": "Public Health Nutr",
+     "title": "Red and processed meat consumption and mortality: dose-response meta-analysis of prospective cohort studies.",
+     "quote": "For processed meat, the pooled relative risk with an increase of one serving per day was 1.15 (95 % CI 1.11, 1.19) for all-cause mortality"
+    }
+   ]
+  },
+  {
+   "i": "limonady",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Každá plechovka denně navíc znamenala vyšší úmrtnost (1,08).",
+    "Every extra can a day meant higher mortality (1.08)."
+   ],
+   "studies": [
+    {
+     "pmid": "33786594",
+     "author": "Zhang",
+     "year": 2021,
+     "journal": "Adv Nutr",
+     "title": "Association of Consumption of Sugar-Sweetened Beverages or Artificially Sweetened Beverages with Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "Each serving (12 fluid ounces or 355 mL) increase in daily SSB consumption was associated with higher risks of all-cause (HR: 1.08; 95% CI: 1.04, 1.12; 11 cohorts with 965,851 participants) and CVD (HR: 1.08; 95% CI: 1.04, 1.12; 13 cohorts with 898,005 participants) mortality."
+    }
+   ]
+  },
+  {
+   "i": "sladidla",
+   "kind": "dose",
+   "way": "over",
+   "say": [
+    "Jedna plechovka denně vyšla skoro stejně jako žádná (1,01). Dvě a půl už hůř (1,13).",
+    "One can a day came out almost the same as none (1.01). Two and a half came out worse (1.13)."
+   ],
+   "studies": [
+    {
+     "pmid": "33786594",
+     "author": "Zhang",
+     "year": 2021,
+     "journal": "Adv Nutr",
+     "title": "Association of Consumption of Sugar-Sweetened Beverages or Artificially Sweetened Beverages with Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "The associations of ASB intakes with all-cause and CVD mortality were J-shaped, and HRs (95% CI) across different doses (0, 1, 1.5, 2, and 2.5 servings/d) were 1.00, 1.01 (0.99, 1.03), 1.04 (1.02, 1.07), 1.08 (1.05, 1.11), and 1.13 (1.09, 1.18) for all-cause mortality"
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "kind": "dose",
+   "way": "mid",
+   "say": [
+    "Nejlíp vyšly tři až čtyři šálky denně (0,83). Další šálky už nic nepřidaly.",
+    "Three to four cups a day came out best (0.83). Further cups added nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "29167102",
+     "author": "Poole",
+     "year": 2017,
+     "journal": "BMJ",
+     "title": "Coffee consumption and health: umbrella review of meta-analyses of multiple health outcomes.",
+     "quote": "There was evidence of a non-linear association between consumption and some outcomes, with summary estimates indicating largest relative risk reduction at intakes of three to four cups a day versus none, including all cause mortality (relative risk 0.83 (95% confidence interval 0.79 to 0.88)"
+    }
+   ]
+  },
+  {
+   "i": "caj",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Stačí 2 šálky denně, víc už nic nepřidalo.",
+    "2 cups a day are enough, more added nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "38938012",
+     "author": "Kim",
+     "year": 2024,
+     "journal": "Epidemiol Health",
+     "title": "Tea consumption and risk of all-cause, cardiovascular disease, and cancer mortality: a meta-analysis of thirty-eight prospective cohort data sets.",
+     "quote": "The greatest risk reductions were observed for the consumption of 2.0 cup/day for all-cause mortality (ES, 0.91; 95% CI, 0.88 to 0.94) and 1.5 cup/day for cancer mortality (ES, 0.92; 95% CI, 0.89 to 0.96), whereas additional consumption did not show a further reduction in the risk of death."
+    }
+   ]
+  },
+  {
+   "i": "horcik",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Každých 100 mg hořčíku v jídle denně navíc znamenalo nižší úmrtnost (0,90).",
+    "Every extra 100 mg of magnesium a day from food meant lower mortality (0.90)."
+   ],
+   "studies": [
+    {
+     "pmid": "27927203",
+     "author": "Fang",
+     "year": 2016,
+     "journal": "BMC Med",
+     "title": "Dietary magnesium intake and the risk of cardiovascular disease, type 2 diabetes, and all-cause mortality: a dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Moreover, the summary relative risks of T2D and mortality per 100 mg/day increment in magnesium intake were 0.81 (95% CI, 0.77-0.86) and 0.90 (95% CI, 0.81-0.99), respectively."
+    }
+   ]
+  },
+  {
+   "i": "seminka",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Každý gram rostlinné kyseliny ALA denně navíc, to je lžíce řepkového oleje nebo pár vlašských ořechů, znamenal o 5 % nižší úmrtnost.",
+    "Every extra gram of the plant fatty acid ALA a day, a tablespoon of canola oil or a few walnuts, meant 5% lower mortality."
+   ],
+   "studies": [
+    {
+     "pmid": "34645650",
+     "author": "Naghshi",
+     "year": 2021,
+     "journal": "BMJ",
+     "title": "Dietary intake and biomarkers of alpha linolenic acid and risk of all cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of cohort studies.",
+     "quote": "In the dose-response analysis, a 1 g/day increase in ALA intake (equivalent to one tablespoon of canola oil or 0.5 ounces of walnut) was associated with a 5% lower risk of all cause (0.95, 0.91 to 0.99, I2=76.2%, n=12)"
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "kind": "dose",
+   "way": "mid",
+   "say": [
+    "Nejlíp vyšlo asi 0,7 porce týdně, tedy kousek jednou za pár dní. Víc čokolády nepomohlo víc.",
+    "About 0.7 of a serving a week came out best, a piece every few days or so. More chocolate did not help more."
+   ],
+   "studies": [
+    {
+     "pmid": "34329196",
+     "author": "Zhong",
+     "year": 2021,
+     "journal": "Aging (Albany NY)",
+     "title": "Chocolate consumption and all-cause and cause-specific mortality in a US population: a post hoc analysis of the PLCO cancer screening trial.",
+     "quote": "A nonlinear dose-response pattern was found for all-cause and cardiovascular mortality (all Pnonlinearity < 0.01), with the lowest risk observed at chocolate consumption of 0.7 servings/week and 0.6 servings/week, respectively."
+    }
+   ]
+  },
+  {
+   "i": "tempo",
+   "kind": "dose",
+   "way": "fast",
+   "say": [
+    "Kdo chodil o 0,1 metru za sekundu rychleji, měl o 6 % nižší úmrtnost.",
+    "People who walked 0.1 metres a second faster had 6% lower mortality."
+   ],
+   "studies": [
+    {
+     "pmid": "39133765",
+     "author": "Liu",
+     "year": 2024,
+     "journal": "J Sports Sci",
+     "title": "Dose-response association between walking speed and all-cause mortality: A systematic review and meta-analysis of cohort studies.",
+     "quote": "There was an inverse linear dose-response relationship between walking speed and all-cause mortality; for every 0.1 m/s increment in walking speed, the risk of mortality decreased by 6% (HR = 0.94; 0.92-0.96)."
+    }
+   ]
+  },
+  {
+   "i": "lehky",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Pomáhat to začalo kolem 3,5 hodiny denně a rostlo zhruba do 6 hodin. Víc už nepřidalo.",
+    "It started to help at about 3.5 hours a day and grew up to roughly 6 hours. More added nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "41201595",
+     "author": "Sun",
+     "year": 2025,
+     "journal": "J Sport Health Sci",
+     "title": "Associations of accelerometer-measured light-intensity physical activity with mortality and incidence of cardiovascular diseases and cancers: A prospective cohort study.",
+     "quote": "Engaging in LPA for ∼3.5 h/day was conservatively associated with lower risk of mortality and disease incidence, with further risk reductions observed up to an optimal dose of ∼6.0 h/day."
+    }
+   ]
+  },
+  {
+   "i": "schody",
+   "kind": "dose",
+   "way": "from",
+   "say": [
+    "Rozdíl byl vidět až nad pět pater denně. Nejlíp vyšlo 6 až 10 pater (0,91), víc už nepřidalo.",
+    "A difference showed only above five flights a day. 6 to 10 flights came out best (0.91), more added nothing."
+   ],
+   "studies": [
+    {
+     "pmid": "33543604",
+     "author": "Sanchez-Lastra",
+     "year": 2021,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "Stair climbing and mortality: a prospective cohort study from the UK Biobank.",
+     "quote": "Compared with not climbing any stairs, climbing more than five flights of stairs at home per day was associated with lower risk of premature mortality."
+    },
+    {
+     "pmid": "33543604",
+     "author": "Sanchez-Lastra",
+     "year": 2021,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "Stair climbing and mortality: a prospective cohort study from the UK Biobank.",
+     "quote": "The lowest risk was found for those climbing 6-10 flights per day: 0.91; 95% confidence interval (CI): 0.85, 0.98"
+    }
+   ]
+  },
+  {
+   "i": "dobrovolnik",
+   "kind": "dose",
+   "way": "from",
+   "say": [
+    "Rozdíl se ukázal u lidí, kteří pomáhali aspoň 100 hodin ročně, to jsou asi dvě hodiny týdně.",
+    "The difference showed in people who helped at least 100 hours a year, about two hours a week."
+   ],
+   "studies": [
+    {
+     "pmid": "32536452",
+     "author": "Kim",
+     "year": 2020,
+     "journal": "Am J Prev Med",
+     "title": "Volunteering and Subsequent Health and Well-Being in Older Adults: An Outcome-Wide Longitudinal Approach.",
+     "quote": "During the 4-year follow-up period, participants who volunteered ≥100 hours/year (versus 0 hours/year) had a reduced risk of mortality and physical functioning limitations"
+    }
+   ]
+  },
+  {
+   "i": "kultura",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Jednou nebo dvakrát za rok vyšlo 0,86, každých pár měsíců nebo častěji 0,69.",
+    "Once or twice a year came out at 0.86, every few months or more often at 0.69."
+   ],
+   "studies": [
+    {
+     "pmid": "31852659",
+     "author": "Fancourt",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "The art of life and death: 14 year follow-up analyses of associations between arts engagement and mortality in the English Longitudinal Study of Ageing.",
+     "quote": "People who engaged with receptive arts activities on an infrequent basis (once or twice a year) had a 14% lower risk of dying at any point during the follow-up (809/3042 deaths, hazard ratio 0.86, 95% confidence interval 0.77 to 0.96) compared with those who never engaged (837/1762 deaths)."
+    },
+    {
+     "pmid": "31852659",
+     "author": "Fancourt",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "The art of life and death: 14 year follow-up analyses of associations between arts engagement and mortality in the English Longitudinal Study of Ageing.",
+     "quote": "People who engaged with receptive arts activities on a frequent basis (every few months or more) had a 31% lower risk of dying (355/1906 deaths, 0.69, 0.59 to 0.80)"
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "dose",
+   "way": "alone",
+   "say": [
+    "Čím déle osamělost trvala, tím hůř. Ženy, které se cítily osamělé ve dvou dotaznících, měly riziko 1,49, ve čtyřech 2,18 a v šesti 3,15.",
+    "The longer loneliness lasted, the worse. Women who felt lonely in two questionnaires had a risk of 1.49, in four 2.18 and in six 3.15."
+   ],
+   "studies": [
+    {
+     "pmid": "40519357",
+     "author": "HaGani",
+     "year": 2025,
+     "journal": "BMJ Med",
+     "title": "Loneliness and all cause mortality in Australian women aged 45 years and older: causal inference analysis of longitudinal data.",
+     "quote": "Compared with women who did not report loneliness in any wave, people who reported loneliness at two, four, and six waves had an incrementally higher risk of dying during the follow-up period: risk ratio 1.49 (99.5% CI 1.26 to 1.75) at two waves, 2.18 (1.79 to 2.66) at four waves, and 3.15 (2.35 to 4.23) at six waves."
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Čím delší spánek přes den, tím vyšší úmrtnost. U nemocí srdce riziko prudce roste až zhruba od 45 minut.",
+    "The longer the nap, the higher the mortality. For heart disease the risk shoots up only from about 45 minutes."
+   ],
+   "studies": [
+    {
+     "pmid": "26158892",
+     "author": "Yamada",
+     "year": 2015,
+     "journal": "Sleep",
+     "title": "Daytime Napping and the Risk of Cardiovascular Disease and All-Cause Mortality: A Prospective Study and Dose-Response Meta-Analysis.",
+     "quote": "Then it increased slightly until about 45 min/day, followed by a sharp increase at longer nap times."
+    },
+    {
+     "pmid": "26158892",
+     "author": "Yamada",
+     "year": 2015,
+     "journal": "Sleep",
+     "title": "Daytime Napping and the Risk of Cardiovascular Disease and All-Cause Mortality: A Prospective Study and Dose-Response Meta-Analysis.",
+     "quote": "There was also a positive linear relation between nap time and all-cause mortality"
+    }
+   ]
+  },
+  {
+   "i": "denni",
+   "kind": "dose",
+   "way": "cap",
+   "say": [
+    "Nejvíc udělaly první 2 hodiny venku denně (0,90 proti půlhodině). Pak se křivka narovnala.",
+    "The first 2 hours outdoors a day did most of it (0.90 compared with half an hour). Then the curve levelled off."
+   ],
+   "studies": [
+    {
+     "pmid": "40444275",
+     "author": "Nazeeh",
+     "year": 2025,
+     "journal": "Environ Epidemiol",
+     "title": "The association between time spent outdoors during daylight and mortality among participants of the Adventist Health Study 2 Cohort.",
+     "quote": "We observed nonlinear (reverse J-shaped) associations between time outdoors in warmer months and the risks of all-cause, CVD, and noncancer non-CVD mortalities."
+    },
+    {
+     "pmid": "40444275",
+     "author": "Nazeeh",
+     "year": 2025,
+     "journal": "Environ Epidemiol",
+     "title": "The association between time spent outdoors during daylight and mortality among participants of the Adventist Health Study 2 Cohort.",
+     "quote": "Compared with spending 30 min/day during daylight in warmer months, spending 2 hours/day was associated with a lower risk of all-cause (hazard ratio: 0.90; 95% confidence interval = 0.86, 0.93)"
+    }
+   ]
+  },
+  {
+   "i": "tma",
+   "kind": "dose",
+   "way": "bright",
+   "say": [
+    "Čím světlejší noc, tím vyšší úmrtnost. U lidí s dost světlou nocí vyšla 1,15, u desetiny s nejsvětlejší 1,21.",
+    "The brighter the night, the higher the mortality. People with fairly bright nights came out at 1.15, the tenth with the brightest at 1.21."
+   ],
+   "studies": [
+    {
+     "pmid": "39405349",
+     "author": "Windred",
+     "year": 2024,
+     "journal": "Proc Natl Acad Sci U S A",
+     "title": "Brighter nights and darker days predict higher mortality risk: A prospective analysis of personal light exposure in >88,000 individuals.",
+     "quote": "Individuals with brighter day light had incrementally lower all-cause mortality risk (adjusted-HR ranges: 0.84 to 0.90 [50 to 70th light exposure percentiles], 0.74 to 0.84 [70 to 90th], and 0.66 to 0.83 [90 to 100th]), and those with brighter night light had incrementally higher all-cause mortality risk (aHR ranges: 1.15 to 1.18 [70 to 90th], and 1.21 to 1.34 [90 to 100th]), compared to individuals in darker environments (0 to 50th percentiles)."
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "kind": "dose",
+   "way": "wait",
+   "say": [
+    "Nejmíň umírali lidé, kteří poprvé jedli mezi 7. a 8. hodinou. Mezi 8. a 10. vyšlo 1,10, do 12 hodin 1,19 a po poledni 1,29. Studie sledovala 31 044 Američanů.",
+    "People who first ate between 7 and 8 in the morning died least. Between 8 and 10 it came out at 1.10, by 12 at 1.19 and after noon at 1.29. The study followed 31,044 Americans."
+   ],
+   "studies": [
+    {
+     "pmid": "42538400",
+     "author": "Hu",
+     "year": 2026,
+     "journal": "Eur J Clin Nutr",
+     "title": "Meal timing and eating window with all-cause and cardiovascular mortality and life expectancy: population-based cohort study.",
+     "quote": "Compared with a first meal within 7:00-8:00, the hazard ratios (HRs) and 95% CIs of all-cause mortality were 1.10 (1.02-1.18), 1.19 (1.05-1.34), and 1.29 (1.10-1.51) for a first meal within 8:00-10:00, 10:00-12:00, and after 12:00, respectively."
+    },
+    {
+     "pmid": "42538400",
+     "author": "Hu",
+     "year": 2026,
+     "journal": "Eur J Clin Nutr",
+     "title": "Meal timing and eating window with all-cause and cardiovascular mortality and life expectancy: population-based cohort study.",
+     "quote": "This cohort study included 31,044 adults aged 40 years and older from the National Health and Nutrition Examination Survey 1999-2018."
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Bezpečná dávka není. I kdo kouřil míň než 1 cigaretu denně, měl úmrtnost 1,64. Od 1 do 10 cigaret vyšla 1,87.",
+    "There is no safe dose. Even people who smoked less than 1 cigarette a day had a mortality of 1.64. From 1 to 10 cigarettes it came out at 1.87."
+   ],
+   "studies": [
+    {
+     "pmid": "27918784",
+     "author": "Inoue-Choi",
+     "year": 2017,
+     "journal": "JAMA Intern Med",
+     "title": "Association of Long-term, Low-Intensity Smoking With All-Cause and Cause-Specific Mortality in the National Institutes of Health-AARP Diet and Health Study.",
+     "quote": "Relative to never smokers, consistent smokers of fewer than 1 CPD (HR, 1.64; 95% CI, 1.07-2.51) and 1 to 10 CPD (HR, 1.87; 95% CI, 1.64-2.13) had a higher all-cause mortality risk."
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Do 100 gramů týdně, to je asi pět piv, je škoda malá. Kdo pil od 200 do 350 gramů, přišel ve 40 letech o 1 až 2 roky života, nad 350 gramů o 4 až 5 let.",
+    "Up to 100 grams a week, about five beers, the harm is small. People who drank 200 to 350 grams lost 1 to 2 years of life at age 40, above 350 grams 4 to 5 years."
+   ],
+   "studies": [
+    {
+     "pmid": "29676281",
+     "author": "Wood",
+     "year": 2018,
+     "journal": "Lancet",
+     "title": "Risk thresholds for alcohol consumption: combined analysis of individual-participant data for 599 912 current drinkers in 83 prospective studies.",
+     "quote": "For all-cause mortality, we recorded a positive and curvilinear association with the level of alcohol consumption, with the minimum mortality risk around or below 100 g per week."
+    },
+    {
+     "pmid": "29676281",
+     "author": "Wood",
+     "year": 2018,
+     "journal": "Lancet",
+     "title": "Risk thresholds for alcohol consumption: combined analysis of individual-participant data for 599 912 current drinkers in 83 prospective studies.",
+     "quote": "In comparison to those who reported drinking >0-≤100 g per week, those who reported drinking >100-≤200 g per week, >200-≤350 g per week, or >350 g per week had lower life expectancy at age 40 years of approximately 6 months, 1-2 years, or 4-5 years, respectively."
+    },
+    {
+     "pmid": "38465993",
+     "author": "Sarich",
+     "year": 2024,
+     "journal": "Addiction",
+     "title": "The association between alcohol consumption and all-cause mortality: An umbrella review of systematic reviews using lifetime abstainers or low-volume drinkers as a reference group.",
+     "quote": "The one review at low risk of bias reported monotonically increased risk with greater consumption (RRs = 1.02, 1.13, 1.33 and 1.52 for low-, medium-, high- and higher-volume drinking, respectively, compared with occasional drinking)."
+    }
+   ]
+  },
+  {
+   "i": "spanek",
+   "kind": "dose",
+   "way": "mid",
+   "say": [
+    "Nejlíp vyšlo zhruba 7 hodin. Každá hodina pod tím zvedla úmrtnost málo (1,06), každá nad tím víc (1,13). Dlouhý spánek ale bývá spíš známka nemoci.",
+    "About 7 hours came out best. Every hour below that raised mortality a little (1.06), every hour above it more (1.13). But long sleep is often a sign of illness."
+   ],
+   "studies": [
+    {
+     "pmid": "28889101",
+     "author": "Yin",
+     "year": 2017,
+     "journal": "J Am Heart Assoc",
+     "title": "Relationship of Sleep Duration With All-Cause Mortality and Cardiovascular Events: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "U-shaped associations were indicated between sleep duration and risk of all outcomes, with the lowest risk observed for ≈7-hour sleep duration per day, which was varied little by sex."
+    },
+    {
+     "pmid": "28889101",
+     "author": "Yin",
+     "year": 2017,
+     "journal": "J Am Heart Assoc",
+     "title": "Relationship of Sleep Duration With All-Cause Mortality and Cardiovascular Events: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "For all-cause mortality, when sleep duration was <7 hours per day, the pooled relative risk (RR) was 1.06 (95% CI, 1.04-1.07) per 1-hour reduction; when sleep duration was >7 hours per day, the pooled RR was 1.13 (95% CI, 1.11-1.15) per 1-hour increment."
+    }
+   ]
+  },
+  {
+   "i": "sauna",
+   "kind": "dose",
+   "way": "dmore",
+   "say": [
+    "Čím častěji do sauny chodili, tím nižší úmrtnost. Jak dlouho v ní seděli, ale na celkovou úmrtnost vliv nemělo.",
+    "The more often they went to the sauna, the lower the mortality. How long they sat in it made no difference to total mortality."
+   ],
+   "studies": [
+    {
+     "pmid": "25705824",
+     "author": "Laukkanen",
+     "year": 2015,
+     "journal": "JAMA Intern Med",
+     "title": "Association between sauna bathing and fatal cardiovascular and all-cause mortality events.",
+     "quote": "Similar associations were found with CHD, CVD, and all-cause mortality (P for trend ≤.005)."
+    },
+    {
+     "pmid": "25705824",
+     "author": "Laukkanen",
+     "year": 2015,
+     "journal": "JAMA Intern Med",
+     "title": "Association between sauna bathing and fatal cardiovascular and all-cause mortality events.",
+     "quote": "Compared with men having a sauna bathing session of less than 11 minutes, the adjusted hazard ratio for SCD was 0.93 (95% CI, 0.67-1.28) for sauna bathing sessions of 11 to 19 minutes and 0.48 (95% CI, 0.31-0.75) for sessions lasting more than 19 minutes (P for trend = .002); significant inverse associations were also observed for fatal CHDs and fatal CVDs (P for trend ≤.03) but not for all-cause mortality events."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "dose",
+   "way": "clean",
+   "say": [
+    "Bezpečná hranice se nenašla. Úmrtnost klesala i tam, kde už bylo prachu úplně nejmíň.",
+    "No safe threshold was found. Mortality kept falling even where there was the least dust of all."
+   ],
+   "studies": [
+    {
+     "pmid": "38039140",
+     "author": "Chen",
+     "year": 2023,
+     "journal": "Environ Health Perspect",
+     "title": "Long-Term Exposure to Low-Level PM2.5 and Mortality: Investigation of Heterogeneity by Harmonizing Analyses in Large Cohort Studies in Canada, United States, and Europe.",
+     "quote": "Shape of the CRFs differed across cohorts but generally showed associations down to the lowest observed PM2.5 levels."
+    },
+    {
+     "pmid": "38039140",
+     "author": "Chen",
+     "year": 2023,
+     "journal": "Environ Health Perspect",
+     "title": "Long-Term Exposure to Low-Level PM2.5 and Mortality: Investigation of Heterogeneity by Harmonizing Analyses in Large Cohort Studies in Canada, United States, and Europe.",
+     "quote": "A common CRF suggested a monotonically increased risk down to the lowest exposure level."
+    }
+   ]
+  },
+  {
+   "i": "konopi",
+   "kind": "dose",
+   "way": "dless",
+   "say": [
+    "Čím víc dní v měsíci lidé konopí užívali, tím častěji prodělali infarkt nebo mrtvici. U denních uživatelů vyšlo 1,25 a 1,42. Studie se ale ptala jen jednou, takže nepozná, co bylo dřív.",
+    "The more days a month people used cannabis, the more often they had had a heart attack or stroke. Daily users came out at 1.25 and 1.42. But the study asked only once, so it cannot tell which came first."
+   ],
+   "studies": [
+    {
+     "pmid": "38415581",
+     "author": "Jeffers",
+     "year": 2024,
+     "journal": "J Am Heart Assoc",
+     "title": "Association of Cannabis Use With Cardiovascular Outcomes Among US Adults.",
+     "quote": "The adjusted odds ratio (aOR) for the association of daily cannabis use and coronary heart disease, myocardial infarction, stroke, and the composite outcome (coronary heart disease, myocardial infarction, and stroke) was 1.16 (95% CI, 0.98-1.38), 1.25 (95% CI, 1.07-1.46), 1.42 (95% CI, 1.20-1.68), and 1.28 (95% CI, 1.13-1.44), respectively, with proportionally lower log odds for days of use between 0 and 30 days per month"
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "kind": "rev",
+   "way": "weaker",
+   "say": [
+    "Část účinku byl klam, protože nemocní chodí míň. Když patnáct studií vynechalo úmrtí z prvních 2 let, účinek zeslábl, ale zůstal průkazný.",
+    "Part of the effect was an illusion, because ill people walk less. When fifteen studies left out deaths in the first 2 years, the effect weakened but stayed clear."
+   ],
+   "studies": [
+    {
+     "pmid": "35247352",
+     "author": "Paluch",
+     "year": 2022,
+     "journal": "Lancet Public Health",
+     "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts.",
+     "quote": "Sensitivity analyses excluding deaths within the first 2 years of follow-up showed the association between steps per day quartiles and mortality was attenuated but remained significant",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "rev",
+   "way": "weaker",
+   "say": [
+    "Část účinku byl klam, protože nemocní se hýbou míň. Když vědci počítali až úmrtí po 2 letech, zmenšil se z 0,78 na 0,85, u dlouhodobého průměru z 0,87 na 0,90. Pak už se skoro neměnil, ani s odstupem 12 let.",
+    "Part of the effect was an illusion, because ill people move less. When researchers counted only deaths after 2 years, it shrank from 0.78 to 0.85, and for the long-term average from 0.87 to 0.90. After that it barely changed, even with a gap of 12 years."
+   ],
+   "studies": [
+    {
+     "pmid": "33428024",
+     "author": "Lee",
+     "year": 2021,
+     "journal": "Eur J Epidemiol",
+     "title": "Physical activity and all-cause and cause-specific mortality: assessing the impact of reverse causation and measurement error in two large prospective cohorts.",
+     "quote": "The pooled multivariable-adjusted HR (95% CI) of all-cause mortality per 10 MET-hour/week was 0.95 (0.94-0.96) for baseline PA, 0.78 (0.77-0.79) for simple updated PA and 0.87 (0.86-0.88) for cumulative average PA in the range of 0-50 MET-hour/week."
+    },
+    {
+     "pmid": "33428024",
+     "author": "Lee",
+     "year": 2021,
+     "journal": "Eur J Epidemiol",
+     "title": "Physical activity and all-cause and cause-specific mortality: assessing the impact of reverse causation and measurement error in two large prospective cohorts.",
+     "quote": "Application of 2-year lag substantially reduced the apparent reverse causation (0.85 (0.84-0.86) for simple updated PA and 0.90 (0.89-0.91) for cumulative average PA), and 4-12-year lags had minimal additional effects."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních dvou let (0,74).",
+    "It still holds without deaths in the first two years (0.74)."
+   ],
+   "studies": [
+    {
+     "pmid": "31269682",
+     "author": "Amba",
+     "year": 2019,
+     "journal": "Nutrients",
+     "title": "Nut and Peanut Butter Consumption and Mortality in the National Institutes of Health-AARP Diet and Health Study.",
+     "quote": "After excluding the first two years of follow-up for the nut intake cohort, the association was similar to the overall estimate (HR C4 vs C1 = 0.74, 95% CI = 0.64, 0.86, p ≤ 0.001).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních 2 let (0,71). Tahle studie navíc nevěřila dotazníku a jídelníček poznala z krve a moči.",
+    "It still holds without deaths in the first 2 years (0.71). This study also did not rely on questionnaires and read the diet from blood and urine."
+   ],
+   "studies": [
+    {
+     "pmid": "34814922",
+     "author": "Hidalgo-Liberona",
+     "year": 2021,
+     "journal": "BMC Med",
+     "title": "Adherence to the Mediterranean diet assessed by a novel dietary biomarker score and mortality in older adults: the InCHIANTI cohort study.",
+     "quote": "The inverse associations between dietary biomarker-MDS and all-cause and CVD mortality were confirmed in the sensitivity analyses after exclusion of participants who died in the first 2 years of follow-up (HR T3vs.T1 dietary biomarker-MDS 0.71; 95%CI 0.55, 0.90;",
+     "full": 1
+    },
+    {
+     "pmid": "34814922",
+     "author": "Hidalgo-Liberona",
+     "year": 2021,
+     "journal": "BMC Med",
+     "title": "Adherence to the Mediterranean diet assessed by a novel dietary biomarker score and mortality in older adults: the InCHIANTI cohort study.",
+     "quote": "The baseline levels of the following dietary biomarkers were chosen: urinary total polyphenols and resveratrol metabolites, and plasma carotenoids, selenium, vitamin B12, linolenic, eicosapentaenoic and docosahexaenoic acids, and the mono-unsaturated/saturated fatty acid ratio."
+    }
+   ]
+  },
+  {
+   "i": "olivovy",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 2 let sledování.",
+    "It still holds without the first 2 years of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "36241725",
+     "author": "Donat-Vargas",
+     "year": 2023,
+     "journal": "Eur J Clin Nutr",
+     "title": "Only virgin type of olive oil consumption reduces the risk of mortality. Results from a Mediterranean population-based cohort.",
+     "quote": "The inverse association between OO consumption and all-cause and cardiovascular mortality remained robust in sensitivity analyses after excluding the first 2 years of follow-up (data not shown).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "chilli",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních dvou let. Nezmizelo to, ani když vědci odečetli vředy a další nemoci trávení, kvůli kterým lidé pálivé jídlo vynechávají.",
+    "It still holds without deaths in the first two years. Nor did it vanish after allowing for ulcers and other digestive diseases, which put people off spicy food."
+   ],
+   "studies": [
+    {
+     "pmid": "26242395",
+     "author": "Lv",
+     "year": 2015,
+     "journal": "BMJ",
+     "title": "Consumption of spicy foods and total and cause specific mortality: population based cohort study.",
+     "quote": "Moreover, the results remained largely unchanged when we excluded participants dying during the first two years of follow-up from analyses or additionally adjusted for several major digestive system diseases that might deter people from consuming spicy foods.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 2 let sledování.",
+    "It still holds without the first 2 years of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "36976560",
+     "author": "Thompson",
+     "year": 2023,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Healthful Plant-based Diet Adherence With Risk of Mortality and Major Chronic Diseases Among Adults in the UK.",
+     "quote": "When participants who had an event or were censored in the first 2 years of follow-up were excluded, results from Cox proportional hazards regression analyses on all end points remained similar",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Bez úmrtí z prvního roku vyšel účinek dokonce silnější (0,58 u sedmi a víc porcí denně).",
+    "Without deaths in the first year the effect even came out stronger (0.58 for seven or more portions a day)."
+   ],
+   "studies": [
+    {
+     "pmid": "24687909",
+     "author": "Oyebode",
+     "year": 2014,
+     "journal": "J Epidemiol Community Health",
+     "title": "Fruit and vegetable consumption and all-cause, cancer and CVD mortality: analysis of Health Survey for England data.",
+     "quote": "This association was more pronounced when excluding deaths within a year of baseline (0.58 (0.46 to 0.71))."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních 2 až 4 let.",
+    "It still holds without deaths in the first 2 to 4 years."
+   ],
+   "studies": [
+    {
+     "pmid": "21321288",
+     "author": "Park",
+     "year": 2011,
+     "journal": "Arch Intern Med",
+     "title": "Dietary fiber intake and mortality in the NIH-AARP diet and health study.",
+     "quote": "In addition, we analyzed the data by excluding death occurring the first 2 to 4 years of follow-up and found no change in results.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních 5 let. V menší španělské studii ale některé výsledky bez prvních 2 let přestaly být průkazné.",
+    "It still holds without deaths in the first 5 years. In a smaller Spanish study, though, some results were no longer clear without the first 2 years."
+   ],
+   "studies": [
+    {
+     "pmid": "37141249",
+     "author": "Kityo",
+     "year": 2023,
+     "journal": "PLoS One",
+     "title": "The intake of ultra-processed foods, all-cause, cancer and cardiovascular mortality in the Korean Genome and Epidemiology Study-Health Examinees (KoGES-HEXA) cohort.",
+     "quote": "In the sensitivity analyses, the HR were consistent even after excluding participants who died within the first 5-years of follow-up",
+     "full": 1
+    },
+    {
+     "pmid": "34348832",
+     "author": "Romero Ferreiro",
+     "year": 2022,
+     "journal": "Public Health Nutr",
+     "title": "Ultra-processed food intake and all-cause mortality: DRECE cohort study.",
+     "quote": "some associations were no longer significant, in particular under the scenarios of excluding participants aged less than 18 years, excluding the first 2 years of follow-up",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 2 let sledování.",
+    "It still holds without the first 2 years of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "30673923",
+     "author": "van den Brandt",
+     "year": 2019,
+     "journal": "Eur J Epidemiol",
+     "title": "Red meat, processed meat, and other dietary protein sources and risk of overall and cause-specific mortality in The Netherlands Cohort Study.",
+     "quote": "Analyses excluding the first 2 years of follow-up showed similar results (data not shown).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "kava",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez lidí, kteří zemřeli do 8 let od začátku studie.",
+    "It still holds without people who died within 8 years of the start."
+   ],
+   "studies": [
+    {
+     "pmid": "28693038",
+     "author": "Gunter",
+     "year": 2017,
+     "journal": "Ann Intern Med",
+     "title": "Coffee Drinking and Mortality in 10 European Countries: A Multinational Cohort Study.",
+     "quote": "Reverse causality may have biased the findings; however, results did not differ after exclusion of participants who died within 8 years of baseline."
+    }
+   ]
+  },
+  {
+   "i": "caj",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 2 let sledování.",
+    "It still holds without the first 2 years of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "28135196",
+     "author": "Zhao",
+     "year": 2017,
+     "journal": "J Epidemiol",
+     "title": "Green tea consumption and cause-specific mortality: Results from two prospective cohort studies in China.",
+     "quote": "In our sensitivity analysis, exclusion of the first 2 years of follow-up did not substantially change the findings.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 5 let (0,88). Nemocí na začátku to tedy není. Proti čokoládě mluví jiná zkouška, ta na klam.",
+    "It still holds without the first 5 years (0.88). So illness at the start does not explain it. It is another test that speaks against chocolate, the bias check."
+   ],
+   "studies": [
+    {
+     "pmid": "35460393",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "Eur J Epidemiol",
+     "title": "Relationship between chocolate consumption and overall and cause-specific mortality, systematic review and updated meta-analysis.",
+     "quote": "Our findings remained unchanged when we excluded the first 5 years of cohort follow-up (overall mortality, fifth versus first category: HR = 0.88, 95% CI: 0.84, 0.92;",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "fastfood",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Úmrtí z prvního roku studie rovnou vynechala a výsledek přesto vyšel.",
+    "The study left out deaths in the first year from the start, and the result still came out."
+   ],
+   "studies": [
+    {
+     "pmid": "27338763",
+     "author": "Barrington",
+     "year": 2016,
+     "journal": "Public Health Nutr",
+     "title": "Mortality outcomes associated with intake of fast-food items and sugar-sweetened drinks among older adults in the Vitamins and Lifestyle (VITAL) study.",
+     "quote": "Deaths ( n 4187) were obtained via the Washington State death file through 2008, excluding deaths in the first year of follow-up.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "digestor",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Bez úmrtí z prvních 2 let vyšlo skoro totéž.",
+    "Without deaths in the first 2 years the result was almost the same."
+   ],
+   "studies": [
+    {
+     "pmid": "31972151",
+     "author": "Yu",
+     "year": 2020,
+     "journal": "Lancet Glob Health",
+     "title": "Cooking fuels and risk of all-cause and cardiopulmonary mortality in urban China: a prospective cohort study.",
+     "quote": "In particular, analyses excluding participants who died within the first 2 years of follow-up yielded almost the same results as in the main analyses, indicating that our results were statistically robust.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez časných úmrtí a bez lidí, kteří už byli nemocní. Studie dělila lidi podle toho, kdy přes den jedí, a nejhůř vyšel brunch místo snídaně (1,32).",
+    "It still holds without early deaths and without people who were already ill. The study sorted people by when they eat during the day, and brunch instead of breakfast came out worst (1.32)."
+   ],
+   "studies": [
+    {
+     "pmid": "43136076",
+     "author": "Zhu",
+     "year": 2026,
+     "journal": "J Glob Health",
+     "title": "Chrononutrition patterns and risk of all-cause and cause-specific mortality.",
+     "quote": "Compared with the typical eating pattern, brunch-based eating was associated with higher risks of all-cause (HR = 1.32; 95% confidence interval (CI) = 1.08-1.61)"
+    },
+    {
+     "pmid": "43136076",
+     "author": "Zhu",
+     "year": 2026,
+     "journal": "J Glob Health",
+     "title": "Chrononutrition patterns and risk of all-cause and cause-specific mortality.",
+     "quote": "Sensitivity analyses excluding early deaths and baseline chronic diseases showed generally consistent findings."
+    }
+   ]
+  },
+  {
+   "i": "lehky",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 2 let sledování.",
+    "It still holds without the first 2 years of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "41201595",
+     "author": "Sun",
+     "year": 2025,
+     "journal": "J Sport Health Sci",
+     "title": "Associations of accelerometer-measured light-intensity physical activity with mortality and incidence of cardiovascular diseases and cancers: A prospective cohort study.",
+     "quote": "Consistent with the primary analysis, exclusion of the first 2 years did not alter the results.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "tempo",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Nemocní chodí pomaleji, tím to ale není celé. I bez úmrtí z prvních 2 let umírali pomalí chodci skoro dvakrát častěji (1,80).",
+    "Ill people walk more slowly, but that is not the whole story. Even without deaths in the first 2 years, slow walkers died almost twice as often (1.80)."
+   ],
+   "studies": [
+    {
+     "pmid": "22361996",
+     "author": "Elbaz",
+     "year": 2013,
+     "journal": "Age (Dordr)",
+     "title": "Association of walking speed in late midlife with mortality: results from the Whitehall II cohort study.",
+     "quote": "In sensitivity analyses, we excluded deaths occurring within the first 2 years of follow-up ( N = 44); the association between walking speed and mortality remained unchanged for all-cause (HR = 1.80 [1.34–2.42]).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "kind": "rev",
+   "way": "mixed",
+   "say": [
+    "Studie se neshodnou. V souhrnu tří kratších sledování souvislost vydržela i bez úmrtí z prvního roku. Když ale jiná studie měřila sezení přístrojem a vynechala prvních 5 let, průkazná nebyla.",
+    "Studies disagree. In a review, three shorter studies still saw the link without deaths in the first year. But when another study measured sitting with a device and left out the first 5 years, the link was not clear."
+   ],
+   "studies": [
+    {
+     "pmid": "24236168",
+     "author": "Chau",
+     "year": 2013,
+     "journal": "PLoS One",
+     "title": "Daily sitting time and all-cause mortality: a meta-analysis.",
+     "quote": "Nonetheless, all three studies that had a short follow up period conducted sensitivity analyses in order to check for potential reverse causality (at least by excluding people who died in the first year), and all three reported similar associations between sitting time and all-cause mortality in their sensitivity analyses",
+     "full": 1
+    },
+    {
+     "pmid": "32169059",
+     "author": "Tarp",
+     "year": 2020,
+     "journal": "Int J Behav Nutr Phys Act",
+     "title": "Accelerometer-measured physical activity and sedentary time in a cohort of US adults followed for up to 13 years: the influence of removing early follow-up on associations with mortality.",
+     "quote": "In order to yield measures of association hypothesized as minimally influenced by reverse causation bias the primary analysis excluded individuals with < 5 years of follow-up."
+    },
+    {
+     "pmid": "32169059",
+     "author": "Tarp",
+     "year": 2020,
+     "journal": "Int J Behav Nutr Phys Act",
+     "title": "Accelerometer-measured physical activity and sedentary time in a cohort of US adults followed for up to 13 years: the influence of removing early follow-up on associations with mortality.",
+     "quote": "Associations for light intensity physical activity and sedentary time were smaller in magnitude and all confidence intervals included unity."
+    }
+   ]
+  },
+  {
+   "i": "televize",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních pěti let. Proti televizi mluví jiná zkouška, ta na klam.",
+    "It still holds without deaths in the first five years. It is another test that casts doubt on TV, the bias check."
+   ],
+   "studies": [
+    {
+     "pmid": "37225520",
+     "author": "Teramoto",
+     "year": 2023,
+     "journal": "J Atheroscler Thromb",
+     "title": "Television Viewing Time and All-cause and Cardiovascular Disease Mortality Among Japanese Adults with and without a History of Stroke or Myocardial Infarction.",
+     "quote": "However, the association between TV viewing time and mortality remained statistically significant when deaths during the first five years were excluded.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních 2 let.",
+    "It still holds without deaths in the first 2 years."
+   ],
+   "studies": [
+    {
+     "pmid": "38831478",
+     "author": "Shailendra",
+     "year": 2024,
+     "journal": "Int J Epidemiol",
+     "title": "Weight training and risk of all-cause, cardiovascular disease and cancer mortality among older adults.",
+     "quote": "(ii) censoring deaths within the first 2 years of follow-up.",
+     "full": 1
+    },
+    {
+     "pmid": "38831478",
+     "author": "Shailendra",
+     "year": 2024,
+     "journal": "Int J Epidemiol",
+     "title": "Weight training and risk of all-cause, cardiovascular disease and cancer mortality among older adults.",
+     "quote": "The results of sensitivity analyses investigating the potential impact of reverse causation, confounding by chronic conditions and selection bias, were not meaningfully different from the original analyses",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "siesta",
+   "kind": "rev",
+   "way": "weaker",
+   "say": [
+    "Když se vyřadili lidé, kterým už se na začátku horšila paměť, souvislost zeslábla. Část rozdílu tedy mohla dělat začínající demence, ne šlofík.",
+    "When people whose memory was already failing were left out, the link weakened. So part of the gap may have come from early dementia, not from naps."
+   ],
+   "studies": [
+    {
+     "pmid": "42008265",
+     "author": "Gao",
+     "year": 2026,
+     "journal": "JAMA Netw Open",
+     "title": "Objectively Measured Daytime Napping Patterns and All-Cause Mortality in Older Adults.",
+     "quote": "The findings were generally consistent in sensitivity analyses, though the associations were attenuated among participants without cognitive impairment",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "denni",
+   "kind": "rev",
+   "way": "weaker",
+   "say": [
+    "Souvislost vydržela i bez prvních 2 let sledování. Některé odhady ale zeslábly.",
+    "The link held even without the first 2 years of follow-up. Some estimates did weaken, though."
+   ],
+   "studies": [
+    {
+     "pmid": "40444275",
+     "author": "Nazeeh",
+     "year": 2025,
+     "journal": "Environ Epidemiol",
+     "title": "The association between time spent outdoors during daylight and mortality among participants of the Adventist Health Study 2 Cohort.",
+     "quote": "We excluded the first 2 years of the follow-up to evaluate reverse causation by preclinical diseases. The exclusion did not consistently weaken our mortality risk estimates, and the HR of all-cause and noncancer mortalities was still significantly inverse (not reported).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "smysl",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Smysl života neztráceli jen umírající. Bez úmrtí z prvního roku platí dál, v japonské studii i bez prvních 5 let.",
+    "It was not just dying people losing their sense of purpose. It still holds without deaths in the first year, and in a Japanese study even without the first 5 years."
+   ],
+   "studies": [
+    {
+     "pmid": "42417009",
+     "author": "Sutin",
+     "year": 2026,
+     "journal": "Psychol Med",
+     "title": "Purpose in life and mortality: A meta-analysis of the published literature and individual-participant data of 488,765 participants followed for up to 32 years.",
+     "quote": "The supplemental analysis that excluded participants who died within 1 year of their assessment of purpose, however, found that the association remained significant, excluding participants with impending mortality.",
+     "full": 1
+    },
+    {
+     "pmid": "36216422",
+     "author": "Miyazaki",
+     "year": 2022,
+     "journal": "BMJ Open",
+     "title": "Purpose in life (Ikigai) and employment status in relation to cardiovascular mortality: the Japan Collaborative Cohort Study.",
+     "quote": "Such an inverse association remained even after excluding early deaths within 5 years from the baseline survey."
+    }
+   ]
+  },
+  {
+   "i": "vztahy",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Osamělost nezačíná až s nemocí. Souvislost byla stejná, i když se vynechala úmrtí z prvních deseti let.",
+    "Loneliness does not begin only with illness. The link was the same even without deaths in the first ten years."
+   ],
+   "studies": [
+    {
+     "pmid": "39288835",
+     "author": "Deason",
+     "year": 2025,
+     "journal": "J Affect Disord",
+     "title": "Neuroticism, loneliness, all-cause and cause-specific mortality: A 17-year study of nearly 500,000 individuals.",
+     "quote": "However, contrary to expectations from reverse causality, the associations were similar when excluding deaths within the first five or ten years of follow-up."
+    }
+   ]
+  },
+  {
+   "i": "manzelstvi",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních 5 let.",
+    "It still holds without deaths in the first 5 years."
+   ],
+   "studies": [
+    {
+     "pmid": "35639382",
+     "author": "Leung",
+     "year": 2022,
+     "journal": "JAMA Netw Open",
+     "title": "Association of Marital Status With Total and Cause-Specific Mortality in Asia.",
+     "quote": "The results were similar after excluding deaths occurring within the first 5 years, which confirmed the robustness of our findings.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "hudba",
+   "kind": "rev",
+   "way": "weaker",
+   "say": [
+    "Kdo je nemocný, koníčků nechává. Bez úmrtí z prvního roku účinek trochu zeslábl, ale zůstal.",
+    "Ill people give up their hobbies. Without deaths in the first year the effect weakened a little but stayed."
+   ],
+   "studies": [
+    {
+     "pmid": "40377034",
+     "author": "Zhang",
+     "year": 2025,
+     "journal": "J Glob Health",
+     "title": "Association of changes in overall and specific leisure activities with long-term all-cause mortality in older adults: a nationwide cohort study.",
+     "quote": "When excluding older participants who died in the first year, the HRs of all-cause mortality for change in LAs showed slight reduction, but the overall conclusions remained robust.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "kultura",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez úmrtí z prvních dvou let. Nemocí na začátku to tedy není, na vině jsou nejspíš jiné rozdíly mezi lidmi.",
+    "It still holds without deaths in the first two years. So illness at the start does not explain it, other differences between people probably do."
+   ],
+   "studies": [
+    {
+     "pmid": "31852659",
+     "author": "Fancourt",
+     "year": 2019,
+     "journal": "BMJ",
+     "title": "The art of life and death: 14 year follow-up analyses of associations between arts engagement and mortality in the English Longitudinal Study of Ageing.",
+     "quote": "Results were maintained when we excluded deaths within the first two years after baseline (supplementary table 8).",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "stres",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Bez prvního roku sledování se výsledek skoro nezměnil.",
+    "Without the first year of follow-up the result barely changed."
+   ],
+   "studies": [
+    {
+     "pmid": "22422919",
+     "author": "von Bonsdorff",
+     "year": 2012,
+     "journal": "BMJ Open",
+     "title": "Job strain among blue-collar and white-collar employees as a determinant of total mortality: a 28-year population-based follow-up.",
+     "quote": "In sensitivity analyses, we excluded the first year of follow-up in the Cox regression models to avoid reverse causation, but, as this hardly affected the HRs, all participants were included in the analyses.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "nocni",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvního roku sledování.",
+    "It still holds without the first year of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "42596889",
+     "author": "Huang",
+     "year": 2026,
+     "journal": "J Glob Health",
+     "title": "Role of Life's Essential 8 in the association of night shift work with cardiovascular disease and mortality: a prospective cohort study of UK Biobank participants.",
+     "quote": "Sensitivity analyses, excluding participants who developed outcomes within the first year of follow-up, yielded similar associations between night shift work and both CVD and all-cause mortality.",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "pravidelny",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez časných úmrtí a bez lidí, kteří měli na začátku rakovinu.",
+    "It still holds without early deaths and without people who had cancer at the start."
+   ],
+   "studies": [
+    {
+     "pmid": "42871050",
+     "author": "Bai",
+     "year": 2026,
+     "journal": "Front Med (Lausanne)",
+     "title": "Night-to-night sleep variability and all-cause and cardiovascular mortality: a prospective cohort study with a complementary in vitro circadian-disruption experiment.",
+     "quote": "Primary all-cause mortality estimates were similar after additional adjustment for valid recording days, participant mean sleep duration, or NHANES cycle; after exclusion of early deaths or baseline cancer; and in complete-case analyses",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "rev",
+   "way": "stays",
+   "say": [
+    "Platí dál i bez prvních 3 let sledování.",
+    "It still holds without the first 3 years of follow-up."
+   ],
+   "studies": [
+    {
+     "pmid": "23107252",
+     "author": "Pirie",
+     "year": 2013,
+     "journal": "Lancet",
+     "title": "The 21st century hazards of smoking and benefits of stopping: a prospective study of one million women in the UK.",
+     "quote": "Excluding the first 3 years of follow-up did not materially alter any of these 30 risk ratios",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "alkohol",
+   "kind": "rev",
+   "way": "myth",
+   "say": [
+    "Na Kubě umírali abstinenti asi o 10 % častěji než ti, kdo pijí málo. Bez úmrtí z prvních let ale rozdíl skoro zmizel: mezi abstinenty bylo prostě víc nemocných. Skleničku kvůli zdraví tedy nepij.",
+    "In Cuba people who did not drink died about 10% more often than light drinkers. But without deaths in the first years the gap almost vanished: more of the non-drinkers were simply ill. So do not drink a glass for your health."
+   ],
+   "studies": [
+    {
+     "pmid": "33768200",
+     "author": "Armas Rojas",
+     "year": 2021,
+     "journal": "EClinicalMedicine",
+     "title": "Alcohol consumption and cause-specific mortality in Cuba: prospective study of 120 623 adults.",
+     "quote": "Non-drinkers had ∼10% higher risk (RR 1.11 [1.09-1.14]) of all-cause mortality than those in the lowest category of weekly alcohol consumption (<1 bottle/week), but this association was almost completely attenuated on exclusion of early follow-up."
+    }
+   ]
+  },
+  {
+   "i": "vzduch",
+   "kind": "grade",
+   "way": "high",
+   "say": [
+    "Odborníci, kteří připravují podklady pro WHO, prošli 106 studií. Že prach ve vzduchu zvyšuje úmrtnost, dostalo nejvyšší stupeň jistoty. U sledování lidí je to vzácné.",
+    "Experts preparing the ground for WHO went through 106 studies. That dust in the air raises mortality got the highest degree of certainty. For follow-up studies that is rare."
+   ],
+   "studies": [
+    {
+     "pmid": "39399882",
+     "author": "Orellano",
+     "year": 2024,
+     "journal": "Int J Public Health",
+     "title": "Long-Term Exposure to Particulate Matter and Mortality: An Update of the WHO Global Air Quality Guidelines Systematic Review and Meta-Analysis.",
+     "quote": "We included 106 studies in the meta-analysis, 46 studies from the previous review and 60 from this update."
+    },
+    {
+     "pmid": "39399882",
+     "author": "Orellano",
+     "year": 2024,
+     "journal": "Int J Public Health",
+     "title": "Long-Term Exposure to Particulate Matter and Mortality: An Update of the WHO Global Air Quality Guidelines Systematic Review and Meta-Analysis.",
+     "quote": "Both associations of all-cause mortality with PM 2.5 and PM 10 were rated as high certainty",
+     "full": 1
+    }
+   ]
+  },
+  {
+   "i": "kroky",
+   "kind": "grade",
+   "way": "modhigh",
+   "say": [
+    "Jeden posudek dává střední jistotu, druhý nejvyšší, protože účinek je velký a roste s počtem kroků.",
+    "One review gives moderate certainty, another the highest, because the effect is large and grows with the number of steps."
+   ],
+   "studies": [
+    {
+     "pmid": "40713949",
+     "author": "Ding",
+     "year": 2025,
+     "journal": "Lancet Public Health",
+     "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis.",
+     "quote": "The evidence certainty was moderate for all outcomes except for cardiovascular disease mortality (low), cancer incidence (low), physical function (low), and falls (very low)."
+    },
+    {
+     "pmid": "34417979",
+     "author": "Jayedi",
+     "year": 2022,
+     "journal": "Sports Med",
+     "title": "Daily Step Count and All-Cause Mortality: A Dose-Response Meta-analysis of Prospective Cohort Studies.",
+     "quote": "The certainty of evidence was rated strong due to upgrades for large effect size and dose-response gradient."
+    }
+   ]
+  },
+  {
+   "i": "aerobni",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Přísný souhrn z roku 2025 hodnotí důkazy jen jako náznak, ne jako přesvědčivé. Směr je ale všude stejný: kdo se hýbe, umírá míň.",
+    "A strict 2025 review rates the evidence only as suggestive, not convincing. But all of it points the same way: people who move die less."
+   ],
+   "studies": [
+    {
+     "pmid": "40042073",
+     "author": "Rahmati",
+     "year": 2025,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "Associations Between Exercise Training, Physical Activity, Sedentary Behaviour and Mortality: An Umbrella Review of Meta-Analyses.",
+     "quote": "No evidence was highly suggestive or convincing. Suggestive evidence linked any PA and SB to lower and higher risks of all-cause, cardiovascular and cancer mortality."
+    },
+    {
+     "pmid": "40042073",
+     "author": "Rahmati",
+     "year": 2025,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "Associations Between Exercise Training, Physical Activity, Sedentary Behaviour and Mortality: An Umbrella Review of Meta-Analyses.",
+     "quote": "Converging evidence supports that physical activity and sedentary behaviour are associated with lower and higher rates of all-cause, cardiovascular and cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "sezeni",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Přísný souhrn z roku 2025 hodnotí důkazy jako slabé.",
+    "A strict 2025 review rates the evidence as weak."
+   ],
+   "studies": [
+    {
+     "pmid": "40042073",
+     "author": "Rahmati",
+     "year": 2025,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "Associations Between Exercise Training, Physical Activity, Sedentary Behaviour and Mortality: An Umbrella Review of Meta-Analyses.",
+     "quote": "Weak evidence supported links between self-reported and device-measured SB and higher mortality (eHR = 1.3 [1.22-1.38] and eHR = 2.16 [1.09-4.28], respectively)."
+    }
+   ]
+  },
+  {
+   "i": "stredomorska",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Italští odborníci prošli pro národní doporučení 54 studií a dali jí střední jistotu. Starší souhrn z roku 2019 jí dal nízkou.",
+    "Italian experts went through 54 studies for their national guidelines and gave it moderate certainty. An older review from 2019 gave it low."
+   ],
+   "studies": [
+    {
+     "pmid": "41930792",
+     "author": "Nucci",
+     "year": 2026,
+     "journal": "Nutrition",
+     "title": "Adherence to the Mediterranean diet and all-cause mortality: A systematic review and meta-analysis within the Italian National Guidelines \"La Dieta Mediterranea\".",
+     "quote": "Out of 5229 screened records, 54 cohort studies were included, comprising 1 833 267 participants and 346 034 deaths."
+    },
+    {
+     "pmid": "41930792",
+     "author": "Nucci",
+     "year": 2026,
+     "journal": "Nutrition",
+     "title": "Adherence to the Mediterranean diet and all-cause mortality: A systematic review and meta-analysis within the Italian National Guidelines \"La Dieta Mediterranea\".",
+     "quote": "The overall certainty of evidence was rated as moderate."
+    },
+    {
+     "pmid": "31111871",
+     "author": "Soltani",
+     "year": 2019,
+     "journal": "Adv Nutr",
+     "title": "Adherence to the Mediterranean Diet in Relation to All-Cause Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "In conclusion, low-quality evidence from prospective cohort studies suggests an inverse association between adherence to a MedDiet and the risk of all-cause mortality"
+    }
+   ]
+  },
+  {
+   "i": "celozrnne",
+   "kind": "grade",
+   "way": "high",
+   "say": [
+    "Podle stupnice pro studie o výživě má tenhle účinek vysokou jistotu. Bílá mouka naproti tomu nízkou.",
+    "On the scale made for nutrition studies, this effect has high certainty. White flour, in contrast, has low."
+   ],
+   "studies": [
+    {
+     "pmid": "36789934",
+     "author": "Hu",
+     "year": 2023,
+     "journal": "Am J Clin Nutr",
+     "title": "Consumption of whole grains and refined grains and associated risk of cardiovascular disease events and all-cause mortality: a systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "The meta-evidence quality for the association of whole grain consumption with stroke, CHD, HF, CVD, and all-cause mortality was moderate, moderate, low, high, and high, respectively. For refined grains, all meta-evidence was of low quality."
+    }
+   ]
+  },
+  {
+   "i": "vlaknina",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Střední jistota. Druhý souhrn dává druhý nejvyšší stupeň z pěti.",
+    "Moderate certainty. Another review gives the second highest of five classes."
+   ],
+   "studies": [
+    {
+     "pmid": "37997693",
+     "author": "Mirrafiei",
+     "year": 2023,
+     "journal": "Food Funct",
+     "title": "Total and different dietary fiber subtypes and the risk of all-cause, cardiovascular, and cancer mortality: a dose-response meta-analysis of prospective cohort studies.",
+     "quote": "The certainty of evidence was rated moderate for the association of total fiber with all-cause, CVD, and cancer mortality."
+    },
+    {
+     "pmid": "40651334",
+     "author": "Veronese",
+     "year": 2025,
+     "journal": "Clin Nutr",
+     "title": "The impact of dietary fiber consumption on human health: An umbrella review of evidence from 17,155,277 individuals.",
+     "quote": "Highly suggestive evidence (Class II) supported associations with all-cause mortality, CVD, coronary heart disease and ovarian cancer."
+    }
+   ]
+  },
+  {
+   "i": "orechy",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Střední jistota. Autoři doporučují hrst ořechů nebo semínek denně každému, kdo na ně nemá alergii.",
+    "Moderate certainty. The authors recommend a handful of nuts or seeds a day to anyone without an allergy."
+   ],
+   "studies": [
+    {
+     "pmid": "36041171",
+     "author": "Balakrishna",
+     "year": 2022,
+     "journal": "Adv Nutr",
+     "title": "Consumption of Nuts and Seeds and Health Outcomes Including Cardiovascular Disease, Diabetes and Metabolic Disease, Cancer, and Mortality: An Umbrella Review.",
+     "quote": "Intake of nuts was associated with reduced risk of cardiovascular diseases and related risk factors, with moderate quality of evidence."
+    },
+    {
+     "pmid": "36041171",
+     "author": "Balakrishna",
+     "year": 2022,
+     "journal": "Adv Nutr",
+     "title": "Consumption of Nuts and Seeds and Health Outcomes Including Cardiovascular Disease, Diabetes and Metabolic Disease, Cancer, and Mortality: An Umbrella Review.",
+     "quote": "Overall, the current evidence supports dietary recommendations to consume a handful of nuts and seeds per day for people without allergies to these foods."
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Střední jistota, a to u nemocí srdce a cév. Jednotlivé druhy ovoce a zeleniny vyšly většinou hůř, takže se neupínej na jeden.",
+    "Moderate certainty, for heart disease. Single kinds of fruit and vegetables mostly came out worse, so do not fixate on one."
+   ],
+   "studies": [
+    {
+     "pmid": "33000670",
+     "author": "Zurbau",
+     "year": 2020,
+     "journal": "J Am Heart Assoc",
+     "title": "Relation of Different Fruit and Vegetable Sources With Incident Cardiovascular Outcomes: A Systematic Review and Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "The certainty of the evidence was \"very low\" to \"moderate,\" with the highest for total fruit and/or vegetables, pommes fruit, and green leafy vegetables."
+    }
+   ]
+  },
+  {
+   "i": "olivovy",
+   "kind": "grade",
+   "way": "lowmod",
+   "say": [
+    "77 % toho, co o olivovém oleji víme, má nízkou až střední jistotu.",
+    "77% of what we know about olive oil has low to moderate certainty."
+   ],
+   "studies": [
+    {
+     "pmid": "41142012",
+     "author": "Zou",
+     "year": 2025,
+     "journal": "Food Sci Nutr",
+     "title": "Cardiovascular, Metabolic and Endocrine, Cancer, Mortality, Derma, and Other Outcomes of Olive Oil and Oleic Acid: An Umbrella Review.",
+     "quote": "However, the quality of 77% of the evidence was low to moderate, as assessed by GRADE."
+    }
+   ]
+  },
+  {
+   "i": "upf",
+   "kind": "grade",
+   "way": "lowmod",
+   "say": [
+    "Jeden souhrn dává střední jistotu, druhý nízkou. Není totiž jasné, jestli škodí samo zpracování, nebo to, že je takové jídlo horší.",
+    "One review gives moderate certainty, another low. It is not clear whether the processing itself does harm or the food is simply worse."
+   ],
+   "studies": [
+    {
+     "pmid": "38363072",
+     "author": "Barbaresko",
+     "year": 2025,
+     "journal": "Crit Rev Food Sci Nutr",
+     "title": "Ultra-processed food consumption and human health: an umbrella review of systematic reviews with meta-analyses.",
+     "quote": "Moderate certainty of evidence was found for all-cause mortality (Summary Risk Ratio per 50 g: 1.02; 95% confidence Interval (CI): 1.01, 1.03)"
+    },
+    {
+     "pmid": "38363072",
+     "author": "Barbaresko",
+     "year": 2025,
+     "journal": "Crit Rev Food Sci Nutr",
+     "title": "Ultra-processed food consumption and human health: an umbrella review of systematic reviews with meta-analyses.",
+     "quote": "Discussing the NOVA concept, it remains unclear whether the processing of foods leads to increased health risks or if ultra-processed food consumption is only a measure for poor diet quality."
+    },
+    {
+     "pmid": "38418082",
+     "author": "Lane",
+     "year": 2024,
+     "journal": "BMJ",
+     "title": "Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses.",
+     "quote": "Highly suggestive (class II) evidence indicated that greater exposure to ultra-processed foods was directly associated with higher risks of incident all cause mortality (risk ratio 1.21, 1.15 to 1.27; low)"
+    }
+   ]
+  },
+  {
+   "i": "vegetarian",
+   "kind": "grade",
+   "way": "vlow",
+   "say": [
+    "Srovnání vegetariánů s ostatními má velmi nízkou jistotu, protože se studie hodně rozcházejí.",
+    "Comparing vegetarians with everyone else has very low certainty, because studies differ a lot."
+   ],
+   "studies": [
+    {
+     "pmid": "34611632",
+     "author": "Jabri",
+     "year": 2021,
+     "journal": "Am J Prev Cardiol",
+     "title": "Meta-analysis of effect of vegetarian diet on ischemic heart disease and all-cause mortality.",
+     "quote": "Over a weighted mean follow-up of 10.68 years, very low certainty of evidence concluded that a vegetarian diet compared with a non-vegetarian diet was associated with similar risk of all-cause (RR: 0.84, 95% CI: 0.65-1.07, I2 : 97%)"
+    }
+   ]
+  },
+  {
+   "i": "snidane",
+   "kind": "grade",
+   "way": "vlow",
+   "say": [
+    "Autoři hlavního souhrnu dali výsledku pro celkovou úmrtnost velmi nízkou jistotu, pro srdce a rakovinu nízkou.",
+    "The authors of the main review gave the result for total mortality very low certainty, and low for heart disease and cancer."
+   ],
+   "studies": [
+    {
+     "pmid": "38738978",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Food Funct",
+     "title": "Breakfast skipping and risk of all-cause, cardiovascular and cancer mortality among adults: a systematic review and meta-analysis of prospective cohort studies.",
+     "quote": "GRADE showed very low evidence for all-cause mortality and low evidence for CVD and cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "limonady",
+   "kind": "grade",
+   "way": "split",
+   "say": [
+    "Odborníci se neshodnou: jeden souhrn dává vysokou jistotu, druhý nízkou.",
+    "Experts disagree: one review gives high certainty, another low."
+   ],
+   "studies": [
+    {
+     "pmid": "33786594",
+     "author": "Zhang",
+     "year": 2021,
+     "journal": "Adv Nutr",
+     "title": "Association of Consumption of Sugar-Sweetened Beverages or Artificially Sweetened Beverages with Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies.",
+     "quote": "According to the NutriGrade scoring system, the quality of evidence on the associations of SSB intakes with all-cause and CVD mortality was high, and the quality of evidence on other associations was low to moderate."
+    },
+    {
+     "pmid": "34121531",
+     "author": "Pan",
+     "year": 2022,
+     "journal": "Crit Rev Food Sci Nutr",
+     "title": "Association of soft drink and 100% fruit juice consumption with all-cause mortality, cardiovascular diseases mortality, and cancer mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "An SSB-consumption increase per 250 mL/day was associated with a 4% greater risk of all-cause mortality (5 more per 1000 persons; low certainty)"
+    }
+   ]
+  },
+  {
+   "i": "sladidla",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Nízká jistota a malý účinek.",
+    "Low certainty and a small effect."
+   ],
+   "studies": [
+    {
+     "pmid": "34121531",
+     "author": "Pan",
+     "year": 2022,
+     "journal": "Crit Rev Food Sci Nutr",
+     "title": "Association of soft drink and 100% fruit juice consumption with all-cause mortality, cardiovascular diseases mortality, and cancer mortality: A systematic review and dose-response meta-analysis of prospective cohort studies.",
+     "quote": "Low certainty of evidence demonstrated that per 250 mL/day consumption increase in SSBs and ASBs had a small impact on all-cause and cardiovascular disease mortality but not on cancer mortality."
+    }
+   ]
+  },
+  {
+   "i": "uzeniny",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Nízká jistota a malý účinek. WHO si je jistá, že uzeniny způsobují rakovinu střeva, ne tím, kolik života berou.",
+    "Low certainty and a small effect. WHO is sure that processed meat causes bowel cancer, not how much life it takes."
+   ],
+   "studies": [
+    {
+     "pmid": "31569213",
+     "author": "Zeraatkar",
+     "year": 2019,
+     "journal": "Ann Intern Med",
+     "title": "Red and Processed Meat Consumption and Risk for All-Cause Mortality and Cardiometabolic Outcomes: A Systematic Review and Meta-analysis of Cohort Studies.",
+     "quote": "Likewise, low-certainty evidence was found that a reduction in processed meat intake of 3 servings per week is associated with a very small decrease in risk for all-cause mortality, cardiovascular mortality, stroke, MI, and type 2 diabetes."
+    },
+    {
+     "pmid": "31569213",
+     "author": "Zeraatkar",
+     "year": 2019,
+     "journal": "Ann Intern Med",
+     "title": "Red and Processed Meat Consumption and Risk for All-Cause Mortality and Cardiometabolic Outcomes: A Systematic Review and Meta-analysis of Cohort Studies.",
+     "quote": "The magnitude of association between red and processed meat consumption and all-cause mortality and adverse cardiometabolic outcomes is very small, and the evidence is of low certainty."
+    }
+   ]
+  },
+  {
+   "i": "cervene",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Nízká jistota. Jediný velký pokus, kde 48 835 žen mělo ubrat tuk a s ním i maso, rozdíl v úmrtích nenašel.",
+    "Low certainty. The only large trial, in which 48,835 women were asked to cut fat and with it meat, found no difference in deaths."
+   ],
+   "studies": [
+    {
+     "pmid": "31569236",
+     "author": "Zeraatkar",
+     "year": 2019,
+     "journal": "Ann Intern Med",
+     "title": "Effect of Lower Versus Higher Red Meat Intake on Cardiometabolic and Cancer Outcomes: A Systematic Review of Randomized Trials.",
+     "quote": "Of 12 eligible trials, a single trial enrolling 48 835 women provided the most credible, though still low-certainty, evidence that diets lower in red meat may have little or no effect on all-cause mortality (hazard ratio [HR], 0.99 [95% CI, 0.95 to 1.03])"
+    }
+   ]
+  },
+  {
+   "i": "lusteniny",
+   "kind": "grade",
+   "way": "lowmod",
+   "say": [
+    "Nízká až střední jistota.",
+    "Low to moderate certainty."
+   ],
+   "studies": [
+    {
+     "pmid": "36811595",
+     "author": "Zargarzadeh",
+     "year": 2023,
+     "journal": "Adv Nutr",
+     "title": "Legume Consumption and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Studies.",
+     "quote": "The certainty of evidence was judged from low to moderate."
+    }
+   ]
+  },
+  {
+   "i": "vejce",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Jeden souhrn dává velmi nízkou jistotu, druhý nízkou až střední.",
+    "One review gives very low certainty, another low to moderate."
+   ],
+   "studies": [
+    {
+     "pmid": "35178575",
+     "author": "Yang",
+     "year": 2022,
+     "journal": "Nutr Rev",
+     "title": "Egg consumption and risks of all-cause and cause-specific mortality: a dose-response meta-analysis of prospective cohort studies.",
+     "quote": "The certainty of evidence for these observations was rated as very low."
+    },
+    {
+     "pmid": "35396834",
+     "author": "Mousavi",
+     "year": 2022,
+     "journal": "Adv Nutr",
+     "title": "Egg Consumption and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-analysis of Prospective Studies.",
+     "quote": "The certainty of the evidence was rated as low to moderate."
+    }
+   ]
+  },
+  {
+   "i": "kakao",
+   "kind": "grade",
+   "way": "vlow",
+   "say": [
+    "Velmi nízká jistota. Spíš mlsání s dobrou pověstí než lék.",
+    "Very low certainty. More a treat with a good reputation than a medicine."
+   ],
+   "studies": [
+    {
+     "pmid": "30805697",
+     "author": "Morze",
+     "year": 2020,
+     "journal": "Eur J Nutr",
+     "title": "Chocolate and risk of chronic disease: a systematic review and dose-response meta-analysis.",
+     "quote": "The credibility of evidence was rated either very low (all-cause mortality, HF, T2D, CRC or hypertension) or low (CHD, stroke)."
+    }
+   ]
+  },
+  {
+   "i": "ryby",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Střední jistota, účinek je ale malý.",
+    "Moderate certainty, but the effect is small."
+   ],
+   "studies": [
+    {
+     "pmid": "32207773",
+     "author": "Jayedi",
+     "year": 2020,
+     "journal": "Adv Nutr",
+     "title": "Fish Consumption and the Risk of Chronic Disease: An Umbrella Review of Meta-Analyses of Prospective Cohort Studies.",
+     "quote": "Moderate-quality evidence suggested that each 100-g/d increment in fish consumption was associated with a lower risk of all-cause mortality (SRR: 0.92; 95% CI: 0.87, 0.97)"
+    }
+   ]
+  },
+  {
+   "i": "hluk",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Velmi nízká až nízká jistota, střední jen u úmrtí na srdce.",
+    "Very low to low certainty, moderate only for deaths from heart disease."
+   ],
+   "studies": [
+    {
+     "pmid": "33307398",
+     "author": "Cai",
+     "year": 2021,
+     "journal": "Environ Pollut",
+     "title": "Long-term exposure to traffic noise and mortality: A systematic review and meta-analysis of epidemiological evidence between 2000 and 2020.",
+     "quote": "The overall quality of evidence for most meta-analyses was rated as very low to low, except for CVD or IHD mortality, for which the quality of evidence was rated as moderate."
+    }
+   ]
+  },
+  {
+   "i": "sul",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Přestože jde o losované pokusy, odborníci dávají nízkou jistotu: skoro všechno stojí na jedné velké studii a lidé v ní jedli čínskou kuchyni. Pro Evropu a Ameriku je to proto nejistější.",
+    "Even though these are randomised trials, experts give it low certainty: almost everything rests on one large study, and its people ate a Chinese diet. So it is less certain for Europe and America."
+   ],
+   "studies": [
+    {
+     "pmid": "38588546",
+     "author": "Greenwood",
+     "year": 2024,
+     "journal": "Ann Intern Med",
+     "title": "Long-Term Effect of Salt Substitution for Cardiovascular Outcomes : A Systematic Review and Meta-analysis.",
+     "quote": "In this population, salt substitute may reduce risk for all-cause mortality (6 RCTs; 27 710 participants; rate ratio [RR], 0.88 [95% CI, 0.82 to 0.93]; low certainty)"
+    },
+    {
+     "pmid": "38588546",
+     "author": "Greenwood",
+     "year": 2024,
+     "journal": "Ann Intern Med",
+     "title": "Long-Term Effect of Salt Substitution for Cardiovascular Outcomes : A Systematic Review and Meta-analysis.",
+     "quote": "The evidence base is dominated by a single, large RCT."
+    },
+    {
+     "pmid": "38588546",
+     "author": "Greenwood",
+     "year": 2024,
+     "journal": "Ann Intern Med",
+     "title": "Long-Term Effect of Salt Substitution for Cardiovascular Outcomes : A Systematic Review and Meta-analysis.",
+     "quote": "The certainty of evidence is higher among populations at higher cardiovascular risk and/or following a Chinese diet."
+    }
+   ]
+  },
+  {
+   "i": "omega3",
+   "kind": "grade",
+   "way": "sureno",
+   "say": [
+    "S vysokou jistotou víme, že kapsle život neprodlouží.",
+    "We know with high certainty that the capsules do not extend life."
+   ],
+   "studies": [
+    {
+     "pmid": "30521670",
+     "author": "Abdelhamid",
+     "year": 2018,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease.",
+     "quote": "Meta-analysis and sensitivity analyses suggested little or no effect of increasing LCn3 on all-cause mortality (RR 0.98, 95% CI 0.90 to 1.03, 92,653 participants; 8189 deaths in 39 trials, high-quality evidence)"
+    }
+   ]
+  },
+  {
+   "i": "vitd",
+   "kind": "grade",
+   "way": "high",
+   "say": [
+    "S vysokou jistotou víme, že po 75. roce úmrtí trochu ubude. U mladších zdravých lidí se účinek neukázal.",
+    "We know with high certainty that after 75 it lowers deaths a little. In younger healthy people no effect showed."
+   ],
+   "studies": [
+    {
+     "pmid": "38828942",
+     "author": "Shah",
+     "year": 2024,
+     "journal": "J Clin Endocrinol Metab",
+     "title": "A Systematic Review Supporting the Endocrine Society Clinical Practice Guidelines on Vitamin D.",
+     "quote": "There was no significant effect on select outcomes in healthy adults aged 19 to 74 years with variable certainty of evidence."
+    },
+    {
+     "pmid": "38828942",
+     "author": "Shah",
+     "year": 2024,
+     "journal": "J Clin Endocrinol Metab",
+     "title": "A Systematic Review Supporting the Endocrine Society Clinical Practice Guidelines on Vitamin D.",
+     "quote": "There was a very small reduction in mortality among adults older than 75 years with high certainty of evidence."
+    }
+   ]
+  },
+  {
+   "i": "prace",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Komise WHO a Organizace práce dala střední jistotu tomu, že 55 a víc hodin týdně vede k infarktům (1,13) a mrtvicím (1,35). U kratších přesčasů a u samotných úmrtí si jistá není.",
+    "A panel of WHO and the International Labour Organization gave moderate certainty to the finding that 55 or more hours a week lead to heart attacks (1.13) and strokes (1.35). About shorter overtime and deaths themselves it is not sure."
+   ],
+   "studies": [
+    {
+     "pmid": "32505014",
+     "author": "Li",
+     "year": 2020,
+     "journal": "Environ Int",
+     "title": "The effect of exposure to long working hours on ischaemic heart disease: A systematic review and meta-analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury.",
+     "quote": "Compared with working 35-40 h/week, working ≥55 h/week may have led to a moderately, clinically meaningful increase in the risk of acquiring IHD, when followed up between one year and 20 years (RR 1.13, 95% CI 1.02 to 1.26, 22 studies, 339,680 participants, I2 5%, moderate quality of evidence)."
+    },
+    {
+     "pmid": "32505014",
+     "author": "Li",
+     "year": 2020,
+     "journal": "Environ Int",
+     "title": "The effect of exposure to long working hours on ischaemic heart disease: A systematic review and meta-analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury.",
+     "quote": "Compared with working 35-40 h/week, we are very uncertain about the effect on dying (mortality) from IHD of working 41-48 h/week (RR 0.99, 95% CI 0.88 to 1.12, 13 studies, 288,278 participants, I2 8%, low quality of evidence)"
+    },
+    {
+     "pmid": "32505015",
+     "author": "Descatha",
+     "year": 2020,
+     "journal": "Environ Int",
+     "title": "The effect of exposure to long working hours on stroke: A systematic review and meta-analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury.",
+     "quote": "Compared with working 35-40 h/week, working ≥55 h/week may have led to a moderate, clinically meaningful increase in the risk of acquiring stroke, when followed up between one year and 20 years (RR 1.35, 95% CI 1.13 to 1.61, 7 studies, 162,644 participants, I2 3%, moderate quality of evidence)."
+    }
+   ]
+  },
+  {
+   "i": "rehab",
+   "kind": "grade",
+   "way": "mod",
+   "say": [
+    "Střední jistota, že sníží úmrtnost (0,86).",
+    "Moderate certainty that it lowers mortality (0.86)."
+   ],
+   "studies": [
+    {
+     "pmid": "42754260",
+     "author": "Dibben",
+     "year": 2026,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Exercise-based cardiac rehabilitation for coronary heart disease.",
+     "quote": "Compared to no structured exercise, exercise-based CR likely reduces all-cause mortality (RR 0.86, 95% CI 0.74 to 1.00; 30 trials, 10,391 participants; number needed to treat for an additional beneficial outcome (NNTB) 125, 95% CI 75 to ∞; moderate-certainty evidence)"
+    }
+   ]
+  },
+  {
+   "i": "koureni",
+   "kind": "grade",
+   "way": "high",
+   "say": [
+    "Hodně přísná stupnice našla u 8 nemocí ze 36 silný až velmi silný důkaz, že s kouřením souvisí.",
+    "A very strict scale found strong to very strong evidence of a link with smoking for 8 of 36 diseases."
+   ],
+   "studies": [
+    {
+     "pmid": "36216941",
+     "author": "Dai",
+     "year": 2022,
+     "journal": "Nat Med",
+     "title": "Health effects associated with smoking: a Burden of Proof study.",
+     "quote": "Among the 36 selected outcomes, 8 had strong-to-very-strong evidence of an association with smoking, 21 had weak-to-moderate evidence of association and 7 had no evidence of association."
+    }
+   ]
+  },
+  {
+   "i": "pasivni",
+   "kind": "grade",
+   "way": "low",
+   "say": [
+    "Stejná přísná stupnice, jakou prošlo kouření, hodnotí důkazy u infarktu i mrtvice jako slabé, protože jistý je jen malý nárůst rizika, aspoň o 8 a o 5 %. Autoři přesto radí kouři uhýbat.",
+    "The same strict scale used for smoking rates the evidence for heart attack and stroke as weak, because only a small rise in risk is certain, at least 8% and 5%. The authors still advise avoiding smoke."
+   ],
+   "studies": [
+    {
+     "pmid": "38195750",
+     "author": "Flor",
+     "year": 2024,
+     "journal": "Nat Med",
+     "title": "Health effects associated with exposure to secondhand smoke: a Burden of Proof study.",
+     "quote": "We conservatively estimated that SHS increases the risk of ischemic heart disease, stroke, type 2 diabetes and lung cancer by at least around 8%, 5%, 1% and 1%, respectively, with the evidence supporting these harmful associations rated as weak (two stars)."
+    },
+    {
+     "pmid": "38195750",
+     "author": "Flor",
+     "year": 2024,
+     "journal": "Nat Med",
+     "title": "Health effects associated with exposure to secondhand smoke: a Burden of Proof study.",
+     "quote": "Despite the weak underlying evidence for these associations, our results reinforce the harmful effects of SHS on health and the need to prioritize advancing efforts to reduce active and passive smoking through a combination of public health policies and education initiatives."
+    }
+   ]
+  },
+  {
+   "i": "sila",
+   "kind": "gen",
+   "way": "mixed",
+   "say": [
+    "Finští muži, kteří díky genům mají víc síly, umírali míň (0,93). U žen rozdíl nebyl (1,01).",
+    "Finnish men whose genes give them more strength died less (0.93). In women there was no difference (1.01)."
+   ],
+   "studies": [
+    {
+     "pmid": "40240949",
+     "author": "Herranen",
+     "year": 2025,
+     "journal": "J Am Heart Assoc",
+     "title": "Genetic Liability to Higher Muscle Strength Associates With a Lower Risk of Cardiovascular Disease Mortality in Men Irrespective of Leisure-Time Physical Activity in Adulthood: A Longitudinal Cohort Study.",
+     "quote": "In men, 1-SD increase in the PGS HGS was associated with a decreased risk of all-cause (hazard ratio [HR], 0.93 [95% CI, 0.89-0.98]) and CVD mortality (HR, 0.88 [95% CI, 0.81-0.96]), but was not statistically significantly associated with mortality in women (HR, 1.01 [95% CI, 0.96-1.07]; and HR, 0.96 [95% CI, 0.87-1.05], respectively)."
+    }
+   ]
+  },
+  {
+   "i": "stres",
+   "kind": "chg",
+   "way": "maybe",
+   "say": [
+    "Švédové, kteří přešli z nejisté práce na stálé místo, umírali během 12 let méně (0,82). Kdo na něm zůstal celou dobu, ještě o kus méně (0,71). Jde o jistotu práce, ne přímo o stres.",
+    "Swedes who moved from insecure work to a steady job died less over 12 years (0.82). Those who stayed in it the whole time even less (0.71). This is about job security, not stress itself."
+   ],
+   "studies": [
+    {
+     "pmid": "37620008",
+     "author": "Matilla-Santander",
+     "year": 2023,
+     "journal": "J Epidemiol Community Health",
+     "title": "Causal effect of shifting from precarious to standard employment on all-cause mortality in Sweden: an emulation of a target trial.",
+     "quote": "Shifting from precarious to standard employment decreases the 12-year risk of death by 20% on the relative scale (RR: 0.82, 95% CI: 0.73; 0.93), regardless of what happens after the initial shift."
+    },
+    {
+     "pmid": "37620008",
+     "author": "Matilla-Santander",
+     "year": 2023,
+     "journal": "J Epidemiol Community Health",
+     "title": "Causal effect of shifting from precarious to standard employment on all-cause mortality in Sweden: an emulation of a target trial.",
+     "quote": "However, we estimated a 12-year risk reduction of 30% on the relative scale for workers shifting from precarious to standard employment and staying within this employment category for the full 12 years (RR: 0.71, 95% CI: 0.54; 0.95)."
+    }
+   ]
+  },
+  {
+   "i": "caj",
+   "kind": "chg",
+   "way": "live",
+   "say": [
+    "Kdo za 8 let přidal 7 šálků týdně, umíral potom o 3 % méně.",
+    "People who added 7 cups a week over 8 years then died 3% less."
+   ],
+   "studies": [
+    {
+     "pmid": "37173745",
+     "author": "Bondonno",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Change in habitual intakes of flavonoid-rich foods and mortality in US males and females.",
+     "quote": "we examined associations of 8-year changes in intakes of (1) flavonoid-rich foods and (2) the flavodiet score with subsequent 2-year lagged 6-year risk of mortality adjusting for baseline intakes."
+    },
+    {
+     "pmid": "37173745",
+     "author": "Bondonno",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Change in habitual intakes of flavonoid-rich foods and mortality in US males and females.",
+     "quote": "For blueberries, red wine and peppers, a 5%, 4% and 9% lower risk of mortality, respectively, was seen for each 3.5 servings/week increase in intakes while for tea, a 3% lower risk was seen for each 7 servings/week increase [Pooled HR (95% CI) for blueberries; 0.95 (0.91, 0.99); red wine: 0.96 (0.93, 0.99); peppers: 0.91 (0.88, 0.95); and tea: 0.97 (0.95, 0.98)]."
+    }
+   ]
+  },
+  {
+   "i": "ovozel",
+   "kind": "chg",
+   "way": "mixed",
+   "say": [
+    "Záleželo na druhu. Kdo za 8 let přidal papriky nebo borůvky, umíral potom o 9 a o 5 % méně. U cibule a grepů to vyšlo naopak, o 5 a o 6 % víc.",
+    "It depended on the kind. People who added peppers or blueberries over 8 years then died 9% and 5% less. With onions and grapefruit it came out the other way, 5% and 6% more."
+   ],
+   "studies": [
+    {
+     "pmid": "37173745",
+     "author": "Bondonno",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Change in habitual intakes of flavonoid-rich foods and mortality in US males and females.",
+     "quote": "we examined associations of 8-year changes in intakes of (1) flavonoid-rich foods and (2) the flavodiet score with subsequent 2-year lagged 6-year risk of mortality adjusting for baseline intakes."
+    },
+    {
+     "pmid": "37173745",
+     "author": "Bondonno",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Change in habitual intakes of flavonoid-rich foods and mortality in US males and females.",
+     "quote": "For blueberries, red wine and peppers, a 5%, 4% and 9% lower risk of mortality, respectively, was seen for each 3.5 servings/week increase in intakes while for tea, a 3% lower risk was seen for each 7 servings/week increase [Pooled HR (95% CI) for blueberries; 0.95 (0.91, 0.99); red wine: 0.96 (0.93, 0.99); peppers: 0.91 (0.88, 0.95); and tea: 0.97 (0.95, 0.98)]."
+    },
+    {
+     "pmid": "37173745",
+     "author": "Bondonno",
+     "year": 2023,
+     "journal": "BMC Med",
+     "title": "Change in habitual intakes of flavonoid-rich foods and mortality in US males and females.",
+     "quote": "Conversely, a 3.5 servings/week increase in intakes of onions and grapefruit plus grapefruit juice was associated with a 5% and 6% higher risk of total mortality, respectively."
     }
    ]
   }

@@ -122,7 +122,7 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   if (u) out.push(`<a class="tag ${u.draw || u.firm ? 'yes' : 'half'}" href="#s-${i.id}" title="${t.hid.link}"><b>${t.kind.hid}</b> ${u.draw ? t.hid.draw : fill(t.hid.least, { e: nf(u.e, 1) })} ${mark}</a>`);
   if (ill) add(ill.e.design, t.way.ill, 'yes');
   else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', liver: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', nocramp: 'nil', tiny: 'nil', clock: 'half', predia: 'half', narrow: 'half', nosick: 'nil', maysick: 'half', halfcalm: 'half', sleepq: 'half', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', liver: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', nocramp: 'nil', tiny: 'nil', clock: 'half', predia: 'half', narrow: 'half', nosick: 'nil', maysick: 'half', halfcalm: 'half', sleepq: 'half', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil', any: 'nil', weaker: 'half', myth: 'half', lowmod: 'half', low: 'half', split: 'half', vlow: 'nil', sureno: 'nil' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);
@@ -130,8 +130,8 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   }
   return out.length ? `<span class="tags">${out.join('')}</span>` : '';
 }
-// Pokusy na lidech, lidé, kteří návyk změnili, zdravé roky, rychlost účinku, stáří a zkouška na klam mají vlastní nadpis. Geny, chemie a zvířata jsou až za nimi.
-const OWN = ['virus', 'chg', 'well', 'when', 'age', 'ctrl'], order = l => (OWN.includes(l.kind) ? OWN.indexOf(l.kind) : OWN.length);
+// Pokusy na lidech, lidé, kteří návyk změnili, množství, výsledek bez nemocných, zdravé roky, rychlost účinku, stáří, zkouška na klam a posudek odborníků mají vlastní nadpis. Geny, chemie a zvířata jsou až za nimi.
+const OWN = ['virus', 'chg', 'dose', 'rev', 'well', 'when', 'age', 'ctrl', 'grade'], order = l => (OWN.includes(l.kind) ? OWN.indexOf(l.kind) : OWN.length);
 export const trials = (i, yes = true) => (i.lab ?? []).filter(l => (l.kind === 'trial') === yes).sort((a, b) => order(a) - order(b));
 const labs = i => [['trialHead', trials(i)], ...OWN.map(k => [`${k}Head`, trials(i, false).filter(l => l.kind === k)]), ['labHead', trials(i, false).filter(l => !OWN.includes(l.kind))]].map(([head, a]) =>
   a.length ? `<p><b>${t[head]}</b></p>` + a.map(l => `<div><p>${head === 'labHead' ? `${t.kind[l.kind]} ` : ''}${esc(l.say[L])}</p><ul>${l.studies.map(s => `<li>${link(s)}<q lang="en">${esc(s.q)}</q></li>`).join('')}</ul></div>`).join('') : ''

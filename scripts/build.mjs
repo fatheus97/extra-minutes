@@ -50,11 +50,14 @@ export function result(studies, design, bias, wild) {
 // Víc vět z jedné práce patří pod jeden odkaz.
 const quotes = a => [...new Set(a.map(s => s.pmid))].map(p => { const own = a.filter(s => s.pmid === p), [s] = own; return { pmid: p, a: s.author, y: s.year, j: s.journal, q: own.map(s => s.quote).join(' […] ') }; });
 // Sledování lidí samo nepozná příčinu. Potvrdí-li ji aspoň dva ze tří druhů studií, které to umějí (geny, dvojčata, přirozený pokus), je důkaz aspoň střední.
-// Potvrdí-li ji aspoň tři druhy (počítají se i losované pokusy, které spočítaly úmrtí), je silný.
+// Potvrdí-li ji aspoň tři různé cesty, je silný. Počítají se i losované pokusy, které spočítaly úmrtí, čistě zvládnutá zkouška na klam a verdikt odborníků:
+// prokázaný karcinogen podle WHO nebo nejvyšší jistota podle GRADE. Verdikt neplatí, když jiný posudek dal míň.
 // Když ji žádný nepotvrdil a některý hledal a nenašel nic, je nejvýš slabý. Stejně tak, když návyk neobstál ve zkoušce na klam. Číslo se nemění.
 const CAUSAL = ['gen', 'twin', 'nat'];
 export function judge(hr, design, lab) {
-  const said = w => lab.filter(l => CAUSAL.includes(l.kind) && l.way === w).length, sure = said('back') + lab.filter(l => l.kind === 'long' && l.way === 'back').length;
+  const said = w => lab.filter(l => CAUSAL.includes(l.kind) && l.way === w).length, has = (kind, way) => lab.some(l => l.kind === kind && l.way === way);
+  const verdict = (has('who', '1') || has('grade', 'high')) && !lab.some(l => l.kind === 'grade' && l.way !== 'high');
+  const sure = said('back') + has('long', 'back') + has('ctrl', 'pass') + verdict;
   if (design !== 'cohort' || !hr || hr.wild) return hr;
   if (hr.grade === 2 && sure > 2) return { ...hr, grade: 3, cause: 2 };
   if (hr.grade === 1 && said('back') > 1) return { ...hr, grade: 2, cause: 1 };
