@@ -73,3 +73,26 @@ test('slova pro hledání patří ke skutečným návykům', () => {
   const ids = new Set(D.items.map(i => i.id));
   for (const [id, w] of Object.entries(WORDS)) { assert.ok(ids.has(id), id); assert.equal(w.length, 2); assert.ok(w[0] || w[1], id); }
 });
+test('skrytá třetí věc: číslo jen u prokázaného rozdílu, čísla v příkladu na sebe sedí a odkaz vede na vysvětlivku', () => {
+  const C = J('site/c/C.json').CZE;
+  for (const [lang, L] of [['cs', 0], ['en', 1]]) for (const S of [{ sex: 'm', age: 40 }, { sex: 'z', age: 65, smoke: 'current' }]) {
+    V.use({ D, C, iso: 'CZE', S: { lang, cc: 'CZ', plan: [], done: [], on: [], lv: {}, ex: {}, ...S }, t: T[lang], L }); V.compute();
+    let seen = 0;
+    for (const i of V.P.items) {
+      const u = V.unseen(i), h = i.full, tag = V.tags(i, {});
+      assert.equal(tag.includes(`href="#s-${i.id}"`), !!u, i.id);
+      if (!u) continue;
+      assert.ok(h.raw && !['unproven', 'doubt'].includes(h.why) && i.design !== 'calc', i.id); assert.equal(!!u.draw, i.design === 'rct', i.id);
+      const html = V.unseenHow(i.id); assert.ok(!/undefined|NaN|\{\w+\}/.test(html), i.id);
+      if (u.draw) { assert.ok(html.includes(V.esc(i.name[L]))); continue; }
+      seen++;
+      assert.ok(u.low <= u.e && u.low >= 1, i.id);
+      // To, co si čtenář přepočítá na kalkulačce: zobrazená úmrtí děleno sebou = zobrazený rozdíl.
+      const num = s => +s.replace(/[\s\u00a0\u202f]/g, '').replace(lang === 'cs' ? ',' : '§', '.').replace(lang === 'en' ? /,/g : '§', ''), [, a, b, r] = html.match(/<span class="sum">([^<÷]+) ÷ ([^=<]+) = <b>([^<]+)</);
+      assert.ok(Math.abs(num(a) / num(b) - num(r)) < 0.0101, `${i.id}: ${a} ÷ ${b} ≠ ${r}`);
+    }
+    assert.ok(seen > 40);
+  }
+  for (const [p, h] of all) for (const [, u] of h.matchAll(/href="([^"]*#s-[a-z0-9]+)"/g)) assert.ok(/^(cs|en)\/$|^$/.test(p) ? false : /^\.\.\/\.\.\/(cs|en)\/#s-/.test(u), `${p}: ${u}`);
+  for (const p of ['', 'cs/', 'en/']) assert.ok((out[p] ?? out[p.slice(0, -1)]).includes('class="steps"'), p);
+});

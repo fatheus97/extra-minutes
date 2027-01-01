@@ -33,6 +33,8 @@ Výpočet (`throughCauses` a `chain` v `site/model.js`, bublina „Výpočet:“
 
 Hranice (`LEAST` a `shelf` v `site/model.js`): co přidá míň než 5 minut denně, u slabého důkazu míň než 10, je nula. Zbytek se dělí na čtyři police: „levná jistota“ (škoda má důkaz, třeba jen ze studií na lidech, jen ne v minutách, a v `data/text.mjs` je výměna zadarmo, `swap`), „pusť z hlavy“ (změřeno a nic, drobné, nebo `calm` = to, čeho se lidé bojí, se ve studiích na lidech celkově neukázalo), „smysl to má“ (sráží riziko nemoci aspoň o 5 %, nebo `good`) a „neví se“. `top` = mluví se o tom nejvíc, v přehledu nahoře má přednost.
 
+Skrytá třetí věc (`hidden` a `proof` v `site/model.js`, `unseen` a `unseenHow` v `site/view.js`): u každého prokázaného rozdílu v úmrtích ze sledování lidí bublina říká, jak silná by musela být neměřená věc, aby ho vyrobila sama (E-hodnota). Počítá se z poměru před srážkou za zkreslení, minuty nemění. Odkaz `#s-id` sjede na vysvětlivku, která výpočet předvede na čísle z té karty. U losovaných pokusů místo čísla stojí, že ji vyloučil los.
+
 Výpočet a texty k němu (`site/view.js`) nesahají na stránku, takže je používá appka i generátor stránek níž. Podmínka, kterou člověk nepotvrdil, se vždy píše s „když“ („když žiješ bez partnera“), nikdy jako tvrzení o něm. V části o nemocech stojí takové návyky pod vlastním nadpisem a samy se nevyberou. Hlídá to test.
 
 Hledání bere název, text karty a slova z `data/words.mjs` (cigarety, ibuprofen, 5G). Háčky ani koncovky nevadí. Odkaz `#n-teflon` skočí na návyk, `#d-demence` na nemoc.

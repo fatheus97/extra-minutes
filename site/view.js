@@ -1,5 +1,5 @@
 // Výpočet pro člověka a texty k němu. Nesahá na stránku, proto ho používá appka i generátor stránek pro vyhledávače.
-import { cohort, personBase, habitBase, fit, gain, diseaseRisk, diseaseShift, throughCauses, worth, shelf, danger, late, LEAST } from './model.js';
+import { hidden, proof, cohort, personBase, habitBase, fit, gain, diseaseRisk, diseaseShift, throughCauses, worth, shelf, danger, late, LEAST } from './model.js';
 
 // Společný stav: data, země (C, iso), nastavení člověka (S), texty (t) a jazyk (L = 0 česky, 1 anglicky). P = všechno spočítané.
 export let D, C, iso, S, t, L, P;
@@ -91,6 +91,23 @@ function fits(c, g) {
   const k = Math.max(c.share ?? 0, (c.mid?.v ?? 0) / g.perDay);
   return k >= 0.5 ? 'fits' : !c.sick?.full ? null : k >= 0.2 ? 'some' : 'bare';
 }
+// Skrytá třetí věc: jak silná by musela být, aby rozdíl v úmrtích vyrobila sama. Jen kde studie rozdíl prokázaly. U pokusů ji vyloučil los.
+export function unseen(i) {
+  const h = i.full, at = v => Math.round(Math.exp(Math.max(0, v)) * 100) / 100;
+  if (!h?.raw || i.design === 'calc' || h.why === 'unproven' || h.why === 'doubt') return null;
+  if (i.design === 'rct') return { draw: true };
+  const r = at(Math.abs(h.raw)), near = at(h.raw < 0 ? -h.rawHi : h.rawLo);
+  return { r, near, e: hidden(r), low: hidden(near), firm: hidden(near) >= D.factors.diabetes };
+}
+const mark = '<i aria-hidden="true">i</i>';
+// Vysvětlivka dole na stránce: co číslo znamená a výpočet krok za krokem na kartě, ze které člověk přišel.
+export function unseenHow(id = 'konopi') {
+  const h = t.hid, from = P.items.find(i => i.id === id), u = from && unseen(from), i = u && !u.draw ? from : P.items.find(i => i.id === 'konopi'), x = unseen(i), n2 = v => nf(v, 2), c = proof(Math.round(x.e * 100) / 100);
+  const v = { c: esc(i.contrast?.[L] ?? fill(h.vs, { a: i.levels.at[i.goal].l[L], b: i.cur.l[L] })), r: n2(x.r), m: n2(x.r - 1), e: n2(x.e), p: nf(c.share * 100), a: nf(c.a), b: nf(c.b), n: n2(x.near), o: n2(x.near - 1), l: n2(x.low) };
+  const steps = h.steps.map(([b, ...a], k) => `<li><b>${b}</b>${(k === 3 && x.near === 1 ? [h.edge] : a).map(s => (/[√÷]/.test(s) ? `<span class="sum">${fill(s, v)}</span>` : `<span>${fill(s, v)}</span>`)).join('')}</li>`).join('');
+  const text = h.text.map(([b, s, src]) => `<p><b>${b}</b>${fill(s, { d: nf(D.factors.diabetes, 1), s: nf(D.factors.current[S.sex], S.sex === 'z' ? 0 : 1) })}${src ? ' ' + src.map(([p, n]) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${p}/">${n}</a>`).join(', ') : ''}</p>`).join('');
+  return `<h3>${h.h}</h3><div class="hid"><div>${text}</div><div class="steps"><h4>${fill(h.ex, { n: esc(i.name[L]) })}</h4>${u?.draw ? `<p class="small">${fill(h.not, { n: esc(from.name[L]) })}</p>` : ''}<ol>${steps}</ol></div></div>`;
+}
 // Bubliny: jaký druh důkazu existuje a co z něj vyšlo.
 const years = v => (Number.isInteger(v) ? `${v} ${t.yrsN(v)}` : `${nf(v, 1)} ${t.yrs}`);
 export function tags(i, { g, tiny, ill, shelf } = {}) {
@@ -101,6 +118,8 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   else if (hr) { const clash = hr.why === 'unproven' && hr.rawLo < Math.log(0.8); add(i.design, clash ? (hr.k > 1 ? t.way.mixed : t.way.few) : t.way.none, clash ? 'half' : 'nil'); }
   else if (i.people) add(i.design ?? 'people', t.way[i.people], { none: 'nil', harm: 'bad', help: 'yes' }[i.people] ?? 'half');
   else if (shelf !== 'good') add('people', Object.keys(i.dis).length ? t.way.few : trials(i).length ? t.way.nolife : t.way.no, Object.keys(i.dis).length ? 'half' : 'gap');
+  const u = unseen(i);
+  if (u) out.push(`<a class="tag ${u.draw || u.firm ? 'yes' : 'half'}" href="#s-${i.id}" title="${t.hid.link}"><b>${t.kind.hid}</b> ${u.draw ? t.hid.draw : fill(t.hid.least, { e: nf(u.e, 1) })} ${mark}</a>`);
   if (ill) add(ill.e.design, t.way.ill, 'yes');
   else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
   for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', tiny: 'nil', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil' }[l.way] ?? 'yes');
@@ -136,6 +155,8 @@ export function detail(i, g, tiny, most, ill) {
     const v = { r: nf(Math.exp(hr.raw), 2), lo: nf(Math.exp(hr.rawLo), 2), hi: nf(Math.exp(hr.rawHi), 2) };
     out.push(hr.logHR > 0 ? fill(t.harm, { p: pct(hr.raw) }) : fill(i.design === 'calc' ? t.calcTiny : most ? t.most : tiny ? t.tiny : t[hr.why] ?? t.tiny, { ...v, m: hr.grade > 1 ? LEAST.firm : LEAST.weak }));
   } else if (i.studies.length) out.push(t.other);
+  const u = unseen(i);
+  if (u) out.push(`<b>${t.kind.hid}</b> ${u.draw ? t.hid.drawn : `${fill(t.hid.one, { e: nf(u.e, 1) })} ${u.near > 1 ? fill(t.hid.low, { e: nf(u.low, 1) }) : t.hid.zero}`} <a class="to" href="#s-${i.id}">${t.hid.link} ${mark}</a>`);
   const small = [i.contrast && fill(t.contrast, { c: esc(i.contrast[L]) }), i.found?.metas > 0 && fill(t.found, { n: nf(i.found.metas), u: nf(i.found.usable) })].filter(Boolean).join(' ');
   return `<details><summary>${hr || ill ? t.why : t.whyNot}</summary><div class="in">${sick}${out.map(x => `<p>${x}</p>`).join('')}<p class="small">${small}</p>${i.studies.length ? studies(i.studies) : ''}${sums(i, g)}${labs(i)}${i.more ? `<p class="small">${t.further} ${i.more.map(([p, n]) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p)}/">${esc(n)}</a>`).join(', ')}.</p>` : ''}</div></details>`;
 }

@@ -174,10 +174,11 @@ export function pages() {
       const dis = D.diseases.filter(d => it.dis[d.id]).map(d => { const x = (sick[d.id].m ?? sick[d.id].z).rows.find(x => x.id === it.id) ?? sick[d.id].z?.rows.find(x => x.id === it.id); return x && { d, x }; }).filter(Boolean);
       const cite = uniq([...it.studies, ...(it.lab ?? []).flatMap(l => l.studies), ...Object.values(it.dis).flatMap(e => e.studies)]).slice(0, 25);
       const same = D.items.filter(o => o.group === it.group && o.id !== it.id).map(o => [nameOf(o)[L], path(o.id, lang)]);
-      const body = `<p>${esc(i.say[L])}</p>${one.tags}
+      const far = s => s.replaceAll('href="#s-', `href="${up}${lang}/#s-`);   // vysvětlivka je jen na hlavní stránce
+      const body = `<p>${esc(i.say[L])}</p>${far(one.tags)}
 ${mins.length ? `<h2>${w.table}</h2><table class="nums"><thead><tr><th>${w.cols[0]}</th><th class="wide-only">${w.cols[1]}</th><th>${w.cols[2]}</th><th>${w.cols[3]}</th></tr></thead><tbody>${mins.map(x => `<tr><td>${x.who}</td><td class="wide-only">${esc(x.way)}</td><td><strong>${x.day}</strong></td><td>${x.life}</td></tr>`).join('')}</tbody></table><p class="small">${w.tnote}${cond ? ' ' + esc(fill(w.only, { w: cond })) : ''}</p>` : ''}
 <h2>${w.proof}</h2>${mins.length ? `<p class="small">${fill(w.example, { w: one.who })}</p>` : ''}
-${one.detail.replace('<details>', '<details open>')}
+${far(one.detail.replace('<details>', '<details open>'))}
 ${dis.length ? `<h2>${w.ills}</h2><table><tbody>${dis.map(({ d, x }) => `<tr><td><a href="${up}${path('d-' + d.id, lang)}">${esc(d.name[L])}</a></td><td>${x.cut < 0 ? fill(w.risk, { p: pct(x.cut) }) : x.cut > 0 ? fill(t.higher, { p: pct(x.cut) }) : w.iZero}</td></tr>`).join('')}</tbody></table>` : ''}
 <h2>${esc(fill(w.related, { g: low(D.groups[it.group][L]) }))}</h2>
 ${ul(same, up)}`;
@@ -229,7 +230,7 @@ function home(p, lang, sheet, names) {
     ...Object.fromEntries([['list', P.sure], ['ask', P.ask], ['weak', P.weak]].map(([k, r]) => [k, r.map(({ i, g }) => card(i.id, signed(g.perDay), V.whole(g))).join('')])),
     ...Object.fromEntries([['care', P.care], ['zeros', P.drop], ['open', P.open], ['good', P.good]].map(([k, r]) => [k, r.map(x => card(x.i.id, verdict(x).n)).join('')])),
     'd-list': sheet.filter(x => x.ill).map(x => `<div class="dr"><b><a href="${x.url.replace(SITE, up)}">${esc(x.name)}</a></b><span></span><span>${esc(x.answer)}</span></div>`).join(''),
-    's-zero': fill(t.sZero, { f: LEAST.firm, w: LEAST.weak }), left: '', ...how
+    's-zero': fill(t.sZero, { f: LEAST.firm, w: LEAST.weak }), left: '', ...how, skryta: V.unseenHow()
   };
   let h = read('site/index.html');
   h = h.replace(/<html lang="cs">/, `<html lang="${lang}"${p ? ` data-lang="${lang}"` : ''}>`)

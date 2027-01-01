@@ -181,6 +181,12 @@ export function fit(item, p) {
   };
 }
 
+// Skrytá třetí věc (E-hodnota, VanderWeele 2017): kolikrát častější na jedné straně a zároveň kolikrát škodlivější by musela být, aby rozdíl vyrobila sama.
+// r = kolikrát častěji se umíralo na horší straně srovnání, vždy aspoň 1.
+export const hidden = r => r + Math.sqrt(r * (r - 1));
+// Zkouška opačným směrem: dvě skupiny, kde by bez skryté věci umřelo po 1 000 lidech. V první ji mají všichni, ve druhé e-krát míň lidí.
+export const proof = e => ({ share: 1 / e, a: 1000 * e, b: 2000 - 1000 / e });
+
 // Účinky v jedné skupině se překrývají, proto se nesčítají naplno: nejsilnější platí celý, další v pořadí vždy z poloviny předchozí váhy.
 // Prospěch a škoda se řadí zvlášť.
 export function rank(list) {

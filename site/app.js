@@ -1,6 +1,6 @@
 import { planGain, LEAST } from './model.js';
 import { T } from './i18n.js';
-import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, whole, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how } from './view.js';
+import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, whole, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how, unseen, unseenHow } from './view.js';
 
 const $ = id => document.getElementById(id);
 const load = f => fetch(new URL(f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
@@ -151,7 +151,7 @@ function form() {
 // Překreslení nesmí zavřít otevřené podrobnosti ani ztratit fokus.
 function render() {
   const open = [...document.querySelectorAll('.row details[open]')].map(d => d.parentElement.dataset.id);
-  compute(); form(); hero(); brief(); rows(); zeros(); disease(); causes(); save();
+  compute(); form(); hero(); brief(); rows(); zeros(); disease(); causes(); explain(); save();
   for (const id of open) { const d = document.querySelector(`.row[data-id="${id}"] details`); if (d) d.open = true; }
 }
 
@@ -215,6 +215,7 @@ function match(text) {
   return index.map(e => { const p = asked.map(w => one(e, w)); return { e, p: Math.min(...p) && p.reduce((a, b) => a + b) / p.length + (e.full.startsWith(asked.join(' ')) ? 20 : 0) - (e.ill || mine.has(e.id) ? 0 : 19) }; })
     .filter(x => x.p > 0).sort((a, b) => b.p - a.p).slice(0, 8).map(x => x.e);
 }
+const calmly = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 // Sjede na návyk nebo nemoc. Když ho schovává filtr skupiny, filtr zruší.
 function go(id) {
   let el;
@@ -222,11 +223,30 @@ function go(id) {
   else { el = $('n-' + id); if (!el && S.group) { S.group = ''; rows(); save(); el = $('n-' + id); } }
   if (!el) return false;
   try { history.replaceState(null, '', '#' + (id.startsWith('d-') ? id : 'n-' + id)); } catch { /* uvnitř jiné stránky to nejde */ }
-  el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  el.scrollIntoView({ block: 'start', behavior: calmly() });
   el.tabIndex = -1; el.focus({ preventScroll: true });
   el.classList.add('found'); setTimeout(() => el.classList.remove('found'), 3500);
   return true;
 }
+// Vysvětlivka ke skryté třetí věci. Příklad v ní počítá s kartou, na které člověk klikl.
+let card = '';
+function explain() {
+  $('skryta').innerHTML = unseenHow(card || undefined);
+  const i = card && P.items.find(i => i.id === card);
+  if (i && $('n-' + card)) $('skryta').querySelector('.steps').insertAdjacentHTML('beforeend', `<a href="#n-${card}">${fill(t.hid.back, { n: esc(i.name[L]) })}</a>`);
+}
+function how2(id, push) {
+  card = P.items.some(i => i.id === id && unseen(i)) ? id : ''; explain();
+  if (push) try { history.pushState(null, '', '#s-' + id); } catch { /* uvnitř jiné stránky to nejde */ }
+  const el = $('skryta').querySelector('h3');
+  $('skryta').scrollIntoView({ block: 'start', behavior: calmly() });
+  el.tabIndex = -1; el.focus({ preventScroll: true });
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#s-"], #skryta a[href^="#n-"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault(); const id = a.getAttribute('href').slice(3);
+  a.closest('#skryta') ? go(id) : how2(id, true);
+});
 // Proč návyk v seznamu není: buď je jen pro kuřáky, nebo pro jiný věk či pohlaví.
 const why = id => { const i = D.items.find(i => i.id === id); return i?.for?.smoke && i.when ? iff(i) : t.notYou; };
 function hits() {
@@ -258,3 +278,4 @@ $('more').open = S.more;
 words(); render();
 document.documentElement.classList.remove('wait');
 if (/^#[nd]-[a-z0-9]+$/.test(location.hash)) go(location.hash.slice(1).replace(/^n-/, ''));   // odkaz přímo na návyk (#n-teflon) nebo nemoc (#d-demence)
+if (/^#s-[a-z0-9]+$/.test(location.hash)) how2(location.hash.slice(3));   // vysvětlivka z jiné stránky webu

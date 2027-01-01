@@ -161,6 +161,11 @@ summary{cursor:pointer;font-size:.9375rem;color:var(--soft);padding:10px 0;width
 .tag{display:inline-flex;align-items:center;gap:5px;padding:2px 11px 2px 8px;border:1.5px solid var(--line);border-radius:99px;font-size:.8125rem;line-height:1.5;color:var(--ink);background:var(--bg)}
 .tag b{font-weight:600;color:var(--soft)}
 .tag::before{content:"";flex:none;width:10px;height:10px;border:2px solid var(--soft);border-radius:50%}
+a.tag{position:relative;text-decoration:none}
+a.tag::after{content:"";position:absolute;inset:-8px 0}
+a.tag:hover,a.tag:hover b{color:var(--mark)}
+.tag i,.to i{flex:none;display:inline-grid;place-items:center;width:16px;height:16px;border:1.5px solid;border-radius:50%;font:800 .6875rem/1 Archivo,Arial,sans-serif;text-decoration:none}
+.to{white-space:nowrap}
 .bad{border-color:var(--mark)}
 .bad::before{border-color:var(--mark);background:var(--mark)}
 .half::before{background:linear-gradient(90deg,var(--soft) 50%,transparent 50%)}
@@ -215,7 +220,20 @@ select{font:600 1.06rem Archivo,Arial,sans-serif;min-height:48px;padding:0 12px;
 .facts b{display:block;font-weight:800;font-stretch:84%;font-size:clamp(2rem,4vw,2.9rem);line-height:1;color:var(--mark);font-variant-numeric:tabular-nums}
 .prose{columns:2 340px;column-gap:48px}
 .prose p{margin:0 0 16px;break-inside:avoid}
-.prose b{display:block}
+.prose b,.hid>div>p>b{display:block}
+.hid{display:grid;gap:28px clamp(28px,5vw,72px);margin-top:16px}
+@media(min-width:820px){.hid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.hid p+p{margin-top:16px}
+.steps{border:2px solid var(--ink);padding:20px clamp(16px,2.5vw,28px) 12px}
+.steps:focus{outline:0}
+.steps h4{margin:0 0 4px;font-size:1.25rem;line-height:1.2}
+.steps ol{margin:16px 0 0;padding:0;list-style:none;counter-reset:k}
+.steps li{counter-increment:k;position:relative;padding:0 0 16px 40px}
+.steps li::before{content:counter(k);position:absolute;left:0;top:0;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;font-size:.9375rem}
+.steps li>*{display:block}
+.steps .sum{margin:6px 0;font-weight:600;font-size:1.13rem;font-variant-numeric:tabular-nums}
+.steps .sum b{color:var(--mark)}
+.steps>a{display:inline-grid;align-items:center;min-height:44px;font-weight:600}
 table{border-collapse:collapse;width:100%}
 th,td{text-align:left;padding:10px 16px 10px 0;border-top:1px solid var(--line);vertical-align:top}
 th{border:0;font-size:.875rem;color:var(--soft);font-weight:600}

@@ -219,3 +219,8 @@ test('dopočet přes tlak: o 10 mmHg níž = účinek léků, nejistota nikdy me
   assert.ok(Math.abs(x.logHR + 0.127) < 1e-9 && x.hi - x.lo > 10 * (per.hi - per.lo) && x.hi < 0);
   assert.ok(m.chain({ est: 5, lo: 3, hi: 7 }, per).logHR > 0);
 });
+test('skrytá třetí věc: vzorec dává publikovaný příklad a zkouška vrátí rozdíl, ze kterého se vyšlo', () => {
+  near(m.hidden(2), 3.41, 0.005);   // VanderWeele 2022: poměr 2 → 3,41
+  assert.equal(m.hidden(1), 1);
+  for (let r = 1.01; r < 6; r += 0.01) { const e = m.hidden(r), c = m.proof(e); near(c.a / c.b, r, 1e-9); near(c.a, 1000 * e, 1e-9); }
+});
