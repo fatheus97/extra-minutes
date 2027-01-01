@@ -1384,6 +1384,36 @@
    "studies": 796,
    "metas": 13,
    "usable": 2
+  },
+  "horciktab": {
+   "studies": 627,
+   "metas": 33,
+   "usable": 2
+  },
+  "berberin": {
+   "studies": 2190,
+   "metas": 33,
+   "usable": 1
+  },
+  "lutein": {
+   "studies": 1837,
+   "metas": 57,
+   "usable": 11
+  },
+  "karnitin": {
+   "studies": 1449,
+   "metas": 59,
+   "usable": 3
+  },
+  "zensen": {
+   "studies": 2516,
+   "metas": 60,
+   "usable": 5
+  },
+  "spalovace": {
+   "studies": 591,
+   "metas": 12,
+   "usable": 0
   }
  },
  "uniqueMetas": 25757,

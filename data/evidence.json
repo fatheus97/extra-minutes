@@ -10821,8 +10821,8 @@
    "info": 1,
    "people": "few",
    "contrast": [
-    "doplněk proti placebu, jen lidé se srdečním selháním",
-    "supplement vs placebo, only people with heart failure"
+    "doplněk proti placebu",
+    "supplement vs placebo"
    ],
    "studies": [
     {
@@ -10839,6 +10839,22 @@
      "journal": "BMC Cardiovasc Disord",
      "title": "Efficacy and safety of coenzyme Q10 in heart failure: a meta-analysis of randomized controlled trials.",
      "quote": "In total, 33 studies were included in this meta-analysis, which showed that all-cause mortality [RR = 0.64, 95% CI (0.48, 0.85), P = 0.002; GRADE: moderate quality]"
+    },
+    {
+     "pmid": "29641571",
+     "est": 0.59,
+     "lo": 0.42,
+     "hi": 0.81,
+     "kind": "one",
+     "what": [
+      "úmrtí na srdce a cévy, zdraví švédští senioři, Q10 se selenem",
+      "heart and artery deaths, healthy older Swedes, Q10 with selenium"
+     ],
+     "author": "Alehagen",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "Still reduced cardiovascular mortality 12 years after supplementation with selenium and coenzyme Q10 for four years: A validation of previous 10-year follow-up results of a prospective randomized double-blind placebo-controlled trial in elderly.",
+     "quote": "A multivariate Cox regression analysis demonstrated a reduced CV mortality risk in the active treatment group (HR: 0.59; 95%CI 0.42-0.81; P = 0.001)."
     }
    ]
   },
@@ -19767,6 +19783,249 @@
      "quote": "Compared with participants who reported no stair climbing, those who climbed stairs regularly had a lower risk of incident T2D (10-50 steps/day: hazard ratio (HR) = 0.95, 95% confidence interval (95%CI): 0.89-1.00; 60-100 steps/day: HR = 0.92, 95%CI: 0.87-0.98; 110-150 steps/day: HR = 0.86, 95%CI: 0.80-0.91; >150 steps/day: HR = 0.93, 95%CI: 0.87-0.99, p for trend = 0.0007)."
     }
    ]
+  },
+  {
+   "i": "omega3",
+   "out": "ichs",
+   "design": "rct",
+   "contrast": [
+    "doplněk proti placebu",
+    "supplement vs placebo"
+   ],
+   "studies": [
+    {
+     "pmid": "38869144",
+     "est": 0.89,
+     "lo": 0.81,
+     "hi": 0.98,
+     "author": "Dinu",
+     "year": 2024,
+     "journal": "Eur J Prev Cardiol",
+     "title": "Effects of omega-3 fatty acids on coronary revascularization and cardiovascular events: a meta-analysis.",
+     "quote": "Overall, compared with controls, omega-3 supplementation reduced the risk of revascularization [0.90, 95% confidence interval (CI) 0.84-0.98; P = 0.001; P-heterogeneity = 0.0002; I2 = 68%], MI (0.89, 95% CI 0.81-0.98; P = 0.02; P-heterogeneity = 0.06; I2 = 41%), and cardiovascular death (0.92, 95% CI 0.85-0.99; P = 0.02; P-heterogeneity = 0.13; I2 = 33%)."
+    },
+    {
+     "pmid": "39076869",
+     "est": 0.86,
+     "lo": 0.7,
+     "hi": 1.05,
+     "author": "Qi",
+     "year": 2023,
+     "journal": "Rev Cardiovasc Med",
+     "title": "Omega-3 Polyunsaturated Fatty Acids Supplements and Cardiovascular Disease Outcome: A Systematic Review and Meta-Analysis on Randomized Controlled Trials.",
+     "quote": "Omega-3 PUFA supplementation could not significantly improve the outcomes of major adverse cardiovascular events (MACE) (HR: 0.98, 95% CI: 0.91-1.06), myocardial infarction (MI) (HR: 0.86, 95% CI: 0.70-1.05), coronary heart disease (CHD) (HR: 0.90, 95% CI: 0.80-1.01), stroke (HR: 1.00, 95% CI: 0.91-1.10), SCD (sudden cardiac death) (HR: 0.90, 95% CI: 0.80-1.02), all-cause mortality (HR: 0.96, 95% CI: 0.89-1.04), hospitalization (HR: 0.99, 95% CI: 0.81-1.20), hospitalization for all heart disease (HR: 0.91, 95% CI: 0.83-1.00), hospitalization for heart failure (HR: 0.97, 95% CI: 0.91-1.04)."
+    },
+    {
+     "pmid": "35905212",
+     "est": 0.9,
+     "lo": 0.8,
+     "hi": 1.01,
+     "author": "Yu",
+     "year": 2022,
+     "journal": "Medicine (Baltimore)",
+     "title": "Effects of omega-3 fatty acid on major cardiovascular outcomes: A systematic review and meta-analysis.",
+     "quote": "However, no significant differences was noted between omega-3 fatty acid and the control for the risks of all-cause mortality (RR, 0.97; 95% CI, 0.92-1.03; P = .301), myocardial infarction (RR, 0.90; 95% CI, 0.80-1.01; P = .077), and stroke (RR, 1.02; 95% CI, 0.94-1.11; P = .694)."
+    },
+    {
+     "pmid": "35187035",
+     "est": 0.86,
+     "lo": 0.79,
+     "hi": 0.93,
+     "author": "Shen",
+     "year": 2022,
+     "journal": "Front Nutr",
+     "title": "Omega-3 Fatty Acid Supplementation and Coronary Heart Disease Risks: A Meta-Analysis of Randomized Controlled Clinical Trials.",
+     "quote": "Omega-3 FA supplementation reduced the risk of MACE (RR; 0.95; CI: 0.91-0.99; p for heterogeneity 0.27; I 2 = 20%; p = 0.03), cardiovascular death (RR; 0.94; CI: 0.89-0.99; p for heterogeneity 0.21; I 2 = 25%; p = 0.02), and MI (RR; 0.86; CI: 0.79-0.93; p for heterogeneity 0.28; I 2 = 19%; p < 0.01), but had no significant effect on all-cause death, stroke, and revascularization."
+    },
+    {
+     "pmid": "32951855",
+     "est": 0.87,
+     "lo": 0.8,
+     "hi": 0.96,
+     "author": "Bernasconi",
+     "year": 2021,
+     "journal": "Mayo Clin Proc",
+     "title": "Effect of Omega-3 Dosage on Cardiovascular Outcomes: An Updated Meta-Analysis and Meta-Regression of Interventional Trials.",
+     "quote": "Supplementation was associated with reduced risk of MI (relative risk [RR], 0.87; 95% CI, 0.80 to 0.96), high certainty number needed to treat (NNT) of 272; CHD events (RR, 0.90; 95% CI, 0.84 to 0.97), high certainty NNT of 192; fatal MI (RR, 0.65; 95% CI, 0.46 to 0.91]), moderate certainty NNT = 128; and CHD mortality (RR, 0.91; 95% CI, 0.85 to 0.98), low certainty NNT = 431, but not CVD events (RR, 0.95; 95% CI, 0.90 to 1.00)."
+    },
+    {
+     "pmid": "31567003",
+     "est": 0.92,
+     "lo": 0.86,
+     "hi": 0.99,
+     "author": "Hu",
+     "year": 2019,
+     "journal": "J Am Heart Assoc",
+     "title": "Marine Omega-3 Supplementation and Cardiovascular Disease: An Updated Meta-Analysis of 13 Randomized Controlled Trials Involving 127 477 Participants.",
+     "quote": "In the analysis excluding REDUCE-IT (Reduction of Cardiovascular Events with Icosapent Ethyl-Intervention Trial), marine omega-3 supplementation was associated with significantly lower risk of myocardial infarction (rate ratio [RR] [95% CI]: 0.92 [0.86, 0.99]; P=0.020), CHD death (RR [95% CI]: 0.92 [0.86, 0.98]; P=0.014), total CHD (RR [95% CI]: 0.95 [0.91, 0.99]; P=0.008), CVD death (RR [95% CI]: 0.93 [0.88, 0.99]; P=0.013), and total CVD (RR [95% CI]: 0.97 [0.94, 0.99]; P=0.015)."
+    }
+   ]
+  },
+  {
+   "i": "lutein",
+   "out": "umrti",
+   "design": "rct",
+   "contrast": [
+    "lutein a zeaxantin proti placebu, lidé s nemocnou sítnicí",
+    "lutein and zeaxanthin vs placebo in people with a diseased retina"
+   ],
+   "studies": [
+    {
+     "pmid": "37702300",
+     "est": 1.06,
+     "lo": 0.87,
+     "hi": 1.31,
+     "author": "Evans",
+     "year": 2023,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration.",
+     "quote": "Data from larger studies (AREDS/AREDS2) suggested there may be little or no effect on mortality with multivitamin (HR 0.87, 95% CI 0.60 to 1.25; low-certainty evidence) or lutein/zeaxanthin supplementation (HR 1.06, 95% CI 0.87 to 1.31; very low-certainty evidence), but confirmed the increased risk of lung cancer with beta-carotene, mostly in former smokers."
+    }
+   ]
+  },
+  {
+   "i": "horciktab",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "starší ženy, které hořčík braly, proti těm, které ne",
+    "older women who took magnesium vs those who did not"
+   ],
+   "studies": [
+    {
+     "pmid": "21987192",
+     "est": 1.08,
+     "lo": 1.01,
+     "hi": 1.15,
+     "kind": "one",
+     "author": "Mursu",
+     "year": 2011,
+     "journal": "Arch Intern Med",
+     "title": "Dietary supplements and mortality rate in older women: the Iowa Women's Health Study.",
+     "quote": "In multivariable adjusted proportional hazards regression models, the use of multivitamins (hazard ratio, 1.06; 95% CI, 1.02-1.10; absolute risk increase, 2.4%), vitamin B(6) (1.10; 1.01-1.21; 4.1%), folic acid (1.15; 1.00-1.32; 5.9%), iron (1.10; 1.03-1.17; 3.9%), magnesium (1.08; 1.01-1.15; 3.6%), zinc (1.08; 1.01-1.15; 3.0%), and copper (1.45; 1.20-1.75; 18.0%) were associated with increased risk of total mortality when compared with corresponding nonuse."
+    }
+   ]
+  },
+  {
+   "i": "zensen",
+   "out": "umrti",
+   "design": "cohort",
+   "contrast": [
+    "kdo ho bere pravidelně proti tomu, kdo ne",
+    "regular users vs non-users"
+   ],
+   "studies": [
+    {
+     "pmid": "35400709",
+     "est": 0.92,
+     "lo": 0.87,
+     "hi": 0.98,
+     "kind": "one",
+     "sex": "z",
+     "author": "Pradhan",
+     "year": 2022,
+     "journal": "J Epidemiol",
+     "title": "Association of Ginseng Consumption With All-cause and Cause-specific Mortality: Shanghai Women's Health Study.",
+     "quote": "Compared with those who never used ginseng, regular ginseng use was associated with significantly reduced all-cause mortality (HR 0.92; 95% CI, 0.87-0.98)."
+    },
+    {
+     "pmid": "19678784",
+     "est": 0.9,
+     "lo": 0.81,
+     "hi": 0.99,
+     "kind": "one",
+     "sex": "m",
+     "author": "Yi",
+     "year": 2009,
+     "journal": "J Altern Complement Med",
+     "title": "Association between ginseng intake and mortality: Kangwha cohort study.",
+     "quote": "Adjusting for age, education, occupation, drinking, smoking, self-reported chronic disease, body mass index, and blood pressure, all-cause mortality for male ginseng users was significantly lower than that for male nonusers (Hazard ratio [HR] = 0.90; 95% confidence interval [CI], 0.81-0.99)."
+    },
+    {
+     "pmid": "19678784",
+     "est": 1.03,
+     "lo": 0.94,
+     "hi": 1.13,
+     "kind": "one",
+     "sex": "z",
+     "author": "Yi",
+     "year": 2009,
+     "journal": "J Altern Complement Med",
+     "title": "Association between ginseng intake and mortality: Kangwha cohort study.",
+     "quote": "However, such an association was not observed in women (HR = 1.03; 95% CI, 0.94-1.13)."
+    }
+   ]
+  },
+  {
+   "i": "karnitin",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "few",
+   "contrast": [
+    "karnitin proti placebu nebo běžné léčbě po infarktu",
+    "carnitine vs placebo or usual care after a heart attack"
+   ],
+   "studies": [
+    {
+     "pmid": "23597877",
+     "est": 0.73,
+     "lo": 0.54,
+     "hi": 0.99,
+     "what": [
+      "lidé po čerstvém infarktu",
+      "people just after a heart attack"
+     ],
+     "author": "DiNicolantonio",
+     "year": 2013,
+     "journal": "Mayo Clin Proc",
+     "title": "L-carnitine in the secondary prevention of cardiovascular disease: systematic review and meta-analysis.",
+     "quote": "Compared with placebo or control, L-carnitine was associated with a significant 27% reduction in all-cause mortality (odds ratio, 0.73; 95% CI, 0.54-0.99; P=.05; risk ratio [RR], 0.78; 95% CI, 0.60-1.00; P=.05), a highly significant 65% reduction in VAs (RR, 0.35; 95% CI, 0.21-0.58; P<.0001), and a significant 40% reduction in the development of angina (RR, 0.60; 95% CI, 0.50-0.72; P<.00001), with no reduction in the development of heart failure (RR, 0.85; 95% CI, 0.67-1.09; P=.21) or myocardial reinfarction (RR, 0.78; 95% CI, 0.41-1.48; P=.45)."
+    },
+    {
+     "pmid": "25044037",
+     "est": 0.77,
+     "lo": 0.57,
+     "hi": 1.03,
+     "what": [
+      "lidé po čerstvém infarktu",
+      "people just after a heart attack"
+     ],
+     "author": "Shang",
+     "year": 2014,
+     "journal": "BMC Cardiovasc Disord",
+     "title": "Effective dosing of L-carnitine in the secondary prevention of cardiovascular disease: a systematic review and meta-analysis.",
+     "quote": "The interaction test yielded no significant differences between the effects of the four daily oral maintenance dosages of L-carnitine (i.e., 2 g, 3 g, 4 g, and 6 g) on all-cause mortality (risk ratio [RR] = 0.77, 95% CI [0.57-1.03], P = 0.08) with a statistically insignificant trend favoring the 3 g dose (RR = 0.48) over the lower 2 g dose (RR = 0.62), which was favored over the higher 4 g and 6 g doses (RR = 0.78, 0.78)."
+    }
+   ]
+  },
+  {
+   "i": "cryze",
+   "out": "umrti",
+   "design": "rct",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "červená rýže proti placebu nebo běžné léčbě",
+    "red yeast rice vs placebo or usual care"
+   ],
+   "studies": [
+    {
+     "pmid": "35264949",
+     "est": 0.62,
+     "lo": 0.49,
+     "hi": 0.78,
+     "what": [
+      "nemocní lidé, hlavně po infarktu",
+      "patients, mostly after a heart attack"
+     ],
+     "author": "Yuan",
+     "year": 2022,
+     "journal": "Front Pharmacol",
+     "title": "Red Yeast Rice Preparations Reduce Mortality, Major Cardiovascular Adverse Events, and Risk Factors for Metabolic Syndrome: A Systematic Review and Meta-analysis.",
+     "quote": "RYR preparations reduced the mortality and MACEs (RR = 0.62, 95% CI [0.49, 0.78]; RR = 0.54, 95% CI [0.43, 0.66])."
+    }
+   ]
   }
  ],
  "lab": [
@@ -21564,31 +21823,12 @@
    ]
   },
   {
-   "i": "kreatin",
-   "kind": "trial",
-   "way": "power",
-   "say": [
-    "K posilování přidal 11,35 kg na nohy a 4,43 kg na horní polovinu těla.",
-    "On top of strength training it added 11.35 kg to leg lifts and 4.43 kg to upper body lifts."
-   ],
-   "studies": [
-    {
-     "pmid": "39519498",
-     "author": "Wang",
-     "year": 2024,
-     "journal": "Nutrients",
-     "title": "Effects of Creatine Supplementation and Resistance Training on Muscle Strength Gains in Adults <50 Years of Age: A Systematic Review and Meta-Analysis.",
-     "quote": "In comparison with a placebo, creatine supplementation combined with resistance training significantly increased upper-body (WMD = 4.43 kg, p < 0.001) and lower-body strength (WMD = 11.35 kg, p < 0.001)."
-    }
-   ]
-  },
-  {
    "i": "nmn",
    "kind": "trial",
    "way": "none",
    "say": [
-    "Na cukr ani cholesterol NMN nemělo vliv.",
-    "NMN had no effect on blood sugar or cholesterol."
+    "Na cukr ani cholesterol NMN nemělo vliv. Lidem s Parkinsonovou nemocí příbuzná látka NR nepomohla, za rok se zhoršili o 2,72 bodu víc než s placebem. Svaly po šedesátce nezachránila ani jedna.",
+    "NMN had no effect on blood sugar or cholesterol. In people with Parkinson’s disease the related substance NR did not help; over a year they got 2.72 points worse than on placebo. Neither saved muscle after sixty."
    ],
    "studies": [
     {
@@ -21598,34 +21838,24 @@
      "journal": "Curr Diab Rep",
      "title": "Effects of Nicotinamide Mononucleotide on Glucose and Lipid Metabolism in Adults: A Systematic Review and Meta-analysis of Randomised Controlled Trials.",
      "quote": "Based on the small number of RCTs involving mainly relatively healthy adults, short-term supplementation of NMN of 250-2000 mg/d did not show significantly positive impacts on glucose control and lipid profile."
+    },
+    {
+     "pmid": "42848371",
+     "author": "Brakedal",
+     "year": 2026,
+     "journal": "JAMA",
+     "title": "Nicotinamide Riboside for Patients With Early-Stage Parkinson Disease: The NOPARK Randomized Clinical Trial.",
+     "quote": "At week 52, the total MDS-UPDRS score increased by 2.45 (95% CI, 0.80-4.10) points with nicotinamide riboside and decreased by 0.27 (95% CI, -1.95 to 1.40) points with placebo, yielding an adjusted mean difference of 2.72 points (95% CI, 0.47-4.98 points; P = .02), favoring placebo."
+    },
+    {
+     "pmid": "40275690",
+     "author": "Prokopidis",
+     "year": 2025,
+     "journal": "J Cachexia Sarcopenia Muscle",
+     "title": "The Effect of Nicotinamide Mononucleotide and Riboside on Skeletal Muscle Mass and Function: A Systematic Review and Meta-Analysis.",
+     "quote": "Current evidence does not support NMN and NR supplementation for preserving muscle mass and function in adults with mean age of over 60 years."
     }
    ]
-  },
-  {
-   "i": "probio",
-   "kind": "trial",
-   "way": "bp",
-   "say": [
-    "Probiotika snížila horní tlak o 2,18.",
-    "Probiotics lowered systolic pressure by 2.18 mmHg."
-   ],
-   "studies": [
-    {
-     "pmid": "36655084",
-     "author": "Zhao",
-     "year": 2023,
-     "journal": "Food Sci Nutr",
-     "title": "Long-term use of probiotics for the management of office and ambulatory blood pressure: A systematic review and meta-analysis of randomized, controlled trials.",
-     "quote": "Meta-analysis of 26 trials in 1624 participants demonstrated that probiotic consumption significantly decreased office systolic BP by 2.18 mmHg (95% confidence interval [CI], -3.41 to -0.94 mmHg) and diastolic BP by 1.07 mmHg (95% CI, -1.72 to -0.41 mmHg)."
-    }
-   ],
-   "n": {
-    "by": "sbp",
-    "est": -2.18,
-    "lo": -3.41,
-    "hi": -0.94,
-    "pmid": "36655084"
-   }
   },
   {
    "i": "kurkuma",
@@ -21864,8 +22094,8 @@
    "kind": "gen",
    "way": "none",
    "say": [
-    "Lidé s geny pro vyšší hladinu vitaminu D nežijí déle.",
-    "People with genes for higher vitamin D do not live longer."
+    "Lidé s geny pro vyšší hladinu vitaminu D nežijí déle. Nedožívají se častěji ani devadesátky.",
+    "People with genes for higher vitamin D do not live longer. Nor are they more likely to reach ninety."
    ],
    "studies": [
     {
@@ -21875,6 +22105,14 @@
      "journal": "Lancet Diabetes Endocrinol",
      "title": "Estimating dose-response relationships for vitamin D with coronary heart disease, stroke, and all-cause mortality: observational and Mendelian randomisation analyses.",
      "quote": "In population-wide genetic analyses, there were no associations of genetically predicted 25(OH)D with coronary heart disease (odds ratio [OR] per 10 nmol/L higher genetically-predicted 25(OH)D concentration 0.98, 95% CI 0.95-1.01), stroke (1.01, [0.97-1.05]), or all-cause mortality (0.99, 0.95-1.02)."
+    },
+    {
+     "pmid": "34650087",
+     "author": "Yuan",
+     "year": 2021,
+     "journal": "NPJ Genom Med",
+     "title": "Serum calcium and 25-hydroxyvitamin D in relation to longevity, cardiovascular disease and cancer: a Mendelian randomization study.",
+     "quote": "There was no evidence supporting an association between genetically-predicted S-Ca and cancer, and no associations of genetically-predicted S-25(OH)D with the studied outcomes."
     }
    ]
   },
@@ -22935,40 +23173,6 @@
      "quote": "The findings of the meta-analysis showed a significant effect of Ashwagandha formulations on the Perceived Stress Scale (PSS) (MD = -4.72, 95 % CI = [-8.45 to -0.99]), Hamilton Anxiety Scale (HAS) (MD = -2.19, 95 % CI = [-3.83 to -0.55]), and serum cortisol levels (MD = -2.58, 95 % CI = [-4.99 to -0.16]) compared to the placebo group."
     }
    ]
-  },
-  {
-   "i": "cryze",
-   "kind": "trial",
-   "way": "ldl",
-   "say": [
-    "LDL cholesterol klesl o 1,02 mmol/l, stejně jako po statinu.",
-    "LDL cholesterol fell by 1.02 mmol/l, the same as with a statin."
-   ],
-   "studies": [
-    {
-     "pmid": "25897793",
-     "author": "Gerards",
-     "year": 2015,
-     "journal": "Atherosclerosis",
-     "title": "Traditional Chinese lipid-lowering agent red yeast rice results in significant LDL reduction but safety is uncertain - a systematic review and meta-analysis.",
-     "quote": "RYR lowered LDL cholesterol with 1.02 mmol/L [-1.20; -0.83] compared to placebo."
-    },
-    {
-     "pmid": "25897793",
-     "author": "Gerards",
-     "year": 2015,
-     "journal": "Atherosclerosis",
-     "title": "Traditional Chinese lipid-lowering agent red yeast rice results in significant LDL reduction but safety is uncertain - a systematic review and meta-analysis.",
-     "quote": "Effect of RYR on LDL was not different from statin therapy (0.03 mmol/L [-0.36; 0.41])."
-    }
-   ],
-   "n": {
-    "by": "ldl",
-    "est": -1.02,
-    "lo": -1.2,
-    "hi": -0.83,
-    "pmid": "25897793"
-   }
   },
   {
    "i": "iqos",
@@ -28433,6 +28637,852 @@
      "journal": "Sleep Adv",
      "title": "Bedtime regularization as a potential adjunct therapy for hypertension: a proof-of-concept study.",
      "quote": "Bedtime regularization significantly reduced 24-h systolic BP (-4 ± 4 mmHg) and diastolic BP (-3 ± 3 mmHg), mainly due to reduced nighttime systolic BP (-5 ± 7 mmHg) and diastolic BP (-4 ± 5 mmHg), all p < .05."
+    }
+   ]
+  },
+  {
+   "i": "omega3",
+   "kind": "trial",
+   "way": "clock",
+   "say": [
+    "Ve švýcarské části evropského pokusu se seniory zpomalil 1 g denně za 3 roky hodiny stárnutí v DNA, asi o 3 až 4 měsíce. Jestli se to pozná i na délce života, zatím nikdo neví.",
+    "In the Swiss part of a European trial in older people, 1 g a day slowed DNA ageing clocks over 3 years, by about 3 to 4 months. Nobody knows yet whether it shows in lifespan."
+   ],
+   "studies": [
+    {
+     "pmid": "39900648",
+     "author": "Bischoff-Ferrari",
+     "year": 2025,
+     "journal": "Nat Aging",
+     "title": "Individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks of biological aging in older adults from the DO-HEALTH trial.",
+     "quote": "Here, we report the results of a post hoc analysis among 777 participants of the DO-HEALTH trial on the effect of vitamin D (2,000 IU per day) and/or omega-3 (1 g per day) and/or a home exercise program on four next-generation DNA methylation (DNAm) measures of biological aging (PhenoAge, GrimAge, GrimAge2 and DunedinPACE) over 3 years."
+    },
+    {
+     "pmid": "39900648",
+     "author": "Bischoff-Ferrari",
+     "year": 2025,
+     "journal": "Nat Aging",
+     "title": "Individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks of biological aging in older adults from the DO-HEALTH trial.",
+     "quote": "Omega-3 alone slowed the DNAm clocks PhenoAge, GrimAge2 and DunedinPACE, and all three treatments had additive benefits on PhenoAge. Overall, from baseline to year 3, standardized effects ranged from 0.16 to 0.32 units (2.9-3.8 months)."
+    }
+   ]
+  },
+  {
+   "i": "multivit",
+   "kind": "trial",
+   "way": "mem",
+   "say": [
+    "Ve třech amerických pokusech s lidmi nad 60 let vyšla paměť i celkové myšlení o kousek líp než po placebu, asi jako by zestárly o 2 roky méně. Lehkých poruch paměti ani demence ale za 3 roky neubylo, i když na to byl pokus malý.",
+    "In three US trials in people over 60, memory and overall thinking came out slightly better than on placebo, about as if they had aged 2 years less. But mild memory disorders and dementia did not fall over 3 years, though the trial was small for that."
+   ],
+   "studies": [
+    {
+     "pmid": "38244989",
+     "author": "Vyas",
+     "year": 2024,
+     "journal": "Am J Clin Nutr",
+     "title": "Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS.",
+     "quote": "COSMOS is a 2 × 2 factorial trial of cocoa extract (500 mg flavanols/d) and/or a daily MVM supplement for cardiovascular disease and cancer prevention among 21,442 United States adults aged ≥60 y."
+    },
+    {
+     "pmid": "38244989",
+     "author": "Vyas",
+     "year": 2024,
+     "journal": "Am J Clin Nutr",
+     "title": "Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS.",
+     "quote": "The meta-analysis of COSMOS substudies showed clear evidence of MVM benefits on global cognition [mean difference (95% CI) = 0.07 SU (0.03, 0.11); P = 0.0009] and episodic memory [mean difference (95% CI) = 0.06 SU (0.03, 0.10); P = 0.0007]; the magnitude of effect on global cognition was equivalent to reducing cognitive aging by 2 y."
+    },
+    {
+     "pmid": "37035889",
+     "author": "Sachs",
+     "year": 2023,
+     "journal": "Alzheimers Dement",
+     "title": "Impact of multivitamin-mineral and cocoa extract on incidence of mild cognitive impairment and dementia: Results from the COcoa Supplement and Multivitamin Outcomes Study for the Mind (COSMOS-Mind).",
+     "quote": "Over 3 years, 110 incident MCI and 14 incident dementia cases were adjudicated. Incidence rates did not vary by assignment to multivitamin-mineral or cocoa extract (all p's ≥ 0.05); however, statistical power was low."
+    }
+   ]
+  },
+  {
+   "i": "multivit",
+   "kind": "trial",
+   "way": "clock",
+   "say": [
+    "Dvoje z pěti hodin stárnutí v DNA se po něm za 2 roky o trochu zpomalily, zhruba o jeden až tři měsíce za rok. Co to znamená pro zdraví, je podle autorů nejasné.",
+    "Two of five DNA ageing clocks slowed slightly on it over 2 years, by roughly one to three months a year. What that means for health is unclear, the authors say."
+   ],
+   "studies": [
+    {
+     "pmid": "41803341",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Nat Med",
+     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
+     "quote": "This prespecified ancillary study evaluated the 2-year effect of a daily MVM (Centrum Silver) and cocoa extract (500 mg cocoa flavanols per day, including 80 mg (-)-epicatechin) on five DNA methylation measures of biological aging (PCHannum, PCHorvath, PCPhenoAge, PCGrimAge and DunedinPACE) among 958 participants (482 women and 476 men) in the COcoa Supplement and Multivitamin Outcomes Study (COSMOS)."
+    },
+    {
+     "pmid": "41803341",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Nat Med",
+     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
+     "quote": "Compared with placebo, daily MVM supplementation modestly reduced the rate of increase of second-generation epigenetic clocks, with a between-group difference in yearly change of -0.113 years (95% confidence interval (CI) -0.205 to -0.020; P = 0.017) for PCGrimAge and -0.214 years (-0.410 to -0.019; P = 0.032) for PCPhenoAge."
+    },
+    {
+     "pmid": "41803341",
+     "author": "Li",
+     "year": 2026,
+     "journal": "Nat Med",
+     "title": "Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial.",
+     "quote": "Although the statistically significant but small effects of daily MVM supplementation on slowing biological aging are encouraging, additional studies are needed to determine the clinical relevance of daily MVM supplementation on epigenetic clocks"
+    }
+   ]
+  },
+  {
+   "i": "vitd",
+   "kind": "trial",
+   "way": "predia",
+   "say": [
+    "Lidem s předstupněm cukrovky snížil riziko, že ji dostanou, o 15 %. Pro ostatní to podle autorů neplatí.",
+    "In people with prediabetes it cut the risk of getting diabetes by 15%. The authors say this does not apply to everyone else."
+   ],
+   "studies": [
+    {
+     "pmid": "36745886",
+     "author": "Pittas",
+     "year": 2023,
+     "journal": "Ann Intern Med",
+     "title": "Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials.",
+     "quote": "Vitamin D reduced risk for diabetes by 15% (hazard ratio, 0.85 [95% CI, 0.75 to 0.96]) in adjusted analyses, with a 3-year absolute risk reduction of 3.3% (CI, 0.6% to 6.0%)."
+    },
+    {
+     "pmid": "36745886",
+     "author": "Pittas",
+     "year": 2023,
+     "journal": "Ann Intern Med",
+     "title": "Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials.",
+     "quote": "Studies of people with prediabetes do not apply to the general population."
+    }
+   ]
+  },
+  {
+   "i": "selen",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro víc selenu v krvi nežijí déle. Cukrovku mají spíš častěji (1,27).",
+    "People with genes for more selenium in the blood do not live longer. If anything, they get diabetes more often (1.27)."
+   ],
+   "studies": [
+    {
+     "pmid": "35132376",
+     "author": "Yu",
+     "year": 2022,
+     "journal": "Biomed Res Int",
+     "title": "Association between Circulating Antioxidants and Longevity: Insight from Mendelian Randomization Study.",
+     "quote": "Present evidence did not support a causal impact of circulating ascorbate (vitamin C), tocopherol (vitamin E), lycopene, selenium or beta-carotene on life expectancy."
+    },
+    {
+     "pmid": "33828238",
+     "author": "Rath",
+     "year": 2021,
+     "journal": "Eur J Clin Nutr",
+     "title": "Effects of selenium on coronary artery disease, type 2 diabetes and their risk factors: a Mendelian randomization study.",
+     "quote": "Genetically predicted selenium was associated with higher T2D (OR 1.27, 95% CI 1.07-1.50, P = 0.006). There was little evidence of an association with CAD."
+    }
+   ]
+  },
+  {
+   "i": "vite",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro víc vitaminu E v krvi nežijí déle ani nemají zdravější tepny srdce.",
+    "People with genes for more vitamin E in the blood do not live longer, nor are their heart arteries healthier."
+   ],
+   "studies": [
+    {
+     "pmid": "35132376",
+     "author": "Yu",
+     "year": 2022,
+     "journal": "Biomed Res Int",
+     "title": "Association between Circulating Antioxidants and Longevity: Insight from Mendelian Randomization Study.",
+     "quote": "Present evidence did not support a causal impact of circulating ascorbate (vitamin C), tocopherol (vitamin E), lycopene, selenium or beta-carotene on life expectancy."
+    },
+    {
+     "pmid": "33413940",
+     "author": "Luo",
+     "year": 2021,
+     "journal": "J Am Coll Cardiol",
+     "title": "Diet-Derived Circulating Antioxidants and Risk of Coronary Heart Disease: A Mendelian Randomization Study.",
+     "quote": "Among an analytic sample of 768,121 individuals (93,230 cases), genetically predicted circulating antioxidants were not causally associated with CHD risk."
+    }
+   ]
+  },
+  {
+   "i": "antiox",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Lidé s geny pro víc betakarotenu v krvi nežijí déle ani nemají zdravější tepny srdce.",
+    "People with genes for more beta-carotene in the blood do not live longer, nor are their heart arteries healthier."
+   ],
+   "studies": [
+    {
+     "pmid": "35132376",
+     "author": "Yu",
+     "year": 2022,
+     "journal": "Biomed Res Int",
+     "title": "Association between Circulating Antioxidants and Longevity: Insight from Mendelian Randomization Study.",
+     "quote": "Present evidence did not support a causal impact of circulating ascorbate (vitamin C), tocopherol (vitamin E), lycopene, selenium or beta-carotene on life expectancy."
+    },
+    {
+     "pmid": "33413940",
+     "author": "Luo",
+     "year": 2021,
+     "journal": "J Am Coll Cardiol",
+     "title": "Diet-Derived Circulating Antioxidants and Risk of Coronary Heart Disease: A Mendelian Randomization Study.",
+     "quote": "Among an analytic sample of 768,121 individuals (93,230 cases), genetically predicted circulating antioxidants were not causally associated with CHD risk."
+    }
+   ]
+  },
+  {
+   "i": "vapnik",
+   "kind": "gen",
+   "way": "harm",
+   "say": [
+    "Lidé, kteří mají víc vápníku v krvi díky genům, se hůř dožívají devadesátky (0,72) a mají častěji nemocné srdce a cévy (1,11). O tabletách to samo nic nedokazuje.",
+    "People with more calcium in the blood because of their genes are less likely to reach ninety (0.72) and get heart and artery disease more often (1.11). On its own this proves nothing about pills."
+   ],
+   "studies": [
+    {
+     "pmid": "34650087",
+     "author": "Yuan",
+     "year": 2021,
+     "journal": "NPJ Genom Med",
+     "title": "Serum calcium and 25-hydroxyvitamin D in relation to longevity, cardiovascular disease and cancer: a Mendelian randomization study.",
+     "quote": "A one standard deviation increase in genetically-predicted S-Ca concentration was associated with lower odds of longevity (odds ratio, 0.72; 95% CI, 0.55-0.95) and increased risk of cardiovascular disease (odds ratio, 1.11; 95% CI, 1.03-1.20)."
+    }
+   ]
+  },
+  {
+   "i": "bvit",
+   "kind": "gen",
+   "way": "none",
+   "say": [
+    "Vitaminy B snižují v krvi homocystein. Korejci, kteří ho mají víc kvůli genům, ale neumírali častěji. Studie je malá, takže to úplně nevylučuje.",
+    "B vitamins lower homocysteine in the blood. But Koreans who have more of it because of their genes did not die more often. The study is small, so it does not rule it out."
+   ],
+   "studies": [
+    {
+     "pmid": "37559417",
+     "author": "Choi",
+     "year": 2023,
+     "journal": "Korean Circ J",
+     "title": "Association Between Plasma Homocysteine Level and Mortality: A Mendelian Randomization Study.",
+     "quote": "However, these associations were not significant in MR analysis. The HRs of doubling genetically predicted plasma homocysteine levels for all-cause and cardiovascular mortality were 0.99 (95% CI, 0.62-1.57) and 1.76 (95% CI, 0.54-5.77), respectively."
+    }
+   ]
+  },
+  {
+   "i": "horcik",
+   "kind": "gen",
+   "way": "help",
+   "say": [
+    "Lidé s geny pro víc hořčíku v krvi mají o něco méně nemocné tepny srdce (0,88).",
+    "People with genes for more magnesium in the blood have slightly less heart artery disease (0.88)."
+   ],
+   "studies": [
+    {
+     "pmid": "29769070",
+     "author": "Larsson",
+     "year": 2018,
+     "journal": "BMC Med",
+     "title": "Serum magnesium levels and risk of coronary artery disease: Mendelian randomisation study.",
+     "quote": "In conventional Mendelian randomisation analysis, the odds ratio of CAD was 0.88 (95% confidence interval [CI] 0.78 to 0.99; P = 0.03) per 0.1-mmol/L (about 1 standard deviation) increase in genetically predicted serum magnesium levels."
+    }
+   ]
+  },
+  {
+   "i": "horciktab",
+   "kind": "trial",
+   "way": "bp",
+   "n": {
+    "by": "sbp",
+    "est": -2.81,
+    "lo": -4.32,
+    "hi": -1.29,
+    "pmid": "41000008"
+   },
+   "say": [
+    "Horní tlak klesl o 2,81 mm. Nejvíc lidem, kteří už brali léky na tlak (7,68), u lidí se zdravým tlakem se pokles neprokázal.",
+    "Systolic pressure fell by 2.81 mmHg. Most of all in people already on blood pressure drugs (7.68); in people with healthy pressure no drop was proven."
+   ],
+   "studies": [
+    {
+     "pmid": "41000008",
+     "author": "Argeros",
+     "year": 2025,
+     "journal": "Hypertension",
+     "title": "Magnesium Supplementation and Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+     "quote": "Magnesium intake resulted in a reduction in systolic BP of -2.81 mm Hg (95% CI, -4.32 to -1.29) and diastolic BP by -2.05 mm Hg (95% CI, -3.23 to -0.88) compared with placebo. Hypertensive individuals on BP-lowering medication and individuals with hypomagnesemia yielded greater systolic BP reductions of -7.68 and -5.97 mm Hg, respectively (P<0.05), and diastolic BP reductions of -2.96 and -4.75 mm Hg, respectively (P<0.05). In normotensive groups, statistical significance was not reached."
+    }
+   ]
+  },
+  {
+   "i": "horciktab",
+   "kind": "trial",
+   "way": "nocramp",
+   "say": [
+    "Na noční křeče starším lidem nejspíš nepomáhá. U křečí v těhotenství si pokusy odporují.",
+    "It probably does not help older people with night cramps. For cramps in pregnancy, trials contradict each other."
+   ],
+   "studies": [
+    {
+     "pmid": "32956536",
+     "author": "Garrison",
+     "year": 2020,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Magnesium for skeletal muscle cramps.",
+     "quote": "It is unlikely that magnesium supplementation provides clinically meaningful cramp prophylaxis to older adults experiencing skeletal muscle cramps. In contrast, for those experiencing pregnancy-associated rest cramps the literature is conflicting and further research in this population is needed."
+    }
+   ]
+  },
+  {
+   "i": "lutein",
+   "kind": "trial",
+   "way": "eyes",
+   "say": [
+    "Lidem s makulární degenerací, nemocí sítnice, se po směsi vitaminů C a E, betakarotenu a zinku zrak zhoršoval pomaleji (0,72). S luteinem místo betakarotenu to vyšlo ještě o trochu líp (0,82). Samotný lutein podle slabých důkazů skoro nepomáhá.",
+    "In people with macular degeneration, a disease of the retina, a mix of vitamins C and E, beta-carotene and zinc slowed the decline (0.72). With lutein instead of beta-carotene it came out slightly better still (0.82). Lutein alone, on weak evidence, hardly helps."
+   ],
+   "studies": [
+    {
+     "pmid": "37702300",
+     "author": "Evans",
+     "year": 2023,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration.",
+     "quote": "People taking antioxidant vitamins were less likely to progress to late AMD (odds ratio (OR) 0.72, 95% confidence interval (CI) 0.58 to 0.90; 3 studies, 2445 participants; moderate-certainty evidence)."
+    },
+    {
+     "pmid": "37702300",
+     "author": "Evans",
+     "year": 2023,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration.",
+     "quote": "In exploratory subgroup analyses in the follow-on study to AREDS (AREDS2), replacing beta-carotene with lutein/zeaxanthin gave hazard ratios (HR) of 0.82 (95% CI 0.69 to 0.96), 0.78 (95% CI 0.64 to 0.94), 0.94 (95% CI 0.70 to 1.26), and 0.88 (95% CI 0.75 to 1.03) for progression to late AMD, neovascular AMD, geographic atrophy, and vision loss, respectively."
+    },
+    {
+     "pmid": "37702300",
+     "author": "Evans",
+     "year": 2023,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration.",
+     "quote": "Although low-certainty evidence suggested little effect with lutein/zeaxanthin alone compared with placebo, exploratory subgroup analyses from one large American study support the view that lutein/zeaxanthin may be a suitable replacement for the beta-carotene used in the original AREDS formula."
+    }
+   ]
+  },
+  {
+   "i": "berberin",
+   "kind": "trial",
+   "way": "ldl",
+   "n": {
+    "by": "ldl",
+    "est": -0.46,
+    "lo": -0.62,
+    "hi": -0.3,
+    "pmid": "36941490"
+   },
+   "say": [
+    "LDL cholesterol klesl o 0,46 mmol/l, asi polovinu toho co po červené rýži. Pokusy ale trvaly nejdéle 24 týdnů a většinou běžely v Číně a Hongkongu.",
+    "LDL cholesterol fell by 0.46 mmol/l, about half the drop from red yeast rice. But the trials lasted 24 weeks at most and mostly ran in China and Hong Kong."
+   ],
+   "studies": [
+    {
+     "pmid": "36941490",
+     "author": "Blais",
+     "year": 2023,
+     "journal": "Drugs",
+     "title": "Overall and Sex-Specific Effect of Berberine for the Treatment of Dyslipidemia in Adults: A Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Trials.",
+     "quote": "Berberine reduced LDL cholesterol (- 0.46 mmol/L, 95% CI - 0.62 to - 0.30, 14 studies, n = 1447)"
+    },
+    {
+     "pmid": "36941490",
+     "author": "Blais",
+     "year": 2023,
+     "journal": "Drugs",
+     "title": "Overall and Sex-Specific Effect of Berberine for the Treatment of Dyslipidemia in Adults: A Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Trials.",
+     "quote": "with treatment durations ranging from 4 to 24 weeks."
+    },
+    {
+     "pmid": "36941490",
+     "author": "Blais",
+     "year": 2023,
+     "journal": "Drugs",
+     "title": "Overall and Sex-Specific Effect of Berberine for the Treatment of Dyslipidemia in Adults: A Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Trials.",
+     "quote": "We included 18 studies that used berberine doses of 900–1500 mg/day, the majority of which were conducted in mainland China and Hong Kong."
+    }
+   ]
+  },
+  {
+   "i": "berberin",
+   "kind": "trial",
+   "way": "tiny",
+   "say": [
+    "Váha klesla o 0,88 kg. Na „přírodní Ozempic“ je to málo.",
+    "Weight fell by 0.88 kg. Not much for a “natural Ozempic”."
+   ],
+   "studies": [
+    {
+     "pmid": "41310257",
+     "author": "Elahi Vahed",
+     "year": 2026,
+     "journal": "Int J Obes (Lond)",
+     "title": "The effect of berberine on obesity indices: a systematic review and meta-analysis.",
+     "quote": "Berberine significantly reduced body weight (MD of -0.88 kg, 95% CI: -1.36 to -0.39, p = 0.0003)"
+    }
+   ]
+  },
+  {
+   "i": "karnitin",
+   "kind": "trial",
+   "way": "tiny",
+   "say": [
+    "Lidem s nadváhou ubylo asi 1 kg, podíl tuku v těle zůstal stejný.",
+    "People with excess weight lost about 1 kg; their body fat percentage stayed the same."
+   ],
+   "studies": [
+    {
+     "pmid": "31743774",
+     "author": "Askarpour",
+     "year": 2020,
+     "journal": "Pharmacol Res",
+     "title": "Beneficial effects of l-carnitine supplementation for weight management in overweight and obese adults: An updated systematic review and dose-response meta-analysis of randomized controlled trials.",
+     "quote": "Meta-analysis results revealed that l-carnitine supplementation significantly decreased weight (WMD: -1.129 kg, 95 % CI: -1.590, -0.669; I2: 63.4), body mass index (BMI) (WMD: -0.359 kg/m2, 95 % CI: -0.552, -0.167; I2: 85.2) and fat mass (WMD: -1.158 kg, 95 % CI: -1.763, -0.554, I2: 15.5). However, l-carnitine supplementation did not change body fat percentage (WMD: -0.874 %, 95 % CI: -1.890, 0.142, I2: 98.2)"
+    },
+    {
+     "pmid": "31743774",
+     "author": "Askarpour",
+     "year": 2020,
+     "journal": "Pharmacol Res",
+     "title": "Beneficial effects of l-carnitine supplementation for weight management in overweight and obese adults: An updated systematic review and dose-response meta-analysis of randomized controlled trials.",
+     "quote": "Interestingly subgroup analysis revealed that l-carnitine showed anti-obesity effects only in overweight and obese subjects;"
+    }
+   ]
+  },
+  {
+   "i": "karnitin",
+   "kind": "trial",
+   "way": "narrow",
+   "say": [
+    "V pokusu s lidmi s metabolickým syndromem se jim krční tepny za 6 měsíců zúžily o 9,3 % víc než po placebu. Objem usazenin se ale nelišil.",
+    "In a trial in people with metabolic syndrome, their neck arteries narrowed 9.3% more over 6 months than on placebo. The volume of plaque did not differ, though."
+   ],
+   "studies": [
+    {
+     "pmid": "35366920",
+     "author": "Johri",
+     "year": 2022,
+     "journal": "Nutr Metab (Lond)",
+     "title": "Progression of atherosclerosis with carnitine supplementation: a randomized controlled trial in the metabolic syndrome.",
+     "quote": "The primary outcome was the percent change in TPV over 6 months. In 157 participants (L-C N = 76, placebo N = 81), no difference in TPV change between arms was found. The L-C group had a greater increase in carotid atherosclerotic stenosis of 9.3% (p = 0.02) than the placebo group."
+    }
+   ]
+  },
+  {
+   "i": "karnitin",
+   "kind": "gen",
+   "way": "harm",
+   "say": [
+    "Muži s geny pro víc karnitinu v krvi mají o něco častěji nemocné tepny srdce (1,09). U žen rozdíl není.",
+    "Men with genes for more carnitine in the blood get heart artery disease slightly more often (1.09). In women there is no difference."
+   ],
+   "studies": [
+    {
+     "pmid": "36045366",
+     "author": "Zhao",
+     "year": 2022,
+     "journal": "BMC Med",
+     "title": "L-carnitine, a friend or foe for cardiovascular disease? A Mendelian randomization study.",
+     "quote": "Genetically predicted L-carnitine was nominally associated with higher risk of CAD overall (OR 1.07 per standard deviation (SD) increase in L-carnitine, 95% CI 1.02 to 1.11) and in men (OR 1.09, 95% CI 1.02 to 1.16) but had a null association in women (OR 1.00, 95% CI 0.92 to 1.09)."
+    }
+   ]
+  },
+  {
+   "i": "spalovace",
+   "kind": "case",
+   "way": "harm",
+   "say": [
+    "V USA skončí kvůli doplňkům na pohotovosti odhadem 23 000 lidí ročně. Když šlo o bušení srdce nebo bolest na hrudi, stály za tím v 71,8 % případů přípravky na hubnutí nebo na energii. Ve Slovinsku skončil člověk po spalovači s novými játry.",
+    "An estimated 23,000 people a year end up in US emergency rooms because of supplements. When it was palpitations or chest pain, weight-loss or energy products were behind 71.8% of cases. In Slovenia one person needed a new liver after a fat burner."
+   ],
+   "studies": [
+    {
+     "pmid": "26465986",
+     "author": "Geller",
+     "year": 2015,
+     "journal": "N Engl J Med",
+     "title": "Emergency Department Visits for Adverse Events Related to Dietary Supplements.",
+     "quote": "An estimated 23,000 emergency department visits in the United States every year are attributed to adverse events related to dietary supplements."
+    },
+    {
+     "pmid": "26465986",
+     "author": "Geller",
+     "year": 2015,
+     "journal": "N Engl J Med",
+     "title": "Emergency Department Visits for Adverse Events Related to Dietary Supplements.",
+     "quote": "Weight-loss or energy products caused 71.8% (95% CI, 67.6 to 76.1) of supplement-related adverse events involving palpitations, chest pain, or tachycardia, and 58.0% (95% CI, 52.2 to 63.7) involved persons 20 to 34 years of age."
+    },
+    {
+     "pmid": "29310849",
+     "author": "Gavrić",
+     "year": 2018,
+     "journal": "Nutrition",
+     "title": "Fat burner-induced acute liver injury: Case series of four patients.",
+     "quote": "The patients were admitted to the Department of Gastroenterology and Hepatology at the University Medical Center Ljubljana, in Slovenia, from May 2010 to July 2015. The first patient developed acute liver failure and had to be treated by liver transplantation."
+    }
+   ]
+  },
+  {
+   "i": "spalovace",
+   "kind": "trial",
+   "way": "bpup",
+   "n": {
+    "by": "sbp",
+    "est": 6.37,
+    "lo": 1.02,
+    "hi": 11.72,
+    "pmid": "36235672"
+   },
+   "say": [
+    "Synefrin z hořkého pomeranče zvedl při delším užívání horní tlak o 6,37 mm. Že by se po něm hubnulo, se neprokázalo.",
+    "Synephrine from bitter orange raised systolic pressure by 6.37 mm with longer use. Weight loss on it was not proven."
+   ],
+   "studies": [
+    {
+     "pmid": "36235672",
+     "author": "Koncz",
+     "year": 2022,
+     "journal": "Nutrients",
+     "title": "The Safety and Efficacy of Citrus aurantium (Bitter Orange) Extracts and p-Synephrine: A Systematic Review and Meta-Analysis.",
+     "quote": "Both systolic and diastolic blood pressure (DBP) increased significantly after prolonged use (6.37 mmHg, 95% CI: 1.02-11.72, p = 0.02 and 4.33 mmHg, 95% CI: 0.48-8.18, p = 0.03, respectively). The weight loss in the synephrine group was non-significant after prolonged treatment, and it did not influence body composition parameters."
+    }
+   ]
+  },
+  {
+   "i": "spalovace",
+   "kind": "trial",
+   "way": "liver",
+   "say": [
+    "Po silném výtažku ze zeleného čaje mělo za rok 5,1 % žen zřetelně horší jaterní testy. Šance byla asi 7krát větší než s placebem.",
+    "After a year on a strong green tea extract, 5.1% of women had clearly worse liver tests. The odds were about 7 times higher than on placebo."
+   ],
+   "studies": [
+    {
+     "pmid": "28765194",
+     "author": "Yu",
+     "year": 2017,
+     "journal": "Cancer Prev Res (Phila)",
+     "title": "Effect of Green Tea Supplements on Liver Enzyme Elevation: Results from a Randomized Intervention Study in the United States.",
+     "quote": "Overall, 26 (5.1%) women in GTE developed moderate or more severe abnormalities in any liver function measure during the intervention period, yielding an OR of 7.0 (95% CI, 2.4-20.3) for developing liver function abnormalities as compared with those in the placebo arm."
+    }
+   ]
+  },
+  {
+   "i": "spalovace",
+   "kind": "chem",
+   "way": "harm",
+   "say": [
+    "Americký úřad našel nepřiznané léky v 317 přípravcích na hubnutí. Ve 269 z nich to byl sibutramin.",
+    "The US regulator found undeclared drugs in 317 weight-loss products. In 269 of them it was sibutramine."
+   ],
+   "studies": [
+    {
+     "pmid": "30646238",
+     "author": "Tucker",
+     "year": 2018,
+     "journal": "JAMA Netw Open",
+     "title": "Unapproved Pharmaceutical Ingredients Included in Dietary Supplements Associated With US Food and Drug Administration Warnings.",
+     "quote": "Most of these products were marketed for sexual enhancement (353 [45.5%]), weight loss (317 [40.9%]), or muscle building (92 [11.9%]), with 157 adulterated products (20.2%) containing more than 1 unapproved ingredient. The most common adulterants were sildenafil for sexual enhancement supplements (166 of 353 [47.0%]), sibutramine for weight loss supplements (269 of 317 [84.9%]), and synthetic steroids or steroid-like ingredients for muscle building supplements (82 of 92 [89.1%])."
+    }
+   ]
+  },
+  {
+   "i": "zensen",
+   "kind": "trial",
+   "way": "none",
+   "say": [
+    "V 70 pokusech nehnul s tlakem, cukrem, cholesterolem ani váhou.",
+    "In 70 trials it did not move blood pressure, sugar, cholesterol or weight."
+   ],
+   "studies": [
+    {
+     "pmid": "40923100",
+     "author": "Jafari",
+     "year": 2025,
+     "journal": "Br J Nutr",
+     "title": "The effect of ginseng supplementation on CVD risk factors: a comprehensive systematic review and dose-response meta-analysis.",
+     "quote": "A total of 70 studies, published between 1998 and 2024 and involving 4506 participants, were included."
+    },
+    {
+     "pmid": "40923100",
+     "author": "Jafari",
+     "year": 2025,
+     "journal": "Br J Nutr",
+     "title": "The effect of ginseng supplementation on CVD risk factors: a comprehensive systematic review and dose-response meta-analysis.",
+     "quote": "No significant effects were observed on anthropometric indices, blood pressure, glycaemic profile, lipid profile, adipokines or heart rate."
+    }
+   ]
+  },
+  {
+   "i": "probio",
+   "kind": "trial",
+   "way": "gut",
+   "say": [
+    "Kdo je bral spolu s antibiotiky, měl o 37 % menší riziko průjmu.",
+    "People who took them along with antibiotics had a 37% lower risk of diarrhoea."
+   ],
+   "studies": [
+    {
+     "pmid": "34385227",
+     "author": "Goodman",
+     "year": 2021,
+     "journal": "BMJ Open",
+     "title": "Probiotics for the prevention of antibiotic-associated diarrhoea: a systematic review and meta-analysis.",
+     "quote": "The pooled analysis suggests that co-administration of probiotics with antibiotics reduces the risk of AAD in adults by 37% (risk ratio (RR)=0.63 (95% CI 0.54 to 0.73), p<0.00001)."
+    }
+   ]
+  },
+  {
+   "i": "probio",
+   "kind": "trial",
+   "way": "bp",
+   "n": {
+    "by": "sbp",
+    "est": -2.18,
+    "lo": -3.41,
+    "hi": -0.94,
+    "pmid": "36655084"
+   },
+   "say": [
+    "Probiotika snížila horní tlak o 2,18.",
+    "Probiotics lowered systolic pressure by 2.18 mmHg."
+   ],
+   "studies": [
+    {
+     "pmid": "36655084",
+     "author": "Zhao",
+     "year": 2023,
+     "journal": "Food Sci Nutr",
+     "title": "Long-term use of probiotics for the management of office and ambulatory blood pressure: A systematic review and meta-analysis of randomized, controlled trials.",
+     "quote": "Meta-analysis of 26 trials in 1624 participants demonstrated that probiotic consumption significantly decreased office systolic BP by 2.18 mmHg (95% confidence interval [CI], -3.41 to -0.94 mmHg) and diastolic BP by 1.07 mmHg (95% CI, -1.72 to -0.41 mmHg)."
+    }
+   ]
+  },
+  {
+   "i": "kurkuma",
+   "kind": "case",
+   "way": "harm",
+   "say": [
+    "Americká síť lékařů popsala 10 lidí, kterým tablety s kurkumou poškodily játra. Pět skončilo v nemocnici, jeden zemřel.",
+    "A US network of doctors described 10 people whose livers were damaged by turmeric pills. Five ended up in hospital, one died."
+   ],
+   "studies": [
+    {
+     "pmid": "36252717",
+     "author": "Halegoua-DeMarzio",
+     "year": 2023,
+     "journal": "Am J Med",
+     "title": "Liver Injury Associated with Turmeric-A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN].",
+     "quote": "Of the 10 cases, 8 were women, 9 were White, and median age was 56 years (range 35-71). Liver injury was hepatocellular in 9 patients and mixed in 1. Liver biopsies in 4 patients showed acute hepatitis or mixed cholestatic-hepatic injury with eosinophils. Five patients were hospitalized, and 1 patient died of acute liver failure."
+    }
+   ]
+  },
+  {
+   "i": "ashwa",
+   "kind": "case",
+   "way": "harm",
+   "say": [
+    "Indičtí lékaři popsali 8 lidí, kterým poškodila játra sama ašvaganda. Zemřeli 3, všichni už předtím měli játra nemocná.",
+    "Doctors in India described 8 people whose livers were damaged by ashwagandha alone. 3 died, all with liver disease beforehand."
+   ],
+   "studies": [
+    {
+     "pmid": "37756041",
+     "author": "Philips",
+     "year": 2023,
+     "journal": "Hepatol Commun",
+     "title": "Ashwagandha-induced liver injury-A case series from India and literature review.",
+     "quote": "Out of 23 patients with liver injury from ashwagandha (January 2019 to December 2022), we report 8 patients with single-ingredient formulation-related HILI. Study cohort was male predominant, and cholestatic hepatitis was the commonest presentation. Five patients had underlying chronic liver disease; 3 presented with acute-on-chronic liver failure, and all 3 died on follow-up."
+    }
+   ]
+  },
+  {
+   "i": "kreatin",
+   "kind": "trial",
+   "way": "power",
+   "say": [
+    "K posilování přidal 11,35 kg na nohy a 4,43 kg na horní polovinu těla.",
+    "On top of strength training it added 11.35 kg to leg lifts and 4.43 kg to upper body lifts."
+   ],
+   "studies": [
+    {
+     "pmid": "39519498",
+     "author": "Wang",
+     "year": 2024,
+     "journal": "Nutrients",
+     "title": "Effects of Creatine Supplementation and Resistance Training on Muscle Strength Gains in Adults <50 Years of Age: A Systematic Review and Meta-Analysis.",
+     "quote": "In comparison with a placebo, creatine supplementation combined with resistance training significantly increased upper-body (WMD = 4.43 kg, p < 0.001) and lower-body strength (WMD = 11.35 kg, p < 0.001)."
+    }
+   ]
+  },
+  {
+   "i": "kreatin",
+   "kind": "trial",
+   "way": "mem",
+   "say": [
+    "Lidem mezi 66 a 76 lety zlepšil paměť. Mladým mezi 11 a 31 lety ne.",
+    "It improved memory in people aged 66 to 76. In the young, 11 to 31, it did not."
+   ],
+   "studies": [
+    {
+     "pmid": "35984306",
+     "author": "Prokopidis",
+     "year": 2023,
+     "journal": "Nutr Rev",
+     "title": "Effects of creatine supplementation on memory in healthy individuals: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "Subgroup analyses revealed a significant improvement in memory in older adults (66-76 years) (SMD = 0.88; 95%CI, 0.22-1.55; I2 = 83%; P = 0.009) compared with their younger counterparts (11-31 years) (SMD = 0.03; 95%CI, -0.14 to 0.20; I2 = 0%; P = 0.72)."
+    }
+   ]
+  },
+  {
+   "i": "kreatin",
+   "kind": "trial",
+   "way": "safe",
+   "say": [
+    "Ledvinám podle pokusů neškodí. Běžný krevní test sice ukáže horší výsledek, přesné měření ale rozdíl nenašlo.",
+    "In trials it did not harm the kidneys. A routine blood test does look worse, but precise measurement found no difference."
+   ],
+   "studies": [
+    {
+     "pmid": "42507286",
+     "author": "de Souza Almeida",
+     "year": 2026,
+     "journal": "Int Urol Nephrol",
+     "title": "Impact of creatine supplementation on kidney health: a systematic review and meta-analysis.",
+     "quote": "Creatine supplementation was associated with a significant increase in serum creatinine levels (MD, 0.14 mg/dL; 95% CI 0.05-0.22; P = .002; I2 = 93.9%) and a reduction in GFR assessed by creatinine-based methods (MD, -10.75 mL/min; 95% CI -17.48 to -4.02; P = .002; I2 = 0%). No significant differences were observed when assessed by Cr-EDTA (MD, 5.89 mL/min; 95% CI -0.30 to 12.08; P = .06; I2 = 6.3%) or in serum urea, albuminuria, proteinuria, and urinary creatinine."
+    },
+    {
+     "pmid": "42507286",
+     "author": "de Souza Almeida",
+     "year": 2026,
+     "journal": "Int Urol Nephrol",
+     "title": "Impact of creatine supplementation on kidney health: a systematic review and meta-analysis.",
+     "quote": "These findings likely reflect altered creatinine metabolism rather than kidney injury, given the absence of changes when assessed using Cr-EDTA."
+    }
+   ]
+  },
+  {
+   "i": "cryze",
+   "kind": "trial",
+   "way": "ldl",
+   "say": [
+    "LDL cholesterol klesl o 1,02 mmol/l, stejně jako po statinu.",
+    "LDL cholesterol fell by 1.02 mmol/l, the same as with a statin."
+   ],
+   "studies": [
+    {
+     "pmid": "25897793",
+     "author": "Gerards",
+     "year": 2015,
+     "journal": "Atherosclerosis",
+     "title": "Traditional Chinese lipid-lowering agent red yeast rice results in significant LDL reduction but safety is uncertain - a systematic review and meta-analysis.",
+     "quote": "RYR lowered LDL cholesterol with 1.02 mmol/L [-1.20; -0.83] compared to placebo."
+    },
+    {
+     "pmid": "25897793",
+     "author": "Gerards",
+     "year": 2015,
+     "journal": "Atherosclerosis",
+     "title": "Traditional Chinese lipid-lowering agent red yeast rice results in significant LDL reduction but safety is uncertain - a systematic review and meta-analysis.",
+     "quote": "Effect of RYR on LDL was not different from statin therapy (0.03 mmol/L [-0.36; 0.41])."
+    }
+   ],
+   "n": {
+    "by": "ldl",
+    "est": -1.02,
+    "lo": -1.2,
+    "hi": -0.83,
+    "pmid": "25897793"
+   }
+  },
+  {
+   "i": "cryze",
+   "kind": "trial",
+   "way": "cvd",
+   "say": [
+    "V čínském pokusu s necelými 5 000 lidmi po infarktu dostalo za 4,5 roku další infarkt nebo zemřelo na srdce 5,7 % lidí s výtažkem a 10,4 % s placebem. Všech úmrtí bylo o 33 % méně.",
+    "In a Chinese trial of nearly 5,000 people after a heart attack, 5.7% on the extract and 10.4% on placebo had another one or died of heart disease within 4.5 years. Deaths from any cause were 33% lower."
+   ],
+   "studies": [
+    {
+     "pmid": "18549841",
+     "author": "Lu",
+     "year": 2008,
+     "journal": "Am J Cardiol",
+     "title": "Effect of Xuezhikang, an extract from red yeast Chinese rice, on coronary events in a Chinese population with previous myocardial infarction.",
+     "quote": "Nearly 5,000 of these patients with average low-density lipoprotein cholesterol levels at baseline were randomly assigned either to placebo or to XZK daily for an average of 4.5 years."
+    },
+    {
+     "pmid": "18549841",
+     "author": "Lu",
+     "year": 2008,
+     "journal": "Am J Cardiol",
+     "title": "Effect of Xuezhikang, an extract from red yeast Chinese rice, on coronary events in a Chinese population with previous myocardial infarction.",
+     "quote": "Frequencies of the primary end point were 10.4% in the placebo group and 5.7% in the XZK-treated group, with absolute and relative decreases of 4.7% and 45%, respectively. Treatment with XZK also significantly decreased CV and total mortality by 30% and 33%"
+    }
+   ]
+  },
+  {
+   "i": "q10",
+   "kind": "trial",
+   "way": "hdeath",
+   "say": [
+    "Ve švédském pokusu bralo 443 zdravých seniorů čtyři roky Q10 se selenem, nebo placebo. Po 12 letech jich na srdce a cévy zemřelo 28,1 %, s placebem 38,7 %. Na jistotu je to podle autorů malý pokus.",
+    "In a Swedish trial, 443 healthy older people took Q10 with selenium or placebo for four years. After 12 years 28.1% had died of heart and artery disease, on placebo 38.7%. The authors say the trial is too small to be sure."
+   ],
+   "studies": [
+    {
+     "pmid": "29641571",
+     "author": "Alehagen",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "Still reduced cardiovascular mortality 12 years after supplementation with selenium and coenzyme Q10 for four years: A validation of previous 10-year follow-up results of a prospective randomized double-blind placebo-controlled trial in elderly.",
+     "quote": "This is a 12-year follow-up of a group of healthy elderly participants that were supplemented with selenium and coenzyme Q10 for four years."
+    },
+    {
+     "pmid": "29641571",
+     "author": "Alehagen",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "Still reduced cardiovascular mortality 12 years after supplementation with selenium and coenzyme Q10 for four years: A validation of previous 10-year follow-up results of a prospective randomized double-blind placebo-controlled trial in elderly.",
+     "quote": "After 12 years a significantly reduced CV mortality could be seen in those supplemented with selenium and coenzyme Q10, with a CV mortality of 28.1% in the active treatment group, and 38.7% in the placebo group. A multivariate Cox regression analysis demonstrated a reduced CV mortality risk in the active treatment group (HR: 0.59; 95%CI 0.42-0.81; P = 0.001)."
+    },
+    {
+     "pmid": "29641571",
+     "author": "Alehagen",
+     "year": 2018,
+     "journal": "PLoS One",
+     "title": "Still reduced cardiovascular mortality 12 years after supplementation with selenium and coenzyme Q10 for four years: A validation of previous 10-year follow-up results of a prospective randomized double-blind placebo-controlled trial in elderly.",
+     "quote": "Since this was a small study, the observations should be regarded as hypothesis-generating."
+    },
+    {
+     "pmid": "22626835",
+     "author": "Alehagen",
+     "year": 2013,
+     "journal": "Int J Cardiol",
+     "title": "Cardiovascular mortality and N-terminal-proBNP reduced after combined selenium and coenzyme Q10 supplementation: a 5-year prospective randomized double-blind placebo-controlled trial among elderly Swedish citizens.",
+     "quote": "A 5-year prospective randomized double-blind placebo-controlled trial among Swedish citizens aged 70 to 88 was performed in 443 participants given combined supplementation of selenium and coenzyme Q10 or a placebo."
     }
    ]
   }
