@@ -29,10 +29,14 @@ export const pct = l => share(1 - Math.exp(l));
 
 /* ---------- výpočet pro člověka ---------- */
 const now = new Date().getFullYear();
+export const ILLS = ['diabetes', 'mi', 'stroke', 'asthma'];
+// Věta na kartě. Kdo má astma, dozví se navíc, co to pro něj znamená.
+export const say = i => i.say[L] + (S.asthma && i.asthma ? ' ' + i.asthma[L] : '');
 export function compute() {
   const p = { sex: S.sex, age: S.age };
   for (const k of ['smoke', 'active', 'drink', 'height', 'weight', 'sbp']) if (S[k]) p[k] = S[k];
-  for (const k of ['diabetes', 'mi', 'stroke']) if (S[k]) p[k] = true; else if (S.healthy || S.diabetes || S.mi || S.stroke) p[k] = false;
+  const told = S.healthy || ILLS.some(k => S[k]);
+  for (const k of ILLS) if (S[k]) p[k] = true; else if (told) p[k] = false;
   Object.assign(p, { lv: S.lv, ex: S.ex, on: S.on, done: S.done, pm: C.risk.pm.v });
   const mu = cohort(C, p.sex, p.age, now), items = D.items.map(i => fit(i, p)).filter(Boolean), base = { ...personBase(p, D.factors, C.risk), habits: habitBase(items) };
   // Kdo o kouření nic neřekl, tomu ukážeme zisk kuřáka z kuřákova výchozího stavu.
@@ -52,7 +56,7 @@ export function compute() {
   P = {
     p, mu, base, items, sure: mine.filter(sure), weak: mine.filter(r => !sure(r)), ask: good.filter(r => r.i.ask),
     have: [...items.filter(i => i.have).map(i => ({ i, keeps: keeps(i) })), ...near],
-    drop: out('drop'), good: out('good'), care: out('care').sort((a, b) => danger(b.i) - danger(a.i)),
+    drop: out('drop'), good: out('good'), care: out('care').sort((a, b) => (S.asthma ? !!b.i.asthma - !!a.i.asthma : 0) || danger(b.i) - danger(a.i)),
     // Nejdřív to, o čem se studie hádají, pak to, k čemu žádné pořádné nejsou.
     open: out('open').map(x => ({ ...x, clash: x.i.hr?.k > 1 || x.i.people === 'mixed' })).sort((a, b) => !!b.clash - !!a.clash),
     plan: mine.filter(r => S.plan.includes(r.i.id)).map(r => r.i)
@@ -122,7 +126,7 @@ export function tags(i, { g, tiny, ill, shelf } = {}) {
   if (u) out.push(`<a class="tag ${u.draw || u.firm ? 'yes' : 'half'}" href="#s-${i.id}" title="${t.hid.link}"><b>${t.kind.hid}</b> ${u.draw ? t.hid.draw : fill(t.hid.least, { e: nf(u.e, 1) })} ${mark}</a>`);
   if (ill) add(ill.e.design, t.way.ill, 'yes');
   else if (shelf === 'good' && !i.hr && !i.people) { const e = D.diseases.filter(d => i.dis[d.id] && (!d.sex || d.sex === S.sex)).map(d => i.dis[d.id])[0]; if (e) add(e.design, t.way.few, 'half'); }   // nemoc hlídá, ale důkaz je slabý
-  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', liver: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', nocramp: 'nil', tiny: 'nil', clock: 'half', predia: 'half', narrow: 'half', nosick: 'nil', maysick: 'half', halfcalm: 'half', sleepq: 'half', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil', any: 'nil', weaker: 'half', myth: 'half', lowmod: 'half', low: 'half', split: 'half', vlow: 'nil', sureno: 'nil', lungs: 'bad', asthma: 'half' }[l.way] ?? 'yes');
+  for (const l of [...trials(i), ...trials(i, false)]) l.kind === 'who' ? add('who', t.who[l.way], l.way === '2B' ? 'half' : 'bad') : add(l.kind, l.yr ? fill(t.way.well, { n: years(l.yr) }) : l.kind === 'chem' && l.way === 'harm' ? t.way.stuff : t.way[l.way], { harm: 'bad', liver: 'bad', ldlup: 'bad', bpup: 'bad', none: 'nil', horm: 'nil', nokg: 'nil', nomem: 'nil', nocramp: 'nil', tiny: 'nil', clock: 'half', predia: 'half', narrow: 'half', nosick: 'nil', maysick: 'half', halfcalm: 'half', sleepq: 'half', mixed: 'half', clot: 'half', pulse: 'half', few: 'half', hint: 'half', part: 'half', fake: 'nil', t120: 'half', slow: 'half', fade: 'half', maybe: 'half', added: 'half', same: 'nil', noch: 'nil', any: 'nil', weaker: 'half', myth: 'half', lowmod: 'half', low: 'half', split: 'half', vlow: 'nil', sureno: 'nil', lungs: 'bad', asthma: 'half', returns: 'half' }[l.way] ?? 'yes');
   if (i.design !== 'calc') {
     const c = calc(i), f = fits(c, g), x = c.sick && c.mid ? (c.sick.v > c.mid.v ? c.sick : c.mid) : c.sick ?? c.mid;
     if (f) add('calc', t.way[f], { fits: 'yes', some: 'half', bare: 'nil' }[f]);

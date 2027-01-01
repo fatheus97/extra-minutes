@@ -70,6 +70,7 @@
    "heavy": 1.19,
    "max": 1.35
   },
+  "asthma": 1.37,
   "src": {
    "smoke": [
     "23343063",
@@ -89,6 +90,9 @@
    ],
    "drink": [
     "37000449"
+   ],
+   "asthma": [
+    "33446724"
    ]
   }
  },
@@ -16601,6 +16605,21 @@
      "journal": "Am J Respir Crit Care Med",
      "title": "The use of household cleaning sprays and adult asthma: an international longitudinal study.",
      "quote": "The incidence of physician-diagnosed asthma was higher among those using sprays at least 4 days per week (RR, 2.11; 95% CI, 1.15-3.89)."
+    },
+    {
+     "pmid": "33631408",
+     "est": 1.65,
+     "lo": 1.07,
+     "hi": 2.53,
+     "what": [
+      "špatně zvládnuté astma, aspoň dva spreje týdně, starší ženy",
+      "poorly controlled asthma, two or more sprays weekly, older women"
+     ],
+     "author": "Dumas",
+     "year": 2021,
+     "journal": "J Allergy Clin Immunol Pract",
+     "title": "Household Cleaning and Poor Asthma Control Among Elderly Women.",
+     "quote": "Weekly use of sprays and chemicals was associated with poorly controlled asthma (odds ratio [95% confidence interval]: 1 spray: 1.31 [0.94-1.84], ≥2 sprays: 1.65 [1.07-2.53], P trend: .01; 1 chemical: 1.24 [0.94-1.64], ≥2 chemicals: 1.47 [1.03-2.09], P trend: .02)."
     }
    ]
   },
@@ -20207,6 +20226,64 @@
      "journal": "Bull World Health Organ",
      "title": "Environmental burden of disease from unsafe and substandard housing, New Zealand, 2010-2017.",
      "quote": "Respiratory infections · 31.8 (29.7–33.8) · 1.44 (1.31–1.59) · 12.3 (8.4–16.6)"
+    }
+   ]
+  },
+  {
+   "i": "astma",
+   "out": "umrti",
+   "design": "cohort",
+   "info": 1,
+   "people": "help",
+   "contrast": [
+    "jak se daří lidem s astmatem, podle léků a kouření",
+    "how people with asthma fare, by medicine and smoking"
+   ],
+   "studies": [
+    {
+     "pmid": "10922423",
+     "est": 0.79,
+     "lo": 0.65,
+     "hi": 0.97,
+     "what": [
+      "úmrtí na astma, za každé další balení protizánětlivého inhalátoru ročně",
+      "deaths from asthma, per extra pack of anti-inflammatory inhaler a year"
+     ],
+     "author": "Suissa",
+     "year": 2000,
+     "journal": "N Engl J Med",
+     "title": "Low-dose inhaled corticosteroids and the prevention of death from asthma.",
+     "quote": "On the basis of a continuous dose-response analysis, we calculated that the rate of death from asthma decreased by 21 percent with each additional canister of inhaled corticosteroids used in the previous year (adjusted rate ratio, 0.79; 95 percent confidence interval, 0.65 to 0.97)."
+    },
+    {
+     "pmid": "25914942",
+     "est": 0.9,
+     "lo": 0.6,
+     "hi": 1.3,
+     "what": [
+      "všechna úmrtí, astma a nikdy nekouřit proti zdravým nekuřákům",
+      "all deaths, asthma in people who never smoked vs healthy non-smokers"
+     ],
+     "author": "Çolak",
+     "year": 2015,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Characteristics and Prognosis of Never-Smokers and Smokers with Asthma in the Copenhagen General Population Study. A Prospective Cohort Study.",
+     "quote": "The corresponding values for other endpoints were, respectively, 8.9 (2.1-38), 23 (8.8-58), and 36 (12-105) for COPD exacerbations; 1.5 (0.9-2.2), 1.6 (1.0-2.4), and 2.4 (1.6-3.7) for pneumonias; 0.6 (0.1-5.1), 4.0 (1.3-12), and 13 (4.3-41) for lung cancer; 1.2 (0.9-1.6), 1.5 (1.2-2.0), and 2.0 (1.4-2.9) for ischemic heart disease; 1.4 (0.9-2.1), 1.2 (0.8-1.9), and 3.0 (1.7-5.3) for ischemic stroke; and 0.9 (0.6-1.3), 1.5 (1.1-2.0), and 2.7 (1.9-3.7) for all-cause mortality."
+    },
+    {
+     "pmid": "25914942",
+     "est": 2.7,
+     "lo": 1.9,
+     "hi": 3.7,
+     "what": [
+      "všechna úmrtí, astma a kouření proti zdravým nekuřákům",
+      "all deaths, asthma in smokers vs healthy non-smokers"
+     ],
+     "author": "Çolak",
+     "year": 2015,
+     "journal": "Am J Respir Crit Care Med",
+     "title": "Characteristics and Prognosis of Never-Smokers and Smokers with Asthma in the Copenhagen General Population Study. A Prospective Cohort Study.",
+     "quote": "The corresponding values for other endpoints were, respectively, 8.9 (2.1-38), 23 (8.8-58), and 36 (12-105) for COPD exacerbations; 1.5 (0.9-2.2), 1.6 (1.0-2.4), and 2.4 (1.6-3.7) for pneumonias; 0.6 (0.1-5.1), 4.0 (1.3-12), and 13 (4.3-41) for lung cancer; 1.2 (0.9-1.6), 1.5 (1.2-2.0), and 2.0 (1.4-2.9) for ischemic heart disease; 1.4 (0.9-2.1), 1.2 (0.8-1.9), and 3.0 (1.7-5.3) for ischemic stroke; and 0.9 (0.6-1.3), 1.5 (1.1-2.0), and 2.7 (1.9-3.7) for all-cause mortality."
     }
    ]
   }
@@ -33324,6 +33401,165 @@
      "journal": "PLoS One",
      "title": "Hypersensitivity pneumonitis associated with home mold exposure: A retrospective cohort analysis.",
      "quote": "Home mold exposure was identified as the culprit antigen in 54 of 231 hypersensitivity pneumonitis patients."
+    }
+   ]
+  },
+  {
+   "i": "astma",
+   "kind": "trial",
+   "way": "attacks",
+   "say": [
+    "U lehkého astmatu měli losované pokusy tři cesty. Jen s úlevovým sprejem dostalo těžký záchvat 109 lidí z 1000, s kombinovaným inhalátorem podle potřeby 52. Proti každodennímu protizánětlivému vyšel kombinovaný podobně a lidé s ním vdechli míň protizánětlivého léku. Když se astma začne horšit, pomohlo dočasně zvednout dávku podle plánu od lékaře: záchvat mělo do roka 45 % lidí místo 52 %.",
+    "Trials in mild asthma compared three ways. With a reliever spray alone 109 people in 1,000 had a bad attack, with a combined inhaler taken when needed 52. Against a daily anti-inflammatory the combined one did about as well, and people breathed in less anti-inflammatory medicine. When asthma starts to worsen, raising the dose for a while, following a plan from the doctor, helped: 45% of people had an attack within a year instead of 52%."
+   ],
+   "studies": [
+    {
+     "pmid": "33945639",
+     "author": "Crossingham",
+     "year": 2021,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Combination fixed-dose beta agonist and steroid inhaler as required for adults or children with mild asthma.",
+     "quote": "equivalent to 109 people out of 1000 in the FABA alone group experiencing an exacerbation requiring systemic steroids, compared to 52 (95% CI 40 to 68) out of 1000 in the FABA/ICS as-required group."
+    },
+    {
+     "pmid": "33945639",
+     "author": "Crossingham",
+     "year": 2021,
+     "journal": "Cochrane Database Syst Rev",
+     "title": "Combination fixed-dose beta agonist and steroid inhaler as required for adults or children with mild asthma.",
+     "quote": "FABA/ICS as required is as effective as regular ICS and reduced asthma-related hospital admissions or unscheduled healthcare visits, and average exposure to ICS, and is unlikely to be associated with an increase in adverse events."
+    },
+    {
+     "pmid": "29504499",
+     "author": "McKeever",
+     "year": 2018,
+     "journal": "N Engl J Med",
+     "title": "Quadrupling Inhaled Glucocorticoid Dose to Abort Asthma Exacerbations.",
+     "quote": "The number of participants who had a severe asthma exacerbation in the year after randomization was 420 (45%) in the quadrupling group as compared with 484 (52%) in the non-quadrupling group, with an adjusted hazard ratio for the time to a first severe exacerbation of 0.81 (95% confidence interval, 0.71 to 0.92; P=0.002)."
+    }
+   ]
+  },
+  {
+   "i": "astma",
+   "kind": "trial",
+   "way": "smaller",
+   "say": [
+    "Netrénovaní lidé s astmatem cvičili půl roku třikrát týdně pod dohledem. Denní dávka protizánětlivého léku jim klesla o 24 % a astma se nezhoršilo. Aspoň o čtvrtinu ji ale snížilo 63 % z nich a 50 % ostatních, což mohla být i náhoda. Souhrn 11 pokusů ukázal míň potíží a o trochu lepší dech, zánět v průduškách ale zůstal stejný.",
+    "Untrained people with asthma exercised under supervision three times a week for half a year. Their daily dose of anti-inflammatory medicine fell by 24% and the asthma did not get worse. But 63% of them and 50% of the others cut it by at least a quarter, which could be chance. A review of 11 trials found fewer symptoms and slightly better breathing, while the inflammation in the airways stayed the same."
+   ],
+   "studies": [
+    {
+     "pmid": "37256238",
+     "author": "Pitzner-Fabricius",
+     "year": 2023,
+     "journal": "J Allergy Clin Immunol Pract",
+     "title": "Effect of High-Intensity Interval Training on Inhaled Corticosteroid Dose in Asthma Patients: A Randomized Controlled Trial.",
+     "quote": "At the 6-month visit, 63% versus 50% met the primary outcome in the exercise and control groups, respectively (adjusted risk difference 9.6% [95% CI -3.8 to 18.8]; P = .15). Daily ICS dose was reduced in favor of the exercise group, with a mean difference of -234 μg (95% CI -391 to -77; P = .0037), corresponding to a 24% reduction from baseline. This effect was sustained at 12 months."
+    },
+    {
+     "pmid": "37256238",
+     "author": "Pitzner-Fabricius",
+     "year": 2023,
+     "journal": "J Allergy Clin Immunol Pract",
+     "title": "Effect of High-Intensity Interval Training on Inhaled Corticosteroid Dose in Asthma Patients: A Randomized Controlled Trial.",
+     "quote": "Six months of regular exercise results in reduction in daily ICS dose without compromising asthma control."
+    },
+    {
+     "pmid": "32350100",
+     "author": "Hansen",
+     "year": 2020,
+     "journal": "Eur Respir J",
+     "title": "Effect of aerobic exercise training on asthma in adults: a systematic review and meta-analysis.",
+     "quote": "We included 11 studies with a total of 543 adults with asthma."
+    },
+    {
+     "pmid": "32350100",
+     "author": "Hansen",
+     "year": 2020,
+     "journal": "Eur Respir J",
+     "title": "Effect of aerobic exercise training on asthma in adults: a systematic review and meta-analysis.",
+     "quote": "Exercise training improved asthma control with a standard mean difference (SMD) of -0.48 (-0.81--0.16). Lung function slightly increased with an SMD of -0.36 (-0.72-0.00) in favour of exercise training. Exercise training had no apparent effect on markers of airway inflammation (SMD -0.03 (-0.41-0.36))."
+    }
+   ]
+  },
+  {
+   "i": "astma",
+   "kind": "trial",
+   "way": "returns",
+   "say": [
+    "Co se stane po vysazení? Průdušky se do týdne vrátily tam, kde je měli lidé bez léku, ne níž. Kdo ale protizánětlivý inhalátor při klidném astmatu vysadil, měl během půl roku záchvat 2,35krát častěji než ten, kdo pokračoval. Jinak je to se samotným úlevovým sprejem: v malém pokusu ho lidé brali dva týdny pravidelně a po vysazení měli průdušky přechodně dráždivější než bez něj.",
+    "What happens when you stop? Within a week the airways went back to where they were in people without the medicine, not lower. But people with calm asthma who stopped the anti-inflammatory inhaler had an attack 2.35 times as often within half a year as those who kept going. A reliever spray on its own is different: in a small trial people took it regularly for two weeks, and after stopping their airways were more irritable for a while than without it."
+   ],
+   "studies": [
+    {
+     "pmid": "2048819",
+     "author": "Vathenen",
+     "year": 1991,
+     "journal": "Am Rev Respir Dis",
+     "title": "Time course of change in bronchial reactivity with an inhaled corticosteroid in asthma.",
+     "quote": "Following cessation of treatment, FEV1 and PD20 declined and PD20 returned to placebo values at 1 wk."
+    },
+    {
+     "pmid": "23321206",
+     "author": "Rank",
+     "year": 2013,
+     "journal": "J Allergy Clin Immunol",
+     "title": "The risk of asthma exacerbation after stopping low-dose inhaled corticosteroids: a systematic review and meta-analysis of randomized controlled trials.",
+     "quote": "The relative risk for an asthma exacerbation in patients who stopped ICSs compared with those who continued use was 2.35 (95% CI, 1.88-2.92; P < .001; I(2) = 0%), as determined by using data pooled from trials with a mean follow-up of 27 weeks."
+    },
+    {
+     "pmid": "2894492",
+     "author": "Vathenen",
+     "year": 1988,
+     "journal": "Lancet",
+     "title": "Rebound increase in bronchial responsiveness after treatment with inhaled terbutaline.",
+     "quote": "Treatment for 2 weeks impaired the ability of terbutaline to protect against histamine-induced bronchoconstriction, and was followed by a rebound increase in bronchial responsiveness after cessation of treatment."
+    }
+   ]
+  },
+  {
+   "i": "astma",
+   "kind": "dose",
+   "way": "relief",
+   "say": [
+    "Ve Švédsku umírali lidé, kteří za rok spotřebovali 3 až 5 úlevových sprejů, 1,26krát častěji než ti, kterým stačily nejvýš dva. S 11 a více 2,35krát častěji. Část rozdílu je v tom, že víc sprejů potřebují nemocnější lidé. Když ti jich za rok nestačí pár, astma není pod kontrolou.",
+    "In Sweden people who used 3 to 5 reliever sprays a year died 1.26 times as often as those who needed two at most. With 11 or more it was 2.35 times. Part of the gap is that sicker people need more sprays. If a couple a year is not enough, the asthma is not under control."
+   ],
+   "studies": [
+    {
+     "pmid": "31949111",
+     "author": "Nwaru",
+     "year": 2020,
+     "journal": "Eur Respir J",
+     "title": "Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme.",
+     "quote": "Higher SABA use was associated with incrementally increased mortality risk (2564 deaths observed), as follows. 3-5 canisters: HR 1.26 (95% CI 1.14-1.39); 6-10 canisters 1.67 (1.49-1.87); and ≥11 canisters: 2.35 (2.02-2.72) compared to two or fewer canisters per year."
+    }
+   ]
+  },
+  {
+   "i": "astma",
+   "kind": "grade",
+   "way": "guide",
+   "say": [
+    "Od roku 2019 světová doporučení nechtějí, aby kdokoli s astmatem používal jen úlevový sprej. Vždy k němu patří i lék proti zánětu. A diagnózu si nech potvrdit měřením dechu: v Kanadě se při novém vyšetření nepotvrdila u 33,1 % dospělých.",
+    "Since 2019 the global guideline has advised against using only a reliever spray for anyone with asthma. An anti-inflammatory medicine always belongs with it. And have the diagnosis confirmed with a breathing test: in Canada it was not confirmed in 33.1% of adults on re-examination."
+   ],
+   "studies": [
+    {
+     "pmid": "41733139",
+     "author": "Merrell",
+     "year": 2026,
+     "journal": "Curr Opin Pulm Med",
+     "title": "As-needed inhaled corticosteroids in asthma: from evidence to implementation.",
+     "quote": "In 2019, the Global Initiative for Asthma (GINA) recommended against the use of short-acting beta agonist (SABA) monotherapy and officially endorsed the use of as-needed inhaled corticosteroid with a fast-acting bronchodilator [anti-inflammatory reliever (AIR)] as the preferred strategy across all treatment steps."
+    },
+    {
+     "pmid": "28114551",
+     "author": "Aaron",
+     "year": 2017,
+     "journal": "JAMA",
+     "title": "Reevaluation of Diagnosis in Adults With Physician-Diagnosed Asthma.",
+     "quote": "Current asthma was ruled out in 203 of 613 study participants (33.1%; 95% CI, 29.4%-36.8%)."
     }
    ]
   }

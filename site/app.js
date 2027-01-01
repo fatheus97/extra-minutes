@@ -1,6 +1,6 @@
 import { planGain, LEAST } from './model.js';
 import { T } from './i18n.js';
-import { use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, whole, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how, unseen, unseenHow } from './view.js';
+import { ILLS, say, use, compute, D, C, S, t, L, P, esc, fill, nf, list, low, year, time, signed, span, whole, share, pct, studies, tags, detail, count, onIll, ills, helps, iff, verdict, nil, pick, way, how, unseen, unseenHow } from './view.js';
 
 const $ = id => document.getElementById(id);
 const load = f => fetch(new URL(f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
@@ -47,7 +47,7 @@ function row({ i, g }, max) {
     <div class="what">${i.ask ? `<div class="nm">${name}</div>` : `<label class="nm" for="p-${i.id}">${name}</label>`}${way(i)}</div>
     <div class="num"><b>${signed(g.perUnit)}</b><span>${esc(i.daily ? t.aDay : i.unit[L])}</span><span class="all">${esc(whole(g))}</span></div>
     <div class="bar" title="${fill(t.perDay, { t: time(g.perDay) })}"><i style="width:${w(g.perDay)}%"></i><u style="left:${lo}%;width:${hi - lo}%"></u></div>
-    <p class="say">${esc(i.say[L])}${tags(i, { g })}</p>
+    <p class="say">${esc(say(i))}${tags(i, { g })}</p>
     ${detail(i, g)}<div class="acts">${i.ask ? btn(i, 'on', false, t.mine) : i.levels ? '' : S.on.includes(i.id) ? btn(i, 'on', true, t.notMine) : btn(i, 'h', false, t.doing)}</div></div>`;
 }
 function rows() {
@@ -77,7 +77,7 @@ function zeros() {
   const draw = (id, a) => {
     $(id).innerHTML = a.map(x => {
       const { i, tiny, most, ill, shelf } = x, help = id === 'good' && ill, { n, u } = verdict(x);
-      return `<div class="zero" id="n-${i.id}"><div class="n"><b${/\d/.test(n) ? '' : ' class="w"'}>${esc(n)}</b>${u ? `<span>${esc(u)}</span>` : ''}</div><div><h3>${esc((id === 'care' && i.thing || i.name)[L])}${i.ask && !i.levels ? ` <small>${esc(iff(i))}</small>` : ''}</h3>${i.levels ? way(i) : ''}<p>${esc(i.say[L])}</p>${i.swap ? `<p class="swap"><b>${t.swap}</b> ${esc(i.swap[L])}.</p>` : ''}${tags(i, { tiny, ill: help && ill, shelf })}</div>${detail(i, null, tiny, most, help && ill)}</div>`;
+      return `<div class="zero" id="n-${i.id}"><div class="n"><b${/\d/.test(n) ? '' : ' class="w"'}>${esc(n)}</b>${u ? `<span>${esc(u)}</span>` : ''}</div><div><h3>${esc((id === 'care' && i.thing || i.name)[L])}${i.ask && !i.levels ? ` <small>${esc(iff(i))}</small>` : ''}</h3>${i.levels ? way(i) : ''}<p>${esc(say(i))}</p>${i.swap ? `<p class="swap"><b>${t.swap}</b> ${esc(i.swap[L])}.</p>` : ''}${tags(i, { tiny, ill: help && ill, shelf })}</div>${detail(i, null, tiny, most, help && ill)}</div>`;
     }).join('');
     $(id + '-box').hidden = !a.length;
   };
@@ -128,7 +128,7 @@ function words() {
   $('lang').setAttribute('aria-label', t.lang); $('chips').setAttribute('aria-label', t.group);
   for (const b of $('lang').children) b.setAttribute(b.href ? 'aria-current' : 'aria-pressed', b.dataset.l === S.lang);
   $('country').innerHTML = places.map(p => [p[0], placeName(p[0])]).sort((a, b) => a[1].localeCompare(b[1], t.loc)).map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join('');
-  for (const k of ['diabetes', 'mi', 'stroke']) $(k).nextElementSibling.textContent = t.ills[k];
+  for (const k of ILLS) $(k).nextElementSibling.textContent = t.ills[k];
   const h = how(); for (const k of ['facts', 'method', 'cols', 'checks']) $(k).innerHTML = h[k];
   $('updated').textContent = fill(t.updated, { d: new Date(D.updated + 'T12:00').toLocaleDateString(t.loc, { day: 'numeric', month: 'long', year: 'numeric' }) });
   if (/^https:\/\//.test(conf.donateUrl)) { $('donate').hidden = false; $('donate').innerHTML = `<p>${t.gift}</p><a class="gift" href="${esc(conf.donateUrl)}">${t.donate}</a>`; }
@@ -140,10 +140,10 @@ function form() {
     $(k).innerHTML = `<option value="">${t.unknown}</option>` + Object.entries(words).map(([v, x]) => `<option value="${v}">${x}</option>`).join(''); $(k).value = S[k] ?? '';
   }
   for (const k of Object.keys(NUM)) if (document.activeElement !== $(k)) $(k).value = S[k] ?? '';
-  for (const k of ['diabetes', 'mi', 'stroke', 'healthy']) $(k).checked = !!S[k];
+  for (const k of [...ILLS, 'healthy']) $(k).checked = !!S[k];
   $('sex-' + S.sex).checked = true; $('age').value = S.age; $('age-out').textContent = S.age; $('country').value = S.cc;
   $('ill-l').textContent = z ? t.illz : t.ill;
-  const n = ['smoke', 'active', 'drink', 'height', 'weight', 'sbp'].filter(k => S[k]).length + (S.healthy || S.diabetes || S.mi || S.stroke ? 1 : 0);
+  const n = ['smoke', 'active', 'drink', 'height', 'weight', 'sbp'].filter(k => S[k]).length + (S.healthy || ILLS.some(k => S[k]) ? 1 : 0);
   $('more-n').textContent = fill(t.moreN, { n, of: 7 });
   const miss = Object.keys(t.miss).filter(k => C.risk[k].y === 0);
   $('missing').textContent = miss.length ? fill(t.missing, { l: list(miss.map(k => t.miss[k])) }) : '';
@@ -164,7 +164,7 @@ $('me').addEventListener('input', async e => {
   else if (k.startsWith('sex-')) S.sex = e.target.value;
   else if (LISTS[k]) S[k] = e.target.value || undefined;
   else if (NUM[k]) { const v = +e.target.value.replace(',', '.'); S[k] = v >= NUM[k][0] && v <= NUM[k][1] ? v : undefined; }
-  else if (k === 'healthy') { S.healthy = e.target.checked; if (S.healthy) S.diabetes = S.mi = S.stroke = false; }
+  else if (k === 'healthy') { S.healthy = e.target.checked; if (S.healthy) for (const x of ILLS) S[x] = false; }
   else { S[k] = e.target.checked; if (S[k]) S.healthy = false; }
   render();
 });

@@ -131,6 +131,7 @@ export function personBase(p, f, c) {
   const ill = ['diabetes', 'mi', 'stroke'].filter(k => p[k]);
   if (ill.length) out.ill = L(ill.length === 1 ? f[ill[0]] : ill.length === 2 ? f.two : f.three);
   else if (p.diabetes === false) out.ill = -mean([[c.diabetes[s], f.diabetes], [1 - c.diabetes[s], 1]]);
+  if (p.asthma) out.asthma = L(f.asthma);   // jen astma, které trvá; poměr je už očištěný o kouření, váhu a další nemoci
   if (p.active) {
     const lazy = c.lazy[s];
     out.active = L(f.active[p.active]) - mean([[lazy, (1 + f.active.some) / 2], [1 - lazy, f.active.enough]]);
@@ -160,6 +161,7 @@ export function fit(item, p) {
     if (p.smoke ? !f.smoke.includes(p.smoke) : item.prof !== 'smoke' && !f.smoke.includes('never')) return null;
     if (p.smoke && item.prof === 'smoke') ask = false;
   }
+  if (f.asthma && p.asthma !== undefined) { if (!p.asthma) return null; ask = false; }
   if (f.bmi && b) { if (b < f.bmi) return null; ask = false; }
   if (f.sbp && p.sbp) { if (p.sbp < f.sbp) return null; ask = false; part = Math.min(4, (p.sbp - 125) / 10); }   // léky srazí tlak na 125
   if (item.air) part = Math.max(0, (p.pm - 5) / 20);

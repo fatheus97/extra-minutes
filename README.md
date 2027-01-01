@@ -3,7 +3,7 @@
 Kolik minut života ti přidá běh, hrst ořechů nebo vitamin D. Na co se zaměřit a co pustit z hlavy. Česky a anglicky, pro 235 zemí, bez registrace.
 Statická stránka bez závislostí: `site/`. Data počítají skripty v `scripts/`.
 
-**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 284 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
+**Extra Minutes** works out how many minutes of life each habit adds, from meta-analyses on PubMed: 285 habits, foods, supplements and worries, 22 diseases, 235 countries, in English and Czech. Try it: https://fatheus97.github.io/extra-minutes/en/
 
 ## Jak to funguje
 
@@ -14,6 +14,8 @@ Statická stránka bez závislostí: `site/`. Data počítají skripty v `script
 
 Odkud a kam: studie srovnává dva stavy (2 000 a 7 000 kroků). `data/levels.mjs` má mezi nimi stupnici: kolik účinku už člověk na které úrovni má, kde je běžný člověk a kam mířit. Appka počítá jen zbytek. Kroky (`num`) člověk zadává přesným číslem, mezi úrovněmi se dopočítá přímkou.
 Tamtéž jsou návyky s podmínkou (`WHEN`), které stojí stranou, dokud je člověk nepotvrdí.
+
+Astma: kdo ho nahoře zaškrtne, tomu se posune výchozí riziko (`asthma` ve `factors`), potvrdí se karta „Léčit astma“ (`for: { asthma: 1 }` v katalogu) a u karet s větou `asthma` v `data/text.mjs` přibude, co to znamená pro něj.
 
 Duplicity (`current` v `site/model.js`): metaanalýzy sdílejí původní studie. Práce s `same` má tytéž lidi jako jiná v seznamu a nepočítá se. Jednotlivá studie se počítá, jen když je novější než všechny metaanalýzy, nebo má `solo` (rok, do kterého je ověřeno, že v žádné není). Malá studie s širokým rozmezím ustoupí přesnější. Přehled přehledů vypadne, jsou-li aspoň dvě běžné metaanalýzy. Jsou-li aspoň tři práce mladší deseti let, vypadnou starší. V appce zůstanou vidět s poznámkou, že se nepočítají.
 Nejistota spojeného čísla (`pool`): metaanalýzy se berou jako jeden celek, protože mají společné lidi, takže jejich počet jistotu nezvyšuje. Samostatné studie (`kind: 'one'`) mají každá jiné lidi a rozmezí zužují jako v běžné metaanalýze s náhodnými efekty, ale jen když každá započtená práce sama prokázala stejný směr. Dvě studie z téže kohorty (UK Biobank, NHANES) proto nesmějí být obě započtené: ta druhá dostane `same`.

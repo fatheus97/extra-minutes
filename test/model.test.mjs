@@ -71,7 +71,7 @@ test('ročník: s věkem se posouvá i kalendář', () => {
   const c = m.cohort(life, 'm', 30, 2027);
   near(c[30], 0.02, 1e-12); near(c[80], 0.01, 1e-12); near(c[55], Math.sqrt(0.02 * 0.01), 1e-12); near(c[109], 0.01, 1e-12);
 });
-const F = { current: 2.8, former: 1.4, exShare: 0.2, per10: 0.87, bmi: [{ to: 25, rr: 1 }, { to: 30, rr: 1.1 }, { to: 99, rr: 1.5 }], bmiOver: 1.1, bmiObese: 1.5, diabetes: 1.9, mi: 2, stroke: 2.1, two: 3.7, three: 6.9, active: { none: 1, some: 0.8, enough: 0.69, lots: 0.61 }, drink: { none: 1 } };
+const F = { current: 2.8, former: 1.4, exShare: 0.2, per10: 0.87, bmi: [{ to: 25, rr: 1 }, { to: 30, rr: 1.1 }, { to: 99, rr: 1.5 }], bmiOver: 1.1, bmiObese: 1.5, diabetes: 1.9, mi: 2, stroke: 2.1, two: 3.7, three: 6.9, asthma: 1.4, active: { none: 1, some: 0.8, enough: 0.69, lots: 0.61 }, drink: { none: 1 } };
 const C = { smoke: { m: 0.3 }, over: { m: 0.7 }, obese: { m: 0.3 }, sbp: { m: 130 }, diabetes: { m: 0.1 }, lazy: { m: 0.3 } };
 test('základ: prázdný profil je průměr, rizikové faktory mají správné znaménko', () => {
   const b = p => Object.values(m.personBase({ sex: 'm', ...p }, F, C)).reduce((a, x) => a + x, 0);
@@ -80,6 +80,7 @@ test('základ: prázdný profil je průměr, rizikové faktory mají správné z
   assert.ok(b({ height: 180, weight: 75 }) < 0 && b({ height: 180, weight: 120 }) > 0);
   near(b({ sbp: 130 }), 0, 1e-12); near(b({ sbp: 150 }), -2 * Math.log(0.87), 1e-12);
   assert.ok(b({ diabetes: true }) > 0.6 && b({ diabetes: false }) < 0);
+  near(b({ asthma: true }), Math.log(1.4), 1e-12); assert.equal(b({ asthma: false }), 0);
   assert.ok(b({ active: 'none' }) > 0 && b({ active: 'lots' }) < 0);
   assert.ok(b({ diabetes: true, mi: true, stroke: true }) > b({ diabetes: true, mi: true }));
 });
@@ -224,4 +225,8 @@ test('skrytá třetí věc: vzorec dává publikovaný příklad a zkouška vrá
   near(m.hidden(2), 3.41, 0.005);   // VanderWeele 2022: poměr 2 → 3,41
   assert.equal(m.hidden(1), 1);
   for (let r = 1.01; r < 6; r += 0.01) { const e = m.hidden(r), c = m.proof(e); near(c.a / c.b, r, 1e-9); near(c.a, 1000 * e, 1e-9); }
+});
+test('astma: karta čeká stranou, po zaškrtnutí patří k člověku, kdo ho nemá, ten ji nevidí', () => {
+  const i = { id: 'astma', for: { asthma: 1 }, when: ['', ''], hr: null }, me = { sex: 'm', age: 40 };
+  assert.equal(m.fit(i, me).ask, true); assert.equal(m.fit(i, { ...me, asthma: true }).ask, false); assert.equal(m.fit(i, { ...me, asthma: false }), null);
 });
